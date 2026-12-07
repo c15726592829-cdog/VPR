@@ -26,3 +26,16 @@ uv="$v/runtimes/uv-x86_64-unknown-linux-gnu/uv"
   --index-strategy unsafe-first-match -r experiments/E001/requirements-cpu.txt \
   'transformers==4.57.6' 'torch==2.9.1+cu128'
 ~~~
+
+本次回退先从可信 Python 运行时复制 CUDA 发行包到 VPR 独立 venv。网络恢复步骤把三个大型 wheel 从加速端点取回，逐个对照 PyPI 发布 SHA-256，用显式本地 wheel 取代慢速下载。缺少的 setuptools、protobuf 和 backports-strenum 安装在同一 VPR venv，经 uv pip check 后冻结。原始安装输出和 wheel 哈希列于归档。
+
+~~~bash
+bash experiments/PRE01/deployment/setup_cuda_from_runtime.sh "$VPR_TRUSTED_CUDA_PYTHON"
+dest="$v/environments/pre01-cuda-reuse"
+wheelhouse="$v/cache/staging/wheelhouse-verified"
+"$uv" pip install --python "$dest/bin/python" -r experiments/E001/requirements-cpu.txt \
+  'transformers==4.57.6' "$wheelhouse"/{numpy,scipy,pyarrow}-*.whl
+"$uv" pip install --python "$dest/bin/python" 'setuptools==83.0.0' 'protobuf>=6.30.2,<7' backports-strenum
+"$uv" pip check --python "$dest/bin/python"
+"$uv" pip freeze --python "$dest/bin/python"
+~~~

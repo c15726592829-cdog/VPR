@@ -1,0 +1,133 @@
+{
+  "tested_commit": "9070c1e7eb49f60ecb831ae59ca796b60ac1f5e9",
+  "previous_review_baseline": "7088ac121f457bd662bbf8710ffaa9d536814bda",
+  "captured_utc": "2026-12-07T06:54:30.706129+00:00",
+  "source": "Committed PRE01 source, local/server CPU logs, checked public assets and authorized model196 run.",
+  "formal_e001": "NOT_RUN",
+  "artifacts": {
+    "asset_preparation.json": {
+      "bytes": 18578,
+      "sha256": "a18bbc4da70e0b87c3e38bd10841995de5796990665302207af849fbe182c469"
+    },
+    "calibration_sampling_summary.json": {
+      "bytes": 556,
+      "sha256": "b733312e1036fe6965b1a525d07dd91e33f3e3d92c39ef631e76518c64a6557c"
+    },
+    "collect_evidence.py": {
+      "bytes": 14097,
+      "sha256": "95331b50ecbee29201e9752820228b24cd25f892ede98e6155d944bc28967a49"
+    },
+    "coverage_summary.json": {
+      "bytes": 551548,
+      "sha256": "bbca5aee89d9ea4d65ff715ffcd8155825996e2182dce51b7ef391372e268c1c"
+    },
+    "cuda_probe.json": {
+      "bytes": 412,
+      "sha256": "652a09fff5cd2982864708d41d4b04766cfc51804a3746dbd2300faf72112d85"
+    },
+    "deployment.log": {
+      "bytes": 17021,
+      "sha256": "c682d0581341061830fa62127303c3c7de8984b3f76b31752308058cc220f387"
+    },
+    "deployment_commands.md": {
+      "bytes": 2927,
+      "sha256": "7123fe62ca97b294f1831378f679d1823bed291e0129a35185e663ee8d3cf345"
+    },
+    "DEPLOYMENT_REPORT.md": {
+      "bytes": 831,
+      "sha256": "da5105c6320674feefb7b6d366d9f5f4f0d65bc84a1539873517f972f71ac123"
+    },
+    "environment.json": {
+      "bytes": 3406,
+      "sha256": "d4d1abbca2899941e45c1070afc7ba361d087137bfa05e8d4d546971f60fb4e8"
+    },
+    "frontier_summary.json": {
+      "bytes": 255331,
+      "sha256": "7ffa2696a2546490d0947cd5ebcb1980693d7c6eb3dec743c66cfb4d67aa5aa6"
+    },
+    "LIMITATIONS.md": {
+      "bytes": 873,
+      "sha256": "37016c23b50f39c7119eb84e757873ba6385ebdb9bc2897dd409e30daeff5107"
+    },
+    "local_environment.json": {
+      "bytes": 1278,
+      "sha256": "2a59cd37e6af3bd14c3eb315ba675cd204f51bfdccc0d2ff6161edc17201def8"
+    },
+    "math_check.log": {
+      "bytes": 518,
+      "sha256": "b658850bbf5895aa1a0c19f840c66b29f33cadc71d8b515ed9843b6bf0bc04ad"
+    },
+    "numerical_results.json": {
+      "bytes": 4191,
+      "sha256": "9902177049e625e1106bedd74d5c1a0f6d5ce29a6a0ca78982f56c59a4d37b09"
+    },
+    "performance.json": {
+      "bytes": 2012,
+      "sha256": "da7ed317965dd293b53ca8880be4af90bb1c12b27923714caa25f5fc588f8cfa"
+    },
+    "pytest.log": {
+      "bytes": 14933,
+      "sha256": "1c1b8e53151bc70de76f14118867dfd3a73ebf8b53c69ceaadd15823c7db9a89"
+    },
+    "raw_data_index.json": {
+      "bytes": 122915,
+      "sha256": "6fd2d9bb65e50dd42978510f31690c0c64faca9c5c8a1c28ebe2d9fbaff85b5c"
+    },
+    "README.md": {
+      "bytes": 1275,
+      "sha256": "897bde86a862e2dcb6ccfa8ce8145a32db031d7f5ff36336ba72cf314a398133"
+    },
+    "reproduction_commands.md": {
+      "bytes": 864,
+      "sha256": "e01ddc97c018dfe23ac58ed36c6add9e5e30148c185bc990c54772cca038c607"
+    },
+    "RESOURCE_REPORT.md": {
+      "bytes": 1052,
+      "sha256": "59cc14e60fe242375057561eb58246936f5df79e5277c8982271b458858d7a01"
+    },
+    "REVIEW_RESPONSE.md": {
+      "bytes": 1631,
+      "sha256": "977b110198440052204762ab1044f3efdbeb2362c5206706096f211abb733535"
+    },
+    "rollout_sample.jsonl": {
+      "bytes": 22869,
+      "sha256": "e61a191c26f234bb92491617bef75c8f984218b0e0be5074a5d5735f29425138"
+    },
+    "server_math_check.log": {
+      "bytes": 518,
+      "sha256": "75b9be292c5192efea7c7684f14a9ab9ebae1aa477b50acc8200444a3559e411"
+    },
+    "server_pytest.log": {
+      "bytes": 15120,
+      "sha256": "a5d001866964ef40024ff7c02572f1ebd733886549a242491e1fb192cb806530"
+    },
+    "server_requirements.lock": {
+      "bytes": 1999,
+      "sha256": "ecde3ec35919f293c2b7cd0cf723d7012de038f63613eb4a3a161750ced69d3c"
+    },
+    "smoke_test.log": {
+      "bytes": 147,
+      "sha256": "106ee88881d530217797397fbd79f5534bec164303aaaaf03138e50af730d83b"
+    },
+    "SMOKE_TEST_REPORT.md": {
+      "bytes": 1905,
+      "sha256": "0eea08497d7a18481c72aeeeca657d3f5a89a8d71f63ba3623971bae703a90b3"
+    },
+    "smoke_test_summary.json": {
+      "bytes": 1331,
+      "sha256": "bc3fdced2ed3e778d3b886942ca241cf4d1d7884bd61be53dd8de999858e750e"
+    },
+    "storage_measurement.json": {
+      "bytes": 301,
+      "sha256": "01abd5016b435cc07f765db10e45e5ae284f3729a9bbee455e0c8d6e4048ae66"
+    },
+    "synthetic_pre01_summary.json": {
+      "bytes": 468,
+      "sha256": "78c7fc683a6088855b1b3c8886bb4db8017212bc7e7544e4a4b76dc59501449b"
+    },
+    "VERIFIER_CALIBRATION_REPORT.md": {
+      "bytes": 856,
+      "sha256": "10f0dc2c9a8f282cb6bd3bff9cbdfab1ddf270ededf150d660fec69871128704"
+    }
+  }
+}

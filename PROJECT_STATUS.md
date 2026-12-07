@@ -17,8 +17,8 @@
 - 已建立 S0–S6 阶段目录、实验管理规范、论文审查规则和八类 Issue 模板。
 - 已建立 VPR-E001 的 [协议草案](research/S1_path_frontier/PROTOCOL.md)、[验收标准草案](research/S1_path_frontier/ACCEPTANCE.md)、[运行代码](experiments/E001/README.md) 和 [结果 schema](results/E001/schema.json)。正式实验运行数为 0，草案尚未冻结。
 - 基线 32 项、REV01 修订后 49 项 CPU 测试通过，原 CFVO 数学检查复跑通过。完整合成流程验证了 432 条 Rollout，缺失压力场景另核对计划分母。研究分支归档完整日志、残差与代码 SHA。[REV01 证据](validation/RQ01_REV01/README.md)
-- E001 正式采样为 NOT_RUN，真实校准为 PENDING。model196 的只读核验确认环境与固定快照尚未部署，候选 Hub 地址的 HEAD 在服务器超时。[部署准备](research/S1_path_frontier/SERVER_READINESS.md)
-- PRE01 使用专用环境和已审核制品，固定 Hugging Face revision 的权重已在 model196 校验。共享 H20 经研究负责人同意由执行方选定。运行和回归的最新状态见 [PRE01 报告](research/S1_path_frontier/PRE01_REPORT.md)。
+- E001 正式采样为 NOT_RUN，人工校准为 PENDING。REV01 期间服务器直连 Hugging Face 超时，PRE01 随后完成了固定快照制品准备。正式 E001 的环境和资源仍须按其协议确认。[部署准备](research/S1_path_frontier/SERVER_READINESS.md)
+- PRE01 在经批准共享的 model196 0 号 H20 上完成 6 题、18 前缀、288 条真实续写，候选质量门槛诊断覆盖有限。服务器 59 项测试通过。工程结果已记录，等待独立审核及负责人最终验收。[PRE01 报告](research/S1_path_frontier/PRE01_REPORT.md)
 - 历史 EL-GRPO 实验作为历史资料，不计入 VPR 的正式实验和阶段验收。
 - 当前无正式论文计划。
 

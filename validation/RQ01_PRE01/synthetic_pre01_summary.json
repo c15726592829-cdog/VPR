@@ -1,0 +1,20 @@
+{
+  "tested_commit": "9070c1e7eb49f60ecb831ae59ca796b60ac1f5e9",
+  "input": "synthetic fixture; no model loaded",
+  "planned_questions": 6,
+  "planned_prefixes": 18,
+  "completed_synthetic_rollouts": 288,
+  "staged_calls": {
+    "32": 1,
+    "65": 24,
+    "512": 288
+  },
+  "synthetic_token_counts": {
+    "minimal": 14,
+    "reference": 1560,
+    "rollout": 4367
+  },
+  "synthetic_calibration_queue_size": 8,
+  "human_labels": "NOT_RUN",
+  "formal_e001": "NOT_RUN"
+}

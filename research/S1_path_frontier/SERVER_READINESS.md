@@ -1,5 +1,9 @@
 # E001 model196 运行准备
 
+## PRE01 更新
+
+model196 的固定模型资产和八个数据分片已校验。共享 0 号 H20 获得负责人授权后通过 BF16 CUDA 算术和 PRE01 单条最小真实路径检查。运行进程使用 VPR 独立 venv，PyTorch 的 allocator 上限为 8 GiB。正式 E001 的调度、模型运行和协议审批仍须单独完成。[部署、环境及实测](../../validation/RQ01_PRE01/README.md)
+
 ## 只读观测
 
 2026-12-07，SSH 可达。8 张 NVIDIA H20-3e，每张 143,771 MiB，探测时均有非零显存占用。NVIDIA 驱动 595.71.05，nvidia-smi 报告驱动支持 CUDA 13.2，PATH 未发现 nvcc。未安装 CUDA 运行环境，PyTorch CUDA 和 GPU 推理测试均为 NOT_RUN。

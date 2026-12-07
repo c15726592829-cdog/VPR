@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "kind": "isolated CUDA BF16 arithmetic; no language-model generation",
+  "physical_gpu_index": 0,
+  "visible_gpu_count": 1,
+  "model": "NVIDIA H20-3e",
+  "torch": "2.13.0+cu130",
+  "cuda_runtime": "13.0",
+  "dtype": "bfloat16",
+  "allocator_limit_bytes": 8589934592,
+  "peak_allocated_bytes": 1536,
+  "peak_reserved_bytes": 2097152,
+  "captured_utc": "2026-12-07T06:26:14.732756+00:00"
+}

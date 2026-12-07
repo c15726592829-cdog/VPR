@@ -1,0 +1,64 @@
+{
+  "stages": {
+    "minimal": {
+      "requests": 1,
+      "completed": 1,
+      "reserved_new_tokens": 32,
+      "prefill_tokens": 76,
+      "generated_tokens": 32,
+      "seconds": 3.1493355743587017,
+      "tokens_per_second": 10.16087337930514,
+      "latency_seconds_p50_p95": [
+        3.1493355743587017,
+        3.1493355743587017
+      ]
+    },
+    "reference": {
+      "requests": 24,
+      "completed": 24,
+      "reserved_new_tokens": 1560,
+      "prefill_tokens": 2300,
+      "generated_tokens": 1560,
+      "seconds": 24.936221189796925,
+      "tokens_per_second": 62.55959907182329,
+      "latency_seconds_p50_p95": [
+        0.9234046041965485,
+        2.0634748483076666
+      ]
+    },
+    "rollout": {
+      "requests": 288,
+      "completed": 288,
+      "reserved_new_tokens": 147456,
+      "prefill_tokens": 39888,
+      "generated_tokens": 86450,
+      "seconds": 1246.9947389364243,
+      "tokens_per_second": 69.32667580757732,
+      "latency_seconds_p50_p95": [
+        3.8317932188510895,
+        7.506723516248166
+      ]
+    }
+  },
+  "automatic_retries": 0,
+  "verification_seconds_this_invocation": 1.023003090173006,
+  "analysis_seconds_this_invocation": 1.0865077786147594,
+  "pipeline_seconds_this_invocation": 1277.607879370451,
+  "device": {
+    "model": "NVIDIA H20-3e",
+    "visible_device": "cuda:0",
+    "total_mib": 143771,
+    "preload_used_mib": 43816
+  },
+  "model_load_seconds_this_invocation": 1.456730343401432,
+  "parameter_bytes": 3087428608,
+  "pytorch_allocator_limit_bytes": 8589934592,
+  "weight_memory_allocated_delta_bytes": 3088346624,
+  "peak_allocated_bytes_this_invocation": 3143611392,
+  "peak_reserved_bytes_this_invocation": 3357540352,
+  "end_to_end_seconds_this_invocation": 1290.08787336573,
+  "abnormal_or_incomplete_requests": 0,
+  "e001_decode_ceiling_projection_seconds": 42539.469340568976,
+  "e001_projection_note": "Extrapolation from PRE01 serial decode; excludes prefill changes and overhead.",
+  "artifact_bytes_before_reports": 8422089
+}

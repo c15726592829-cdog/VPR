@@ -1,0 +1,151 @@
+{
+  "captured_utc": "2026-12-07T06:30:20.420843+00:00",
+  "host_alias": "model196",
+  "system": "Linux",
+  "architecture": "x86_64",
+  "cpu_logical": 192,
+  "available_ram_mib": 954253,
+  "free_data_volume_bytes": 2598843826176,
+  "python": "3.10.21",
+  "packages": {
+    "torch": "2.13.0",
+    "transformers": "4.57.6",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "pyarrow": "21.0.0",
+    "math-verify": "0.8.0",
+    "huggingface-hub": "0.36.0"
+  },
+  "gpu_inventory": [
+    {
+      "index": 0,
+      "model": "NVIDIA H20-3e",
+      "total_mib": 143771,
+      "used_mib": 43816,
+      "free_mib": 99955,
+      "gpu_utilization_percent": 0,
+      "driver": "595.71.05"
+    },
+    {
+      "index": 1,
+      "model": "NVIDIA H20-3e",
+      "total_mib": 143771,
+      "used_mib": 48292,
+      "free_mib": 95479,
+      "gpu_utilization_percent": 100,
+      "driver": "595.71.05"
+    },
+    {
+      "index": 2,
+      "model": "NVIDIA H20-3e",
+      "total_mib": 143771,
+      "used_mib": 78174,
+      "free_mib": 65597,
+      "gpu_utilization_percent": 100,
+      "driver": "595.71.05"
+    },
+    {
+      "index": 3,
+      "model": "NVIDIA H20-3e",
+      "total_mib": 143771,
+      "used_mib": 66761,
+      "free_mib": 77010,
+      "gpu_utilization_percent": 100,
+      "driver": "595.71.05"
+    },
+    {
+      "index": 4,
+      "model": "NVIDIA H20-3e",
+      "total_mib": 143771,
+      "used_mib": 48207,
+      "free_mib": 95564,
+      "gpu_utilization_percent": 100,
+      "driver": "595.71.05"
+    },
+    {
+      "index": 5,
+      "model": "NVIDIA H20-3e",
+      "total_mib": 143771,
+      "used_mib": 48206,
+      "free_mib": 95565,
+      "gpu_utilization_percent": 100,
+      "driver": "595.71.05"
+    },
+    {
+      "index": 6,
+      "model": "NVIDIA H20-3e",
+      "total_mib": 143771,
+      "used_mib": 45120,
+      "free_mib": 98651,
+      "gpu_utilization_percent": 100,
+      "driver": "595.71.05"
+    },
+    {
+      "index": 7,
+      "model": "NVIDIA H20-3e",
+      "total_mib": 143771,
+      "used_mib": 66844,
+      "free_mib": 76927,
+      "gpu_utilization_percent": 100,
+      "driver": "595.71.05"
+    }
+  ],
+  "nvcc_on_path": false,
+  "project_root_on_data_volume": true,
+  "paths": {
+    "repository": {
+      "exists": true,
+      "writable": true
+    },
+    "environments/pre01-cpu": {
+      "exists": true,
+      "writable": true
+    },
+    "environments/pre01-cuda": {
+      "exists": true,
+      "writable": true
+    },
+    "runtimes/cpython-3.12.16-20261201": {
+      "exists": true,
+      "writable": true
+    },
+    "cache/huggingface": {
+      "exists": true,
+      "writable": true
+    },
+    "datasets": {
+      "exists": true,
+      "writable": true
+    },
+    "models": {
+      "exists": true,
+      "writable": true
+    },
+    "experiments/PRE01": {
+      "exists": true,
+      "writable": true
+    },
+    "results/PRE01": {
+      "exists": true,
+      "writable": true
+    },
+    "logs": {
+      "exists": true,
+      "writable": true
+    }
+  },
+  "server_scheduler_commands_available": {
+    "squeue": false,
+    "qstat": false
+  },
+  "allocation_environment_present": {
+    "SLURM_JOB_ID": false,
+    "SLURM_JOB_GPUS": false,
+    "CUDA_VISIBLE_DEVICES": false,
+    "PBS_JOBID": false
+  },
+  "cuda_active_validation": "NOT_RUN",
+  "tested_commit": "9070c1e7eb49f60ecb831ae59ca796b60ac1f5e9",
+  "selected_environment": "pre01-cuda-reuse",
+  "actual_pre01_cuda": "PASS"
+}

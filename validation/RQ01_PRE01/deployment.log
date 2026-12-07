@@ -1,0 +1,273 @@
+
+# deploy-cpu-raw.log
+# Original CPU installation attempt; online path superseded by selected isolated runtime.
+Python 3.12.16
+Collecting transformers==4.57.6
+  Downloading transformers-4.57.6-py3-none-any.whl.metadata (43 kB)
+Collecting numpy==2.2.6 (from -r <VPR_ROOT>/cache/staging/requirements-cpu.txt (line 1))
+  Downloading numpy-2.2.6-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (62 kB)
+Collecting scipy==1.15.3 (from -r <VPR_ROOT>/cache/staging/requirements-cpu.txt (line 2))
+  Downloading scipy-1.15.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (61 kB)
+Collecting pytest==8.4.2 (from -r <VPR_ROOT>/cache/staging/requirements-cpu.txt (line 3))
+  Downloading pytest-8.4.2-py3-none-any.whl.metadata (7.7 kB)
+Collecting PyYAML==6.0.2 (from -r <VPR_ROOT>/cache/staging/requirements-cpu.txt (line 4))
+  Downloading PyYAML-6.0.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (2.1 kB)
+Collecting jsonschema==4.25.1 (from -r <VPR_ROOT>/cache/staging/requirements-cpu.txt (line 5))
+  Downloading jsonschema-4.25.1-py3-none-any.whl.metadata (7.6 kB)
+Collecting math-verify==0.8.0 (from math-verify[antlr4_13_2]==0.8.0->-r <VPR_ROOT>/cache/staging/requirements-cpu.txt (line 6))
+  Downloading math_verify-0.8.0-py3-none-any.whl.metadata (1.6 kB)
+Collecting huggingface-hub==0.36.0 (from -r <VPR_ROOT>/cache/staging/requirements-cpu.txt (line 7))
+  Downloading huggingface_hub-0.36.0-py3-none-any.whl.metadata (14 kB)
+Collecting pyarrow==21.0.0 (from -r <VPR_ROOT>/cache/staging/requirements-cpu.txt (line 8))
+  Downloading pyarrow-21.0.0-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (3.3 kB)
+Collecting filelock (from transformers==4.57.6)
+  Downloading filelock-4.3.3-py3-none-any.whl.metadata (2.3 kB)
+Collecting packaging>=20.0 (from transformers==4.57.6)
+  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting regex!=2019.12.17 (from transformers==4.57.6)
+  Downloading regex-2026.12.6-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (42 kB)
+Collecting requests (from transformers==4.57.6)
+  Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+Collecting tokenizers<=0.23.0,>=0.22.0 (from transformers==4.57.6)
+  Downloading tokenizers-0.22.2-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (7.3 kB)
+Collecting safetensors>=0.4.3 (from transformers==4.57.6)
+  Downloading safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.2 kB)
+Collecting tqdm>=4.27 (from transformers==4.57.6)
+  Downloading tqdm-4.70.1-py3-none-any.whl.metadata (57 kB)
+Collecting fsspec>=2023.5.0 (from huggingface-hub==0.36.0->-r <VPR_ROOT>/cache/staging/requirements-cpu.txt (line 7))
+  Downloading fsspec-2026.9.0-py3-none-any.whl.metadata (10 kB)
+Collecting typing-extensions>=3.7.4.3 (from huggingface-hub==0.36.0->-r <VPR_ROOT>/cache/staging/requirements-cpu.txt (line 7))
+  Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting hf-xet<2.0.0,>=1.1.3 (from huggingface-hub==0.36.0->-r <VPR_ROOT>/cache/staging/requirements-cpu.txt (line 7))
+  Downloading hf_xet-1.8.0-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (4.9 kB)
+Collecting iniconfig>=1 (from pytest==8.4.2->-r <VPR_ROOT>/cache/staging/requirements-cpu.txt (line 3))
+  Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Collecting pluggy<2,>=1.5 (from pytest==8.4.2->-r <VPR_ROOT>/cache/staging/requirements-cpu.txt (line 3))
+  Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Collecting pygments>=2.7.2 (from pytest==8.4.2->-r <VPR_ROOT>/cache/staging/requirements-cpu.txt (line 3))
+  Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Collecting attrs>=22.2.0 (from jsonschema==4.25.1->-r <VPR_ROOT>/cache/staging/requirements-cpu.txt (line 5))
+  Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+Collecting jsonschema-specifications>=2023.03.6 (from jsonschema==4.25.1->-r <VPR_ROOT>/cache/staging/requirements-cpu.txt (line 5))
+  Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+Collecting referencing>=0.28.4 (from jsonschema==4.25.1->-r <VPR_ROOT>/cache/staging/requirements-cpu.txt (line 5))
+  Downloading referencing-0.37.0-py3-none-any.whl.metadata (2.8 kB)
+Collecting rpds-py>=0.7.1 (from jsonschema==4.25.1->-r <VPR_ROOT>/cache/staging/requirements-cpu.txt (line 5))
+  Downloading rpds_py-2026.9.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.1 kB)
+Collecting latex2sympy2_extended==1.10.2 (from math-verify==0.8.0->math-verify[antlr4_13_2]==0.8.0->-r <VPR_ROOT>/cache/staging/requirements-cpu.txt (line 6))
+  Downloading latex2sympy2_extended-1.10.2-py3-none-any.whl.metadata (5.3 kB)
+Collecting sympy (from latex2sympy2_extended==1.10.2->math-verify==0.8.0->math-verify[antlr4_13_2]==0.8.0->-r <VPR_ROOT>/cache/staging/requirements-cpu.txt (line 6))
+  Downloading sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+Collecting antlr4-python3-runtime<=4.13.2,>=4.9.3 (from latex2sympy2_extended==1.10.2->math-verify==0.8.0->math-verify[antlr4_13_2]==0.8.0->-r <VPR_ROOT>/cache/staging/requirements-cpu.txt (line 6))
+  Downloading antlr4_python3_runtime-4.13.2-py3-none-any.whl.metadata (304 bytes)
+Collecting charset_normalizer<4,>=2 (from requests->transformers==4.57.6)
+  Downloading charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+Collecting idna<4,>=2.5 (from requests->transformers==4.57.6)
+  Downloading idna-3.21-py3-none-any.whl.metadata (7.2 kB)
+Collecting urllib3<3,>=1.26 (from requests->transformers==4.57.6)
+  Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+Collecting certifi>=2023.5.7 (from requests->transformers==4.57.6)
+  Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+Collecting mpmath<1.4,>=1.1.0 (from sympy->latex2sympy2_extended==1.10.2->math-verify==0.8.0->math-verify[antlr4_13_2]==0.8.0->-r <VPR_ROOT>/cache/staging/requirements-cpu.txt (line 6))
+  Downloading mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+Downloading transformers-4.57.6-py3-none-any.whl (12.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.0/12.0 MB 79.6 kB/s  0:02:23
+Downloading huggingface_hub-0.36.0-py3-none-any.whl (566 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 566.1/566.1 kB 161.3 kB/s  0:00:03
+Downloading numpy-2.2.6-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (16.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.5/16.5 MB 105.2 kB/s  0:03:03
+Downloading scipy-1.15.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (37.3 MB)
+   ━━╸                                      2.4/37.3 MB 70.3 kB/s eta 0:08:18
+WARNING: Connection interrupted while downloading.
+WARNING: Attempting to resume incomplete download (2.4 MB/37.3 MB, attempt 1)
+Resuming download scipy-1.15.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.4 MB/37.3 MB)
+   ━━━                                      3.1/37.3 MB 10.0 kB/s eta 0:57:04
+WARNING: Connection interrupted while downloading.
+WARNING: Attempting to resume incomplete download (3.1 MB/37.3 MB, attempt 2)
+Resuming download scipy-1.15.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.1 MB/37.3 MB)
+
+# deploy-cuda-raw.log
+# Pinned cu128 candidate; redundant transfer stopped once the validated fallback was ready.
+uv 0.13.10 (x86_64-unknown-linux-gnu)
+Using CPython 3.12.16 interpreter at: <VPR_ROOT>/runtimes/cpython-3.12.16-20261201/python/bin/python3.12
+Creating virtual environment at: <VPR_ROOT>/environments/pre01-cuda
+Activate with: source <VPR_ROOT>/environments/pre01-cuda/bin/activate
+Using Python 3.12.16 environment at: <VPR_ROOT>/environments/pre01-cuda
+Resolved 55 packages in 8m 38s
+Downloading numpy (15.8MiB)
+Downloading triton (162.6MiB)
+Downloading nvidia-cusparselt-cu12 (273.9MiB)
+Downloading nvidia-cudnn-cu12 (674.0MiB)
+Downloading nvidia-cublas-cu12 (566.8MiB)
+Downloading nvidia-cusolver-cu12 (255.1MiB)
+Downloading nvidia-cufile-cu12 (1.1MiB)
+Downloading networkx (2.0MiB)
+ Downloaded networkx
+Downloading nvidia-nvjitlink-cu12 (37.4MiB)
+ Downloaded nvidia-nvjitlink-cu12
+Downloading nvidia-nvshmem-cu12 (118.9MiB)
+ Downloaded nvidia-nvshmem-cu12
+Downloading torch (859.1MiB)
+Downloading nvidia-cufile-cu12 (1.1MiB)
+ Downloaded nvidia-cufile-cu12
+Downloading sympy (6.0MiB)
+ Downloaded triton
+Downloading nvidia-curand-cu12 (60.7MiB)
+ Downloaded nvidia-cusparselt-cu12
+Downloading nvidia-cuda-cupti-cu12 (9.8MiB)
+ Downloaded nvidia-cuda-cupti-cu12
+Downloading nvidia-cusparse-cu12 (274.9MiB)
+ Downloaded nvidia-curand-cu12
+Downloading nvidia-nccl-cu12 (307.4MiB)
+ Downloaded nvidia-cusolver-cu12
+Downloading setuptools (1.2MiB)
+ Downloaded setuptools
+ Downloaded sympy
+Downloading nvidia-cufft-cu12 (184.2MiB)
+Downloading nvidia-cuda-nvrtc-cu12 (84.0MiB)
+ Downloaded nvidia-cusparse-cu12
+Downloading pyarrow (40.8MiB)
+ Downloaded nvidia-cublas-cu12
+Downloading scipy (35.6MiB)
+ Downloaded nvidia-cudnn-cu12
+ Downloaded nvidia-nccl-cu12
+ Downloaded nvidia-cuda-nvrtc-cu12
+Terminated
+
+# deploy-cuda-reuse-raw.log
+# Copy and initial dependency transfer for the selected environment.
+{"copied_allowlisted_distributions": {"packaging": {"version": "26.3", "files": 29}, "setuptools": {"version": "83.0.0", "files": 434}, "nvidia-ml-py": {"version": "13.610.43", "files": 7}, "nvidia-cusparselt-cu13": {"version": "0.8.1", "files": 8}, "mpmath": {"version": "1.3.0", "files": 93}, "cuda-toolkit": {"version": "13.0.3.0", "files": 4}, "typing-extensions": {"version": "4.16.0", "files": 6}, "triton": {"version": "3.7.1", "files": 360}, "sympy": {"version": "1.14.0", "files": 1571}, "nvidia-nvvm": {"version": "13.3.73", "files": 10}, "nvidia-nvtx": {"version": "13.0.85", "files": 42}, "nvidia-nvshmem-cu13": {"version": "3.4.5", "files": 65}, "nvidia-nvjitlink": {"version": "13.3.33", "files": 8}, "nvidia-nccl-cu13": {"version": "2.29.7", "files": 58}, "nvidia-curand": {"version": "10.4.0.35", "files": 24}, "nvidia-cufile": {"version": "1.15.1.6", "files": 9}, "nvidia-cudnn-frontend": {"version": "1.28.0", "files": 502}, "nvidia-cuda-runtime": {"version": "13.0.96", "files": 100}, "nvidia-cuda-nvrtc": {"version": "13.0.88", "files": 11}, "nvidia-cuda-nvdisasm": {"version": "13.3.73", "files": 7}, "nvidia-cuda-cupti": {"version": "13.0.85", "files": 48}, "nvidia-cuda-crt": {"version": "13.3.73", "files": 31}, "nvidia-cuda-cccl": {"version": "13.3.3.4.1", "files": 2018}, "networkx": {"version": "3.4.2", "files": 583}, "markupsafe": {"version": "3.0.3", "files": 12}, "fsspec": {"version": "2026.6.0", "files": 62}, "filelock": {"version": "3.32.5", "files": 27}, "cuda-pathfinder": {"version": "1.8.1", "files": 40}, "nvidia-cusparse": {"version": "12.6.3.3", "files": 9}, "nvidia-cufft": {"version": "12.0.0.61", "files": 12}, "nvidia-cuda-nvcc": {"version": "13.3.73", "files": 17}, "nvidia-cublas": {"version": "13.1.1.3", "files": 15}, "jinja2": {"version": "3.1.6", "files": 32}, "cuda-tile": {"version": "1.5.0", "files": 82}, "cuda-core": {"version": "1.0.1", "files": 215}, "cuda-bindings": {"version": "13.3.1", "files": 95}, "nvidia-cusolver": {"version": "12.0.4.66", "files": 14}, "nvidia-cudnn-cu13": {"version": "9.20.0.48", "files": 28}, "cuda-python": {"version": "13.3.1", "files": 6}, "nvidia-cutlass-dsl-libs-core": {"version": "4.6.2", "files": 150}, "torch": {"version": "2.13.0", "files": 12119}, "nvidia-cutlass-dsl-libs-base": {"version": "4.6.2", "files": 101}, "nvidia-cutlass-dsl-libs-cu13": {"version": "4.6.2", "files": 12}, "nvidia-cutlass-dsl-libs-cu12": {"version": "4.6.2", "files": 12}, "nvidia-cutlass-dsl": {"version": "4.6.2", "files": 7}}}
+Using Python 3.10.21 environment at: <VPR_ROOT>/environments/pre01-cuda-reuse
+Resolved 36 packages in 14.41s
+Downloading pyarrow (40.8MiB)
+Downloading scipy (35.9MiB)
+Downloading numpy (16.0MiB)
+Downloading transformers (11.4MiB)
+Downloading hf-xet (4.1MiB)
+Downloading tokenizers (3.1MiB)
+Downloading pygments (1.2MiB)
+ Downloaded pygments
+ Downloaded tokenizers
+ Downloaded hf-xet
+ Downloaded transformers
+ Downloaded numpy
+Terminated
+
+# wheelhouse-verified.log
+# Linux wheels verified against official PyPI SHA-256.
+numpy 2.2.6 16801050 fc7b73d02efb0e18c000e9ad8b83480dfcd5dfd11065997ed4c6747470ae8915
+scipy 1.15.3 37662964 9e2abc762b0811e09a0d3258abee2d98e0c703eee49464ce0069590846f31d40
+pyarrow 21.0.0 42733488 26bfd95f6bff443ceae63c65dc7e048670b7e98bc892210acba7e4995d3d4b51
+
+# deploy-cuda-wheelhouse-raw.log
+# Verified wheels and dependency-check failures.
+Stopped the initial matching VPR-only package transfer.
+Using Python 3.10.21 environment at: <VPR_ROOT>/environments/pre01-cuda-reuse
+Resolved 36 packages in 5.99s
+Prepared 3 packages in 351ms
+Installed 30 packages in 167ms
+ + antlr4-python3-runtime==4.13.2
+ + attrs==26.1.0
+ + certifi==2026.11.20
+ + charset-normalizer==3.5.3
+ + exceptiongroup==1.3.2
+ + hf-xet==1.8.0
+ + huggingface-hub==0.36.0
+ + idna==3.21
+ + iniconfig==2.3.1
+ + jsonschema==4.25.1
+ + jsonschema-specifications==2025.9.1
+ + latex2sympy2-extended==1.10.2
+ + math-verify==0.8.0
+ + numpy==2.2.6 (from file://<VPR_ROOT>/cache/staging/wheelhouse-verified/numpy-2.2.6-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl)
+ + pluggy==1.7.0
+ + pyarrow==21.0.0 (from file://<VPR_ROOT>/cache/staging/wheelhouse-verified/pyarrow-21.0.0-cp310-cp310-manylinux_2_28_x86_64.whl)
+ + pygments==2.21.0
+ + pytest==8.4.2
+ + pyyaml==6.0.2
+ + referencing==0.37.0
+ + regex==2026.9.29
+ + requests==2.34.2
+ + rpds-py==0.30.0
+ + safetensors==0.8.0
+ + scipy==1.15.3 (from file://<VPR_ROOT>/cache/staging/wheelhouse-verified/scipy-1.15.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl)
+ + tokenizers==0.22.2
+ + tomli==2.5.0
+ + tqdm==4.70.1
+ + transformers==4.57.6
+ + urllib3==2.8.0
+Using Python 3.10.21 environment at: <VPR_ROOT>/environments/pre01-cuda-reuse
+Checked 74 packages in 2ms
+Found 6 incompatibilities
+The package `nvidia-cutlass-dsl-libs-core` requires `protobuf>=6.30.2,<7`, but it's not installed
+The package `torch` requires `setuptools>=77.0.3`, but it's not installed
+The package `nvidia-cutlass-dsl-libs-cu13` requires `protobuf>=6.30.2,<7`, but it's not installed
+The package `nvidia-cutlass-dsl-libs-cu12` requires `protobuf>=6.30.2,<7`, but it's not installed
+The package `nvidia-cutlass-dsl-libs-base` requires `protobuf>=6.30.2,<7`, but it's not installed
+The package `cuda-core` requires `backports-strenum ; python_full_version < '3.11'`, but it's not installed
+
+# deploy-cuda-fix-raw.log
+# Installed missing transitive packages and reran checks and imports.
+Using Python 3.10.21 environment at: <VPR_ROOT>/environments/pre01-cuda-reuse
+Resolved 3 packages in 1.35s
+Prepared 3 packages in 307ms
+Installed 3 packages in 70ms
+ + backports-strenum==1.3.1
+ + protobuf==6.33.6
+ + setuptools==83.0.0
+Using Python 3.10.21 environment at: <VPR_ROOT>/environments/pre01-cuda-reuse
+Checked 77 packages in 2ms
+All installed packages are compatible
+2.13.0+cu130 13.0 4.57.6
+Using Python 3.10.21 environment at: <VPR_ROOT>/environments/pre01-cuda-reuse
+
+# modelscope-transfer.log
+# Official Qwen weight ranges and full SHA-256.
+range 2 verified size=67108864
+range 0 verified size=67108864
+range 5 verified size=67108864
+range 4 verified size=67108864
+range 1 verified size=67108864
+range 6 verified size=67108864
+range 7 verified size=67108864
+range 3 verified size=67108864
+range 12 verified size=67108864
+range 13 verified size=67108864
+range 8 verified size=67108864
+range 18 verified size=67108864
+range 9 verified size=67108864
+range 11 verified size=67108864
+range 10 verified size=67108864
+range 16 verified size=67108864
+range 14 verified size=67108864
+range 15 verified size=67108864
+range 17 verified size=67108864
+range 25 verified size=67108864
+range 19 verified size=67108864
+range 20 verified size=67108864
+range 22 verified size=67108864
+range 21 verified size=67108864
+range 24 verified size=67108864
+range 26 verified size=67108864
+range 23 verified size=67108864
+range 27 verified size=67108864
+range 28 verified size=67108864
+range 33 verified size=67108864
+range 29 verified size=67108864
+range 36 verified size=67108864
+range 30 verified size=67108864
+range 31 verified size=67108864
+range 35 verified size=67108864
+range 42 verified size=67108864
+range 32 verified size=67108864
+range 39 verified size=67108864
+range 38 verified size=67108864
+range 46 verified size=459400
+range 34 verified size=67108864
+range 37 verified size=67108864
+range 40 verified size=67108864
+range 41 verified size=67108864
+range 44 verified size=67108864
+range 43 verified size=67108864
+range 45 verified size=67108864
+VERIFIED bytes=3087467144 sha256=dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee
