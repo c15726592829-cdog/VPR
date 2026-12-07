@@ -1,0 +1,28 @@
+experiment_id: VPR-E001
+protocol_status: draft
+baseline: experiments/E001/config.yaml
+official_sampling: NOT_RUN
+research_owner_approval: PENDING
+primary_verifier: PENDING
+preferred_rollouts_per_batch: 128
+alternative_rollouts_per_batch: [32, 64]
+nested_sizes: [16, 32, 64, 128]
+planned_questions: 30
+planned_prefixes: 90
+decoding:
+  length_candidates: [512, 1024]
+  approved_max_new_tokens: null
+  temperature: 1.0
+  top_p: 1.0
+  top_k: 0
+  repetition_penalty: 1.0
+  do_sample: true
+model:
+  id: Qwen/Qwen2.5-1.5B-Instruct
+  revision: 989aa7980e4cf806f80c7fef2b1adb7bc71aa306
+  frozen: true
+analysis:
+  conditional_kl_nats: [0.01, 0.05, 0.1, 0.2]
+  primary_kl_nats: 0.1
+  meaningful_relative_gain: 0.10
+  usable_prefix_fraction: 0.50
