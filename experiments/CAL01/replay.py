@@ -16,7 +16,7 @@ from experiments.CAL01.provenance import read_json, verify_archive, verify_quest
 from experiments.CAL01.verifier import VERSION, verify_candidate
 from experiments.E001.calibrate_verifier import draw_calibration_sample
 from experiments.E001.verify_answers import verify_rollouts
-from vpr.io import _new_file, rows, seed_for, write_json, write_rows
+from vpr.io import _new_file, rows, seed_for, sha256, write_json, write_rows
 
 
 ROOT = Path(__file__).resolve().parents[2]

@@ -9,11 +9,12 @@ from experiments.CAL01.annotations import COLUMNS, review_packet, summarize
 from experiments.CAL01.design import nested_analysis, nested_subsets, request_budget
 from experiments.CAL01.frontier import diagnose, solve, tilt
 from experiments.CAL01.provenance import verify_question_sets
-from experiments.CAL01.replay import frontier_by_prefix, paired_deltas
+from experiments.CAL01.replay import frontier_by_prefix, paired_deltas, verify_review_sample
 from experiments.CAL01.verifier import VERSION, verify_candidate
 from experiments.E001.run import make_request_ledger, validate_approval
+from experiments.E001.calibrate_verifier import draw_calibration_sample
 from experiments.E001.verify_answers import verify_rollouts
-from vpr.io import read_config, seed_for
+from vpr.io import read_config, seed_for, sha256, write_rows
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -76,6 +77,27 @@ def test_reviewer_packet_escapes_text_and_excludes_labels(tmp_path):
     html = (tmp_path / "review.html").read_text(encoding="utf-8")
     assert "&lt;script&gt;" in html and "<script>" not in html
     assert "headtail" in html and "tail" in html and "hidden" not in html
+
+
+def test_review_sample_replay_publishes_only_blind_file_checksums(tmp_path):
+    cfg = read_config(ROOT / "experiments/E001/config.yaml")
+    question = {"dataset": "gsm8k", "question_id": "q", "question": "One?"}
+    ctx = {"chat_prompt_text": "prompt", "assistant_prefix_text": "", "assistant_full_text": "1",
+           "chat_prompt_tokens": 3, "assistant_prefix_tokens": 0, "assistant_suffix_tokens": 1}
+    row = question | {"run_id": "synthetic", "prefix_id": "P0", "batch_id": "A", "rollout_id": 0,
+                      "generated_tokens": 1, "verification_status": "answer_missing", "correct": False,
+                      "finish_reason": "eos", "response_text": "1", "ground_truth": "1", "assistant_context": ctx}
+    queue, linkage = draw_calibration_sample(cfg, [question], [row])
+    raw = tmp_path / "raw"
+    write_rows(raw / "calibration/blinded/review_queue.jsonl", queue)
+    write_rows(raw / "calibration/restricted/review_linkage.jsonl", linkage)
+    reviewer, restricted = tmp_path / "reviewer", tmp_path / "restricted"
+    status, evidence = verify_review_sample(raw, cfg, [question], [row], [row | {"V1_correct": True}],
+                                            reviewer, restricted)
+    assert status["status"] == "PENDING"
+    assert evidence["packet_files"]["review.html"] == sha256(reviewer / "review.html")
+    assert set(evidence["packet_files"]) == {"review.html", "annotations_template.csv"}
+    assert (restricted / "v1_predictions.jsonl").is_file()
 
 
 @pytest.mark.parametrize(("answer", "status"), [
