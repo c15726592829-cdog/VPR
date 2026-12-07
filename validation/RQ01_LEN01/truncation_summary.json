@@ -1,0 +1,1628 @@
+{
+  "LEN01": "NOT_RUN",
+  "human_calibration": "PENDING",
+  "V0": {
+    "all": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 72,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 72,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "dataset/gsm8k": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 36,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 36,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "dataset/math": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 36,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 36,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix/gsm8k:train:main:2791/P0": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix/gsm8k:train:main:2791/P1": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix/gsm8k:train:main:2791/P2": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix/gsm8k:train:main:6413/P0": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix/gsm8k:train:main:6413/P1": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix/gsm8k:train:main:6413/P2": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix/gsm8k:train:main:874/P0": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix/gsm8k:train:main:874/P1": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix/gsm8k:train:main:874/P2": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix/math:train:algebra:1614/P0": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix/math:train:algebra:1614/P1": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix/math:train:algebra:1614/P2": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix/math:train:prealgebra:292/P0": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix/math:train:prealgebra:292/P1": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix/math:train:prealgebra:292/P2": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix/math:train:precalculus:349/P0": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix/math:train:precalculus:349/P1": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix/math:train:precalculus:349/P2": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix_type/P0": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 24,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 24,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix_type/P1": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 24,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 24,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix_type/P2": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 24,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 24,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "question/gsm8k:train:main:2791": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 12,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 12,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "question/gsm8k:train:main:6413": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 12,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 12,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "question/gsm8k:train:main:874": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 12,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 12,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "question/math:train:algebra:1614": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 12,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 12,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "question/math:train:prealgebra:292": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 12,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 12,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "question/math:train:precalculus:349": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 12,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 12,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    }
+  },
+  "V1": {
+    "all": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 72,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 72,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "dataset/gsm8k": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 36,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 36,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "dataset/math": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 36,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 36,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix/gsm8k:train:main:2791/P0": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix/gsm8k:train:main:2791/P1": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix/gsm8k:train:main:2791/P2": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix/gsm8k:train:main:6413/P0": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix/gsm8k:train:main:6413/P1": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix/gsm8k:train:main:6413/P2": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix/gsm8k:train:main:874/P0": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix/gsm8k:train:main:874/P1": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix/gsm8k:train:main:874/P2": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix/math:train:algebra:1614/P0": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix/math:train:algebra:1614/P1": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix/math:train:algebra:1614/P2": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix/math:train:prealgebra:292/P0": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix/math:train:prealgebra:292/P1": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix/math:train:prealgebra:292/P2": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix/math:train:precalculus:349/P0": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix/math:train:precalculus:349/P1": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix/math:train:precalculus:349/P2": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix_type/P0": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 24,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 24,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix_type/P1": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 24,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 24,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "prefix_type/P2": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 24,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 24,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "question/gsm8k:train:main:2791": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 12,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 12,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "question/gsm8k:train:main:6413": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 12,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 12,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "question/gsm8k:train:main:874": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 12,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 12,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "question/math:train:algebra:1614": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 12,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 12,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "question/math:train:prealgebra:292": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 12,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 12,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    },
+    "question/math:train:precalculus:349": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 12,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        },
+        "1024": {
+          "planned_paths": 12,
+          "observed_paths": 0,
+          "verification_status_counts": {},
+          "termination_counts": {},
+          "automatic_p": null,
+          "eos_fraction": null,
+          "cap_fraction": null,
+          "missing_fraction": null,
+          "unparseable_fraction": null
+        }
+      },
+      "recognized_correct_at_512_and_continued": null
+    }
+  }
+}

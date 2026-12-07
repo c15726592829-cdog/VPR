@@ -1,0 +1,135 @@
+{
+  "status": "PASS",
+  "source": "PRE01 real data, CPU replay",
+  "paths": 288,
+  "identical_contexts": 288,
+  "independent_labels": {
+    "V0_correct": 156,
+    "V1_correct": 143
+  },
+  "historical_records_modified": false,
+  "readiness": {
+    "PRE01": {
+      "status": "PASS",
+      "archive_commit": "11faecca1183c37ca0add04eabf2821517b4209d",
+      "tested_commit": "9070c1e7eb49f60ecb831ae59ca796b60ac1f5e9",
+      "run_id": "pre01-gpu-001",
+      "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "dataset_revisions": {
+        "gsm8k": "740312add88f781978c0658806c59bc2815b9866",
+        "math": "21a5633873b6a120296cce3e2df9d5550074f4a3"
+      },
+      "config_sha256": "73aec1742d7e59d55d64dbf0026fa023e550a527c822afacf1904e101d63045d",
+      "questions_sha256": "93acfcb3c00bee97164db141827f7d310a7533a22c9989fc3349e722c76e5bd2",
+      "checked_files": 716,
+      "logical_bytes": 8546753,
+      "checksums": {
+        "completion.json": {
+          "bytes": 122583,
+          "sha256": "e96eb5c6342b353cff1afec64961ded0a3d4a704f2dabc5221b084087b5cabac"
+        },
+        "run_manifest.json": {
+          "bytes": 3640,
+          "sha256": "0941d2fb99a45d23772ebd6e7bfa8bff90aac95516d143df9f90c0ec0fe51295"
+        },
+        "rollouts.jsonl": {
+          "bytes": 2035694,
+          "sha256": "9289d05120f15e8cae3406ddb4093de7322a105d5c2da9cd98b5619652ff69a3"
+        },
+        "questions.jsonl": {
+          "bytes": 2489,
+          "sha256": "93acfcb3c00bee97164db141827f7d310a7533a22c9989fc3349e722c76e5bd2"
+        },
+        "prefixes.jsonl": {
+          "bytes": 22673,
+          "sha256": "88f4b2f42262fb3aaaca66a5721ac8320d8708efaaf5e2d73667b0112f091ddd"
+        },
+        "data_manifest.json": {
+          "bytes": 15136,
+          "sha256": "24782892103003a9ebeb8a13a401dd8b68c645c441c61e92e0910509f859f5b7"
+        }
+      },
+      "all_file_checksums": "../RQ01_PRE01/raw_data_index.json",
+      "source": "$VPR_ROOT/results/PRE01/pre01-gpu-001 on model196 over authorized SSH"
+    },
+    "model": {
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "model_inference": "NOT_RUN",
+      "files": {
+        "LICENSE": {
+          "status": "VERIFIED",
+          "sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+          "bytes": 11343,
+          "upstream_digest": "6634c8cc3133b3848ec74b9f275acaaa1ea618ab"
+        },
+        "config.json": {
+          "status": "VERIFIED",
+          "sha256": "98d2ff8cc47488d08a2b0b3acf4eb99ef210779b42bd48605f6b8e36acdbf670",
+          "bytes": 660,
+          "upstream_digest": "f81ead14ab072d65a07817f83a3ee0e5a1890d10"
+        },
+        "generation_config.json": {
+          "status": "VERIFIED",
+          "sha256": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6",
+          "bytes": 242,
+          "upstream_digest": "dfc11073787daf1b0f9c0f1499487ab5f4c93738"
+        },
+        "merges.txt": {
+          "status": "VERIFIED",
+          "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+          "bytes": 1671839,
+          "upstream_digest": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0"
+        },
+        "tokenizer.json": {
+          "status": "VERIFIED",
+          "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+          "bytes": 7031645,
+          "upstream_digest": "443909a61d429dff23010e5bddd28ff530edda00"
+        },
+        "tokenizer_config.json": {
+          "status": "VERIFIED",
+          "sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+          "bytes": 7305,
+          "upstream_digest": "07bfe0640cb5a0037f9322287fbfc682806cf672"
+        },
+        "vocab.json": {
+          "status": "VERIFIED",
+          "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+          "bytes": 2776833,
+          "upstream_digest": "4783fe10ac3adce15ac8f358ef5462739852c569"
+        },
+        "model.safetensors": {
+          "status": "VERIFIED",
+          "sha256": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee",
+          "bytes": 3087467144,
+          "upstream_digest": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee"
+        }
+      },
+      "chat_template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+      "eos_token_ids": [
+        151645,
+        151643
+      ],
+      "pad_token_id": 151643,
+      "tokenizer_probe_input_tokens": 34
+    },
+    "dataset_shards": {
+      "gsm8k/main/train-00000-of-00001.parquet": "ea82612ea9582142387730c793eb67d3b12849002bc0b7fa6f8efafa7351419d",
+      "math/algebra/train-00000-of-00001.parquet": "73347f5b55869f21ff094361025dbd12d291e971aa4d72142eacee10438e449f",
+      "math/counting_and_probability/train-00000-of-00001.parquet": "d37ae017930df41678edee50dcde18c17fb06afaff9eb505c1b95f1002bfcb31",
+      "math/geometry/train-00000-of-00001.parquet": "9dbf5e5b55499e696e0ba72da9d85d4f0be3acbf7eaa6cb014b0fc78bb63784f",
+      "math/intermediate_algebra/train-00000-of-00001.parquet": "0c87f3798ebdfb915b1f9b6fc13c1a8d064c3cb91631ccbe85b83ed5d71150f6",
+      "math/number_theory/train-00000-of-00001.parquet": "81c08649149b39811f2d1d7ddf5dfccf6c4c8044a2e169cfb24db09160c941f4",
+      "math/prealgebra/train-00000-of-00001.parquet": "765b526fb5c0b8385cb7be2c16bf4f6f28cf71f2bc15c826abfbb5fa7f8616cc",
+      "math/precalculus/train-00000-of-00001.parquet": "28bb1ff95525c8d32521509bef91de76339659f5467a381e6e8deea204538f0e"
+    },
+    "question_count": 6,
+    "prefix_count": 18,
+    "pair_count": 72,
+    "reserved_seed_count_checked": 23473,
+    "new_seed_collisions": 0,
+    "verified_prefix_file_sha256": "88f4b2f42262fb3aaaca66a5721ac8320d8708efaaf5e2d73667b0112f091ddd"
+  },
+  "cpu_tested_commit": "92093431502816db390f37d201ad033fb431bfe9"
+}

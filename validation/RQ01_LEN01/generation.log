@@ -1,0 +1,7 @@
+2026-12-07 LEN01 GPU gate
+Requested task: VPR-RQ01-LEN01
+Authorized LEN01 device and time window: not available in the supplied approval or checked project resources
+State: NOT_RUN
+Generator invoked: no
+GPU requests: 0
+Actual GPU run commit: none

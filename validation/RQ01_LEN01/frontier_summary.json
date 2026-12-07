@@ -1,0 +1,1404 @@
+{
+  "LEN01": "NOT_RUN",
+  "human_calibration": "PENDING",
+  "V0": {
+    "by_budget": {
+      "0.01": {
+        "planned_prefixes": 18,
+        "estimable_512": 0,
+        "estimable_1024": 0,
+        "shared_estimable": 0,
+        "mean_gain_delta_on_shared": null
+      },
+      "0.05": {
+        "planned_prefixes": 18,
+        "estimable_512": 0,
+        "estimable_1024": 0,
+        "shared_estimable": 0,
+        "mean_gain_delta_on_shared": null
+      },
+      "0.1": {
+        "planned_prefixes": 18,
+        "estimable_512": 0,
+        "estimable_1024": 0,
+        "shared_estimable": 0,
+        "mean_gain_delta_on_shared": null
+      },
+      "0.2": {
+        "planned_prefixes": 18,
+        "estimable_512": 0,
+        "estimable_1024": 0,
+        "shared_estimable": 0,
+        "mean_gain_delta_on_shared": null
+      }
+    },
+    "by_prefix": [
+      {
+        "dataset": "gsm8k",
+        "question_id": "gsm8k:train:main:2791",
+        "prefix_id": "P0",
+        "caps": {
+          "512": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          },
+          "1024": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          }
+        }
+      },
+      {
+        "dataset": "gsm8k",
+        "question_id": "gsm8k:train:main:2791",
+        "prefix_id": "P1",
+        "caps": {
+          "512": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          },
+          "1024": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          }
+        }
+      },
+      {
+        "dataset": "gsm8k",
+        "question_id": "gsm8k:train:main:2791",
+        "prefix_id": "P2",
+        "caps": {
+          "512": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          },
+          "1024": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          }
+        }
+      },
+      {
+        "dataset": "gsm8k",
+        "question_id": "gsm8k:train:main:6413",
+        "prefix_id": "P0",
+        "caps": {
+          "512": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          },
+          "1024": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          }
+        }
+      },
+      {
+        "dataset": "gsm8k",
+        "question_id": "gsm8k:train:main:6413",
+        "prefix_id": "P1",
+        "caps": {
+          "512": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          },
+          "1024": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          }
+        }
+      },
+      {
+        "dataset": "gsm8k",
+        "question_id": "gsm8k:train:main:6413",
+        "prefix_id": "P2",
+        "caps": {
+          "512": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          },
+          "1024": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          }
+        }
+      },
+      {
+        "dataset": "gsm8k",
+        "question_id": "gsm8k:train:main:874",
+        "prefix_id": "P0",
+        "caps": {
+          "512": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          },
+          "1024": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          }
+        }
+      },
+      {
+        "dataset": "gsm8k",
+        "question_id": "gsm8k:train:main:874",
+        "prefix_id": "P1",
+        "caps": {
+          "512": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          },
+          "1024": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          }
+        }
+      },
+      {
+        "dataset": "gsm8k",
+        "question_id": "gsm8k:train:main:874",
+        "prefix_id": "P2",
+        "caps": {
+          "512": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          },
+          "1024": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          }
+        }
+      },
+      {
+        "dataset": "math",
+        "question_id": "math:train:algebra:1614",
+        "prefix_id": "P0",
+        "caps": {
+          "512": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          },
+          "1024": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          }
+        }
+      },
+      {
+        "dataset": "math",
+        "question_id": "math:train:algebra:1614",
+        "prefix_id": "P1",
+        "caps": {
+          "512": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          },
+          "1024": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          }
+        }
+      },
+      {
+        "dataset": "math",
+        "question_id": "math:train:algebra:1614",
+        "prefix_id": "P2",
+        "caps": {
+          "512": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          },
+          "1024": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          }
+        }
+      },
+      {
+        "dataset": "math",
+        "question_id": "math:train:prealgebra:292",
+        "prefix_id": "P0",
+        "caps": {
+          "512": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          },
+          "1024": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          }
+        }
+      },
+      {
+        "dataset": "math",
+        "question_id": "math:train:prealgebra:292",
+        "prefix_id": "P1",
+        "caps": {
+          "512": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          },
+          "1024": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          }
+        }
+      },
+      {
+        "dataset": "math",
+        "question_id": "math:train:prealgebra:292",
+        "prefix_id": "P2",
+        "caps": {
+          "512": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          },
+          "1024": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          }
+        }
+      },
+      {
+        "dataset": "math",
+        "question_id": "math:train:precalculus:349",
+        "prefix_id": "P0",
+        "caps": {
+          "512": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          },
+          "1024": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          }
+        }
+      },
+      {
+        "dataset": "math",
+        "question_id": "math:train:precalculus:349",
+        "prefix_id": "P1",
+        "caps": {
+          "512": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          },
+          "1024": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          }
+        }
+      },
+      {
+        "dataset": "math",
+        "question_id": "math:train:precalculus:349",
+        "prefix_id": "P2",
+        "caps": {
+          "512": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          },
+          "1024": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "V1": {
+    "by_budget": {
+      "0.01": {
+        "planned_prefixes": 18,
+        "estimable_512": 0,
+        "estimable_1024": 0,
+        "shared_estimable": 0,
+        "mean_gain_delta_on_shared": null
+      },
+      "0.05": {
+        "planned_prefixes": 18,
+        "estimable_512": 0,
+        "estimable_1024": 0,
+        "shared_estimable": 0,
+        "mean_gain_delta_on_shared": null
+      },
+      "0.1": {
+        "planned_prefixes": 18,
+        "estimable_512": 0,
+        "estimable_1024": 0,
+        "shared_estimable": 0,
+        "mean_gain_delta_on_shared": null
+      },
+      "0.2": {
+        "planned_prefixes": 18,
+        "estimable_512": 0,
+        "estimable_1024": 0,
+        "shared_estimable": 0,
+        "mean_gain_delta_on_shared": null
+      }
+    },
+    "by_prefix": [
+      {
+        "dataset": "gsm8k",
+        "question_id": "gsm8k:train:main:2791",
+        "prefix_id": "P0",
+        "caps": {
+          "512": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          },
+          "1024": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          }
+        }
+      },
+      {
+        "dataset": "gsm8k",
+        "question_id": "gsm8k:train:main:2791",
+        "prefix_id": "P1",
+        "caps": {
+          "512": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          },
+          "1024": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          }
+        }
+      },
+      {
+        "dataset": "gsm8k",
+        "question_id": "gsm8k:train:main:2791",
+        "prefix_id": "P2",
+        "caps": {
+          "512": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          },
+          "1024": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          }
+        }
+      },
+      {
+        "dataset": "gsm8k",
+        "question_id": "gsm8k:train:main:6413",
+        "prefix_id": "P0",
+        "caps": {
+          "512": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          },
+          "1024": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          }
+        }
+      },
+      {
+        "dataset": "gsm8k",
+        "question_id": "gsm8k:train:main:6413",
+        "prefix_id": "P1",
+        "caps": {
+          "512": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          },
+          "1024": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          }
+        }
+      },
+      {
+        "dataset": "gsm8k",
+        "question_id": "gsm8k:train:main:6413",
+        "prefix_id": "P2",
+        "caps": {
+          "512": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          },
+          "1024": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          }
+        }
+      },
+      {
+        "dataset": "gsm8k",
+        "question_id": "gsm8k:train:main:874",
+        "prefix_id": "P0",
+        "caps": {
+          "512": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          },
+          "1024": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          }
+        }
+      },
+      {
+        "dataset": "gsm8k",
+        "question_id": "gsm8k:train:main:874",
+        "prefix_id": "P1",
+        "caps": {
+          "512": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          },
+          "1024": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          }
+        }
+      },
+      {
+        "dataset": "gsm8k",
+        "question_id": "gsm8k:train:main:874",
+        "prefix_id": "P2",
+        "caps": {
+          "512": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          },
+          "1024": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          }
+        }
+      },
+      {
+        "dataset": "math",
+        "question_id": "math:train:algebra:1614",
+        "prefix_id": "P0",
+        "caps": {
+          "512": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          },
+          "1024": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          }
+        }
+      },
+      {
+        "dataset": "math",
+        "question_id": "math:train:algebra:1614",
+        "prefix_id": "P1",
+        "caps": {
+          "512": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          },
+          "1024": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          }
+        }
+      },
+      {
+        "dataset": "math",
+        "question_id": "math:train:algebra:1614",
+        "prefix_id": "P2",
+        "caps": {
+          "512": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          },
+          "1024": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          }
+        }
+      },
+      {
+        "dataset": "math",
+        "question_id": "math:train:prealgebra:292",
+        "prefix_id": "P0",
+        "caps": {
+          "512": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          },
+          "1024": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          }
+        }
+      },
+      {
+        "dataset": "math",
+        "question_id": "math:train:prealgebra:292",
+        "prefix_id": "P1",
+        "caps": {
+          "512": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          },
+          "1024": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          }
+        }
+      },
+      {
+        "dataset": "math",
+        "question_id": "math:train:prealgebra:292",
+        "prefix_id": "P2",
+        "caps": {
+          "512": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          },
+          "1024": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          }
+        }
+      },
+      {
+        "dataset": "math",
+        "question_id": "math:train:precalculus:349",
+        "prefix_id": "P0",
+        "caps": {
+          "512": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          },
+          "1024": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          }
+        }
+      },
+      {
+        "dataset": "math",
+        "question_id": "math:train:precalculus:349",
+        "prefix_id": "P1",
+        "caps": {
+          "512": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          },
+          "1024": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          }
+        }
+      },
+      {
+        "dataset": "math",
+        "question_id": "math:train:precalculus:349",
+        "prefix_id": "P2",
+        "caps": {
+          "512": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          },
+          "1024": {
+            "success": {
+              "n": 0,
+              "mean": null,
+              "variance": null,
+              "range": null
+            },
+            "miss_reason": "fewer_than_two_successes",
+            "points": {
+              "0.01": null,
+              "0.05": null,
+              "0.1": null,
+              "0.2": null
+            }
+          }
+        }
+      }
+    ]
+  }
+}

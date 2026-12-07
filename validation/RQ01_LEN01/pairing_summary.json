@@ -1,0 +1,13 @@
+{
+  "LEN01": "NOT_RUN",
+  "human_calibration": "PENDING",
+  "planned_pairs": 72,
+  "observed_complete_pairs": 0,
+  "accepted_pairs": 0,
+  "prefix_matches": 0,
+  "prefix_match_fraction": null,
+  "early_eos_pairs": 0,
+  "early_eos_full_matches": 0,
+  "early_eos_full_match_fraction": null,
+  "mismatches": []
+}

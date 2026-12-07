@@ -1,5 +1,9 @@
 # VPR-RQ01 准备阶段核验
 
+## LEN01 CPU 预检与 E001 接线
+
+Linux CPU 94 项通过，Windows 93 项通过及 1 项既有 POSIX 专属用例跳过。两处原 CFVO 数学核验通过。复核 18 个 PRE01 真实前缀及 288 条存量路径的 V0/V1 接线，合成数据核对四种嵌套规模及六种配对。LEN01 真实配对和 E001 均为 NOT_RUN。[LEN01 归档](../../validation/RQ01_LEN01/README.md)
+
 ## CAL01 离线复算与回归
 
 原始 PRE01 制品逐一核验，四档前沿与历史结果逐项核对。最终 Linux 服务器 CPU 回归 79 项通过，本地 Windows 78 项通过及 1 项 POSIX 专属用例跳过。两处 CFVO 原数学脚本通过。人工校准 PENDING，新增 GPU 运行和 E001 均为 NOT_RUN。[结果与日志](../../validation/RQ01_CAL01/README.md)
