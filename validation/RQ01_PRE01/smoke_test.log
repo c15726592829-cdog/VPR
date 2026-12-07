@@ -1,0 +1,5 @@
+tested_commit=9070c1e7eb49f60ecb831ae59ca796b60ac1f5e9
+environment=pre01-cuda-reuse
+`torch_dtype` is deprecated! Use `dtype` instead!
+
+exit_code=0

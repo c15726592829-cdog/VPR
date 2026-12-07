@@ -4,6 +4,7 @@ from argparse import ArgumentParser
 from collections import defaultdict
 from pathlib import Path
 
+from vpr.assistant_context import context_index, restore_assistant_context
 from vpr.io import read_config, rows, seed_for, write_rows
 from vpr.statistics import numeric_band
 
@@ -59,10 +60,18 @@ def draw_calibration_sample(config, questions, records):
             if review_id in ids:
                 raise ValueError("Calibration review ID collision.")
             ids.add(review_id)
-            blind.append({
+            review = {
                 "review_id": review_id, "question": full_questions[key[1:3]],
                 "response_text": record["response_text"], "ground_truth": record["ground_truth"],
-            })
+            }
+            if "assistant_context" in record:
+                review["assistant_context"] = {
+                    name: record["assistant_context"][name] for name in (
+                        "chat_prompt_text", "assistant_prefix_text", "assistant_full_text",
+                        "chat_prompt_tokens", "assistant_prefix_tokens", "assistant_suffix_tokens",
+                    )
+                }
+            blind.append(review)
             linkage.append({
                 "review_id": review_id,
                 "rollout_key": list(key),
@@ -85,10 +94,21 @@ if __name__ == "__main__":
     parser.add_argument("--rollouts", type=Path, required=True)
     parser.add_argument("--blinded-dir", type=Path, required=True)
     parser.add_argument("--restricted-dir", type=Path, required=True)
+    parser.add_argument("--prefixes", type=Path, help="P0 and retained non-root token IDs for older outputs.")
+    parser.add_argument("--tokenizer-snapshot", type=Path, help="Offline tokenizer used for the source run.")
     args = parser.parse_args()
     blinded, restricted = args.blinded_dir.resolve(), args.restricted_dir.resolve()
     if blinded == restricted or any(path.is_relative_to(ROOT) for path in (blinded, restricted)):
         parser.error("Use distinct reviewer and restricted data directories outside the Git repository.")
-    queue, linkage = draw_calibration_sample(read_config(args.config), rows(args.questions), rows(args.rollouts))
+    records = list(rows(args.rollouts))
+    if any(row["prefix_id"] != "P0" and "assistant_context" not in row for row in records):
+        if not args.prefixes or not args.tokenizer_snapshot:
+            parser.error("Non-root inputs need restored context or both --prefixes and --tokenizer-snapshot.")
+        from transformers import AutoTokenizer
+        tokenizer = AutoTokenizer.from_pretrained(str(args.tokenizer_snapshot), local_files_only=True,
+                                                  trust_remote_code=False)
+        index = context_index(rows(args.prefixes))
+        records = [row | {"assistant_context": restore_assistant_context(row, index, tokenizer)} for row in records]
+    queue, linkage = draw_calibration_sample(read_config(args.config), rows(args.questions), records)
     write_rows(blinded / "review_queue.jsonl", queue)
     write_rows(restricted / "review_linkage.jsonl", linkage)

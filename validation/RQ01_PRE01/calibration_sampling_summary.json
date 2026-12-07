@@ -1,0 +1,28 @@
+{
+  "annotation_status": "PENDING",
+  "blinded_reviews": 56,
+  "all_rollouts": 288,
+  "full_answer_primary_disagreements": 0,
+  "audit_sample_categories": {
+    "correct": {
+      "status": "OBSERVED",
+      "eligible": 156,
+      "selected": 2
+    },
+    "incorrect": {
+      "status": "OBSERVED",
+      "eligible": 60,
+      "selected": 2
+    },
+    "parse_failure": {
+      "status": "OBSERVED",
+      "eligible": 72,
+      "selected": 2
+    },
+    "length_truncated": {
+      "status": "OBSERVED",
+      "eligible": 39,
+      "selected": 2
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "tested_commit": "9070c1e7eb49f60ecb831ae59ca796b60ac1f5e9",
+  "run_id": "pre01-gpu-001",
+  "status": "ENGINEERING_EXECUTED_PENDING_REVIEW",
+  "formal_e001": "NOT_RUN",
+  "annotation": "PENDING",
+  "minimal_check": {
+    "status": "PASS",
+    "seed": 8413309569595430056,
+    "prefill": 76,
+    "new_tokens": 32
+  },
+  "generated_rollouts": 288,
+  "correct_rollouts": 156,
+  "observed_accuracy": 0.5416666666666666,
+  "costs": {
+    "correct": {
+      "count": 156,
+      "mean_generated_tokens": 282.3397435897436,
+      "minimum": 69,
+      "maximum": 512
+    },
+    "incorrect": {
+      "count": 132,
+      "mean_generated_tokens": 321.25,
+      "minimum": 64,
+      "maximum": 512
+    }
+  },
+  "verification_status_counts": {
+    "answer_missing": 69,
+    "correct": 156,
+    "answer_unparseable": 3,
+    "incorrect": 60
+  },
+  "hypothesis_tests": {
+    "status": "NOT_RUN",
+    "reason": "Six development questions; no confirmatory inference."
+  },
+  "planned_prefixes": 18,
+  "constructed_prefixes": 18,
+  "question_count": 6,
+  "config_sha256": "73aec1742d7e59d55d64dbf0026fa023e550a527c822afacf1904e101d63045d",
+  "dataset_revisions": {
+    "gsm8k": "740312add88f781978c0658806c59bc2815b9866",
+    "math": "21a5633873b6a120296cce3e2df9d5550074f4a3"
+  },
+  "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+}

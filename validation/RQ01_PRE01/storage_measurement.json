@@ -1,0 +1,10 @@
+{
+  "tested_commit": "9070c1e7eb49f60ecb831ae59ca796b60ac1f5e9",
+  "run_id": "pre01-gpu-001",
+  "files_indexed": 716,
+  "logical_indexed_bytes": 8546753,
+  "allocated_disk_bytes": 9994240,
+  "post_run_physical_gpu_index": 0,
+  "post_run_gpu_used_mib": 43816,
+  "post_run_gpu_utilization_percent": 0
+}

@@ -4,7 +4,7 @@ import time
 
 
 class FrozenReference:
-    def __init__(self, model_config, device):
+    def __init__(self, model_config, device, *, verified_local_snapshot=None):
         import torch
         from transformers import AutoModelForCausalLM, AutoTokenizer, GenerationConfig
 
@@ -13,6 +13,9 @@ class FrozenReference:
         self.device = device
         options = {"revision": model_config["revision"]}
         source = model_config["id"]
+        if verified_local_snapshot is not None:
+            source = str(verified_local_snapshot)
+            options = {"local_files_only": True}
         self.tokenizer = AutoTokenizer.from_pretrained(source, trust_remote_code=False, **options)
         self.model = AutoModelForCausalLM.from_pretrained(
             source,

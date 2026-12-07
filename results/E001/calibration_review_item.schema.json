@@ -23,6 +23,20 @@
     },
     "ground_truth": {
       "type": "string"
+    },
+    "assistant_context": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["chat_prompt_text", "assistant_prefix_text", "assistant_full_text",
+                   "chat_prompt_tokens", "assistant_prefix_tokens", "assistant_suffix_tokens"],
+      "properties": {
+        "chat_prompt_text": {"type": "string"},
+        "assistant_prefix_text": {"type": "string"},
+        "assistant_full_text": {"type": "string"},
+        "chat_prompt_tokens": {"type": "integer", "minimum": 1},
+        "assistant_prefix_tokens": {"type": "integer", "minimum": 0},
+        "assistant_suffix_tokens": {"type": "integer", "minimum": 0}
+      }
     }
   }
 }

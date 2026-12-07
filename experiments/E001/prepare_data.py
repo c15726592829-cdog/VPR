@@ -36,7 +36,7 @@ def extract_truth(dataset, record):
     return boxed_answer(record["solution"]) or ""
 
 
-def prepare(config, output_dir, source_directory=None):
+def read_tables(config, source_directory=None):
     from huggingface_hub import hf_hub_download
     import pyarrow.parquet as pq
 
@@ -52,6 +52,11 @@ def prepare(config, output_dir, source_directory=None):
                 raise ValueError(f"Unexpected pinned shard SHA-256 for {dataset}/{shard}.")
             tables[dataset, shard] = pq.read_table(path).to_pylist()
             checksums[f"{dataset}/{shard}"] = actual_sha
+    return tables, checksums
+
+
+def prepare(config, output_dir, source_directory=None):
+    tables, checksums = read_tables(config, source_directory)
     questions = select_questions(config, tables)
     target = Path(output_dir) / "questions.jsonl"
     if target.exists():
