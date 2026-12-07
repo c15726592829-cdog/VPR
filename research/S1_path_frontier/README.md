@@ -11,5 +11,6 @@
 | [VALIDATION.md](VALIDATION.md) | CPU 测试、模型与数据可用性和预算 |
 | [E001 实验工程](../../experiments/E001/README.md) | 代码入口、复现、数据与配置 |
 | [REV01](REVISION_REVIEW_01.md) · [审核证据](../../validation/RQ01_REV01/README.md) | 独立初审回应、修订证据与二审入口 |
+| [PRE01 协议](PRE01_PROTOCOL.md) · [状态](PRE01_REPORT.md) · [验收](PRE01_ACCEPTANCE.md) | 独立环境与制品准备、限制及真实推理前置条件 |
 
 [研究路线](../../roadmap/README.md)

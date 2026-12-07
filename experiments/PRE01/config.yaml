@@ -1,0 +1,19 @@
+experiment_id: VPR-PRE01
+research_question: VPR-RQ01
+profile: engineering_smoke
+base_seed: 2026120701
+questions_per_dataset: 3
+planned_prefixes: 18
+rollouts_per_batch: 8
+max_rollouts: 288
+max_new_tokens: 512
+max_rollout_tokens: 147456
+reference_count: 4
+reference_max_new_tokens: 65
+cut_tokens: 64
+max_prefix_tokens: 1560
+max_planned_generated_tokens: 149016
+minimal_check_max_new_tokens: 32
+automatic_retries: 0
+primary_kl_nats: 0.1
+conditional_kl_nats: [0.01, 0.05, 0.1, 0.2]
