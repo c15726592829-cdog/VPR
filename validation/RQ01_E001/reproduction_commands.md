@@ -31,4 +31,10 @@ CUDA_VISIBLE_DEVICES="" PYTHONPATH="$PWD:$PWD/src" "$PY" "$AUDIT_CHECKOUT/valida
   --raw "$VPR_ROOT/results/E001/e001-g128-001" --allocation "$E001_AUTHORIZATION" --output "$FRESH_WORK/evidence"
 ```
 
+从已归档完整结果的 checkout 中独立重算主前沿、敏感性前沿和覆盖统计：
+
+```bash
+CUDA_VISIBLE_DEVICES="" PYTHONPATH=src python -m validation.RQ01_E001.recompute_table
+```
+
 复算表保留两版自动判定、token 成本、前缀及批内索引。GitHub 归档仅含结果摘要与去文本审核表。授权服务器保留完整内容与原始文件索引。

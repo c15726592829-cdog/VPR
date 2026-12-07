@@ -5,7 +5,7 @@
   "run_id": "e001-g128-001",
   "config_sha256": "5cf457d4b19e07c31826a0f02d009ef0793182f0eae6899f102c86bfb838ea3c",
   "protocol_sha256": "f0116b4fd43352458348c337040835ecec435de63f62f95df92073dd4263467c",
-  "new_or_updated_paths": 34,
+  "new_or_updated_paths": 35,
   "hash_basis": "Canonical Git blob bytes. Manifest excludes itself.",
   "files": {
     ".gitattributes": {
@@ -132,9 +132,13 @@
       "bytes": 427,
       "sha256": "f8ebb503359ed4b8d2e61e7c64168f0deb1634fdb66e94dcdd34130a2d31ca3a"
     },
+    "validation/RQ01_E001/recompute_table.py": {
+      "bytes": 2642,
+      "sha256": "22543cf5271eb172310b2e0a4599a8bf3e559eaee3ddce3e2b296366a3fd3011"
+    },
     "validation/RQ01_E001/reproduction_commands.md": {
-      "bytes": 2189,
-      "sha256": "f066693b9875e50f0c604cd3fbaa49b1f1b8d1f5dc5ce2d9d2a35f16501db580"
+      "bytes": 2387,
+      "sha256": "4d63d88ceb13aeaa13a56b57f08f5223060b683f1df279309b0ae4ac8cc22d3e"
     },
     "validation/RQ01_E001/rollout_audit.csv": {
       "bytes": 208,
