@@ -23,6 +23,7 @@
 - E001 探索性实验验证器选择获 CONDITIONAL APPROVAL。V0 为主验证器，CAL01-V1.0 用于辅助敏感性分析，暂时解除人工校准的前置阻塞。E001 协议为 draft，生成长度、采样规模和 GPU 资源待审批，采样为 NOT_RUN。[审批决定](validation/RQ01_CAL01/APPROVAL_DECISION.md) · [E001 候选协议](research/S1_path_frontier/E001_PROTOCOL_CANDIDATE_v2.md)
 - LEN01 获授权在一张 H20 执行，完成 3/72 对、6/144 请求。同 seed 第 3 对在 token 186 分叉，按预登记条件停止，状态为 EXECUTED_INCOMPLETE。CPU 复核 288 条 PRE01 及 6 条 LEN01 续写的两版标签，新增共享题级 Bootstrap 的跨 G 配对分析。G128 为 E001 优先候选，G64 为资源备选，正式长度未定。[LEN01 证据](validation/RQ01_LEN01/README.md) · [E001 最终候选](experiments/LEN01/e001_final_candidate.yaml)
 - LEN01-R1 在一张 H20 完成 69 次新 T1024 生成，按全部一致原则复用三条历史 T1024，共完成 72 个父轨迹和 144 个确定性截面。T512/T1024 触顶为 14/72、0/72，两版验证器均观察到八条 MATH 终答恢复，平均增加 31.17 token。建议 E001 探索性 pilot 采用统一 1024 cap，待负责人批准。跨 G 已补齐绝对 KL 漂移和超预算统计。原 LEN01 分叉原因仍未解决。[R1 证据](validation/RQ01_LEN01_R1/REPORT.md)
+- E001 正式探索性 pilot 已获 G128、1024 token、model196 一张共享 H20 最多 120 小时的批准。采样与结果状态随该运行的账本和审核证据更新。[冻结协议](validation/RQ01_E001/APPROVED_PROTOCOL.md)
 - 历史 EL-GRPO 实验作为历史资料，不计入 VPR 的正式实验和阶段验收。
 - 当前无正式论文计划。
 

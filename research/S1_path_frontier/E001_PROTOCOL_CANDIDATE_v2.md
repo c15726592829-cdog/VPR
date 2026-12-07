@@ -1,6 +1,6 @@
 # E001 正式实验候选协议 v2
 
-LEN01-R1 基于 72 个单父轨迹截面建议 E001 探索性 pilot 使用统一 1024 token 上限。该建议待批准，正式 E001 的 cap 尚未冻结。[R1 结果和资源](../../validation/RQ01_LEN01_R1/REPORT.md)
+LEN01-R1 基于 72 个单父轨迹截面提出统一 1024 token 上限。本页保留候选阶段的记录。正式负责人已批准 G128 和 1024，以冻结版为准。[R1 结果和资源](../../validation/RQ01_LEN01_R1/REPORT.md) · [正式批准协议](../../validation/RQ01_E001/APPROVED_PROTOCOL.md)
 
 | 项目 | 候选值或状态 |
 | --- | --- |
