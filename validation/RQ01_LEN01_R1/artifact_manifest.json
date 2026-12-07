@@ -1,0 +1,236 @@
+{
+  "baseline_commit": "1de10e5e4a8512b139efe6ab0ddd1045458a7091",
+  "actual_gpu_run_commit": "490b78dbafc8fd440ec52aa1ad1b9c146cdf3e2b",
+  "cpu_tested_commit": "490b78dbafc8fd440ec52aa1ad1b9c146cdf3e2b",
+  "R1": "EXECUTED_PENDING_REVIEW",
+  "E001": "NOT_RUN",
+  "planned_parents": 72,
+  "new_gpu_requests": 69,
+  "historical_parents": 3,
+  "config_sha256": "e9a01d81dedce99693781da908729f2e2ddfb4697b3c2a81c990057b7f409ee5",
+  "updated_files_including_manifest": 41,
+  "historical_reference_files": 4,
+  "hash_basis": "Canonical Git blob bytes; manifest excludes itself.",
+  "files": {
+    ".gitattributes": {
+      "bytes": 492,
+      "sha256": "2fb020b71eff03356b47c5e2fd0b76cc6b9df3816544f62dfd445c3b96752388",
+      "origin": "R1 implementation or verified research artifact."
+    },
+    "CHANGELOG.md": {
+      "bytes": 2858,
+      "sha256": "bbc4a82d6dcc13658947361df5c75bdfc4e16cc1d41de25e1328b4778fec66ac",
+      "origin": "R1 implementation or verified research artifact."
+    },
+    "PROJECT_STATUS.md": {
+      "bytes": 5833,
+      "sha256": "6820e94821ebde44e996b8a9da15fbc2aaa6dfc58fdedb505f7b1784dd321420",
+      "origin": "R1 implementation or verified research artifact."
+    },
+    "experiments/E001/config.yaml": {
+      "bytes": 2621,
+      "sha256": "f17411462944bbe11d237e0d2576681ef85211189a17f53794961facad3c478b",
+      "origin": "Historical reference kept byte-identical."
+    },
+    "experiments/E001/nested_pairs.py": {
+      "bytes": 8774,
+      "sha256": "f7fa4ce535095d4536308d7b2331f696242f035e3f95d4f278b9d6603344a238",
+      "origin": "R1 implementation or verified research artifact."
+    },
+    "experiments/LEN01/synthetic.py": {
+      "bytes": 3044,
+      "sha256": "a803541c0103dee5aac1897603e7bbf4a49be22906b93e1b8be6bf5707092c4b",
+      "origin": "R1 implementation or verified research artifact."
+    },
+    "experiments/LEN01_R1/config.yaml": {
+      "bytes": 262,
+      "sha256": "e9a01d81dedce99693781da908729f2e2ddfb4697b3c2a81c990057b7f409ee5",
+      "origin": "R1 implementation or verified research artifact."
+    },
+    "experiments/LEN01_R1/design.py": {
+      "bytes": 7972,
+      "sha256": "cfea79c509bf2aefbc0ede707a76fc917c1039f99ec69062ea53eb62edf3abc0",
+      "origin": "R1 implementation or verified research artifact."
+    },
+    "experiments/LEN01_R1/run.py": {
+      "bytes": 12284,
+      "sha256": "d38ff9ca3de6b7a559485807a08655c4d4e6285585e6cb1672fb2fdadda81193",
+      "origin": "R1 implementation or verified research artifact."
+    },
+    "research/S1_path_frontier/E001_PROTOCOL_CANDIDATE_v2.md": {
+      "bytes": 5364,
+      "sha256": "8ac0b8bc3d890a88b63acdccdfac1fdd0292dc7a13e86a8f013b27930eb69bd0",
+      "origin": "R1 implementation or verified research artifact."
+    },
+    "src/vpr/sampling.py": {
+      "bytes": 3504,
+      "sha256": "2c278b36c81ba4aa7a780f1f52c6222b7be67949ac0aeb635a1aff9a903d7842",
+      "origin": "R1 implementation or verified research artifact."
+    },
+    "tests/test_len01_r1.py": {
+      "bytes": 5642,
+      "sha256": "b4388d005bf5c5302033acb80dd14d1b0b0a34ed2c9439ea63b08ec3ee3d3531",
+      "origin": "R1 implementation or verified research artifact."
+    },
+    "validation/CFVO_v4.1_math_check.py": {
+      "bytes": 3219,
+      "sha256": "1aedee8cc20628fddebbe54c609fd588e3c3459ab1f108b6d6f6c8654e5e202b",
+      "origin": "Historical reference kept byte-identical."
+    },
+    "validation/RQ01_LEN01/raw_data_index.json": {
+      "bytes": 5306,
+      "sha256": "8e83c7441799b7cbfb668912a96d90944853e8132e7bb5e6a30b262662212bec",
+      "origin": "Historical reference kept byte-identical."
+    },
+    "validation/RQ01_LEN01_R1/LIMITATIONS.md": {
+      "bytes": 1140,
+      "sha256": "802e983199f80f116e8b34af1a95d3d04510306105bfe1cf15638a0c920bedfb",
+      "origin": "R1 implementation or verified research artifact."
+    },
+    "validation/RQ01_LEN01_R1/PROTOCOL.md": {
+      "bytes": 1789,
+      "sha256": "ca2415b70d8eaaa092af62ba4219bc70481974ab02a236d311f177d358b898fb",
+      "origin": "R1 implementation or verified research artifact."
+    },
+    "validation/RQ01_LEN01_R1/README.md": {
+      "bytes": 1494,
+      "sha256": "8933657b9fdc3994268d77e9b6ec69027552f0bc4322da56bba2b70a91d3e03c",
+      "origin": "R1 implementation or verified research artifact."
+    },
+    "validation/RQ01_LEN01_R1/REPORT.md": {
+      "bytes": 5349,
+      "sha256": "6fb74e5977ed9e4ab436ebf30f3f2718d68bfb1334a5010a06ff67d50e075360",
+      "origin": "R1 implementation or verified research artifact."
+    },
+    "validation/RQ01_LEN01_R1/REVIEW_RESPONSE.md": {
+      "bytes": 1649,
+      "sha256": "c56857b2df338edbd3910f4302e090511051965db2ba238e34db942324a635ca",
+      "origin": "R1 implementation or verified research artifact."
+    },
+    "validation/RQ01_LEN01_R1/accuracy_comparison.json": {
+      "bytes": 72800,
+      "sha256": "1df00869b65447df6d85994b3528bda74c1c735847ad02bb6e95a3164ba437d5",
+      "origin": "R1 implementation or verified research artifact."
+    },
+    "validation/RQ01_LEN01_R1/cost_summary.json": {
+      "bytes": 127159,
+      "sha256": "468c84bad16634c6d0cc1883dc3443b0712ea8bbd1d8df07d17b592d620c62b2",
+      "origin": "R1 implementation or verified research artifact."
+    },
+    "validation/RQ01_LEN01_R1/environment.json": {
+      "bytes": 3540,
+      "sha256": "465fdc4952ff84ceda72da7ec03ac146598aba3b5952a1ea8428fff1f53b5881",
+      "origin": "R1 implementation or verified research artifact."
+    },
+    "validation/RQ01_LEN01_R1/export.log": {
+      "bytes": 83,
+      "sha256": "645e8a68ca565557818a098371e3e837a5fc735bd8bb44feedbe64553a788f19",
+      "origin": "Captured and sanitized command output."
+    },
+    "validation/RQ01_LEN01_R1/export_evidence.py": {
+      "bytes": 14018,
+      "sha256": "6534f45517f4833cf9f76ec25e139a29edf67078c0d48654966f8dac44c74853",
+      "origin": "R1 implementation or verified research artifact."
+    },
+    "validation/RQ01_LEN01_R1/frontier_summary.json": {
+      "bytes": 126834,
+      "sha256": "7087f400b5945541a771cf77ee6802b175379785c2e16e4a3b675ae80b7dc939",
+      "origin": "R1 implementation or verified research artifact."
+    },
+    "validation/RQ01_LEN01_R1/generation.log": {
+      "bytes": 457,
+      "sha256": "b01cbb97be8876f25274d2b60745bbfa8077ad68a23de60f204a3550839b0fb6",
+      "origin": "Captured and sanitized command output."
+    },
+    "validation/RQ01_LEN01_R1/math_check.log": {
+      "bytes": 413,
+      "sha256": "4d6a34d5a917af6852725d8be83081bb9daaddf8974e5860f890698fc1db09df",
+      "origin": "Captured and sanitized command output."
+    },
+    "validation/RQ01_LEN01_R1/paired_rollouts_audit.csv": {
+      "bytes": 27498,
+      "sha256": "c1a892474a1888346645a8da19c615230e87fe6bc6ca4582728b0d1af5311f33",
+      "origin": "R1 implementation or verified research artifact."
+    },
+    "validation/RQ01_LEN01_R1/pairing_summary.json": {
+      "bytes": 363,
+      "sha256": "915f54b8a5bfae92b497626ea00c370f209587815c7eeb910afcad2180610a71",
+      "origin": "R1 implementation or verified research artifact."
+    },
+    "validation/RQ01_LEN01_R1/performance.json": {
+      "bytes": 758,
+      "sha256": "5336a72ed7e5fe661b7ee6a467eafdd2ac9df983ab47447c7abccb7a8c377e2a",
+      "origin": "R1 implementation or verified research artifact."
+    },
+    "validation/RQ01_LEN01_R1/pytest.log": {
+      "bytes": 11126,
+      "sha256": "9fad47abbbd9a8656afd436b33960dc1025dbfb9d24c90b3d625a7d6debe9f36",
+      "origin": "Captured and sanitized command output."
+    },
+    "validation/RQ01_LEN01_R1/question_clustered.json": {
+      "bytes": 8307,
+      "sha256": "9ef69cfa230828202e88434c43f705ff4e9fae708e3a68da35fd151338ee5e74",
+      "origin": "R1 implementation or verified research artifact."
+    },
+    "validation/RQ01_LEN01_R1/raw_data_index.json": {
+      "bytes": 35454,
+      "sha256": "1c561a587353ad801997d38770a4d78527a01da05885eafe446f42c58cbbb9dd",
+      "origin": "R1 implementation or verified research artifact."
+    },
+    "validation/RQ01_LEN01_R1/recompute_table.py": {
+      "bytes": 1577,
+      "sha256": "536fb432bfd1f81cd4994672d2848740fd07979a520b56da8590b0322a09b87b",
+      "origin": "R1 implementation or verified research artifact."
+    },
+    "validation/RQ01_LEN01_R1/reproduction_commands.md": {
+      "bytes": 2167,
+      "sha256": "2ba16220d53b4cb66718023d7bb5391ab37e973fb4aa38c553f3350f98056bdf",
+      "origin": "R1 implementation or verified research artifact."
+    },
+    "validation/RQ01_LEN01_R1/resource_estimates.json": {
+      "bytes": 5715,
+      "sha256": "6bd4032390a03c02b07357f097c1e324d94b0304b03777b2cd4abe92392f3fd8",
+      "origin": "R1 implementation or verified research artifact."
+    },
+    "validation/RQ01_LEN01_R1/sampling_audit.json": {
+      "bytes": 6625,
+      "sha256": "2b43db7d5cbfd8039a06cd70cf2d928759b684279b5d13c1b8acc2dddc87f3d3",
+      "origin": "R1 implementation or verified research artifact."
+    },
+    "validation/RQ01_LEN01_R1/standalone_audit_check.log": {
+      "bytes": 141,
+      "sha256": "df4c9c97d779d58f97ba92e9011adfa1ba100916b501079ff64ce4dd0a9e0567",
+      "origin": "Captured and sanitized command output."
+    },
+    "validation/RQ01_LEN01_R1/synthetic.log": {
+      "bytes": 93,
+      "sha256": "cf004cc4344c50ab46b4b83560c3deff57e3e5dc78edacf44a7cacd4e8bd8bc6",
+      "origin": "Captured and sanitized command output."
+    },
+    "validation/RQ01_LEN01_R1/synthetic_nested.json": {
+      "bytes": 44825,
+      "sha256": "140aa3fcf84790336abf542050f898e355c38997c9ed6a9633248e470186f0fa",
+      "origin": "R1 implementation or verified research artifact."
+    },
+    "validation/RQ01_LEN01_R1/truncation_summary.json": {
+      "bytes": 62809,
+      "sha256": "b7d077862e4bb7fd3303c14283ff3ec6179c241e8558455be2bdeccd6c4b8d87",
+      "origin": "R1 implementation or verified research artifact."
+    },
+    "validation/RQ01_LEN01_R1/windows_math_check.log": {
+      "bytes": 412,
+      "sha256": "a2428b57b3599245384cbfc695d496e0720f200cc64385613c9376b3ba2b5e0f",
+      "origin": "Captured and sanitized command output."
+    },
+    "validation/RQ01_LEN01_R1/windows_pytest.log": {
+      "bytes": 11264,
+      "sha256": "8c220eb440d8b91d367bf810d7f2bc09fbcbd3b4700043d4d24ee09a9428f367",
+      "origin": "Captured and sanitized command output."
+    },
+    "validation/RQ01_PRE01/raw_data_index.json": {
+      "bytes": 122915,
+      "sha256": "6fd2d9bb65e50dd42978510f31690c0c64faca9c5c8a1c28ebe2d9fbaff85b5c",
+      "origin": "Historical reference kept byte-identical."
+    }
+  }
+}

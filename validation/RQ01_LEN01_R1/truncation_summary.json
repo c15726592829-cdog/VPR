@@ -1,0 +1,2288 @@
+{
+  "LEN01": "EXECUTED_PENDING_REVIEW",
+  "human_calibration": "PENDING",
+  "V0": {
+    "all": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 72,
+          "observed_paths": 72,
+          "verification_status_counts": {
+            "correct": 34,
+            "incorrect": 19,
+            "answer_missing": 19
+          },
+          "termination_counts": {
+            "eos": 58,
+            "length": 14
+          },
+          "automatic_p": 0.4722222222222222,
+          "eos_fraction": 0.8055555555555556,
+          "cap_fraction": 0.19444444444444445,
+          "missing_fraction": 0.2638888888888889,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 72,
+          "observed_paths": 72,
+          "verification_status_counts": {
+            "correct": 42,
+            "incorrect": 25,
+            "answer_missing": 5
+          },
+          "termination_counts": {
+            "eos": 72
+          },
+          "automatic_p": 0.5833333333333334,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.06944444444444445,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "dataset/gsm8k": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 36,
+          "observed_paths": 36,
+          "verification_status_counts": {
+            "correct": 21,
+            "incorrect": 13,
+            "answer_missing": 2
+          },
+          "termination_counts": {
+            "eos": 36
+          },
+          "automatic_p": 0.5833333333333334,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.05555555555555555,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 36,
+          "observed_paths": 36,
+          "verification_status_counts": {
+            "correct": 21,
+            "incorrect": 13,
+            "answer_missing": 2
+          },
+          "termination_counts": {
+            "eos": 36
+          },
+          "automatic_p": 0.5833333333333334,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.05555555555555555,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "dataset/math": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 36,
+          "observed_paths": 36,
+          "verification_status_counts": {
+            "correct": 13,
+            "answer_missing": 17,
+            "incorrect": 6
+          },
+          "termination_counts": {
+            "eos": 22,
+            "length": 14
+          },
+          "automatic_p": 0.3611111111111111,
+          "eos_fraction": 0.6111111111111112,
+          "cap_fraction": 0.3888888888888889,
+          "missing_fraction": 0.4722222222222222,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 36,
+          "observed_paths": 36,
+          "verification_status_counts": {
+            "correct": 21,
+            "incorrect": 12,
+            "answer_missing": 3
+          },
+          "termination_counts": {
+            "eos": 36
+          },
+          "automatic_p": 0.5833333333333334,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.08333333333333333,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix/gsm8k:train:main:2791/P0": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "correct": 4
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 1.0,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "correct": 4
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 1.0,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix/gsm8k:train:main:2791/P1": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "incorrect": 4
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.0,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "incorrect": 4
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.0,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix/gsm8k:train:main:2791/P2": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "answer_missing": 2,
+            "correct": 2
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.5,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.5,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "answer_missing": 2,
+            "correct": 2
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.5,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.5,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix/gsm8k:train:main:6413/P0": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "incorrect": 2,
+            "correct": 2
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.5,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "incorrect": 2,
+            "correct": 2
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.5,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix/gsm8k:train:main:6413/P1": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "correct": 3,
+            "incorrect": 1
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.75,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "correct": 3,
+            "incorrect": 1
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.75,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix/gsm8k:train:main:6413/P2": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "incorrect": 4
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.0,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "incorrect": 4
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.0,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix/gsm8k:train:main:874/P0": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "correct": 4
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 1.0,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "correct": 4
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 1.0,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix/gsm8k:train:main:874/P1": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "correct": 3,
+            "incorrect": 1
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.75,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "correct": 3,
+            "incorrect": 1
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.75,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix/gsm8k:train:main:874/P2": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "incorrect": 1,
+            "correct": 3
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.75,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "incorrect": 1,
+            "correct": 3
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.75,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix/math:train:algebra:1614/P0": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "correct": 2,
+            "answer_missing": 2
+          },
+          "termination_counts": {
+            "eos": 2,
+            "length": 2
+          },
+          "automatic_p": 0.5,
+          "eos_fraction": 0.5,
+          "cap_fraction": 0.5,
+          "missing_fraction": 0.5,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "correct": 4
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 1.0,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix/math:train:algebra:1614/P1": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "answer_missing": 4
+          },
+          "termination_counts": {
+            "length": 4
+          },
+          "automatic_p": 0.0,
+          "eos_fraction": 0.0,
+          "cap_fraction": 1.0,
+          "missing_fraction": 1.0,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "incorrect": 1,
+            "correct": 3
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.75,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix/math:train:algebra:1614/P2": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "correct": 2,
+            "answer_missing": 2
+          },
+          "termination_counts": {
+            "eos": 2,
+            "length": 2
+          },
+          "automatic_p": 0.5,
+          "eos_fraction": 0.5,
+          "cap_fraction": 0.5,
+          "missing_fraction": 0.5,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "correct": 4
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 1.0,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix/math:train:prealgebra:292/P0": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "answer_missing": 1,
+            "correct": 2,
+            "incorrect": 1
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.5,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.25,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "answer_missing": 1,
+            "correct": 2,
+            "incorrect": 1
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.5,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.25,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix/math:train:prealgebra:292/P1": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "correct": 4
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 1.0,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "correct": 4
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 1.0,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix/math:train:prealgebra:292/P2": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "incorrect": 2,
+            "answer_missing": 2
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.0,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.5,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "incorrect": 2,
+            "answer_missing": 2
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.0,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.5,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix/math:train:precalculus:349/P0": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "answer_missing": 3,
+            "correct": 1
+          },
+          "termination_counts": {
+            "length": 3,
+            "eos": 1
+          },
+          "automatic_p": 0.25,
+          "eos_fraction": 0.25,
+          "cap_fraction": 0.75,
+          "missing_fraction": 0.75,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "correct": 2,
+            "incorrect": 2
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.5,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix/math:train:precalculus:349/P1": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "answer_missing": 2,
+            "correct": 1,
+            "incorrect": 1
+          },
+          "termination_counts": {
+            "length": 2,
+            "eos": 2
+          },
+          "automatic_p": 0.25,
+          "eos_fraction": 0.5,
+          "cap_fraction": 0.5,
+          "missing_fraction": 0.5,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "incorrect": 3,
+            "correct": 1
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.25,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix/math:train:precalculus:349/P2": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "correct": 1,
+            "incorrect": 2,
+            "answer_missing": 1
+          },
+          "termination_counts": {
+            "eos": 3,
+            "length": 1
+          },
+          "automatic_p": 0.25,
+          "eos_fraction": 0.75,
+          "cap_fraction": 0.25,
+          "missing_fraction": 0.25,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "correct": 1,
+            "incorrect": 3
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.25,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix_type/P0": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 24,
+          "observed_paths": 24,
+          "verification_status_counts": {
+            "correct": 15,
+            "incorrect": 3,
+            "answer_missing": 6
+          },
+          "termination_counts": {
+            "eos": 19,
+            "length": 5
+          },
+          "automatic_p": 0.625,
+          "eos_fraction": 0.7916666666666666,
+          "cap_fraction": 0.20833333333333334,
+          "missing_fraction": 0.25,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 24,
+          "observed_paths": 24,
+          "verification_status_counts": {
+            "correct": 18,
+            "incorrect": 5,
+            "answer_missing": 1
+          },
+          "termination_counts": {
+            "eos": 24
+          },
+          "automatic_p": 0.75,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.041666666666666664,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix_type/P1": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 24,
+          "observed_paths": 24,
+          "verification_status_counts": {
+            "incorrect": 7,
+            "correct": 11,
+            "answer_missing": 6
+          },
+          "termination_counts": {
+            "eos": 18,
+            "length": 6
+          },
+          "automatic_p": 0.4583333333333333,
+          "eos_fraction": 0.75,
+          "cap_fraction": 0.25,
+          "missing_fraction": 0.25,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 24,
+          "observed_paths": 24,
+          "verification_status_counts": {
+            "incorrect": 10,
+            "correct": 14
+          },
+          "termination_counts": {
+            "eos": 24
+          },
+          "automatic_p": 0.5833333333333334,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix_type/P2": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 24,
+          "observed_paths": 24,
+          "verification_status_counts": {
+            "answer_missing": 7,
+            "correct": 8,
+            "incorrect": 9
+          },
+          "termination_counts": {
+            "eos": 21,
+            "length": 3
+          },
+          "automatic_p": 0.3333333333333333,
+          "eos_fraction": 0.875,
+          "cap_fraction": 0.125,
+          "missing_fraction": 0.2916666666666667,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 24,
+          "observed_paths": 24,
+          "verification_status_counts": {
+            "answer_missing": 4,
+            "correct": 10,
+            "incorrect": 10
+          },
+          "termination_counts": {
+            "eos": 24
+          },
+          "automatic_p": 0.4166666666666667,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.16666666666666666,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "question/gsm8k:train:main:2791": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 12,
+          "observed_paths": 12,
+          "verification_status_counts": {
+            "correct": 6,
+            "incorrect": 4,
+            "answer_missing": 2
+          },
+          "termination_counts": {
+            "eos": 12
+          },
+          "automatic_p": 0.5,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.16666666666666666,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 12,
+          "observed_paths": 12,
+          "verification_status_counts": {
+            "correct": 6,
+            "incorrect": 4,
+            "answer_missing": 2
+          },
+          "termination_counts": {
+            "eos": 12
+          },
+          "automatic_p": 0.5,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.16666666666666666,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "question/gsm8k:train:main:6413": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 12,
+          "observed_paths": 12,
+          "verification_status_counts": {
+            "incorrect": 7,
+            "correct": 5
+          },
+          "termination_counts": {
+            "eos": 12
+          },
+          "automatic_p": 0.4166666666666667,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 12,
+          "observed_paths": 12,
+          "verification_status_counts": {
+            "incorrect": 7,
+            "correct": 5
+          },
+          "termination_counts": {
+            "eos": 12
+          },
+          "automatic_p": 0.4166666666666667,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "question/gsm8k:train:main:874": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 12,
+          "observed_paths": 12,
+          "verification_status_counts": {
+            "correct": 10,
+            "incorrect": 2
+          },
+          "termination_counts": {
+            "eos": 12
+          },
+          "automatic_p": 0.8333333333333334,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 12,
+          "observed_paths": 12,
+          "verification_status_counts": {
+            "correct": 10,
+            "incorrect": 2
+          },
+          "termination_counts": {
+            "eos": 12
+          },
+          "automatic_p": 0.8333333333333334,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "question/math:train:algebra:1614": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 12,
+          "observed_paths": 12,
+          "verification_status_counts": {
+            "correct": 4,
+            "answer_missing": 8
+          },
+          "termination_counts": {
+            "eos": 4,
+            "length": 8
+          },
+          "automatic_p": 0.3333333333333333,
+          "eos_fraction": 0.3333333333333333,
+          "cap_fraction": 0.6666666666666666,
+          "missing_fraction": 0.6666666666666666,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 12,
+          "observed_paths": 12,
+          "verification_status_counts": {
+            "correct": 11,
+            "incorrect": 1
+          },
+          "termination_counts": {
+            "eos": 12
+          },
+          "automatic_p": 0.9166666666666666,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "question/math:train:prealgebra:292": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 12,
+          "observed_paths": 12,
+          "verification_status_counts": {
+            "answer_missing": 3,
+            "correct": 6,
+            "incorrect": 3
+          },
+          "termination_counts": {
+            "eos": 12
+          },
+          "automatic_p": 0.5,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.25,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 12,
+          "observed_paths": 12,
+          "verification_status_counts": {
+            "answer_missing": 3,
+            "correct": 6,
+            "incorrect": 3
+          },
+          "termination_counts": {
+            "eos": 12
+          },
+          "automatic_p": 0.5,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.25,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "question/math:train:precalculus:349": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 12,
+          "observed_paths": 12,
+          "verification_status_counts": {
+            "answer_missing": 6,
+            "correct": 3,
+            "incorrect": 3
+          },
+          "termination_counts": {
+            "length": 6,
+            "eos": 6
+          },
+          "automatic_p": 0.25,
+          "eos_fraction": 0.5,
+          "cap_fraction": 0.5,
+          "missing_fraction": 0.5,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 12,
+          "observed_paths": 12,
+          "verification_status_counts": {
+            "correct": 4,
+            "incorrect": 8
+          },
+          "termination_counts": {
+            "eos": 12
+          },
+          "automatic_p": 0.3333333333333333,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    }
+  },
+  "V1": {
+    "all": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 72,
+          "observed_paths": 72,
+          "verification_status_counts": {
+            "correct": 30,
+            "answer_missing": 24,
+            "incorrect": 17,
+            "answer_unparseable": 1
+          },
+          "termination_counts": {
+            "eos": 58,
+            "length": 14
+          },
+          "automatic_p": 0.4166666666666667,
+          "eos_fraction": 0.8055555555555556,
+          "cap_fraction": 0.19444444444444445,
+          "missing_fraction": 0.3333333333333333,
+          "unparseable_fraction": 0.013888888888888888
+        },
+        "1024": {
+          "planned_paths": 72,
+          "observed_paths": 72,
+          "verification_status_counts": {
+            "correct": 38,
+            "answer_missing": 11,
+            "incorrect": 22,
+            "answer_unparseable": 1
+          },
+          "termination_counts": {
+            "eos": 72
+          },
+          "automatic_p": 0.5277777777777778,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.1527777777777778,
+          "unparseable_fraction": 0.013888888888888888
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "dataset/gsm8k": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 36,
+          "observed_paths": 36,
+          "verification_status_counts": {
+            "correct": 17,
+            "answer_missing": 6,
+            "incorrect": 13
+          },
+          "termination_counts": {
+            "eos": 36
+          },
+          "automatic_p": 0.4722222222222222,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.16666666666666666,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 36,
+          "observed_paths": 36,
+          "verification_status_counts": {
+            "correct": 17,
+            "answer_missing": 6,
+            "incorrect": 13
+          },
+          "termination_counts": {
+            "eos": 36
+          },
+          "automatic_p": 0.4722222222222222,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.16666666666666666,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "dataset/math": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 36,
+          "observed_paths": 36,
+          "verification_status_counts": {
+            "correct": 13,
+            "answer_missing": 18,
+            "incorrect": 4,
+            "answer_unparseable": 1
+          },
+          "termination_counts": {
+            "eos": 22,
+            "length": 14
+          },
+          "automatic_p": 0.3611111111111111,
+          "eos_fraction": 0.6111111111111112,
+          "cap_fraction": 0.3888888888888889,
+          "missing_fraction": 0.5,
+          "unparseable_fraction": 0.027777777777777776
+        },
+        "1024": {
+          "planned_paths": 36,
+          "observed_paths": 36,
+          "verification_status_counts": {
+            "correct": 21,
+            "incorrect": 9,
+            "answer_missing": 5,
+            "answer_unparseable": 1
+          },
+          "termination_counts": {
+            "eos": 36
+          },
+          "automatic_p": 0.5833333333333334,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.1388888888888889,
+          "unparseable_fraction": 0.027777777777777776
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix/gsm8k:train:main:2791/P0": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "correct": 2,
+            "answer_missing": 2
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.5,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.5,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "correct": 2,
+            "answer_missing": 2
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.5,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.5,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix/gsm8k:train:main:2791/P1": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "incorrect": 4
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.0,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "incorrect": 4
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.0,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix/gsm8k:train:main:2791/P2": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "answer_missing": 2,
+            "correct": 2
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.5,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.5,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "answer_missing": 2,
+            "correct": 2
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.5,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.5,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix/gsm8k:train:main:6413/P0": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "incorrect": 2,
+            "correct": 2
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.5,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "incorrect": 2,
+            "correct": 2
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.5,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix/gsm8k:train:main:6413/P1": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "correct": 3,
+            "incorrect": 1
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.75,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "correct": 3,
+            "incorrect": 1
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.75,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix/gsm8k:train:main:6413/P2": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "incorrect": 4
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.0,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "incorrect": 4
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.0,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix/gsm8k:train:main:874/P0": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "correct": 4
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 1.0,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "correct": 4
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 1.0,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix/gsm8k:train:main:874/P1": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "correct": 2,
+            "incorrect": 1,
+            "answer_missing": 1
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.5,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.25,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "correct": 2,
+            "incorrect": 1,
+            "answer_missing": 1
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.5,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.25,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix/gsm8k:train:main:874/P2": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "incorrect": 1,
+            "correct": 2,
+            "answer_missing": 1
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.5,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.25,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "incorrect": 1,
+            "correct": 2,
+            "answer_missing": 1
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.5,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.25,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix/math:train:algebra:1614/P0": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "correct": 2,
+            "answer_missing": 2
+          },
+          "termination_counts": {
+            "eos": 2,
+            "length": 2
+          },
+          "automatic_p": 0.5,
+          "eos_fraction": 0.5,
+          "cap_fraction": 0.5,
+          "missing_fraction": 0.5,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "correct": 4
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 1.0,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix/math:train:algebra:1614/P1": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "answer_missing": 4
+          },
+          "termination_counts": {
+            "length": 4
+          },
+          "automatic_p": 0.0,
+          "eos_fraction": 0.0,
+          "cap_fraction": 1.0,
+          "missing_fraction": 1.0,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "incorrect": 1,
+            "correct": 3
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.75,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix/math:train:algebra:1614/P2": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "correct": 2,
+            "answer_missing": 2
+          },
+          "termination_counts": {
+            "eos": 2,
+            "length": 2
+          },
+          "automatic_p": 0.5,
+          "eos_fraction": 0.5,
+          "cap_fraction": 0.5,
+          "missing_fraction": 0.5,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "correct": 4
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 1.0,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix/math:train:prealgebra:292/P0": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "answer_missing": 1,
+            "correct": 2,
+            "incorrect": 1
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.5,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.25,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "answer_missing": 1,
+            "correct": 2,
+            "incorrect": 1
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.5,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.25,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix/math:train:prealgebra:292/P1": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "correct": 4
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 1.0,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "correct": 4
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 1.0,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix/math:train:prealgebra:292/P2": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "answer_missing": 3,
+            "incorrect": 1
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.0,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.75,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "answer_missing": 3,
+            "incorrect": 1
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.0,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.75,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix/math:train:precalculus:349/P0": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "answer_missing": 3,
+            "correct": 1
+          },
+          "termination_counts": {
+            "length": 3,
+            "eos": 1
+          },
+          "automatic_p": 0.25,
+          "eos_fraction": 0.25,
+          "cap_fraction": 0.75,
+          "missing_fraction": 0.75,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "correct": 2,
+            "incorrect": 2
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.5,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix/math:train:precalculus:349/P1": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "answer_missing": 2,
+            "correct": 1,
+            "incorrect": 1
+          },
+          "termination_counts": {
+            "length": 2,
+            "eos": 2
+          },
+          "automatic_p": 0.25,
+          "eos_fraction": 0.5,
+          "cap_fraction": 0.5,
+          "missing_fraction": 0.5,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "answer_missing": 1,
+            "correct": 1,
+            "incorrect": 2
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.25,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.25,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix/math:train:precalculus:349/P2": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "correct": 1,
+            "incorrect": 1,
+            "answer_unparseable": 1,
+            "answer_missing": 1
+          },
+          "termination_counts": {
+            "eos": 3,
+            "length": 1
+          },
+          "automatic_p": 0.25,
+          "eos_fraction": 0.75,
+          "cap_fraction": 0.25,
+          "missing_fraction": 0.25,
+          "unparseable_fraction": 0.25
+        },
+        "1024": {
+          "planned_paths": 4,
+          "observed_paths": 4,
+          "verification_status_counts": {
+            "correct": 1,
+            "incorrect": 2,
+            "answer_unparseable": 1
+          },
+          "termination_counts": {
+            "eos": 4
+          },
+          "automatic_p": 0.25,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.25
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix_type/P0": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 24,
+          "observed_paths": 24,
+          "verification_status_counts": {
+            "correct": 13,
+            "answer_missing": 8,
+            "incorrect": 3
+          },
+          "termination_counts": {
+            "eos": 19,
+            "length": 5
+          },
+          "automatic_p": 0.5416666666666666,
+          "eos_fraction": 0.7916666666666666,
+          "cap_fraction": 0.20833333333333334,
+          "missing_fraction": 0.3333333333333333,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 24,
+          "observed_paths": 24,
+          "verification_status_counts": {
+            "correct": 16,
+            "answer_missing": 3,
+            "incorrect": 5
+          },
+          "termination_counts": {
+            "eos": 24
+          },
+          "automatic_p": 0.6666666666666666,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.125,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix_type/P1": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 24,
+          "observed_paths": 24,
+          "verification_status_counts": {
+            "incorrect": 7,
+            "correct": 10,
+            "answer_missing": 7
+          },
+          "termination_counts": {
+            "eos": 18,
+            "length": 6
+          },
+          "automatic_p": 0.4166666666666667,
+          "eos_fraction": 0.75,
+          "cap_fraction": 0.25,
+          "missing_fraction": 0.2916666666666667,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 24,
+          "observed_paths": 24,
+          "verification_status_counts": {
+            "incorrect": 9,
+            "correct": 13,
+            "answer_missing": 2
+          },
+          "termination_counts": {
+            "eos": 24
+          },
+          "automatic_p": 0.5416666666666666,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.08333333333333333,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "prefix_type/P2": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 24,
+          "observed_paths": 24,
+          "verification_status_counts": {
+            "answer_missing": 9,
+            "correct": 7,
+            "incorrect": 7,
+            "answer_unparseable": 1
+          },
+          "termination_counts": {
+            "eos": 21,
+            "length": 3
+          },
+          "automatic_p": 0.2916666666666667,
+          "eos_fraction": 0.875,
+          "cap_fraction": 0.125,
+          "missing_fraction": 0.375,
+          "unparseable_fraction": 0.041666666666666664
+        },
+        "1024": {
+          "planned_paths": 24,
+          "observed_paths": 24,
+          "verification_status_counts": {
+            "answer_missing": 6,
+            "correct": 9,
+            "incorrect": 8,
+            "answer_unparseable": 1
+          },
+          "termination_counts": {
+            "eos": 24
+          },
+          "automatic_p": 0.375,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.25,
+          "unparseable_fraction": 0.041666666666666664
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "question/gsm8k:train:main:2791": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 12,
+          "observed_paths": 12,
+          "verification_status_counts": {
+            "correct": 4,
+            "answer_missing": 4,
+            "incorrect": 4
+          },
+          "termination_counts": {
+            "eos": 12
+          },
+          "automatic_p": 0.3333333333333333,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.3333333333333333,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 12,
+          "observed_paths": 12,
+          "verification_status_counts": {
+            "correct": 4,
+            "answer_missing": 4,
+            "incorrect": 4
+          },
+          "termination_counts": {
+            "eos": 12
+          },
+          "automatic_p": 0.3333333333333333,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.3333333333333333,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "question/gsm8k:train:main:6413": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 12,
+          "observed_paths": 12,
+          "verification_status_counts": {
+            "incorrect": 7,
+            "correct": 5
+          },
+          "termination_counts": {
+            "eos": 12
+          },
+          "automatic_p": 0.4166666666666667,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 12,
+          "observed_paths": 12,
+          "verification_status_counts": {
+            "incorrect": 7,
+            "correct": 5
+          },
+          "termination_counts": {
+            "eos": 12
+          },
+          "automatic_p": 0.4166666666666667,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "question/gsm8k:train:main:874": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 12,
+          "observed_paths": 12,
+          "verification_status_counts": {
+            "correct": 8,
+            "incorrect": 2,
+            "answer_missing": 2
+          },
+          "termination_counts": {
+            "eos": 12
+          },
+          "automatic_p": 0.6666666666666666,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.16666666666666666,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 12,
+          "observed_paths": 12,
+          "verification_status_counts": {
+            "correct": 8,
+            "incorrect": 2,
+            "answer_missing": 2
+          },
+          "termination_counts": {
+            "eos": 12
+          },
+          "automatic_p": 0.6666666666666666,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.16666666666666666,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "question/math:train:algebra:1614": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 12,
+          "observed_paths": 12,
+          "verification_status_counts": {
+            "correct": 4,
+            "answer_missing": 8
+          },
+          "termination_counts": {
+            "eos": 4,
+            "length": 8
+          },
+          "automatic_p": 0.3333333333333333,
+          "eos_fraction": 0.3333333333333333,
+          "cap_fraction": 0.6666666666666666,
+          "missing_fraction": 0.6666666666666666,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 12,
+          "observed_paths": 12,
+          "verification_status_counts": {
+            "correct": 11,
+            "incorrect": 1
+          },
+          "termination_counts": {
+            "eos": 12
+          },
+          "automatic_p": 0.9166666666666666,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "question/math:train:prealgebra:292": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 12,
+          "observed_paths": 12,
+          "verification_status_counts": {
+            "answer_missing": 4,
+            "correct": 6,
+            "incorrect": 2
+          },
+          "termination_counts": {
+            "eos": 12
+          },
+          "automatic_p": 0.5,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.3333333333333333,
+          "unparseable_fraction": 0.0
+        },
+        "1024": {
+          "planned_paths": 12,
+          "observed_paths": 12,
+          "verification_status_counts": {
+            "answer_missing": 4,
+            "correct": 6,
+            "incorrect": 2
+          },
+          "termination_counts": {
+            "eos": 12
+          },
+          "automatic_p": 0.5,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.3333333333333333,
+          "unparseable_fraction": 0.0
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    },
+    "question/math:train:precalculus:349": {
+      "by_cap": {
+        "512": {
+          "planned_paths": 12,
+          "observed_paths": 12,
+          "verification_status_counts": {
+            "answer_missing": 6,
+            "correct": 3,
+            "incorrect": 2,
+            "answer_unparseable": 1
+          },
+          "termination_counts": {
+            "length": 6,
+            "eos": 6
+          },
+          "automatic_p": 0.25,
+          "eos_fraction": 0.5,
+          "cap_fraction": 0.5,
+          "missing_fraction": 0.5,
+          "unparseable_fraction": 0.08333333333333333
+        },
+        "1024": {
+          "planned_paths": 12,
+          "observed_paths": 12,
+          "verification_status_counts": {
+            "correct": 4,
+            "incorrect": 6,
+            "answer_missing": 1,
+            "answer_unparseable": 1
+          },
+          "termination_counts": {
+            "eos": 12
+          },
+          "automatic_p": 0.3333333333333333,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.08333333333333333,
+          "unparseable_fraction": 0.08333333333333333
+        }
+      },
+      "recognized_correct_at_512_and_continued": 0
+    }
+  },
+  "experiment_id": "VPR-LEN01-R1"
+}

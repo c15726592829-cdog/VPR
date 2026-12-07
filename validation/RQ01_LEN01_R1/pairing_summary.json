@@ -1,0 +1,14 @@
+{
+  "LEN01": "EXECUTED_PENDING_REVIEW",
+  "human_calibration": "PENDING",
+  "planned_pairs": 72,
+  "observed_complete_pairs": 72,
+  "accepted_pairs": 72,
+  "prefix_matches": 72,
+  "prefix_match_fraction": 1.0,
+  "early_eos_pairs": 58,
+  "early_eos_full_matches": 58,
+  "early_eos_full_match_fraction": 1.0,
+  "mismatches": [],
+  "experiment_id": "VPR-LEN01-R1"
+}

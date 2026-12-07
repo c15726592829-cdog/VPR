@@ -1,0 +1,5769 @@
+{
+  "LEN01": "EXECUTED_PENDING_REVIEW",
+  "human_calibration": "PENDING",
+  "V0": {
+    "all": {
+      "512": {
+        "all": {
+          "n": 72,
+          "mean": 298.3611111111111,
+          "variance": 17998.064043209873,
+          "range": 451
+        },
+        "success": {
+          "n": 34,
+          "mean": 261.4117647058824,
+          "variance": 8145.653979238755,
+          "range": 357
+        },
+        "failure": {
+          "n": 38,
+          "mean": 331.42105263157896,
+          "variance": 24498.87534626039,
+          "range": 451
+        },
+        "by_finish": {
+          "eos": {
+            "n": 58,
+            "mean": 246.79310344827587,
+            "variance": 8666.23305588585,
+            "range": 360
+          },
+          "length": {
+            "n": 14,
+            "mean": 512.0,
+            "variance": 0.0,
+            "range": 0
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 72,
+          "mean": 329.52777777777777,
+          "variance": 36561.05478395062,
+          "range": 755
+        },
+        "success": {
+          "n": 42,
+          "mean": 349.07142857142856,
+          "variance": 40131.494897959186,
+          "range": 752
+        },
+        "failure": {
+          "n": 30,
+          "mean": 302.1666666666667,
+          "variance": 30279.072222222225,
+          "range": 592
+        },
+        "by_finish": {
+          "eos": {
+            "n": 72,
+            "mean": 329.52777777777777,
+            "variance": 36561.05478395062,
+            "range": 755
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 34,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 8,
+          "mean": 209.625,
+          "variance": 4617.234375,
+          "range": 202
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 30,
+          "mean": 18.9,
+          "variance": 1615.5566666666664,
+          "range": 141
+        }
+      }
+    },
+    "dataset/gsm8k": {
+      "512": {
+        "all": {
+          "n": 36,
+          "mean": 211.38888888888889,
+          "variance": 7071.793209876543,
+          "range": 360
+        },
+        "success": {
+          "n": 21,
+          "mean": 218.57142857142858,
+          "variance": 6809.578231292518,
+          "range": 357
+        },
+        "failure": {
+          "n": 15,
+          "mean": 201.33333333333334,
+          "variance": 7265.555555555556,
+          "range": 327
+        },
+        "by_finish": {
+          "eos": {
+            "n": 36,
+            "mean": 211.38888888888889,
+            "variance": 7071.793209876543,
+            "range": 360
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 36,
+          "mean": 211.38888888888889,
+          "variance": 7071.793209876543,
+          "range": 360
+        },
+        "success": {
+          "n": 21,
+          "mean": 218.57142857142858,
+          "variance": 6809.578231292518,
+          "range": 357
+        },
+        "failure": {
+          "n": 15,
+          "mean": 201.33333333333334,
+          "variance": 7265.555555555556,
+          "range": 327
+        },
+        "by_finish": {
+          "eos": {
+            "n": 36,
+            "mean": 211.38888888888889,
+            "variance": 7071.793209876543,
+            "range": 360
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 21,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 15,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        }
+      }
+    },
+    "dataset/math": {
+      "512": {
+        "all": {
+          "n": 36,
+          "mean": 385.3333333333333,
+          "variance": 13795.999999999998,
+          "range": 360
+        },
+        "success": {
+          "n": 13,
+          "mean": 330.61538461538464,
+          "variance": 2550.0828402366865,
+          "range": 187
+        },
+        "failure": {
+          "n": 23,
+          "mean": 416.2608695652174,
+          "variance": 17503.58412098299,
+          "range": 360
+        },
+        "by_finish": {
+          "eos": {
+            "n": 22,
+            "mean": 304.72727272727275,
+            "variance": 5867.834710743801,
+            "range": 260
+          },
+          "length": {
+            "n": 14,
+            "mean": 512.0,
+            "variance": 0.0,
+            "range": 0
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 36,
+          "mean": 447.6666666666667,
+          "variance": 38136.72222222222,
+          "range": 664
+        },
+        "success": {
+          "n": 21,
+          "mean": 479.57142857142856,
+          "variance": 39392.91156462585,
+          "range": 591
+        },
+        "failure": {
+          "n": 15,
+          "mean": 403.0,
+          "variance": 32957.86666666667,
+          "range": 501
+        },
+        "by_finish": {
+          "eos": {
+            "n": 36,
+            "mean": 447.6666666666667,
+            "variance": 38136.72222222222,
+            "range": 664
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 13,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 8,
+          "mean": 209.625,
+          "variance": 4617.234375,
+          "range": 202
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 15,
+          "mean": 37.8,
+          "variance": 2516.693333333333,
+          "range": 141
+        }
+      }
+    },
+    "prefix/gsm8k:train:main:2791/P0": {
+      "512": {
+        "all": {
+          "n": 4,
+          "mean": 252.5,
+          "variance": 1658.75,
+          "range": 104
+        },
+        "success": {
+          "n": 4,
+          "mean": 252.5,
+          "variance": 1658.75,
+          "range": 104
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 252.5,
+            "variance": 1658.75,
+            "range": 104
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 4,
+          "mean": 252.5,
+          "variance": 1658.75,
+          "range": 104
+        },
+        "success": {
+          "n": 4,
+          "mean": 252.5,
+          "variance": 1658.75,
+          "range": 104
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 252.5,
+            "variance": 1658.75,
+            "range": 104
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 4,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/gsm8k:train:main:2791/P1": {
+      "512": {
+        "all": {
+          "n": 4,
+          "mean": 200.75,
+          "variance": 1651.6875,
+          "range": 103
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 4,
+          "mean": 200.75,
+          "variance": 1651.6875,
+          "range": 103
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 200.75,
+            "variance": 1651.6875,
+            "range": 103
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 4,
+          "mean": 200.75,
+          "variance": 1651.6875,
+          "range": 103
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 4,
+          "mean": 200.75,
+          "variance": 1651.6875,
+          "range": 103
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 200.75,
+            "variance": 1651.6875,
+            "range": 103
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 4,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        }
+      }
+    },
+    "prefix/gsm8k:train:main:2791/P2": {
+      "512": {
+        "all": {
+          "n": 4,
+          "mean": 66.0,
+          "variance": 14.5,
+          "range": 10
+        },
+        "success": {
+          "n": 2,
+          "mean": 67.5,
+          "variance": 12.25,
+          "range": 7
+        },
+        "failure": {
+          "n": 2,
+          "mean": 64.5,
+          "variance": 12.25,
+          "range": 7
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 66.0,
+            "variance": 14.5,
+            "range": 10
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 4,
+          "mean": 66.0,
+          "variance": 14.5,
+          "range": 10
+        },
+        "success": {
+          "n": 2,
+          "mean": 67.5,
+          "variance": 12.25,
+          "range": 7
+        },
+        "failure": {
+          "n": 2,
+          "mean": 64.5,
+          "variance": 12.25,
+          "range": 7
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 66.0,
+            "variance": 14.5,
+            "range": 10
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 2,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 2,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        }
+      }
+    },
+    "prefix/gsm8k:train:main:6413/P0": {
+      "512": {
+        "all": {
+          "n": 4,
+          "mean": 307.0,
+          "variance": 8797.5,
+          "range": 211
+        },
+        "success": {
+          "n": 2,
+          "mean": 399.5,
+          "variance": 462.25,
+          "range": 43
+        },
+        "failure": {
+          "n": 2,
+          "mean": 214.5,
+          "variance": 20.25,
+          "range": 9
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 307.0,
+            "variance": 8797.5,
+            "range": 211
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 4,
+          "mean": 307.0,
+          "variance": 8797.5,
+          "range": 211
+        },
+        "success": {
+          "n": 2,
+          "mean": 399.5,
+          "variance": 462.25,
+          "range": 43
+        },
+        "failure": {
+          "n": 2,
+          "mean": 214.5,
+          "variance": 20.25,
+          "range": 9
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 307.0,
+            "variance": 8797.5,
+            "range": 211
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 2,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 2,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        }
+      }
+    },
+    "prefix/gsm8k:train:main:6413/P1": {
+      "512": {
+        "all": {
+          "n": 4,
+          "mean": 209.0,
+          "variance": 946.5,
+          "range": 75
+        },
+        "success": {
+          "n": 3,
+          "mean": 215.0,
+          "variance": 1118.0,
+          "range": 75
+        },
+        "failure": {
+          "n": 1,
+          "mean": 191.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 209.0,
+            "variance": 946.5,
+            "range": 75
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 4,
+          "mean": 209.0,
+          "variance": 946.5,
+          "range": 75
+        },
+        "success": {
+          "n": 3,
+          "mean": 215.0,
+          "variance": 1118.0,
+          "range": 75
+        },
+        "failure": {
+          "n": 1,
+          "mean": 191.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 209.0,
+            "variance": 946.5,
+            "range": 75
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 3,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 1,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        }
+      }
+    },
+    "prefix/gsm8k:train:main:6413/P2": {
+      "512": {
+        "all": {
+          "n": 4,
+          "mean": 227.75,
+          "variance": 6432.1875,
+          "range": 213
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 4,
+          "mean": 227.75,
+          "variance": 6432.1875,
+          "range": 213
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 227.75,
+            "variance": 6432.1875,
+            "range": 213
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 4,
+          "mean": 227.75,
+          "variance": 6432.1875,
+          "range": 213
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 4,
+          "mean": 227.75,
+          "variance": 6432.1875,
+          "range": 213
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 227.75,
+            "variance": 6432.1875,
+            "range": 213
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 4,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        }
+      }
+    },
+    "prefix/gsm8k:train:main:874/P0": {
+      "512": {
+        "all": {
+          "n": 4,
+          "mean": 229.25,
+          "variance": 1332.1875,
+          "range": 94
+        },
+        "success": {
+          "n": 4,
+          "mean": 229.25,
+          "variance": 1332.1875,
+          "range": 94
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 229.25,
+            "variance": 1332.1875,
+            "range": 94
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 4,
+          "mean": 229.25,
+          "variance": 1332.1875,
+          "range": 94
+        },
+        "success": {
+          "n": 4,
+          "mean": 229.25,
+          "variance": 1332.1875,
+          "range": 94
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 229.25,
+            "variance": 1332.1875,
+            "range": 94
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 4,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/gsm8k:train:main:874/P1": {
+      "512": {
+        "all": {
+          "n": 4,
+          "mean": 168.5,
+          "variance": 225.25,
+          "range": 41
+        },
+        "success": {
+          "n": 3,
+          "mean": 168.33333333333334,
+          "variance": 300.22222222222223,
+          "range": 41
+        },
+        "failure": {
+          "n": 1,
+          "mean": 169.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 168.5,
+            "variance": 225.25,
+            "range": 41
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 4,
+          "mean": 168.5,
+          "variance": 225.25,
+          "range": 41
+        },
+        "success": {
+          "n": 3,
+          "mean": 168.33333333333334,
+          "variance": 300.22222222222223,
+          "range": 41
+        },
+        "failure": {
+          "n": 1,
+          "mean": 169.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 168.5,
+            "variance": 225.25,
+            "range": 41
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 3,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 1,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        }
+      }
+    },
+    "prefix/gsm8k:train:main:874/P2": {
+      "512": {
+        "all": {
+          "n": 4,
+          "mean": 241.75,
+          "variance": 7151.1875,
+          "range": 202
+        },
+        "success": {
+          "n": 3,
+          "mean": 193.0,
+          "variance": 28.666666666666668,
+          "range": 13
+        },
+        "failure": {
+          "n": 1,
+          "mean": 388.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 241.75,
+            "variance": 7151.1875,
+            "range": 202
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 4,
+          "mean": 241.75,
+          "variance": 7151.1875,
+          "range": 202
+        },
+        "success": {
+          "n": 3,
+          "mean": 193.0,
+          "variance": 28.666666666666668,
+          "range": 13
+        },
+        "failure": {
+          "n": 1,
+          "mean": 388.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 241.75,
+            "variance": 7151.1875,
+            "range": 202
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 3,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 1,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        }
+      }
+    },
+    "prefix/math:train:algebra:1614/P0": {
+      "512": {
+        "all": {
+          "n": 4,
+          "mean": 435.5,
+          "variance": 6052.25,
+          "range": 173
+        },
+        "success": {
+          "n": 2,
+          "mean": 359.0,
+          "variance": 400.0,
+          "range": 40
+        },
+        "failure": {
+          "n": 2,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "by_finish": {
+          "eos": {
+            "n": 2,
+            "mean": 359.0,
+            "variance": 400.0,
+            "range": 40
+          },
+          "length": {
+            "n": 2,
+            "mean": 512.0,
+            "variance": 0.0,
+            "range": 0
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 4,
+          "mean": 550.25,
+          "variance": 37007.6875,
+          "range": 424
+        },
+        "success": {
+          "n": 4,
+          "mean": 550.25,
+          "variance": 37007.6875,
+          "range": 424
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 550.25,
+            "variance": 37007.6875,
+            "range": 424
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 2,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 2,
+          "mean": 229.5,
+          "variance": 462.25,
+          "range": 43
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/math:train:algebra:1614/P1": {
+      "512": {
+        "all": {
+          "n": 4,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 4,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 4,
+            "mean": 512.0,
+            "variance": 0.0,
+            "range": 0
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 4,
+          "mean": 715.25,
+          "variance": 8976.1875,
+          "range": 207
+        },
+        "success": {
+          "n": 3,
+          "mean": 750.6666666666666,
+          "variance": 6950.88888888889,
+          "range": 183
+        },
+        "failure": {
+          "n": 1,
+          "mean": 609.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 715.25,
+            "variance": 8976.1875,
+            "range": 207
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 3,
+          "mean": 238.66666666666666,
+          "variance": 6950.888888888888,
+          "range": 183
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 1,
+          "mean": 97.0,
+          "variance": 0.0,
+          "range": 0
+        }
+      }
+    },
+    "prefix/math:train:algebra:1614/P2": {
+      "512": {
+        "all": {
+          "n": 4,
+          "mean": 410.25,
+          "variance": 13839.1875,
+          "range": 287
+        },
+        "success": {
+          "n": 2,
+          "mean": 308.5,
+          "variance": 6972.25,
+          "range": 167
+        },
+        "failure": {
+          "n": 2,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "by_finish": {
+          "eos": {
+            "n": 2,
+            "mean": 308.5,
+            "variance": 6972.25,
+            "range": 167
+          },
+          "length": {
+            "n": 2,
+            "mean": 512.0,
+            "variance": 0.0,
+            "range": 0
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 4,
+          "mean": 510.25,
+          "variance": 44207.1875,
+          "range": 493
+        },
+        "success": {
+          "n": 4,
+          "mean": 510.25,
+          "variance": 44207.1875,
+          "range": 493
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 510.25,
+            "variance": 44207.1875,
+            "range": 493
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 2,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 2,
+          "mean": 200.0,
+          "variance": 36.0,
+          "range": 12
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/math:train:prealgebra:292/P0": {
+      "512": {
+        "all": {
+          "n": 4,
+          "mean": 248.5,
+          "variance": 8647.25,
+          "range": 221
+        },
+        "success": {
+          "n": 2,
+          "mean": 338.0,
+          "variance": 1225.0,
+          "range": 70
+        },
+        "failure": {
+          "n": 2,
+          "mean": 159.0,
+          "variance": 49.0,
+          "range": 14
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 248.5,
+            "variance": 8647.25,
+            "range": 221
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 4,
+          "mean": 248.5,
+          "variance": 8647.25,
+          "range": 221
+        },
+        "success": {
+          "n": 2,
+          "mean": 338.0,
+          "variance": 1225.0,
+          "range": 70
+        },
+        "failure": {
+          "n": 2,
+          "mean": 159.0,
+          "variance": 49.0,
+          "range": 14
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 248.5,
+            "variance": 8647.25,
+            "range": 221
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 2,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 2,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        }
+      }
+    },
+    "prefix/math:train:prealgebra:292/P1": {
+      "512": {
+        "all": {
+          "n": 4,
+          "mean": 351.25,
+          "variance": 1716.6875,
+          "range": 114
+        },
+        "success": {
+          "n": 4,
+          "mean": 351.25,
+          "variance": 1716.6875,
+          "range": 114
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 351.25,
+            "variance": 1716.6875,
+            "range": 114
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 4,
+          "mean": 351.25,
+          "variance": 1716.6875,
+          "range": 114
+        },
+        "success": {
+          "n": 4,
+          "mean": 351.25,
+          "variance": 1716.6875,
+          "range": 114
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 351.25,
+            "variance": 1716.6875,
+            "range": 114
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 4,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/math:train:prealgebra:292/P2": {
+      "512": {
+        "all": {
+          "n": 4,
+          "mean": 264.0,
+          "variance": 5183.5,
+          "range": 187
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 4,
+          "mean": 264.0,
+          "variance": 5183.5,
+          "range": 187
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 264.0,
+            "variance": 5183.5,
+            "range": 187
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 4,
+          "mean": 264.0,
+          "variance": 5183.5,
+          "range": 187
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 4,
+          "mean": 264.0,
+          "variance": 5183.5,
+          "range": 187
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 264.0,
+            "variance": 5183.5,
+            "range": 187
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 4,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        }
+      }
+    },
+    "prefix/math:train:precalculus:349/P0": {
+      "512": {
+        "all": {
+          "n": 4,
+          "mean": 454.5,
+          "variance": 9918.75,
+          "range": 230
+        },
+        "success": {
+          "n": 1,
+          "mean": 282.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failure": {
+          "n": 3,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "by_finish": {
+          "eos": {
+            "n": 1,
+            "mean": 282.0,
+            "variance": 0.0,
+            "range": 0
+          },
+          "length": {
+            "n": 3,
+            "mean": 512.0,
+            "variance": 0.0,
+            "range": 0
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 4,
+          "mean": 525.75,
+          "variance": 21048.1875,
+          "range": 371
+        },
+        "success": {
+          "n": 2,
+          "mean": 448.0,
+          "variance": 27556.0,
+          "range": 332
+        },
+        "failure": {
+          "n": 2,
+          "mean": 603.5,
+          "variance": 2450.25,
+          "range": 99
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 525.75,
+            "variance": 21048.1875,
+            "range": 371
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 1,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 1,
+          "mean": 102.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 2,
+          "mean": 91.5,
+          "variance": 2450.25,
+          "range": 99
+        }
+      }
+    },
+    "prefix/math:train:precalculus:349/P1": {
+      "512": {
+        "all": {
+          "n": 4,
+          "mean": 428.0,
+          "variance": 7476.5,
+          "range": 197
+        },
+        "success": {
+          "n": 1,
+          "mean": 315.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failure": {
+          "n": 3,
+          "mean": 465.6666666666667,
+          "variance": 4293.555555555556,
+          "range": 139
+        },
+        "by_finish": {
+          "eos": {
+            "n": 2,
+            "mean": 344.0,
+            "variance": 841.0,
+            "range": 58
+          },
+          "length": {
+            "n": 2,
+            "mean": 512.0,
+            "variance": 0.0,
+            "range": 0
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 4,
+          "mean": 481.0,
+          "variance": 19197.5,
+          "range": 307
+        },
+        "success": {
+          "n": 1,
+          "mean": 315.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failure": {
+          "n": 3,
+          "mean": 536.3333333333334,
+          "variance": 13349.555555555557,
+          "range": 249
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 481.0,
+            "variance": 19197.5,
+            "range": 307
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 1,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 3,
+          "mean": 70.66666666666667,
+          "variance": 2507.555555555555,
+          "range": 110
+        }
+      }
+    },
+    "prefix/math:train:precalculus:349/P2": {
+      "512": {
+        "all": {
+          "n": 4,
+          "mean": 364.0,
+          "variance": 10481.5,
+          "range": 258
+        },
+        "success": {
+          "n": 1,
+          "mean": 285.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failure": {
+          "n": 3,
+          "mean": 390.3333333333333,
+          "variance": 11201.555555555557,
+          "range": 258
+        },
+        "by_finish": {
+          "eos": {
+            "n": 3,
+            "mean": 314.6666666666667,
+            "variance": 4240.222222222222,
+            "range": 151
+          },
+          "length": {
+            "n": 1,
+            "mean": 512.0,
+            "variance": 0.0,
+            "range": 0
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 4,
+          "mean": 382.75,
+          "variance": 17086.1875,
+          "range": 333
+        },
+        "success": {
+          "n": 1,
+          "mean": 285.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failure": {
+          "n": 3,
+          "mean": 415.3333333333333,
+          "variance": 18534.88888888889,
+          "range": 333
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 382.75,
+            "variance": 17086.1875,
+            "range": 333
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 1,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 3,
+          "mean": 25.0,
+          "variance": 1250.0,
+          "range": 75
+        }
+      }
+    },
+    "prefix_type/P0": {
+      "512": {
+        "all": {
+          "n": 24,
+          "mean": 321.2083333333333,
+          "variance": 14316.914930555557,
+          "range": 360
+        },
+        "success": {
+          "n": 15,
+          "mean": 293.46666666666664,
+          "variance": 4967.982222222222,
+          "range": 224
+        },
+        "failure": {
+          "n": 9,
+          "mean": 367.44444444444446,
+          "variance": 26478.024691358023,
+          "range": 360
+        },
+        "by_finish": {
+          "eos": {
+            "n": 19,
+            "mean": 271.0,
+            "variance": 5984.315789473684,
+            "range": 269
+          },
+          "length": {
+            "n": 5,
+            "mean": 512.0,
+            "variance": 0.0,
+            "range": 0
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 24,
+          "mean": 352.2083333333333,
+          "variance": 30948.08159722222,
+          "range": 611
+        },
+        "success": {
+          "n": 18,
+          "mean": 361.05555555555554,
+          "variance": 27634.71913580247,
+          "range": 566
+        },
+        "failure": {
+          "n": 6,
+          "mean": 325.6666666666667,
+          "variance": 39948.88888888888,
+          "range": 501
+        },
+        "by_finish": {
+          "eos": {
+            "n": 24,
+            "mean": 352.2083333333333,
+            "variance": 30948.08159722222,
+            "range": 611
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 15,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 3,
+          "mean": 187.0,
+          "variance": 3920.6666666666665,
+          "range": 149
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 6,
+          "mean": 30.5,
+          "variance": 2677.25,
+          "range": 141
+        }
+      }
+    },
+    "prefix_type/P1": {
+      "512": {
+        "all": {
+          "n": 24,
+          "mean": 311.5833333333333,
+          "variance": 18431.659722222223,
+          "range": 373
+        },
+        "success": {
+          "n": 11,
+          "mean": 260.90909090909093,
+          "variance": 7156.99173553719,
+          "range": 261
+        },
+        "failure": {
+          "n": 13,
+          "mean": 354.46153846153845,
+          "variance": 23960.40236686391,
+          "range": 373
+        },
+        "by_finish": {
+          "eos": {
+            "n": 18,
+            "mean": 244.77777777777777,
+            "variance": 6723.617283950618,
+            "range": 273
+          },
+          "length": {
+            "n": 6,
+            "mean": 512.0,
+            "variance": 0.0,
+            "range": 0
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 24,
+          "mean": 354.2916666666667,
+          "variance": 43045.37326388889,
+          "range": 677
+        },
+        "success": {
+          "n": 14,
+          "mean": 365.85714285714283,
+          "variance": 47497.83673469388,
+          "range": 665
+        },
+        "failure": {
+          "n": 10,
+          "mean": 338.1,
+          "variance": 36362.490000000005,
+          "range": 483
+        },
+        "by_finish": {
+          "eos": {
+            "n": 24,
+            "mean": 354.2916666666667,
+            "variance": 43045.37326388889,
+            "range": 677
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 11,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 3,
+          "mean": 238.66666666666666,
+          "variance": 6950.888888888888,
+          "range": 183
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 10,
+          "mean": 30.9,
+          "variance": 2236.49,
+          "range": 110
+        }
+      }
+    },
+    "prefix_type/P2": {
+      "512": {
+        "all": {
+          "n": 24,
+          "mean": 262.2916666666667,
+          "variance": 19247.78993055556,
+          "range": 451
+        },
+        "success": {
+          "n": 8,
+          "mean": 202.0,
+          "variance": 10006.5,
+          "range": 328
+        },
+        "failure": {
+          "n": 16,
+          "mean": 292.4375,
+          "variance": 21142.12109375,
+          "range": 451
+        },
+        "by_finish": {
+          "eos": {
+            "n": 21,
+            "mean": 226.61904761904762,
+            "variance": 11817.188208616783,
+            "range": 344
+          },
+          "length": {
+            "n": 3,
+            "mean": 512.0,
+            "variance": 0.0,
+            "range": 0
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 24,
+          "mean": 282.0833333333333,
+          "variance": 32311.076388888887,
+          "range": 657
+        },
+        "success": {
+          "n": 10,
+          "mean": 304.0,
+          "variance": 49628.4,
+          "range": 654
+        },
+        "failure": {
+          "n": 14,
+          "mean": 266.42857142857144,
+          "variance": 19353.38775510204,
+          "range": 526
+        },
+        "by_finish": {
+          "eos": {
+            "n": 24,
+            "mean": 282.0833333333333,
+            "variance": 32311.076388888887,
+            "range": 657
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 8,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 2,
+          "mean": 200.0,
+          "variance": 36.0,
+          "range": 12
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 14,
+          "mean": 5.357142857142857,
+          "variance": 373.08673469387753,
+          "range": 75
+        }
+      }
+    },
+    "question/gsm8k:train:main:2791": {
+      "512": {
+        "all": {
+          "n": 12,
+          "mean": 173.08333333333334,
+          "variance": 7288.076388888888,
+          "range": 261
+        },
+        "success": {
+          "n": 6,
+          "mean": 190.83333333333334,
+          "variance": 8715.47222222222,
+          "range": 258
+        },
+        "failure": {
+          "n": 6,
+          "mean": 155.33333333333334,
+          "variance": 5230.555555555556,
+          "range": 181
+        },
+        "by_finish": {
+          "eos": {
+            "n": 12,
+            "mean": 173.08333333333334,
+            "variance": 7288.076388888888,
+            "range": 261
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 12,
+          "mean": 173.08333333333334,
+          "variance": 7288.076388888888,
+          "range": 261
+        },
+        "success": {
+          "n": 6,
+          "mean": 190.83333333333334,
+          "variance": 8715.47222222222,
+          "range": 258
+        },
+        "failure": {
+          "n": 6,
+          "mean": 155.33333333333334,
+          "variance": 5230.555555555556,
+          "range": 181
+        },
+        "by_finish": {
+          "eos": {
+            "n": 12,
+            "mean": 173.08333333333334,
+            "variance": 7288.076388888888,
+            "range": 261
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 6,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 6,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        }
+      }
+    },
+    "question/gsm8k:train:main:6413": {
+      "512": {
+        "all": {
+          "n": 12,
+          "mean": 247.91666666666666,
+          "variance": 7196.076388888888,
+          "range": 274
+        },
+        "success": {
+          "n": 5,
+          "mean": 288.8,
+          "variance": 9025.36,
+          "range": 253
+        },
+        "failure": {
+          "n": 7,
+          "mean": 218.71428571428572,
+          "variance": 3842.7755102040815,
+          "range": 213
+        },
+        "by_finish": {
+          "eos": {
+            "n": 12,
+            "mean": 247.91666666666666,
+            "variance": 7196.076388888888,
+            "range": 274
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 12,
+          "mean": 247.91666666666666,
+          "variance": 7196.076388888888,
+          "range": 274
+        },
+        "success": {
+          "n": 5,
+          "mean": 288.8,
+          "variance": 9025.36,
+          "range": 253
+        },
+        "failure": {
+          "n": 7,
+          "mean": 218.71428571428572,
+          "variance": 3842.7755102040815,
+          "range": 213
+        },
+        "by_finish": {
+          "eos": {
+            "n": 12,
+            "mean": 247.91666666666666,
+            "variance": 7196.076388888888,
+            "range": 274
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 5,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 7,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        }
+      }
+    },
+    "question/gsm8k:train:main:874": {
+      "512": {
+        "all": {
+          "n": 12,
+          "mean": 213.16666666666666,
+          "variance": 3926.472222222222,
+          "range": 237
+        },
+        "success": {
+          "n": 10,
+          "mean": 200.1,
+          "variance": 1289.29,
+          "range": 140
+        },
+        "failure": {
+          "n": 2,
+          "mean": 278.5,
+          "variance": 11990.25,
+          "range": 219
+        },
+        "by_finish": {
+          "eos": {
+            "n": 12,
+            "mean": 213.16666666666666,
+            "variance": 3926.472222222222,
+            "range": 237
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 12,
+          "mean": 213.16666666666666,
+          "variance": 3926.472222222222,
+          "range": 237
+        },
+        "success": {
+          "n": 10,
+          "mean": 200.1,
+          "variance": 1289.29,
+          "range": 140
+        },
+        "failure": {
+          "n": 2,
+          "mean": 278.5,
+          "variance": 11990.25,
+          "range": 219
+        },
+        "by_finish": {
+          "eos": {
+            "n": 12,
+            "mean": 213.16666666666666,
+            "variance": 3926.472222222222,
+            "range": 237
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 10,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 2,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        }
+      }
+    },
+    "question/math:train:algebra:1614": {
+      "512": {
+        "all": {
+          "n": 12,
+          "mean": 452.5833333333333,
+          "variance": 8501.909722222224,
+          "range": 287
+        },
+        "success": {
+          "n": 4,
+          "mean": 333.75,
+          "variance": 4323.6875,
+          "range": 167
+        },
+        "failure": {
+          "n": 8,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 333.75,
+            "variance": 4323.6875,
+            "range": 167
+          },
+          "length": {
+            "n": 8,
+            "mean": 512.0,
+            "variance": 0.0,
+            "range": 0
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 12,
+          "mean": 591.9166666666666,
+          "variance": 37935.90972222222,
+          "range": 591
+        },
+        "success": {
+          "n": 11,
+          "mean": 590.3636363636364,
+          "variance": 41355.68595041322,
+          "range": 591
+        },
+        "failure": {
+          "n": 1,
+          "mean": 609.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "by_finish": {
+          "eos": {
+            "n": 12,
+            "mean": 591.9166666666666,
+            "variance": 37935.90972222222,
+            "range": 591
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 4,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 7,
+          "mean": 225.0,
+          "variance": 3385.714285714286,
+          "range": 183
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 1,
+          "mean": 97.0,
+          "variance": 0.0,
+          "range": 0
+        }
+      }
+    },
+    "question/math:train:prealgebra:292": {
+      "512": {
+        "all": {
+          "n": 12,
+          "mean": 287.9166666666667,
+          "variance": 7228.07638888889,
+          "range": 260
+        },
+        "success": {
+          "n": 6,
+          "mean": 346.8333333333333,
+          "variance": 1591.8055555555554,
+          "range": 114
+        },
+        "failure": {
+          "n": 6,
+          "mean": 229.0,
+          "variance": 5922.0,
+          "range": 219
+        },
+        "by_finish": {
+          "eos": {
+            "n": 12,
+            "mean": 287.9166666666667,
+            "variance": 7228.07638888889,
+            "range": 260
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 12,
+          "mean": 287.9166666666667,
+          "variance": 7228.07638888889,
+          "range": 260
+        },
+        "success": {
+          "n": 6,
+          "mean": 346.8333333333333,
+          "variance": 1591.8055555555554,
+          "range": 114
+        },
+        "failure": {
+          "n": 6,
+          "mean": 229.0,
+          "variance": 5922.0,
+          "range": 219
+        },
+        "by_finish": {
+          "eos": {
+            "n": 12,
+            "mean": 287.9166666666667,
+            "variance": 7228.07638888889,
+            "range": 260
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 6,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 6,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        }
+      }
+    },
+    "question/math:train:precalculus:349": {
+      "512": {
+        "all": {
+          "n": 12,
+          "mean": 415.5,
+          "variance": 10735.416666666666,
+          "range": 258
+        },
+        "success": {
+          "n": 3,
+          "mean": 294.0,
+          "variance": 222.0,
+          "range": 33
+        },
+        "failure": {
+          "n": 9,
+          "mean": 456.0,
+          "variance": 7678.888888888889,
+          "range": 258
+        },
+        "by_finish": {
+          "eos": {
+            "n": 6,
+            "mean": 319.0,
+            "variance": 2846.3333333333335,
+            "range": 151
+          },
+          "length": {
+            "n": 6,
+            "mean": 512.0,
+            "variance": 0.0,
+            "range": 0
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 12,
+          "mean": 463.1666666666667,
+          "variance": 22677.80555555556,
+          "range": 399
+        },
+        "success": {
+          "n": 4,
+          "mean": 374.0,
+          "variance": 19366.5,
+          "range": 332
+        },
+        "failure": {
+          "n": 8,
+          "mean": 507.75,
+          "variance": 18370.4375,
+          "range": 399
+        },
+        "by_finish": {
+          "eos": {
+            "n": 12,
+            "mean": 463.1666666666667,
+            "variance": 22677.80555555556,
+            "range": 399
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 3,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 1,
+          "mean": 102.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 8,
+          "mean": 58.75,
+          "variance": 2770.1875,
+          "range": 141
+        }
+      }
+    }
+  },
+  "V1": {
+    "all": {
+      "512": {
+        "all": {
+          "n": 72,
+          "mean": 298.3611111111111,
+          "variance": 17998.064043209873,
+          "range": 451
+        },
+        "success": {
+          "n": 30,
+          "mean": 269.9,
+          "variance": 8479.423333333334,
+          "range": 357
+        },
+        "failure": {
+          "n": 42,
+          "mean": 318.6904761904762,
+          "variance": 23805.213718820858,
+          "range": 451
+        },
+        "by_finish": {
+          "eos": {
+            "n": 58,
+            "mean": 246.79310344827587,
+            "variance": 8666.23305588585,
+            "range": 360
+          },
+          "length": {
+            "n": 14,
+            "mean": 512.0,
+            "variance": 0.0,
+            "range": 0
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 72,
+          "mean": 329.52777777777777,
+          "variance": 36561.05478395062,
+          "range": 755
+        },
+        "success": {
+          "n": 38,
+          "mean": 365.0,
+          "variance": 41581.36842105263,
+          "range": 752
+        },
+        "failure": {
+          "n": 34,
+          "mean": 289.88235294117646,
+          "variance": 27972.04498269896,
+          "range": 592
+        },
+        "by_finish": {
+          "eos": {
+            "n": 72,
+            "mean": 329.52777777777777,
+            "variance": 36561.05478395062,
+            "range": 755
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 30,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 8,
+          "mean": 209.625,
+          "variance": 4617.234375,
+          "range": 202
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 34,
+          "mean": 16.676470588235293,
+          "variance": 1462.5717993079586,
+          "range": 141
+        }
+      }
+    },
+    "dataset/gsm8k": {
+      "512": {
+        "all": {
+          "n": 36,
+          "mean": 211.38888888888889,
+          "variance": 7071.793209876543,
+          "range": 360
+        },
+        "success": {
+          "n": 17,
+          "mean": 223.47058823529412,
+          "variance": 8038.955017301038,
+          "range": 357
+        },
+        "failure": {
+          "n": 19,
+          "mean": 200.57894736842104,
+          "variance": 5958.980609418283,
+          "range": 327
+        },
+        "by_finish": {
+          "eos": {
+            "n": 36,
+            "mean": 211.38888888888889,
+            "variance": 7071.793209876543,
+            "range": 360
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 36,
+          "mean": 211.38888888888889,
+          "variance": 7071.793209876543,
+          "range": 360
+        },
+        "success": {
+          "n": 17,
+          "mean": 223.47058823529412,
+          "variance": 8038.955017301038,
+          "range": 357
+        },
+        "failure": {
+          "n": 19,
+          "mean": 200.57894736842104,
+          "variance": 5958.980609418283,
+          "range": 327
+        },
+        "by_finish": {
+          "eos": {
+            "n": 36,
+            "mean": 211.38888888888889,
+            "variance": 7071.793209876543,
+            "range": 360
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 17,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 19,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        }
+      }
+    },
+    "dataset/math": {
+      "512": {
+        "all": {
+          "n": 36,
+          "mean": 385.3333333333333,
+          "variance": 13795.999999999998,
+          "range": 360
+        },
+        "success": {
+          "n": 13,
+          "mean": 330.61538461538464,
+          "variance": 2550.0828402366865,
+          "range": 187
+        },
+        "failure": {
+          "n": 23,
+          "mean": 416.2608695652174,
+          "variance": 17503.58412098299,
+          "range": 360
+        },
+        "by_finish": {
+          "eos": {
+            "n": 22,
+            "mean": 304.72727272727275,
+            "variance": 5867.834710743801,
+            "range": 260
+          },
+          "length": {
+            "n": 14,
+            "mean": 512.0,
+            "variance": 0.0,
+            "range": 0
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 36,
+          "mean": 447.6666666666667,
+          "variance": 38136.72222222222,
+          "range": 664
+        },
+        "success": {
+          "n": 21,
+          "mean": 479.57142857142856,
+          "variance": 39392.91156462585,
+          "range": 591
+        },
+        "failure": {
+          "n": 15,
+          "mean": 403.0,
+          "variance": 32957.86666666667,
+          "range": 501
+        },
+        "by_finish": {
+          "eos": {
+            "n": 36,
+            "mean": 447.6666666666667,
+            "variance": 38136.72222222222,
+            "range": 664
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 13,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 8,
+          "mean": 209.625,
+          "variance": 4617.234375,
+          "range": 202
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 15,
+          "mean": 37.8,
+          "variance": 2516.693333333333,
+          "range": 141
+        }
+      }
+    },
+    "prefix/gsm8k:train:main:2791/P0": {
+      "512": {
+        "all": {
+          "n": 4,
+          "mean": 252.5,
+          "variance": 1658.75,
+          "range": 104
+        },
+        "success": {
+          "n": 2,
+          "mean": 278.0,
+          "variance": 1936.0,
+          "range": 88
+        },
+        "failure": {
+          "n": 2,
+          "mean": 227.0,
+          "variance": 81.0,
+          "range": 18
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 252.5,
+            "variance": 1658.75,
+            "range": 104
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 4,
+          "mean": 252.5,
+          "variance": 1658.75,
+          "range": 104
+        },
+        "success": {
+          "n": 2,
+          "mean": 278.0,
+          "variance": 1936.0,
+          "range": 88
+        },
+        "failure": {
+          "n": 2,
+          "mean": 227.0,
+          "variance": 81.0,
+          "range": 18
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 252.5,
+            "variance": 1658.75,
+            "range": 104
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 2,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 2,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        }
+      }
+    },
+    "prefix/gsm8k:train:main:2791/P1": {
+      "512": {
+        "all": {
+          "n": 4,
+          "mean": 200.75,
+          "variance": 1651.6875,
+          "range": 103
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 4,
+          "mean": 200.75,
+          "variance": 1651.6875,
+          "range": 103
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 200.75,
+            "variance": 1651.6875,
+            "range": 103
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 4,
+          "mean": 200.75,
+          "variance": 1651.6875,
+          "range": 103
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 4,
+          "mean": 200.75,
+          "variance": 1651.6875,
+          "range": 103
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 200.75,
+            "variance": 1651.6875,
+            "range": 103
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 4,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        }
+      }
+    },
+    "prefix/gsm8k:train:main:2791/P2": {
+      "512": {
+        "all": {
+          "n": 4,
+          "mean": 66.0,
+          "variance": 14.5,
+          "range": 10
+        },
+        "success": {
+          "n": 2,
+          "mean": 67.5,
+          "variance": 12.25,
+          "range": 7
+        },
+        "failure": {
+          "n": 2,
+          "mean": 64.5,
+          "variance": 12.25,
+          "range": 7
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 66.0,
+            "variance": 14.5,
+            "range": 10
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 4,
+          "mean": 66.0,
+          "variance": 14.5,
+          "range": 10
+        },
+        "success": {
+          "n": 2,
+          "mean": 67.5,
+          "variance": 12.25,
+          "range": 7
+        },
+        "failure": {
+          "n": 2,
+          "mean": 64.5,
+          "variance": 12.25,
+          "range": 7
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 66.0,
+            "variance": 14.5,
+            "range": 10
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 2,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 2,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        }
+      }
+    },
+    "prefix/gsm8k:train:main:6413/P0": {
+      "512": {
+        "all": {
+          "n": 4,
+          "mean": 307.0,
+          "variance": 8797.5,
+          "range": 211
+        },
+        "success": {
+          "n": 2,
+          "mean": 399.5,
+          "variance": 462.25,
+          "range": 43
+        },
+        "failure": {
+          "n": 2,
+          "mean": 214.5,
+          "variance": 20.25,
+          "range": 9
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 307.0,
+            "variance": 8797.5,
+            "range": 211
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 4,
+          "mean": 307.0,
+          "variance": 8797.5,
+          "range": 211
+        },
+        "success": {
+          "n": 2,
+          "mean": 399.5,
+          "variance": 462.25,
+          "range": 43
+        },
+        "failure": {
+          "n": 2,
+          "mean": 214.5,
+          "variance": 20.25,
+          "range": 9
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 307.0,
+            "variance": 8797.5,
+            "range": 211
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 2,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 2,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        }
+      }
+    },
+    "prefix/gsm8k:train:main:6413/P1": {
+      "512": {
+        "all": {
+          "n": 4,
+          "mean": 209.0,
+          "variance": 946.5,
+          "range": 75
+        },
+        "success": {
+          "n": 3,
+          "mean": 215.0,
+          "variance": 1118.0,
+          "range": 75
+        },
+        "failure": {
+          "n": 1,
+          "mean": 191.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 209.0,
+            "variance": 946.5,
+            "range": 75
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 4,
+          "mean": 209.0,
+          "variance": 946.5,
+          "range": 75
+        },
+        "success": {
+          "n": 3,
+          "mean": 215.0,
+          "variance": 1118.0,
+          "range": 75
+        },
+        "failure": {
+          "n": 1,
+          "mean": 191.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 209.0,
+            "variance": 946.5,
+            "range": 75
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 3,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 1,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        }
+      }
+    },
+    "prefix/gsm8k:train:main:6413/P2": {
+      "512": {
+        "all": {
+          "n": 4,
+          "mean": 227.75,
+          "variance": 6432.1875,
+          "range": 213
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 4,
+          "mean": 227.75,
+          "variance": 6432.1875,
+          "range": 213
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 227.75,
+            "variance": 6432.1875,
+            "range": 213
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 4,
+          "mean": 227.75,
+          "variance": 6432.1875,
+          "range": 213
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 4,
+          "mean": 227.75,
+          "variance": 6432.1875,
+          "range": 213
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 227.75,
+            "variance": 6432.1875,
+            "range": 213
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 4,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        }
+      }
+    },
+    "prefix/gsm8k:train:main:874/P0": {
+      "512": {
+        "all": {
+          "n": 4,
+          "mean": 229.25,
+          "variance": 1332.1875,
+          "range": 94
+        },
+        "success": {
+          "n": 4,
+          "mean": 229.25,
+          "variance": 1332.1875,
+          "range": 94
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 229.25,
+            "variance": 1332.1875,
+            "range": 94
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 4,
+          "mean": 229.25,
+          "variance": 1332.1875,
+          "range": 94
+        },
+        "success": {
+          "n": 4,
+          "mean": 229.25,
+          "variance": 1332.1875,
+          "range": 94
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 229.25,
+            "variance": 1332.1875,
+            "range": 94
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 4,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/gsm8k:train:main:874/P1": {
+      "512": {
+        "all": {
+          "n": 4,
+          "mean": 168.5,
+          "variance": 225.25,
+          "range": 41
+        },
+        "success": {
+          "n": 2,
+          "mean": 177.0,
+          "variance": 225.0,
+          "range": 30
+        },
+        "failure": {
+          "n": 2,
+          "mean": 160.0,
+          "variance": 81.0,
+          "range": 18
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 168.5,
+            "variance": 225.25,
+            "range": 41
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 4,
+          "mean": 168.5,
+          "variance": 225.25,
+          "range": 41
+        },
+        "success": {
+          "n": 2,
+          "mean": 177.0,
+          "variance": 225.0,
+          "range": 30
+        },
+        "failure": {
+          "n": 2,
+          "mean": 160.0,
+          "variance": 81.0,
+          "range": 18
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 168.5,
+            "variance": 225.25,
+            "range": 41
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 2,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 2,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        }
+      }
+    },
+    "prefix/gsm8k:train:main:874/P2": {
+      "512": {
+        "all": {
+          "n": 4,
+          "mean": 241.75,
+          "variance": 7151.1875,
+          "range": 202
+        },
+        "success": {
+          "n": 2,
+          "mean": 196.5,
+          "variance": 6.25,
+          "range": 5
+        },
+        "failure": {
+          "n": 2,
+          "mean": 287.0,
+          "variance": 10201.0,
+          "range": 202
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 241.75,
+            "variance": 7151.1875,
+            "range": 202
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 4,
+          "mean": 241.75,
+          "variance": 7151.1875,
+          "range": 202
+        },
+        "success": {
+          "n": 2,
+          "mean": 196.5,
+          "variance": 6.25,
+          "range": 5
+        },
+        "failure": {
+          "n": 2,
+          "mean": 287.0,
+          "variance": 10201.0,
+          "range": 202
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 241.75,
+            "variance": 7151.1875,
+            "range": 202
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 2,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 2,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        }
+      }
+    },
+    "prefix/math:train:algebra:1614/P0": {
+      "512": {
+        "all": {
+          "n": 4,
+          "mean": 435.5,
+          "variance": 6052.25,
+          "range": 173
+        },
+        "success": {
+          "n": 2,
+          "mean": 359.0,
+          "variance": 400.0,
+          "range": 40
+        },
+        "failure": {
+          "n": 2,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "by_finish": {
+          "eos": {
+            "n": 2,
+            "mean": 359.0,
+            "variance": 400.0,
+            "range": 40
+          },
+          "length": {
+            "n": 2,
+            "mean": 512.0,
+            "variance": 0.0,
+            "range": 0
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 4,
+          "mean": 550.25,
+          "variance": 37007.6875,
+          "range": 424
+        },
+        "success": {
+          "n": 4,
+          "mean": 550.25,
+          "variance": 37007.6875,
+          "range": 424
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 550.25,
+            "variance": 37007.6875,
+            "range": 424
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 2,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 2,
+          "mean": 229.5,
+          "variance": 462.25,
+          "range": 43
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/math:train:algebra:1614/P1": {
+      "512": {
+        "all": {
+          "n": 4,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 4,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 4,
+            "mean": 512.0,
+            "variance": 0.0,
+            "range": 0
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 4,
+          "mean": 715.25,
+          "variance": 8976.1875,
+          "range": 207
+        },
+        "success": {
+          "n": 3,
+          "mean": 750.6666666666666,
+          "variance": 6950.88888888889,
+          "range": 183
+        },
+        "failure": {
+          "n": 1,
+          "mean": 609.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 715.25,
+            "variance": 8976.1875,
+            "range": 207
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 3,
+          "mean": 238.66666666666666,
+          "variance": 6950.888888888888,
+          "range": 183
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 1,
+          "mean": 97.0,
+          "variance": 0.0,
+          "range": 0
+        }
+      }
+    },
+    "prefix/math:train:algebra:1614/P2": {
+      "512": {
+        "all": {
+          "n": 4,
+          "mean": 410.25,
+          "variance": 13839.1875,
+          "range": 287
+        },
+        "success": {
+          "n": 2,
+          "mean": 308.5,
+          "variance": 6972.25,
+          "range": 167
+        },
+        "failure": {
+          "n": 2,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "by_finish": {
+          "eos": {
+            "n": 2,
+            "mean": 308.5,
+            "variance": 6972.25,
+            "range": 167
+          },
+          "length": {
+            "n": 2,
+            "mean": 512.0,
+            "variance": 0.0,
+            "range": 0
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 4,
+          "mean": 510.25,
+          "variance": 44207.1875,
+          "range": 493
+        },
+        "success": {
+          "n": 4,
+          "mean": 510.25,
+          "variance": 44207.1875,
+          "range": 493
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 510.25,
+            "variance": 44207.1875,
+            "range": 493
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 2,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 2,
+          "mean": 200.0,
+          "variance": 36.0,
+          "range": 12
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/math:train:prealgebra:292/P0": {
+      "512": {
+        "all": {
+          "n": 4,
+          "mean": 248.5,
+          "variance": 8647.25,
+          "range": 221
+        },
+        "success": {
+          "n": 2,
+          "mean": 338.0,
+          "variance": 1225.0,
+          "range": 70
+        },
+        "failure": {
+          "n": 2,
+          "mean": 159.0,
+          "variance": 49.0,
+          "range": 14
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 248.5,
+            "variance": 8647.25,
+            "range": 221
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 4,
+          "mean": 248.5,
+          "variance": 8647.25,
+          "range": 221
+        },
+        "success": {
+          "n": 2,
+          "mean": 338.0,
+          "variance": 1225.0,
+          "range": 70
+        },
+        "failure": {
+          "n": 2,
+          "mean": 159.0,
+          "variance": 49.0,
+          "range": 14
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 248.5,
+            "variance": 8647.25,
+            "range": 221
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 2,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 2,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        }
+      }
+    },
+    "prefix/math:train:prealgebra:292/P1": {
+      "512": {
+        "all": {
+          "n": 4,
+          "mean": 351.25,
+          "variance": 1716.6875,
+          "range": 114
+        },
+        "success": {
+          "n": 4,
+          "mean": 351.25,
+          "variance": 1716.6875,
+          "range": 114
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 351.25,
+            "variance": 1716.6875,
+            "range": 114
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 4,
+          "mean": 351.25,
+          "variance": 1716.6875,
+          "range": 114
+        },
+        "success": {
+          "n": 4,
+          "mean": 351.25,
+          "variance": 1716.6875,
+          "range": 114
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 351.25,
+            "variance": 1716.6875,
+            "range": 114
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 4,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/math:train:prealgebra:292/P2": {
+      "512": {
+        "all": {
+          "n": 4,
+          "mean": 264.0,
+          "variance": 5183.5,
+          "range": 187
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 4,
+          "mean": 264.0,
+          "variance": 5183.5,
+          "range": 187
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 264.0,
+            "variance": 5183.5,
+            "range": 187
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 4,
+          "mean": 264.0,
+          "variance": 5183.5,
+          "range": 187
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 4,
+          "mean": 264.0,
+          "variance": 5183.5,
+          "range": 187
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 264.0,
+            "variance": 5183.5,
+            "range": 187
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 4,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        }
+      }
+    },
+    "prefix/math:train:precalculus:349/P0": {
+      "512": {
+        "all": {
+          "n": 4,
+          "mean": 454.5,
+          "variance": 9918.75,
+          "range": 230
+        },
+        "success": {
+          "n": 1,
+          "mean": 282.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failure": {
+          "n": 3,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "by_finish": {
+          "eos": {
+            "n": 1,
+            "mean": 282.0,
+            "variance": 0.0,
+            "range": 0
+          },
+          "length": {
+            "n": 3,
+            "mean": 512.0,
+            "variance": 0.0,
+            "range": 0
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 4,
+          "mean": 525.75,
+          "variance": 21048.1875,
+          "range": 371
+        },
+        "success": {
+          "n": 2,
+          "mean": 448.0,
+          "variance": 27556.0,
+          "range": 332
+        },
+        "failure": {
+          "n": 2,
+          "mean": 603.5,
+          "variance": 2450.25,
+          "range": 99
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 525.75,
+            "variance": 21048.1875,
+            "range": 371
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 1,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 1,
+          "mean": 102.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 2,
+          "mean": 91.5,
+          "variance": 2450.25,
+          "range": 99
+        }
+      }
+    },
+    "prefix/math:train:precalculus:349/P1": {
+      "512": {
+        "all": {
+          "n": 4,
+          "mean": 428.0,
+          "variance": 7476.5,
+          "range": 197
+        },
+        "success": {
+          "n": 1,
+          "mean": 315.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failure": {
+          "n": 3,
+          "mean": 465.6666666666667,
+          "variance": 4293.555555555556,
+          "range": 139
+        },
+        "by_finish": {
+          "eos": {
+            "n": 2,
+            "mean": 344.0,
+            "variance": 841.0,
+            "range": 58
+          },
+          "length": {
+            "n": 2,
+            "mean": 512.0,
+            "variance": 0.0,
+            "range": 0
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 4,
+          "mean": 481.0,
+          "variance": 19197.5,
+          "range": 307
+        },
+        "success": {
+          "n": 1,
+          "mean": 315.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failure": {
+          "n": 3,
+          "mean": 536.3333333333334,
+          "variance": 13349.555555555557,
+          "range": 249
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 481.0,
+            "variance": 19197.5,
+            "range": 307
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 1,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 3,
+          "mean": 70.66666666666667,
+          "variance": 2507.555555555555,
+          "range": 110
+        }
+      }
+    },
+    "prefix/math:train:precalculus:349/P2": {
+      "512": {
+        "all": {
+          "n": 4,
+          "mean": 364.0,
+          "variance": 10481.5,
+          "range": 258
+        },
+        "success": {
+          "n": 1,
+          "mean": 285.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failure": {
+          "n": 3,
+          "mean": 390.3333333333333,
+          "variance": 11201.555555555557,
+          "range": 258
+        },
+        "by_finish": {
+          "eos": {
+            "n": 3,
+            "mean": 314.6666666666667,
+            "variance": 4240.222222222222,
+            "range": 151
+          },
+          "length": {
+            "n": 1,
+            "mean": 512.0,
+            "variance": 0.0,
+            "range": 0
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 4,
+          "mean": 382.75,
+          "variance": 17086.1875,
+          "range": 333
+        },
+        "success": {
+          "n": 1,
+          "mean": 285.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failure": {
+          "n": 3,
+          "mean": 415.3333333333333,
+          "variance": 18534.88888888889,
+          "range": 333
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 382.75,
+            "variance": 17086.1875,
+            "range": 333
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 1,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 3,
+          "mean": 25.0,
+          "variance": 1250.0,
+          "range": 75
+        }
+      }
+    },
+    "prefix_type/P0": {
+      "512": {
+        "all": {
+          "n": 24,
+          "mean": 321.2083333333333,
+          "variance": 14316.914930555557,
+          "range": 360
+        },
+        "success": {
+          "n": 13,
+          "mean": 303.6923076923077,
+          "variance": 4935.597633136094,
+          "range": 224
+        },
+        "failure": {
+          "n": 11,
+          "mean": 341.90909090909093,
+          "variance": 24612.809917355375,
+          "range": 360
+        },
+        "by_finish": {
+          "eos": {
+            "n": 19,
+            "mean": 271.0,
+            "variance": 5984.315789473684,
+            "range": 269
+          },
+          "length": {
+            "n": 5,
+            "mean": 512.0,
+            "variance": 0.0,
+            "range": 0
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 24,
+          "mean": 352.2083333333333,
+          "variance": 30948.08159722222,
+          "range": 611
+        },
+        "success": {
+          "n": 16,
+          "mean": 377.8125,
+          "variance": 28551.77734375,
+          "range": 566
+        },
+        "failure": {
+          "n": 8,
+          "mean": 301.0,
+          "variance": 31807.25,
+          "range": 501
+        },
+        "by_finish": {
+          "eos": {
+            "n": 24,
+            "mean": 352.2083333333333,
+            "variance": 30948.08159722222,
+            "range": 611
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 13,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 3,
+          "mean": 187.0,
+          "variance": 3920.6666666666665,
+          "range": 149
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 8,
+          "mean": 22.875,
+          "variance": 2182.359375,
+          "range": 141
+        }
+      }
+    },
+    "prefix_type/P1": {
+      "512": {
+        "all": {
+          "n": 24,
+          "mean": 311.5833333333333,
+          "variance": 18431.659722222223,
+          "range": 373
+        },
+        "success": {
+          "n": 10,
+          "mean": 271.9,
+          "variance": 6543.889999999999,
+          "range": 250
+        },
+        "failure": {
+          "n": 14,
+          "mean": 339.92857142857144,
+          "variance": 24994.63775510204,
+          "range": 373
+        },
+        "by_finish": {
+          "eos": {
+            "n": 18,
+            "mean": 244.77777777777777,
+            "variance": 6723.617283950618,
+            "range": 273
+          },
+          "length": {
+            "n": 6,
+            "mean": 512.0,
+            "variance": 0.0,
+            "range": 0
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 24,
+          "mean": 354.2916666666667,
+          "variance": 43045.37326388889,
+          "range": 677
+        },
+        "success": {
+          "n": 13,
+          "mean": 382.38461538461536,
+          "variance": 47327.313609467456,
+          "range": 654
+        },
+        "failure": {
+          "n": 11,
+          "mean": 321.09090909090907,
+          "variance": 35949.90082644628,
+          "range": 483
+        },
+        "by_finish": {
+          "eos": {
+            "n": 24,
+            "mean": 354.2916666666667,
+            "variance": 43045.37326388889,
+            "range": 677
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 10,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 3,
+          "mean": 238.66666666666666,
+          "variance": 6950.888888888888,
+          "range": 183
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 11,
+          "mean": 28.09090909090909,
+          "variance": 2112.082644628099,
+          "range": 110
+        }
+      }
+    },
+    "prefix_type/P2": {
+      "512": {
+        "all": {
+          "n": 24,
+          "mean": 262.2916666666667,
+          "variance": 19247.78993055556,
+          "range": 451
+        },
+        "success": {
+          "n": 7,
+          "mean": 204.28571428571428,
+          "variance": 11394.204081632652,
+          "range": 328
+        },
+        "failure": {
+          "n": 17,
+          "mean": 286.1764705882353,
+          "variance": 20525.67474048443,
+          "range": 451
+        },
+        "by_finish": {
+          "eos": {
+            "n": 21,
+            "mean": 226.61904761904762,
+            "variance": 11817.188208616783,
+            "range": 344
+          },
+          "length": {
+            "n": 3,
+            "mean": 512.0,
+            "variance": 0.0,
+            "range": 0
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 24,
+          "mean": 282.0833333333333,
+          "variance": 32311.076388888887,
+          "range": 657
+        },
+        "success": {
+          "n": 9,
+          "mean": 317.1111111111111,
+          "variance": 53423.65432098765,
+          "range": 654
+        },
+        "failure": {
+          "n": 15,
+          "mean": 261.06666666666666,
+          "variance": 18465.662222222218,
+          "range": 526
+        },
+        "by_finish": {
+          "eos": {
+            "n": 24,
+            "mean": 282.0833333333333,
+            "variance": 32311.076388888887,
+            "range": 657
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 7,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 2,
+          "mean": 200.0,
+          "variance": 36.0,
+          "range": 12
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 15,
+          "mean": 5.0,
+          "variance": 350.0,
+          "range": 75
+        }
+      }
+    },
+    "question/gsm8k:train:main:2791": {
+      "512": {
+        "all": {
+          "n": 12,
+          "mean": 173.08333333333334,
+          "variance": 7288.076388888888,
+          "range": 261
+        },
+        "success": {
+          "n": 4,
+          "mean": 172.75,
+          "variance": 12051.6875,
+          "range": 258
+        },
+        "failure": {
+          "n": 8,
+          "mean": 173.25,
+          "variance": 4906.1875,
+          "range": 181
+        },
+        "by_finish": {
+          "eos": {
+            "n": 12,
+            "mean": 173.08333333333334,
+            "variance": 7288.076388888888,
+            "range": 261
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 12,
+          "mean": 173.08333333333334,
+          "variance": 7288.076388888888,
+          "range": 261
+        },
+        "success": {
+          "n": 4,
+          "mean": 172.75,
+          "variance": 12051.6875,
+          "range": 258
+        },
+        "failure": {
+          "n": 8,
+          "mean": 173.25,
+          "variance": 4906.1875,
+          "range": 181
+        },
+        "by_finish": {
+          "eos": {
+            "n": 12,
+            "mean": 173.08333333333334,
+            "variance": 7288.076388888888,
+            "range": 261
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 4,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 8,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        }
+      }
+    },
+    "question/gsm8k:train:main:6413": {
+      "512": {
+        "all": {
+          "n": 12,
+          "mean": 247.91666666666666,
+          "variance": 7196.076388888888,
+          "range": 274
+        },
+        "success": {
+          "n": 5,
+          "mean": 288.8,
+          "variance": 9025.36,
+          "range": 253
+        },
+        "failure": {
+          "n": 7,
+          "mean": 218.71428571428572,
+          "variance": 3842.7755102040815,
+          "range": 213
+        },
+        "by_finish": {
+          "eos": {
+            "n": 12,
+            "mean": 247.91666666666666,
+            "variance": 7196.076388888888,
+            "range": 274
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 12,
+          "mean": 247.91666666666666,
+          "variance": 7196.076388888888,
+          "range": 274
+        },
+        "success": {
+          "n": 5,
+          "mean": 288.8,
+          "variance": 9025.36,
+          "range": 253
+        },
+        "failure": {
+          "n": 7,
+          "mean": 218.71428571428572,
+          "variance": 3842.7755102040815,
+          "range": 213
+        },
+        "by_finish": {
+          "eos": {
+            "n": 12,
+            "mean": 247.91666666666666,
+            "variance": 7196.076388888888,
+            "range": 274
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 5,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 7,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        }
+      }
+    },
+    "question/gsm8k:train:main:874": {
+      "512": {
+        "all": {
+          "n": 12,
+          "mean": 213.16666666666666,
+          "variance": 3926.472222222222,
+          "range": 237
+        },
+        "success": {
+          "n": 8,
+          "mean": 208.0,
+          "variance": 1223.0,
+          "range": 129
+        },
+        "failure": {
+          "n": 4,
+          "mean": 223.5,
+          "variance": 9173.25,
+          "range": 237
+        },
+        "by_finish": {
+          "eos": {
+            "n": 12,
+            "mean": 213.16666666666666,
+            "variance": 3926.472222222222,
+            "range": 237
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 12,
+          "mean": 213.16666666666666,
+          "variance": 3926.472222222222,
+          "range": 237
+        },
+        "success": {
+          "n": 8,
+          "mean": 208.0,
+          "variance": 1223.0,
+          "range": 129
+        },
+        "failure": {
+          "n": 4,
+          "mean": 223.5,
+          "variance": 9173.25,
+          "range": 237
+        },
+        "by_finish": {
+          "eos": {
+            "n": 12,
+            "mean": 213.16666666666666,
+            "variance": 3926.472222222222,
+            "range": 237
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 8,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 4,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        }
+      }
+    },
+    "question/math:train:algebra:1614": {
+      "512": {
+        "all": {
+          "n": 12,
+          "mean": 452.5833333333333,
+          "variance": 8501.909722222224,
+          "range": 287
+        },
+        "success": {
+          "n": 4,
+          "mean": 333.75,
+          "variance": 4323.6875,
+          "range": 167
+        },
+        "failure": {
+          "n": 8,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "by_finish": {
+          "eos": {
+            "n": 4,
+            "mean": 333.75,
+            "variance": 4323.6875,
+            "range": 167
+          },
+          "length": {
+            "n": 8,
+            "mean": 512.0,
+            "variance": 0.0,
+            "range": 0
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 12,
+          "mean": 591.9166666666666,
+          "variance": 37935.90972222222,
+          "range": 591
+        },
+        "success": {
+          "n": 11,
+          "mean": 590.3636363636364,
+          "variance": 41355.68595041322,
+          "range": 591
+        },
+        "failure": {
+          "n": 1,
+          "mean": 609.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "by_finish": {
+          "eos": {
+            "n": 12,
+            "mean": 591.9166666666666,
+            "variance": 37935.90972222222,
+            "range": 591
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 4,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 7,
+          "mean": 225.0,
+          "variance": 3385.714285714286,
+          "range": 183
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 1,
+          "mean": 97.0,
+          "variance": 0.0,
+          "range": 0
+        }
+      }
+    },
+    "question/math:train:prealgebra:292": {
+      "512": {
+        "all": {
+          "n": 12,
+          "mean": 287.9166666666667,
+          "variance": 7228.07638888889,
+          "range": 260
+        },
+        "success": {
+          "n": 6,
+          "mean": 346.8333333333333,
+          "variance": 1591.8055555555554,
+          "range": 114
+        },
+        "failure": {
+          "n": 6,
+          "mean": 229.0,
+          "variance": 5922.0,
+          "range": 219
+        },
+        "by_finish": {
+          "eos": {
+            "n": 12,
+            "mean": 287.9166666666667,
+            "variance": 7228.07638888889,
+            "range": 260
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 12,
+          "mean": 287.9166666666667,
+          "variance": 7228.07638888889,
+          "range": 260
+        },
+        "success": {
+          "n": 6,
+          "mean": 346.8333333333333,
+          "variance": 1591.8055555555554,
+          "range": 114
+        },
+        "failure": {
+          "n": 6,
+          "mean": 229.0,
+          "variance": 5922.0,
+          "range": 219
+        },
+        "by_finish": {
+          "eos": {
+            "n": 12,
+            "mean": 287.9166666666667,
+            "variance": 7228.07638888889,
+            "range": 260
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 6,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 6,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        }
+      }
+    },
+    "question/math:train:precalculus:349": {
+      "512": {
+        "all": {
+          "n": 12,
+          "mean": 415.5,
+          "variance": 10735.416666666666,
+          "range": 258
+        },
+        "success": {
+          "n": 3,
+          "mean": 294.0,
+          "variance": 222.0,
+          "range": 33
+        },
+        "failure": {
+          "n": 9,
+          "mean": 456.0,
+          "variance": 7678.888888888889,
+          "range": 258
+        },
+        "by_finish": {
+          "eos": {
+            "n": 6,
+            "mean": 319.0,
+            "variance": 2846.3333333333335,
+            "range": 151
+          },
+          "length": {
+            "n": 6,
+            "mean": 512.0,
+            "variance": 0.0,
+            "range": 0
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 12,
+          "mean": 463.1666666666667,
+          "variance": 22677.80555555556,
+          "range": 399
+        },
+        "success": {
+          "n": 4,
+          "mean": 374.0,
+          "variance": 19366.5,
+          "range": 332
+        },
+        "failure": {
+          "n": 8,
+          "mean": 507.75,
+          "variance": 18370.4375,
+          "range": 399
+        },
+        "by_finish": {
+          "eos": {
+            "n": 12,
+            "mean": 463.1666666666667,
+            "variance": 22677.80555555556,
+            "range": 399
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 3,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 1,
+          "mean": 102.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 8,
+          "mean": 58.75,
+          "variance": 2770.1875,
+          "range": 141
+        }
+      }
+    }
+  },
+  "experiment_id": "VPR-LEN01-R1"
+}

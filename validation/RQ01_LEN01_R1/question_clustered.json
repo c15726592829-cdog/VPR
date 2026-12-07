@@ -1,0 +1,374 @@
+{
+  "replicates": 5000,
+  "seed": 2026120713,
+  "unit": "question, stratified by dataset",
+  "same_parent_coupled": true,
+  "groups": {
+    "all": {
+      "n_pairs": 72,
+      "extra_tokens_T1024": {
+        "questions": 6,
+        "point": 31.166666666666668,
+        "ci": [
+          0.0,
+          69.66666666666667
+        ]
+      },
+      "length_fraction_delta": {
+        "questions": 6,
+        "point": -0.19444444444444442,
+        "ci": [
+          -0.3333333333333333,
+          0.0
+        ]
+      },
+      "V0": {
+        "delta_automatic_p": {
+          "questions": 6,
+          "point": 0.11111111111111112,
+          "ci": [
+            0.0,
+            0.2916666666666667
+          ]
+        },
+        "delta_missing_fraction": {
+          "questions": 6,
+          "point": -0.19444444444444442,
+          "ci": [
+            -0.3333333333333333,
+            0.0
+          ]
+        },
+        "correct_recovered_after_T512_cutoff": 8,
+        "correct_to_not_correct": 0,
+        "correct_to_explicit_incorrect": 0
+      },
+      "V1": {
+        "delta_automatic_p": {
+          "questions": 6,
+          "point": 0.11111111111111112,
+          "ci": [
+            0.0,
+            0.2916666666666667
+          ]
+        },
+        "delta_missing_fraction": {
+          "questions": 6,
+          "point": -0.18055555555555555,
+          "ci": [
+            -0.3333333333333333,
+            0.0
+          ]
+        },
+        "correct_recovered_after_T512_cutoff": 8,
+        "correct_to_not_correct": 0,
+        "correct_to_explicit_incorrect": 0
+      }
+    },
+    "dataset/gsm8k": {
+      "n_pairs": 36,
+      "extra_tokens_T1024": {
+        "questions": 3,
+        "point": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "length_fraction_delta": {
+        "questions": 3,
+        "point": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "V0": {
+        "delta_automatic_p": {
+          "questions": 3,
+          "point": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "delta_missing_fraction": {
+          "questions": 3,
+          "point": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "correct_recovered_after_T512_cutoff": 0,
+        "correct_to_not_correct": 0,
+        "correct_to_explicit_incorrect": 0
+      },
+      "V1": {
+        "delta_automatic_p": {
+          "questions": 3,
+          "point": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "delta_missing_fraction": {
+          "questions": 3,
+          "point": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "correct_recovered_after_T512_cutoff": 0,
+        "correct_to_not_correct": 0,
+        "correct_to_explicit_incorrect": 0
+      }
+    },
+    "dataset/math": {
+      "n_pairs": 36,
+      "extra_tokens_T1024": {
+        "questions": 3,
+        "point": 62.333333333333336,
+        "ci": [
+          0.0,
+          139.33333333333334
+        ]
+      },
+      "length_fraction_delta": {
+        "questions": 3,
+        "point": -0.38888888888888884,
+        "ci": [
+          -0.6666666666666666,
+          0.0
+        ]
+      },
+      "V0": {
+        "delta_automatic_p": {
+          "questions": 3,
+          "point": 0.22222222222222224,
+          "ci": [
+            0.0,
+            0.5833333333333334
+          ]
+        },
+        "delta_missing_fraction": {
+          "questions": 3,
+          "point": -0.38888888888888884,
+          "ci": [
+            -0.6666666666666666,
+            0.0
+          ]
+        },
+        "correct_recovered_after_T512_cutoff": 8,
+        "correct_to_not_correct": 0,
+        "correct_to_explicit_incorrect": 0
+      },
+      "V1": {
+        "delta_automatic_p": {
+          "questions": 3,
+          "point": 0.22222222222222224,
+          "ci": [
+            0.0,
+            0.5833333333333334
+          ]
+        },
+        "delta_missing_fraction": {
+          "questions": 3,
+          "point": -0.3611111111111111,
+          "ci": [
+            -0.6666666666666666,
+            0.0
+          ]
+        },
+        "correct_recovered_after_T512_cutoff": 8,
+        "correct_to_not_correct": 0,
+        "correct_to_explicit_incorrect": 0
+      }
+    },
+    "prefix_id/P0": {
+      "n_pairs": 24,
+      "extra_tokens_T1024": {
+        "questions": 6,
+        "point": 31.0,
+        "ci": [
+          0.0,
+          57.375
+        ]
+      },
+      "length_fraction_delta": {
+        "questions": 6,
+        "point": -0.20833333333333334,
+        "ci": [
+          -0.375,
+          0.0
+        ]
+      },
+      "V0": {
+        "delta_automatic_p": {
+          "questions": 6,
+          "point": 0.125,
+          "ci": [
+            0.0,
+            0.25
+          ]
+        },
+        "delta_missing_fraction": {
+          "questions": 6,
+          "point": -0.20833333333333334,
+          "ci": [
+            -0.375,
+            0.0
+          ]
+        },
+        "correct_recovered_after_T512_cutoff": 3,
+        "correct_to_not_correct": 0,
+        "correct_to_explicit_incorrect": 0
+      },
+      "V1": {
+        "delta_automatic_p": {
+          "questions": 6,
+          "point": 0.125,
+          "ci": [
+            0.0,
+            0.25
+          ]
+        },
+        "delta_missing_fraction": {
+          "questions": 6,
+          "point": -0.20833333333333334,
+          "ci": [
+            -0.375,
+            0.0
+          ]
+        },
+        "correct_recovered_after_T512_cutoff": 3,
+        "correct_to_not_correct": 0,
+        "correct_to_explicit_incorrect": 0
+      }
+    },
+    "prefix_id/P1": {
+      "n_pairs": 24,
+      "extra_tokens_T1024": {
+        "questions": 6,
+        "point": 42.708333333333336,
+        "ci": [
+          0.0,
+          101.625
+        ]
+      },
+      "length_fraction_delta": {
+        "questions": 6,
+        "point": -0.25,
+        "ci": [
+          -0.5,
+          0.0
+        ]
+      },
+      "V0": {
+        "delta_automatic_p": {
+          "questions": 6,
+          "point": 0.125,
+          "ci": [
+            0.0,
+            0.375
+          ]
+        },
+        "delta_missing_fraction": {
+          "questions": 6,
+          "point": -0.25,
+          "ci": [
+            -0.5,
+            0.0
+          ]
+        },
+        "correct_recovered_after_T512_cutoff": 3,
+        "correct_to_not_correct": 0,
+        "correct_to_explicit_incorrect": 0
+      },
+      "V1": {
+        "delta_automatic_p": {
+          "questions": 6,
+          "point": 0.125,
+          "ci": [
+            0.0,
+            0.375
+          ]
+        },
+        "delta_missing_fraction": {
+          "questions": 6,
+          "point": -0.20833333333333334,
+          "ci": [
+            -0.5,
+            0.0
+          ]
+        },
+        "correct_recovered_after_T512_cutoff": 3,
+        "correct_to_not_correct": 0,
+        "correct_to_explicit_incorrect": 0
+      }
+    },
+    "prefix_id/P2": {
+      "n_pairs": 24,
+      "extra_tokens_T1024": {
+        "questions": 6,
+        "point": 19.791666666666668,
+        "ci": [
+          0.0,
+          50.0
+        ]
+      },
+      "length_fraction_delta": {
+        "questions": 6,
+        "point": -0.125,
+        "ci": [
+          -0.25,
+          0.0
+        ]
+      },
+      "V0": {
+        "delta_automatic_p": {
+          "questions": 6,
+          "point": 0.08333333333333333,
+          "ci": [
+            0.0,
+            0.25
+          ]
+        },
+        "delta_missing_fraction": {
+          "questions": 6,
+          "point": -0.125,
+          "ci": [
+            -0.25,
+            0.0
+          ]
+        },
+        "correct_recovered_after_T512_cutoff": 2,
+        "correct_to_not_correct": 0,
+        "correct_to_explicit_incorrect": 0
+      },
+      "V1": {
+        "delta_automatic_p": {
+          "questions": 6,
+          "point": 0.08333333333333333,
+          "ci": [
+            0.0,
+            0.25
+          ]
+        },
+        "delta_missing_fraction": {
+          "questions": 6,
+          "point": -0.125,
+          "ci": [
+            -0.25,
+            0.0
+          ]
+        },
+        "correct_recovered_after_T512_cutoff": 2,
+        "correct_to_not_correct": 0,
+        "correct_to_explicit_incorrect": 0
+      }
+    }
+  }
+}

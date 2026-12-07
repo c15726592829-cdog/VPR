@@ -1,0 +1,151 @@
+{
+  "E001": "NOT_RUN",
+  "rows": [
+    {
+      "G": 32,
+      "cap": 512,
+      "planned_questions": 30,
+      "planned_prefixes": 90,
+      "rollout_requests": 5760,
+      "reference_requests": 120,
+      "max_total_requests": 5880,
+      "rollout_new_token_cap": 2949120,
+      "reference_new_token_cap": 7800,
+      "max_total_new_tokens": 2956920,
+      "calibration_observed_paths": 72,
+      "generated_tokens_mix_with_reference": 1726360,
+      "projected_prefill_tokens": 809260,
+      "gpu_hours_serial_mix": 7.32196622272626,
+      "gpu_hours_token_cap": 12.539997587551126,
+      "source_style_storage_bytes": 177681600,
+      "success_count_coverage": {
+        "empirical_prefixes": 18,
+        "minimum_successes_per_batch": 8,
+        "mean_probability_dual_batch_pass": 0.6642089749603872,
+        "scope": "i.i.d. binomial plug-in scenario using fixed development success rates; count gate only"
+      }
+    },
+    {
+      "G": 64,
+      "cap": 512,
+      "planned_questions": 30,
+      "planned_prefixes": 90,
+      "rollout_requests": 11520,
+      "reference_requests": 120,
+      "max_total_requests": 11640,
+      "rollout_new_token_cap": 5898240,
+      "reference_new_token_cap": 7800,
+      "max_total_new_tokens": 5906040,
+      "calibration_observed_paths": 72,
+      "generated_tokens_mix_with_reference": 3444920,
+      "projected_prefill_tokens": 1607020,
+      "gpu_hours_serial_mix": 14.609298804911138,
+      "gpu_hours_token_cap": 25.045361534560868,
+      "source_style_storage_bytes": 355363200,
+      "success_count_coverage": {
+        "empirical_prefixes": 18,
+        "minimum_successes_per_batch": 8,
+        "mean_probability_dual_batch_pass": 0.7763415990119952,
+        "scope": "i.i.d. binomial plug-in scenario using fixed development success rates; count gate only"
+      }
+    },
+    {
+      "G": 128,
+      "cap": 512,
+      "planned_questions": 30,
+      "planned_prefixes": 90,
+      "rollout_requests": 23040,
+      "reference_requests": 120,
+      "max_total_requests": 23160,
+      "rollout_new_token_cap": 11796480,
+      "reference_new_token_cap": 7800,
+      "max_total_new_tokens": 11804280,
+      "calibration_observed_paths": 72,
+      "generated_tokens_mix_with_reference": 6882040,
+      "projected_prefill_tokens": 3202540,
+      "gpu_hours_serial_mix": 29.18396396928089,
+      "gpu_hours_token_cap": 50.05608942858035,
+      "source_style_storage_bytes": 710726400,
+      "success_count_coverage": {
+        "empirical_prefixes": 18,
+        "minimum_successes_per_batch": 8,
+        "mean_probability_dual_batch_pass": 0.7777777760164092,
+        "scope": "i.i.d. binomial plug-in scenario using fixed development success rates; count gate only"
+      }
+    },
+    {
+      "G": 32,
+      "cap": 1024,
+      "planned_questions": 30,
+      "planned_prefixes": 90,
+      "rollout_requests": 5760,
+      "reference_requests": 120,
+      "max_total_requests": 5880,
+      "rollout_new_token_cap": 5898240,
+      "reference_new_token_cap": 7800,
+      "max_total_new_tokens": 5906040,
+      "calibration_observed_paths": 72,
+      "generated_tokens_mix_with_reference": 1905880,
+      "projected_prefill_tokens": 809260,
+      "gpu_hours_serial_mix": 8.083197686948534,
+      "gpu_hours_token_cap": 25.045361534560868,
+      "source_style_storage_bytes": 177681600,
+      "success_count_coverage": {
+        "empirical_prefixes": 18,
+        "minimum_successes_per_batch": 8,
+        "mean_probability_dual_batch_pass": 0.7575429722263254,
+        "scope": "i.i.d. binomial plug-in scenario using fixed development success rates; count gate only"
+      }
+    },
+    {
+      "G": 64,
+      "cap": 1024,
+      "planned_questions": 30,
+      "planned_prefixes": 90,
+      "rollout_requests": 11520,
+      "reference_requests": 120,
+      "max_total_requests": 11640,
+      "rollout_new_token_cap": 11796480,
+      "reference_new_token_cap": 7800,
+      "max_total_new_tokens": 11804280,
+      "calibration_observed_paths": 72,
+      "generated_tokens_mix_with_reference": 3803960,
+      "projected_prefill_tokens": 1607020,
+      "gpu_hours_serial_mix": 16.13176173335568,
+      "gpu_hours_token_cap": 50.05608942858035,
+      "source_style_storage_bytes": 355363200,
+      "success_count_coverage": {
+        "empirical_prefixes": 18,
+        "minimum_successes_per_batch": 8,
+        "mean_probability_dual_batch_pass": 0.8323758808199827,
+        "scope": "i.i.d. binomial plug-in scenario using fixed development success rates; count gate only"
+      }
+    },
+    {
+      "G": 128,
+      "cap": 1024,
+      "planned_questions": 30,
+      "planned_prefixes": 90,
+      "rollout_requests": 23040,
+      "reference_requests": 120,
+      "max_total_requests": 23160,
+      "rollout_new_token_cap": 23592960,
+      "reference_new_token_cap": 7800,
+      "max_total_new_tokens": 23600760,
+      "calibration_observed_paths": 72,
+      "generated_tokens_mix_with_reference": 7600120,
+      "projected_prefill_tokens": 3202540,
+      "gpu_hours_serial_mix": 32.22888982616998,
+      "gpu_hours_token_cap": 100.07754521661931,
+      "source_style_storage_bytes": 710726400,
+      "success_count_coverage": {
+        "empirical_prefixes": 18,
+        "minimum_successes_per_batch": 8,
+        "mean_probability_dual_batch_pass": 0.8333333321590876,
+        "scope": "i.i.d. binomial plug-in scenario using fixed development success rates; count gate only"
+      }
+    }
+  ],
+  "timing_model": "New R1 1024 requests provide the observed token rate for both estimates. T512 duration is extrapolated from retained tokens; no separate T512 generation was timed.",
+  "storage_model": "R1 raw bytes per parent (two sections and single request ledger), linearly scaled."
+}

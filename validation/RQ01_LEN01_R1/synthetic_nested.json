@@ -1,0 +1,1330 @@
+{
+  "kind": "SYNTHETIC_CPU_ONLY",
+  "constructed_prefixes": 11,
+  "planned_prefixes": 12,
+  "rollouts": 2816,
+  "nested_sizes": [
+    "16",
+    "32",
+    "64",
+    "128"
+  ],
+  "independent_replicates": false,
+  "bootstrap": {
+    "unit": "question stratified by dataset",
+    "seed": 8627381368244020549,
+    "common_draws": true,
+    "repetitions": 48,
+    "question_order": [
+      [
+        "gsm8k",
+        "synthetic-gsm8k-0"
+      ],
+      [
+        "gsm8k",
+        "synthetic-gsm8k-1"
+      ],
+      [
+        "math",
+        "synthetic-math-0"
+      ],
+      [
+        "math",
+        "synthetic-math-1"
+      ]
+    ],
+    "index_sha256": "e447822c22f632215254ae559e2cf30d52a8619c5f3b8aaff5bd62f3bf6cdbbd"
+  },
+  "primary_budget_paired_metrics": {
+    "16_to_32": {
+      "A_success_cost_variance": {
+        "common_prefixes": 9,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.75,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.75,
+        "equal_question_mean_high_minus_low": 617.5536236475766,
+        "question_cluster_ci": [
+          471.9510440482437,
+          787.2627314814815
+        ]
+      },
+      "B_success_cost_variance": {
+        "common_prefixes": 10,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.8333333333333334,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.8333333333333334,
+        "equal_question_mean_high_minus_low": 771.5799128420882,
+        "question_cluster_ci": [
+          711.525485900283,
+          846.051086975194
+        ]
+      },
+      "u_A": {
+        "common_prefixes": 9,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.75,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.75,
+        "equal_question_mean_high_minus_low": 0.00968267181788057,
+        "question_cluster_ci": [
+          0.007461744126441811,
+          0.012012695009855776
+        ]
+      },
+      "u_B_independent": {
+        "common_prefixes": 10,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.8333333333333334,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.8333333333333334,
+        "equal_question_mean_high_minus_low": -0.0009101246319947204,
+        "question_cluster_ci": [
+          -0.012654756450103168,
+          0.010949484627634119
+        ]
+      },
+      "fixed_tilt_B_KL_drift": {
+        "common_prefixes": 9,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.75,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.75,
+        "equal_question_mean_high_minus_low": 0.011010001083596305,
+        "question_cluster_ci": [
+          0.00590091891208494,
+          0.014061432820576968
+        ]
+      },
+      "fixed_tilt_B_ESS": {
+        "common_prefixes": 9,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.75,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.75,
+        "equal_question_mean_high_minus_low": 8.31776617642615,
+        "question_cluster_ci": [
+          8.011347711748044,
+          8.70412713767088
+        ]
+      },
+      "independent_B_ESS": {
+        "common_prefixes": 10,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.8333333333333334,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.8333333333333334,
+        "equal_question_mean_high_minus_low": 8.71235630815989,
+        "question_cluster_ci": [
+          8.443689244721575,
+          9.017793742984072
+        ]
+      },
+      "same_budget_gain_A": {
+        "common_prefixes": 9,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.75,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.75,
+        "equal_question_mean_high_minus_low": 7.201750055732276,
+        "question_cluster_ci": [
+          5.520965690120589,
+          9.018133487730866
+        ]
+      },
+      "same_budget_gain_B": {
+        "common_prefixes": 10,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.8333333333333334,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.8333333333333334,
+        "equal_question_mean_high_minus_low": 8.562996201018521,
+        "question_cluster_ci": [
+          7.654212880676399,
+          9.567267754302486
+        ]
+      },
+      "same_budget_relative_gain_A": {
+        "common_prefixes": 9,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.75,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.75,
+        "equal_question_mean_high_minus_low": 0.09273765582234136,
+        "question_cluster_ci": [
+          0.07370567395876347,
+          0.11187207940906004
+        ]
+      },
+      "same_budget_relative_gain_B": {
+        "common_prefixes": 10,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.8333333333333334,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.8333333333333334,
+        "equal_question_mean_high_minus_low": 0.10005806283002669,
+        "question_cluster_ci": [
+          0.08518658338577853,
+          0.11630374561764668
+        ]
+      },
+      "fixed_tilt_B_absolute_KL_drift": {
+        "common_prefixes": 9,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.75,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.75,
+        "equal_question_mean_high_minus_low": 0.011010001083596305,
+        "question_cluster_ci": [
+          0.00590091891208494,
+          0.014061432820576968
+        ]
+      },
+      "fixed_tilt_B_KL_budget_excess": {
+        "common_prefixes": 9,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.75,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.75,
+        "equal_question_mean_high_minus_low": 0.011010001083596123,
+        "question_cluster_ci": [
+          0.005900918912084614,
+          0.01406143282057684
+        ]
+      },
+      "fixed_tilt_B_KL_budget_excess_fraction_of_target": {
+        "common_prefixes": 9,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.75,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.75,
+        "equal_question_mean_high_minus_low": 0.11010001083596122,
+        "question_cluster_ci": [
+          0.05900918912084614,
+          0.14061432820576839
+        ]
+      },
+      "fixed_tilt_B_over_budget_indicator": {
+        "common_prefixes": 9,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.75,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.75,
+        "equal_question_mean_high_minus_low": 0.5416666666666666,
+        "question_cluster_ci": [
+          0.41666666666666663,
+          0.6666666666666666
+        ]
+      },
+      "fixed_tilt_B_absolute_KL_drift_quantiles": {
+        "shared_prefixes": 9,
+        "shared_questions": 4,
+        "quantiles": {
+          "0.5": {
+            "low": 0.0041168658026837085,
+            "high": 0.023089643420716913,
+            "high_minus_low": 0.018972777618033204,
+            "question_cluster_ci": [
+              0.0016161138883874424,
+              0.018972777618033204
+            ]
+          },
+          "0.9": {
+            "low": 0.03157954620572417,
+            "high": 0.025937222556987313,
+            "high_minus_low": -0.005642323648736854,
+            "question_cluster_ci": [
+              -0.010499909352427589,
+              -0.00467298865437904
+            ]
+          },
+          "0.95": {
+            "low": 0.032627280374915246,
+            "high": 0.025937222556987313,
+            "high_minus_low": -0.006690057817927933,
+            "question_cluster_ci": [
+              -0.010499909352427589,
+              -0.00467298865437904
+            ]
+          }
+        }
+      }
+    },
+    "16_to_64": {
+      "A_success_cost_variance": {
+        "common_prefixes": 9,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.75,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.75,
+        "equal_question_mean_high_minus_low": 913.4772266610505,
+        "question_cluster_ci": [
+          765.2190747555576,
+          1073.9129050925926
+        ]
+      },
+      "B_success_cost_variance": {
+        "common_prefixes": 10,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.8333333333333334,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.8333333333333334,
+        "equal_question_mean_high_minus_low": 851.1803022167875,
+        "question_cluster_ci": [
+          751.1766259219685,
+          959.0450403565463
+        ]
+      },
+      "u_A": {
+        "common_prefixes": 9,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.75,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.75,
+        "equal_question_mean_high_minus_low": 0.006826818375525064,
+        "question_cluster_ci": [
+          0.004962001858927601,
+          0.008755792804872995
+        ]
+      },
+      "u_B_independent": {
+        "common_prefixes": 10,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.8333333333333334,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.8333333333333334,
+        "equal_question_mean_high_minus_low": -0.002239418395576829,
+        "question_cluster_ci": [
+          -0.01339710409877232,
+          0.008968451282875885
+        ]
+      },
+      "fixed_tilt_B_KL_drift": {
+        "common_prefixes": 9,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.75,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.75,
+        "equal_question_mean_high_minus_low": -0.00485423442627132,
+        "question_cluster_ci": [
+          -0.006844014810593407,
+          -0.0021693943841166693
+        ]
+      },
+      "fixed_tilt_B_ESS": {
+        "common_prefixes": 9,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.75,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.75,
+        "equal_question_mean_high_minus_low": 27.347388694682692,
+        "question_cluster_ci": [
+          26.519135121116214,
+          28.799398965255513
+        ]
+      },
+      "independent_B_ESS": {
+        "common_prefixes": 10,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.8333333333333334,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.8333333333333334,
+        "equal_question_mean_high_minus_low": 27.515858155048573,
+        "question_cluster_ci": [
+          26.693104512606855,
+          28.925431629404645
+        ]
+      },
+      "same_budget_gain_A": {
+        "common_prefixes": 9,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.75,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.75,
+        "equal_question_mean_high_minus_low": 9.367836782182332,
+        "question_cluster_ci": [
+          7.564876424378049,
+          11.245809591612504
+        ]
+      },
+      "same_budget_gain_B": {
+        "common_prefixes": 10,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.8333333333333334,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.8333333333333334,
+        "equal_question_mean_high_minus_low": 9.400845913244403,
+        "question_cluster_ci": [
+          8.111082867142654,
+          10.744332369630362
+        ]
+      },
+      "same_budget_relative_gain_A": {
+        "common_prefixes": 9,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.75,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.75,
+        "equal_question_mean_high_minus_low": 0.10553573713926725,
+        "question_cluster_ci": [
+          0.08689685268019083,
+          0.12442631386866501
+        ]
+      },
+      "same_budget_relative_gain_B": {
+        "common_prefixes": 10,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.8333333333333334,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.8333333333333334,
+        "equal_question_mean_high_minus_low": 0.1027326168699656,
+        "question_cluster_ci": [
+          0.08825366910660941,
+          0.11843908336954997
+        ]
+      },
+      "fixed_tilt_B_absolute_KL_drift": {
+        "common_prefixes": 9,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.75,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.75,
+        "equal_question_mean_high_minus_low": -0.0032703868860868325,
+        "question_cluster_ci": [
+          -0.006148955152760843,
+          -0.0006470674856909504
+        ]
+      },
+      "fixed_tilt_B_KL_budget_excess": {
+        "common_prefixes": 9,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.75,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.75,
+        "equal_question_mean_high_minus_low": -0.0040623106561791834,
+        "question_cluster_ci": [
+          -0.006368860548538175,
+          -0.0015358553680429946
+        ]
+      },
+      "fixed_tilt_B_KL_budget_excess_fraction_of_target": {
+        "common_prefixes": 9,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.75,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.75,
+        "equal_question_mean_high_minus_low": -0.04062310656179183,
+        "question_cluster_ci": [
+          -0.06368860548538174,
+          -0.015358553680429946
+        ]
+      },
+      "fixed_tilt_B_over_budget_indicator": {
+        "common_prefixes": 9,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.75,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.75,
+        "equal_question_mean_high_minus_low": 0.3333333333333333,
+        "question_cluster_ci": [
+          0.08333333333333333,
+          0.6666666666666666
+        ]
+      },
+      "fixed_tilt_B_absolute_KL_drift_quantiles": {
+        "shared_prefixes": 9,
+        "shared_questions": 4,
+        "quantiles": {
+          "0.5": {
+            "low": 0.0041168658026837085,
+            "high": 0.005363716321210299,
+            "high_minus_low": 0.0012468505185265905,
+            "question_cluster_ci": [
+              -0.011358802250207821,
+              0.004165664869129726
+            ]
+          },
+          "0.9": {
+            "low": 0.03157954620572417,
+            "high": 0.00876023403426684,
+            "high_minus_low": -0.02281931217145733,
+            "question_cluster_ci": [
+              -0.023099201314657467,
+              -0.02230387197589502
+            ]
+          },
+          "0.95": {
+            "low": 0.032627280374915246,
+            "high": 0.009668023631857852,
+            "high_minus_low": -0.022959256743057394,
+            "question_cluster_ci": [
+              -0.023099201314657467,
+              -0.02230387197589502
+            ]
+          }
+        }
+      }
+    },
+    "16_to_128": {
+      "A_success_cost_variance": {
+        "common_prefixes": 9,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.75,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.75,
+        "equal_question_mean_high_minus_low": 926.4046134534883,
+        "question_cluster_ci": [
+          774.7850353991362,
+          1090.8211082175924
+        ]
+      },
+      "B_success_cost_variance": {
+        "common_prefixes": 10,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.8333333333333334,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.8333333333333334,
+        "equal_question_mean_high_minus_low": 866.3813090328765,
+        "question_cluster_ci": [
+          754.3139520393784,
+          985.2509923536751
+        ]
+      },
+      "u_A": {
+        "common_prefixes": 9,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.75,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.75,
+        "equal_question_mean_high_minus_low": 0.00606227869474227,
+        "question_cluster_ci": [
+          0.0043220596062874496,
+          0.007883185509735642
+        ]
+      },
+      "u_B_independent": {
+        "common_prefixes": 10,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.8333333333333334,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.8333333333333334,
+        "equal_question_mean_high_minus_low": -0.0026082049438657788,
+        "question_cluster_ci": [
+          -0.013599994066324913,
+          0.008424459325946576
+        ]
+      },
+      "fixed_tilt_B_KL_drift": {
+        "common_prefixes": 9,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.75,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.75,
+        "equal_question_mean_high_minus_low": -0.009777063949362591,
+        "question_cluster_ci": [
+          -0.011785026052046474,
+          -0.007225382719619357
+        ]
+      },
+      "fixed_tilt_B_ESS": {
+        "common_prefixes": 9,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.75,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.75,
+        "equal_question_mean_high_minus_low": 65.43727963651963,
+        "question_cluster_ci": [
+          63.53059208670105,
+          69.01505274476634
+        ]
+      },
+      "independent_B_ESS": {
+        "common_prefixes": 10,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.8333333333333334,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.8333333333333334,
+        "equal_question_mean_high_minus_low": 65.16716252367347,
+        "question_cluster_ci": [
+          63.244089036296366,
+          68.78105907252531
+        ]
+      },
+      "same_budget_gain_A": {
+        "common_prefixes": 9,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.75,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.75,
+        "equal_question_mean_high_minus_low": 9.856244051927648,
+        "question_cluster_ci": [
+          7.979008627291993,
+          11.817342466147272
+        ]
+      },
+      "same_budget_gain_B": {
+        "common_prefixes": 10,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.8333333333333334,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.8333333333333334,
+        "equal_question_mean_high_minus_low": 9.651764458075656,
+        "question_cluster_ci": [
+          8.22793122711886,
+          11.120197545228665
+        ]
+      },
+      "same_budget_relative_gain_A": {
+        "common_prefixes": 9,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.75,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.75,
+        "equal_question_mean_high_minus_low": 0.09894921000678264,
+        "question_cluster_ci": [
+          0.08094741500564752,
+          0.1174174482751984
+        ]
+      },
+      "same_budget_relative_gain_B": {
+        "common_prefixes": 10,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.8333333333333334,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.8333333333333334,
+        "equal_question_mean_high_minus_low": 0.10062901125246716,
+        "question_cluster_ci": [
+          0.08702323739259306,
+          0.11585981710161113
+        ]
+      },
+      "fixed_tilt_B_absolute_KL_drift": {
+        "common_prefixes": 9,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.75,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.75,
+        "equal_question_mean_high_minus_low": -0.007255965015380536,
+        "question_cluster_ci": [
+          -0.009799610134647356,
+          -0.004279745592171508
+        ]
+      },
+      "fixed_tilt_B_KL_budget_excess": {
+        "common_prefixes": 9,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.75,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.75,
+        "equal_question_mean_high_minus_low": -0.008516514482371597,
+        "question_cluster_ci": [
+          -0.010792318093346995,
+          -0.005752564155895412
+        ]
+      },
+      "fixed_tilt_B_KL_budget_excess_fraction_of_target": {
+        "common_prefixes": 9,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.75,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.75,
+        "equal_question_mean_high_minus_low": -0.08516514482371598,
+        "question_cluster_ci": [
+          -0.10792318093346996,
+          -0.05752564155895412
+        ]
+      },
+      "fixed_tilt_B_over_budget_indicator": {
+        "common_prefixes": 9,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.75,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.75,
+        "equal_question_mean_high_minus_low": -0.08333333333333333,
+        "question_cluster_ci": [
+          -0.16666666666666666,
+          0.0
+        ]
+      },
+      "fixed_tilt_B_absolute_KL_drift_quantiles": {
+        "shared_prefixes": 9,
+        "shared_questions": 4,
+        "quantiles": {
+          "0.5": {
+            "low": 0.0041168658026837085,
+            "high": 0.0014057033207114794,
+            "high_minus_low": -0.002711162481972229,
+            "question_cluster_ci": [
+              -0.014122136239852832,
+              -0.0006527295806303748
+            ]
+          },
+          "0.9": {
+            "low": 0.03157954620572417,
+            "high": 0.0032559859338915365,
+            "high_minus_low": -0.02832356027183263,
+            "question_cluster_ci": [
+              -0.03203500470760408,
+              -0.027354225277474817
+            ]
+          },
+          "0.95": {
+            "low": 0.032627280374915246,
+            "high": 0.0032559859338915365,
+            "high_minus_low": -0.02937129444102371,
+            "question_cluster_ci": [
+              -0.03203500470760408,
+              -0.027354225277474817
+            ]
+          }
+        }
+      }
+    },
+    "32_to_64": {
+      "A_success_cost_variance": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": 248.59567034861482,
+        "question_cluster_ci": [
+          226.84689649831438,
+          260.52467205713793
+        ]
+      },
+      "B_success_cost_variance": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": 43.56336345813774,
+        "question_cluster_ci": [
+          37.0076781117768,
+          54.03127224095105
+        ]
+      },
+      "u_A": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": -0.00214262109071374,
+        "question_cluster_ci": [
+          -0.002265472346731751,
+          -0.00206470742248171
+        ]
+      },
+      "u_B_independent": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": -0.0008996947870565967,
+        "question_cluster_ci": [
+          -0.0011218353917072156,
+          -0.0007423476486691496
+        ]
+      },
+      "fixed_tilt_B_KL_drift": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": -0.014772743304724749,
+        "question_cluster_ci": [
+          -0.015834394657383323,
+          -0.01269834661061622
+        ]
+      },
+      "fixed_tilt_B_ESS": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": 19.06012416865348,
+        "question_cluster_ci": [
+          18.524646748149497,
+          20.11743669804583
+        ]
+      },
+      "independent_B_ESS": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": 18.80801460199826,
+        "question_cluster_ci": [
+          18.253452386360205,
+          19.91666339663972
+        ]
+      },
+      "same_budget_gain_A": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": 1.7357814552746835,
+        "question_cluster_ci": [
+          1.6620712355836358,
+          1.7963680700356948
+        ]
+      },
+      "same_budget_gain_B": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": 0.5234272134587384,
+        "question_cluster_ci": [
+          0.45686998646625565,
+          0.6317492631088564
+        ]
+      },
+      "same_budget_relative_gain_A": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": 0.011861924239450351,
+        "question_cluster_ci": [
+          0.01107281088547284,
+          0.01229690359996575
+        ]
+      },
+      "same_budget_relative_gain_B": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": 0.002624373485353762,
+        "question_cluster_ci": [
+          0.0020349766427330065,
+          0.0030670857208308874
+        ]
+      },
+      "fixed_tilt_B_absolute_KL_drift": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": -0.013505665272577157,
+        "question_cluster_ci": [
+          -0.013933777609161938,
+          -0.01269834661061622
+        ]
+      },
+      "fixed_tilt_B_KL_budget_excess": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": -0.014139204288650913,
+        "question_cluster_ci": [
+          -0.014884086133272637,
+          -0.012698346610616102
+        ]
+      },
+      "fixed_tilt_B_KL_budget_excess_fraction_of_target": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": -0.1413920428865091,
+        "question_cluster_ci": [
+          -0.14884086133272637,
+          -0.126983466106161
+        ]
+      },
+      "fixed_tilt_B_over_budget_indicator": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": -0.16666666666666666,
+        "question_cluster_ci": [
+          -0.25,
+          0.0
+        ]
+      },
+      "fixed_tilt_B_absolute_KL_drift_quantiles": {
+        "shared_prefixes": 11,
+        "shared_questions": 4,
+        "quantiles": {
+          "0.5": {
+            "low": 0.02006350854851606,
+            "high": 0.005363716321210299,
+            "high_minus_low": -0.01469979222730576,
+            "question_cluster_ci": [
+              -0.01650272892618676,
+              -0.011248476208018304
+            ]
+          },
+          "0.9": {
+            "low": 0.025937222556987313,
+            "high": 0.008306339235471333,
+            "high_minus_low": -0.01763088332151598,
+            "question_cluster_ci": [
+              -0.01763088332151598,
+              -0.012599291962229878
+            ]
+          },
+          "0.95": {
+            "low": 0.025937222556987313,
+            "high": 0.0094410762324601,
+            "high_minus_low": -0.016496146324527214,
+            "question_cluster_ci": [
+              -0.01763088332151598,
+              -0.012599291962229878
+            ]
+          }
+        }
+      }
+    },
+    "32_to_128": {
+      "A_success_cost_variance": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": 240.7524104369883,
+        "question_cluster_ci": [
+          212.826589263965,
+          257.3686200851917
+        ]
+      },
+      "B_success_cost_variance": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": 49.87773522544502,
+        "question_cluster_ci": [
+          42.26331436144471,
+          64.58142517579498
+        ]
+      },
+      "u_A": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": -0.0027143185587485746,
+        "question_cluster_ci": [
+          -0.0028327175863185694,
+          -0.002624327305176477
+        ]
+      },
+      "u_B_independent": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": -0.001150911070074867,
+        "question_cluster_ci": [
+          -0.0014306868180951628,
+          -0.0009452376162217438
+        ]
+      },
+      "fixed_tilt_B_KL_drift": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": -0.01968053755672198,
+        "question_cluster_ci": [
+          -0.021415377017945776,
+          -0.016902228461201402
+        ]
+      },
+      "fixed_tilt_B_ESS": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": 57.06557562449591,
+        "question_cluster_ci": [
+          55.46530653935543,
+          60.2576980200525
+        ]
+      },
+      "independent_B_ESS": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": 56.457423644221834,
+        "question_cluster_ci": [
+          54.8007535254247,
+          59.768500186957745
+        ]
+      },
+      "same_budget_gain_A": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": 2.0511584090821318,
+        "question_cluster_ci": [
+          1.9660455414952946,
+          2.1028944858850642
+        ]
+      },
+      "same_budget_gain_B": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": 0.6789855651113126,
+        "question_cluster_ci": [
+          0.5737183464424623,
+          0.8351411605257899
+        ]
+      },
+      "same_budget_relative_gain_A": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": 0.005111886015873755,
+        "question_cluster_ci": [
+          0.0043062469338941475,
+          0.0055535235537134695
+        ]
+      },
+      "same_budget_relative_gain_B": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": 0.0009489445784003959,
+        "question_cluster_ci": [
+          -0.00018959349591176944,
+          0.0018366540068145394
+        ]
+      },
+      "fixed_tilt_B_absolute_KL_drift": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": -0.017257842317222195,
+        "question_cluster_ci": [
+          -0.018546403823392073,
+          -0.015461494193338478
+        ]
+      },
+      "fixed_tilt_B_KL_budget_excess": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": -0.018469189936971955,
+        "question_cluster_ci": [
+          -0.01998089042066886,
+          -0.016181861327269738
+        ]
+      },
+      "fixed_tilt_B_KL_budget_excess_fraction_of_target": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": -0.18469189936971958,
+        "question_cluster_ci": [
+          -0.19980890420668862,
+          -0.16181861327269736
+        ]
+      },
+      "fixed_tilt_B_over_budget_indicator": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": -0.6666666666666666,
+        "question_cluster_ci": [
+          -0.8333333333333333,
+          -0.5833333333333333
+        ]
+      },
+      "fixed_tilt_B_absolute_KL_drift_quantiles": {
+        "shared_prefixes": 11,
+        "shared_questions": 4,
+        "quantiles": {
+          "0.5": {
+            "low": 0.02006350854851606,
+            "high": 0.0014057033207114794,
+            "high_minus_low": -0.01865780522780458,
+            "question_cluster_ci": [
+              -0.02172582793439934,
+              -0.01281869502867597
+            ]
+          },
+          "0.9": {
+            "low": 0.025937222556987313,
+            "high": 0.0032559859338915365,
+            "high_minus_low": -0.022681236623095777,
+            "question_cluster_ci": [
+              -0.022681236623095777,
+              -0.020836923912369465
+            ]
+          },
+          "0.95": {
+            "low": 0.025937222556987313,
+            "high": 0.0032559859338915365,
+            "high_minus_low": -0.022681236623095777,
+            "question_cluster_ci": [
+              -0.022681236623095777,
+              -0.02153509535517649
+            ]
+          }
+        }
+      }
+    },
+    "64_to_128": {
+      "A_success_cost_variance": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": -7.843259911626509,
+        "question_cluster_ci": [
+          -15.259087601755823,
+          -1.046822405200393
+        ]
+      },
+      "B_success_cost_variance": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": 6.314371767307288,
+        "question_cluster_ci": [
+          3.1373261174100175,
+          10.550152934843936
+        ]
+      },
+      "u_A": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": -0.0005716974680348352,
+        "question_cluster_ci": [
+          -0.0006003048671629882,
+          -0.0005551676542467502
+        ]
+      },
+      "u_B_independent": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": -0.00025121628301827024,
+        "question_cluster_ci": [
+          -0.00030885142638794726,
+          -0.00020288996755259424
+        ]
+      },
+      "fixed_tilt_B_KL_drift": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": -0.004907794251997232,
+        "question_cluster_ci": [
+          -0.005629888371771078,
+          -0.004167518413861591
+        ]
+      },
+      "fixed_tilt_B_ESS": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": 38.00545145584243,
+        "question_cluster_ci": [
+          36.92701747959032,
+          40.140261322006666
+        ]
+      },
+      "independent_B_ESS": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": 37.64940904222357,
+        "question_cluster_ci": [
+          36.547301139064494,
+          39.85183679031802
+        ]
+      },
+      "same_budget_gain_A": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": 0.31537695380744807,
+        "question_cluster_ci": [
+          0.2862732299955013,
+          0.33563013966131605
+        ]
+      },
+      "same_budget_gain_B": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": 0.1555583516525741,
+        "question_cluster_ci": [
+          0.11684835997620668,
+          0.20339189741693353
+        ]
+      },
+      "same_budget_relative_gain_A": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": -0.006750038223576596,
+        "question_cluster_ci": [
+          -0.0074748319385029155,
+          -0.006031902685974593
+        ]
+      },
+      "same_budget_relative_gain_B": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": -0.0016754289069533662,
+        "question_cluster_ci": [
+          -0.002517939352932037,
+          -0.0012304317140163477
+        ]
+      },
+      "fixed_tilt_B_absolute_KL_drift": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": -0.00375217704464504,
+        "question_cluster_ci": [
+          -0.00466153222543876,
+          -0.0027631475827222586
+        ]
+      },
+      "fixed_tilt_B_KL_budget_excess": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": -0.004329985648321044,
+        "question_cluster_ci": [
+          -0.00514571029860486,
+          -0.003483514716653636
+        ]
+      },
+      "fixed_tilt_B_KL_budget_excess_fraction_of_target": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": -0.043299856483210455,
+        "question_cluster_ci": [
+          -0.051457102986048615,
+          -0.03483514716653636
+        ]
+      },
+      "fixed_tilt_B_over_budget_indicator": {
+        "common_prefixes": 11,
+        "planned_prefixes": 12,
+        "low_plan_coverage": 0.9166666666666666,
+        "high_plan_coverage": 0.9166666666666666,
+        "paired_plan_coverage": 0.9166666666666666,
+        "equal_question_mean_high_minus_low": -0.5,
+        "question_cluster_ci": [
+          -0.6666666666666666,
+          -0.3333333333333333
+        ]
+      },
+      "fixed_tilt_B_absolute_KL_drift_quantiles": {
+        "shared_prefixes": 11,
+        "shared_questions": 4,
+        "quantiles": {
+          "0.5": {
+            "low": 0.005363716321210299,
+            "high": 0.0014057033207114794,
+            "high_minus_low": -0.0039580130004988195,
+            "question_cluster_ci": [
+              -0.005223099008212578,
+              -0.0015686549787912035
+            ]
+          },
+          "0.9": {
+            "low": 0.008306339235471333,
+            "high": 0.0032559859338915365,
+            "high_minus_low": -0.005050353301579796,
+            "question_cluster_ci": [
+              -0.008935803392946612,
+              -0.005050353301579796
+            ]
+          },
+          "0.95": {
+            "low": 0.0094410762324601,
+            "high": 0.0032559859338915365,
+            "high_minus_low": -0.006185090298568563,
+            "question_cluster_ci": [
+              -0.008935803392946612,
+              -0.005050353301579796
+            ]
+          }
+        }
+      }
+    }
+  }
+}
