@@ -1,0 +1,36 @@
+# Local secrets and sensitive configuration
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+secrets/
+
+# Python and local tools
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Raw experiment artifacts and model files
+data/
+datasets/
+rollout/
+rollouts/
+raw_rollouts/
+checkpoints/
+weights/
+wandb/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.gguf
+*.onnx
+pytorch_model*.bin

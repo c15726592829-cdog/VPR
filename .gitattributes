@@ -1,0 +1,4 @@
+# Preserve the exact bytes of the imported research sources on every platform.
+/theory/foundations/PROJECT_THEORY_v4.1_CFVO.md -text
+/roadmap/CFVO_RESEARCH_ROADMAP_v1.0.md -text
+/validation/CFVO_v4.1_math_check.py -text
