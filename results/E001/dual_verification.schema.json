@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Versioned E001 and LEN01 verification supplement",
+  "type": "object",
+  "required": ["assistant_context", "verifiers"],
+  "properties": {
+    "assistant_context": {
+      "type": "object",
+      "required": ["chat_prompt_text", "assistant_prefix_text", "assistant_suffix_text", "assistant_full_text",
+                   "chat_prompt_tokens", "assistant_prefix_tokens", "assistant_suffix_tokens"],
+      "properties": {
+        "chat_prompt_text": {"type": "string"},
+        "assistant_prefix_text": {"type": "string"},
+        "assistant_suffix_text": {"type": "string"},
+        "assistant_full_text": {"type": "string"},
+        "chat_prompt_tokens": {"type": "integer", "minimum": 1},
+        "assistant_prefix_tokens": {"type": "integer", "minimum": 0},
+        "assistant_suffix_tokens": {"type": "integer", "minimum": 1}
+      }
+    },
+    "verifiers": {
+      "type": "object",
+      "required": ["V0", "V1"],
+      "additionalProperties": false,
+      "properties": {
+        "V0": {"$ref": "#/$defs/verdict", "properties": {
+          "version": {"const": "V0"},
+          "verification_status": {"not": {"enum": ["conflicting_final_answers", "final_equivalence_unresolved"]}}
+        }},
+        "V1": {"$ref": "#/$defs/verdict", "properties": {"version": {"const": "CAL01-V1.0"}}}
+      }
+    }
+  },
+  "$defs": {
+    "verdict": {
+      "type": "object",
+      "required": ["version", "extracted_answer", "verification_status", "correct"],
+      "properties": {
+        "version": {"type": "string"},
+        "extracted_answer": {"type": ["string", "null"]},
+        "verification_status": {
+          "enum": ["correct", "incorrect", "answer_missing", "answer_unparseable", "gold_unparseable",
+                   "verification_timeout", "verification_error", "conflicting_final_answers", "final_equivalence_unresolved"]
+        },
+        "correct": {"type": "boolean"}
+      },
+      "allOf": [{
+        "if": {"properties": {"correct": {"const": true}}},
+        "then": {"properties": {"verification_status": {"const": "correct"}}},
+        "else": {"properties": {"verification_status": {"not": {"const": "correct"}}}}
+      }]
+    }
+  }
+}

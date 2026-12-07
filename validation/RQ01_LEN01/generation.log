@@ -1,0 +1,18 @@
+LEN01 authorized single-device job started at 2026-12-07T08:19:53Z UTC
+`torch_dtype` is deprecated! Use `dtype` instead!
+Traceback (most recent call last):
+  File "<PRE01_SHARED_PYTHON_RUNTIME>/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "<PRE01_SHARED_PYTHON_RUNTIME>/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "<VPR_REPO>/experiments/LEN01/run.py", line 223, in <module>
+    main(parser.parse_args())
+  File "<VPR_REPO>/experiments/LEN01/run.py", line 206, in main
+    execute(args, config, identity, prefixes, pairs, baseline, output, allocation)
+  File "<VPR_REPO>/experiments/LEN01/run.py", line 149, in execute
+    complete = execute_pairs(config, baseline, output, prefixes, pairs, reference, ledgers)
+  File "<VPR_REPO>/experiments/LEN01/run.py", line 104, in execute_pairs
+    raise RuntimeError(f"Pair {pair['pair_id']} failed token or early-EOS coupling. "
+RuntimeError: Pair len01-45d46cb0e6e7fb46 failed token or early-EOS coupling. Preserve both reservations and stop for sampling review.
+
+LEN01 process exit_code=1 at 2026-12-07T08:20:37Z UTC

@@ -1,6 +1,6 @@
 # VPR 项目状态
 
-更新于 2026-12-07。当前工作为 S1 的 [VPR-RQ01](research/S1_path_frontier/README.md)，候选算法仍为 CFVO。REV01 独立二审为 CONDITIONAL PASS，PRE01 的 ChatGPT 独立工程审核为 ENGINEERING PASS。CAL01 离线复算已归档，待独立科研审核。S0 共用基础其余验收继续跟踪。
+更新于 2026-12-07。当前工作为 S1 的 [VPR-RQ01](research/S1_path_frontier/README.md)，候选算法仍为 CFVO。REV01 独立二审为 CONDITIONAL PASS，PRE01 的 ChatGPT 独立工程审核为 ENGINEERING PASS，CAL01 探索性主验证器获 CONDITIONAL APPROVAL。LEN01 GPU 配对执行到第 3 对并按协议停止，E001 为 NOT_RUN。S0 共用基础其余验收继续跟踪。
 
 ## 数学理论与复核
 
@@ -21,6 +21,7 @@
 - PRE01 在经批准共享的 model196 0 号 H20 上完成 6 题、18 前缀、288 条真实续写，候选质量门槛诊断覆盖有限。服务器 59 项测试通过，ChatGPT 工程审核已通过。[PRE01 报告](research/S1_path_frontier/PRE01_REPORT.md)
 - CAL01 在 CPU 上逐文件验证 716 件 PRE01 原始制品并独立复算四档 KL。56 条盲审样本继续保留，人工校准为 PENDING。[CAL01 历史证据](https://github.com/c15726592829-cdog/VPR/tree/24ffa2708f45472efcecd90df25e06803077f0e5/validation/RQ01_CAL01)
 - E001 探索性实验验证器选择获 CONDITIONAL APPROVAL。V0 为主验证器，CAL01-V1.0 用于辅助敏感性分析，暂时解除人工校准的前置阻塞。E001 协议为 draft，生成长度、采样规模和 GPU 资源待审批，采样为 NOT_RUN。[审批决定](validation/RQ01_CAL01/APPROVAL_DECISION.md) · [E001 候选协议](research/S1_path_frontier/E001_PROTOCOL_CANDIDATE_v2.md)
+- LEN01 获授权在一张 H20 执行，完成 3/72 对、6/144 请求。同 seed 第 3 对在 token 186 分叉，按预登记条件停止，状态为 EXECUTED_INCOMPLETE。CPU 复核 288 条 PRE01 及 6 条 LEN01 续写的两版标签，新增共享题级 Bootstrap 的跨 G 配对分析。G128 为 E001 优先候选，G64 为资源备选，正式长度未定。[LEN01 证据](validation/RQ01_LEN01/README.md) · [E001 最终候选](experiments/LEN01/e001_final_candidate.yaml)
 - 历史 EL-GRPO 实验作为历史资料，不计入 VPR 的正式实验和阶段验收。
 - 当前无正式论文计划。
 

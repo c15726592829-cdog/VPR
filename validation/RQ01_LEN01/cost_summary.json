@@ -1,0 +1,5768 @@
+{
+  "LEN01": "EXECUTED_INCOMPLETE",
+  "human_calibration": "PENDING",
+  "V0": {
+    "all": {
+      "512": {
+        "all": {
+          "n": 3,
+          "mean": 244.0,
+          "variance": 690.6666666666666,
+          "range": 62
+        },
+        "success": {
+          "n": 3,
+          "mean": 244.0,
+          "variance": 690.6666666666666,
+          "range": 62
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 3,
+            "mean": 244.0,
+            "variance": 690.6666666666666,
+            "range": 62
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 3,
+          "mean": 258.0,
+          "variance": 2090.6666666666665,
+          "range": 104
+        },
+        "success": {
+          "n": 3,
+          "mean": 258.0,
+          "variance": 2090.6666666666665,
+          "range": 104
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 3,
+            "mean": 258.0,
+            "variance": 2090.6666666666665,
+            "range": 104
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 2,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "dataset/gsm8k": {
+      "512": {
+        "all": {
+          "n": 3,
+          "mean": 244.0,
+          "variance": 690.6666666666666,
+          "range": 62
+        },
+        "success": {
+          "n": 3,
+          "mean": 244.0,
+          "variance": 690.6666666666666,
+          "range": 62
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 3,
+            "mean": 244.0,
+            "variance": 690.6666666666666,
+            "range": 62
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 3,
+          "mean": 258.0,
+          "variance": 2090.6666666666665,
+          "range": 104
+        },
+        "success": {
+          "n": 3,
+          "mean": 258.0,
+          "variance": 2090.6666666666665,
+          "range": 104
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 3,
+            "mean": 258.0,
+            "variance": 2090.6666666666665,
+            "range": 104
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 2,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "dataset/math": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/gsm8k:train:main:2791/P0": {
+      "512": {
+        "all": {
+          "n": 3,
+          "mean": 244.0,
+          "variance": 690.6666666666666,
+          "range": 62
+        },
+        "success": {
+          "n": 3,
+          "mean": 244.0,
+          "variance": 690.6666666666666,
+          "range": 62
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 3,
+            "mean": 244.0,
+            "variance": 690.6666666666666,
+            "range": 62
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 3,
+          "mean": 258.0,
+          "variance": 2090.6666666666665,
+          "range": 104
+        },
+        "success": {
+          "n": 3,
+          "mean": 258.0,
+          "variance": 2090.6666666666665,
+          "range": 104
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 3,
+            "mean": 258.0,
+            "variance": 2090.6666666666665,
+            "range": 104
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 2,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/gsm8k:train:main:2791/P1": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/gsm8k:train:main:2791/P2": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/gsm8k:train:main:6413/P0": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/gsm8k:train:main:6413/P1": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/gsm8k:train:main:6413/P2": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/gsm8k:train:main:874/P0": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/gsm8k:train:main:874/P1": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/gsm8k:train:main:874/P2": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/math:train:algebra:1614/P0": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/math:train:algebra:1614/P1": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/math:train:algebra:1614/P2": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/math:train:prealgebra:292/P0": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/math:train:prealgebra:292/P1": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/math:train:prealgebra:292/P2": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/math:train:precalculus:349/P0": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/math:train:precalculus:349/P1": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/math:train:precalculus:349/P2": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix_type/P0": {
+      "512": {
+        "all": {
+          "n": 3,
+          "mean": 244.0,
+          "variance": 690.6666666666666,
+          "range": 62
+        },
+        "success": {
+          "n": 3,
+          "mean": 244.0,
+          "variance": 690.6666666666666,
+          "range": 62
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 3,
+            "mean": 244.0,
+            "variance": 690.6666666666666,
+            "range": 62
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 3,
+          "mean": 258.0,
+          "variance": 2090.6666666666665,
+          "range": 104
+        },
+        "success": {
+          "n": 3,
+          "mean": 258.0,
+          "variance": 2090.6666666666665,
+          "range": 104
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 3,
+            "mean": 258.0,
+            "variance": 2090.6666666666665,
+            "range": 104
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 2,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix_type/P1": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix_type/P2": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "question/gsm8k:train:main:2791": {
+      "512": {
+        "all": {
+          "n": 3,
+          "mean": 244.0,
+          "variance": 690.6666666666666,
+          "range": 62
+        },
+        "success": {
+          "n": 3,
+          "mean": 244.0,
+          "variance": 690.6666666666666,
+          "range": 62
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 3,
+            "mean": 244.0,
+            "variance": 690.6666666666666,
+            "range": 62
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 3,
+          "mean": 258.0,
+          "variance": 2090.6666666666665,
+          "range": 104
+        },
+        "success": {
+          "n": 3,
+          "mean": 258.0,
+          "variance": 2090.6666666666665,
+          "range": 104
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 3,
+            "mean": 258.0,
+            "variance": 2090.6666666666665,
+            "range": 104
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 2,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "question/gsm8k:train:main:6413": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "question/gsm8k:train:main:874": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "question/math:train:algebra:1614": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "question/math:train:prealgebra:292": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "question/math:train:precalculus:349": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    }
+  },
+  "V1": {
+    "all": {
+      "512": {
+        "all": {
+          "n": 3,
+          "mean": 244.0,
+          "variance": 690.6666666666666,
+          "range": 62
+        },
+        "success": {
+          "n": 2,
+          "mean": 257.0,
+          "variance": 529.0,
+          "range": 46
+        },
+        "failure": {
+          "n": 1,
+          "mean": 218.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "by_finish": {
+          "eos": {
+            "n": 3,
+            "mean": 244.0,
+            "variance": 690.6666666666666,
+            "range": 62
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 3,
+          "mean": 258.0,
+          "variance": 2090.6666666666665,
+          "range": 104
+        },
+        "success": {
+          "n": 2,
+          "mean": 278.0,
+          "variance": 1936.0,
+          "range": 88
+        },
+        "failure": {
+          "n": 1,
+          "mean": 218.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "by_finish": {
+          "eos": {
+            "n": 3,
+            "mean": 258.0,
+            "variance": 2090.6666666666665,
+            "range": 104
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 1,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 1,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        }
+      }
+    },
+    "dataset/gsm8k": {
+      "512": {
+        "all": {
+          "n": 3,
+          "mean": 244.0,
+          "variance": 690.6666666666666,
+          "range": 62
+        },
+        "success": {
+          "n": 2,
+          "mean": 257.0,
+          "variance": 529.0,
+          "range": 46
+        },
+        "failure": {
+          "n": 1,
+          "mean": 218.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "by_finish": {
+          "eos": {
+            "n": 3,
+            "mean": 244.0,
+            "variance": 690.6666666666666,
+            "range": 62
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 3,
+          "mean": 258.0,
+          "variance": 2090.6666666666665,
+          "range": 104
+        },
+        "success": {
+          "n": 2,
+          "mean": 278.0,
+          "variance": 1936.0,
+          "range": 88
+        },
+        "failure": {
+          "n": 1,
+          "mean": 218.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "by_finish": {
+          "eos": {
+            "n": 3,
+            "mean": 258.0,
+            "variance": 2090.6666666666665,
+            "range": 104
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 1,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 1,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        }
+      }
+    },
+    "dataset/math": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/gsm8k:train:main:2791/P0": {
+      "512": {
+        "all": {
+          "n": 3,
+          "mean": 244.0,
+          "variance": 690.6666666666666,
+          "range": 62
+        },
+        "success": {
+          "n": 2,
+          "mean": 257.0,
+          "variance": 529.0,
+          "range": 46
+        },
+        "failure": {
+          "n": 1,
+          "mean": 218.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "by_finish": {
+          "eos": {
+            "n": 3,
+            "mean": 244.0,
+            "variance": 690.6666666666666,
+            "range": 62
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 3,
+          "mean": 258.0,
+          "variance": 2090.6666666666665,
+          "range": 104
+        },
+        "success": {
+          "n": 2,
+          "mean": 278.0,
+          "variance": 1936.0,
+          "range": 88
+        },
+        "failure": {
+          "n": 1,
+          "mean": 218.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "by_finish": {
+          "eos": {
+            "n": 3,
+            "mean": 258.0,
+            "variance": 2090.6666666666665,
+            "range": 104
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 1,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 1,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        }
+      }
+    },
+    "prefix/gsm8k:train:main:2791/P1": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/gsm8k:train:main:2791/P2": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/gsm8k:train:main:6413/P0": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/gsm8k:train:main:6413/P1": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/gsm8k:train:main:6413/P2": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/gsm8k:train:main:874/P0": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/gsm8k:train:main:874/P1": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/gsm8k:train:main:874/P2": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/math:train:algebra:1614/P0": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/math:train:algebra:1614/P1": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/math:train:algebra:1614/P2": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/math:train:prealgebra:292/P0": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/math:train:prealgebra:292/P1": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/math:train:prealgebra:292/P2": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/math:train:precalculus:349/P0": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/math:train:precalculus:349/P1": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix/math:train:precalculus:349/P2": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix_type/P0": {
+      "512": {
+        "all": {
+          "n": 3,
+          "mean": 244.0,
+          "variance": 690.6666666666666,
+          "range": 62
+        },
+        "success": {
+          "n": 2,
+          "mean": 257.0,
+          "variance": 529.0,
+          "range": 46
+        },
+        "failure": {
+          "n": 1,
+          "mean": 218.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "by_finish": {
+          "eos": {
+            "n": 3,
+            "mean": 244.0,
+            "variance": 690.6666666666666,
+            "range": 62
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 3,
+          "mean": 258.0,
+          "variance": 2090.6666666666665,
+          "range": 104
+        },
+        "success": {
+          "n": 2,
+          "mean": 278.0,
+          "variance": 1936.0,
+          "range": 88
+        },
+        "failure": {
+          "n": 1,
+          "mean": 218.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "by_finish": {
+          "eos": {
+            "n": 3,
+            "mean": 258.0,
+            "variance": 2090.6666666666665,
+            "range": 104
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 1,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 1,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        }
+      }
+    },
+    "prefix_type/P1": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "prefix_type/P2": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "question/gsm8k:train:main:2791": {
+      "512": {
+        "all": {
+          "n": 3,
+          "mean": 244.0,
+          "variance": 690.6666666666666,
+          "range": 62
+        },
+        "success": {
+          "n": 2,
+          "mean": 257.0,
+          "variance": 529.0,
+          "range": 46
+        },
+        "failure": {
+          "n": 1,
+          "mean": 218.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "by_finish": {
+          "eos": {
+            "n": 3,
+            "mean": 244.0,
+            "variance": 690.6666666666666,
+            "range": 62
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 3,
+          "mean": 258.0,
+          "variance": 2090.6666666666665,
+          "range": 104
+        },
+        "success": {
+          "n": 2,
+          "mean": 278.0,
+          "variance": 1936.0,
+          "range": 88
+        },
+        "failure": {
+          "n": 1,
+          "mean": 218.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "by_finish": {
+          "eos": {
+            "n": 3,
+            "mean": 258.0,
+            "variance": 2090.6666666666665,
+            "range": 104
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 1,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 1,
+          "mean": 0.0,
+          "variance": 0.0,
+          "range": 0
+        }
+      }
+    },
+    "question/gsm8k:train:main:6413": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "question/gsm8k:train:main:874": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "question/math:train:algebra:1614": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "question/math:train:prealgebra:292": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    },
+    "question/math:train:precalculus:349": {
+      "512": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "by_finish": {
+          "eos": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          },
+          "length": {
+            "n": 0,
+            "mean": null,
+            "variance": null,
+            "range": null
+          }
+        }
+      },
+      "paired_cost_delta_by_flip": {
+        "correct_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_correct": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "correct_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failed_to_failed": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        }
+      }
+    }
+  }
+}

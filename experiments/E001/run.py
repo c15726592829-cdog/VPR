@@ -18,7 +18,7 @@ from experiments.E001.construct_prefixes import construct
 from experiments.E001.estimate_frontier import estimate
 from experiments.E001.generate_rollouts import generate
 from experiments.E001.prepare_data import prepare
-from experiments.E001.verify_answers import verify_rollouts
+from experiments.E001.verify_dual import verifier_view, verify_with_context
 from experiments.PRE01.budget import RequestLedger
 from experiments.PRE01.run import preserve_incomplete_materializations, run_lock
 from vpr.io import read_config, rows, sha256, write_json, write_rows
@@ -36,6 +36,8 @@ def validate_approval(config_path, config, freeze_commit):
 
     if config["experiment_id"] != "VPR-E001" or config["protocol_status"] != "approved":
         raise SystemExit("E001 requires the protocol owner to approve and commit the configuration.")
+    if config.get("primary_verifier", "V0") != "V0" or config.get("sensitivity_verifier", "CAL01-V1.0") != "CAL01-V1.0":
+        raise SystemExit("E001 requires V0 as the primary verifier and CAL01-V1.0 for sensitivity.")
     if not re.fullmatch(r"[0-9a-f]{40}", freeze_commit):
         raise SystemExit("Use the full approved protocol commit SHA.")
     path = config_path.resolve().relative_to(ROOT).as_posix()
@@ -131,6 +133,8 @@ def run_pipeline(args, config, identity, directory, started):
     prefix_path = directory / "prefixes.jsonl"
     reference_path = directory / "prefix_references.jsonl"
     verified_path = directory / "rollouts.jsonl"
+    dual_schema = json.loads((ROOT / "results/E001/dual_verification.schema.json").read_text(encoding="utf-8"))
+    dual_validator = Draft202012Validator(dual_schema)
     if not verified_path.exists():
         reference = FrozenReference(config["model"], args.device)
         write_prefix_artifacts(config, rows(questions_path), ledger.wrap("reference", reference),
@@ -141,23 +145,34 @@ def run_pipeline(args, config, identity, directory, started):
         validator = Draft202012Validator(schema)
 
         def verify_parts():
-            for row in verify_rollouts(chain.from_iterable(rows(part) for part in parts)):
+            records = chain.from_iterable(rows(part) for part in parts)
+            for row in verify_with_context(records, rows(prefix_path), reference.tokenizer):
                 validator.validate(row)
+                dual_validator.validate(row)
                 yield row
 
         write_rows(verified_path, verify_parts())
-    estimate_path = directory / "frontier.jsonl"
-    if not estimate_path.exists():
-        write_rows(estimate_path, estimate(config, rows(prefix_path), rows(verified_path), require_complete=True))
-    analysis_path = directory / "analysis.json"
-    if not analysis_path.exists():
-        write_json(analysis_path, analyze(config, rows(estimate_path)))
+    rollouts = list(rows(verified_path))
+    for row in rollouts:
+        dual_validator.validate(row)
+    analysis_files = []
+    for label, suffix in (("V0", ""), ("V1", "_v1")):
+        labeled = verifier_view(rollouts, label)
+        estimate_path = directory / f"frontier{suffix}.jsonl"
+        if not estimate_path.exists():
+            write_rows(estimate_path, estimate(config, rows(prefix_path), labeled, require_complete=True))
+        analysis_path = directory / f"analysis{suffix}.json"
+        if not analysis_path.exists():
+            write_json(analysis_path, analyze(config, rows(estimate_path)) | {
+                "verifier": label, "verification_role": "primary" if label == "V0" else "sensitivity",
+            })
+        analysis_files.extend((estimate_path, analysis_path))
     performance = directory / "request_performance.json"
     if not performance.exists():
         write_json(performance, ledger.performance())
     artifact_paths = (
         directory / "run_manifest.json", questions_path, data_manifest, construction_path, prefix_path, reference_path,
-        verified_path, estimate_path, analysis_path,
+        verified_path, *analysis_files,
         performance, *sorted(ledger_dir.glob("*.json")),
     )
     checksums = {path.relative_to(directory).as_posix(): sha256(path) for path in artifact_paths}
@@ -167,7 +182,6 @@ def run_pipeline(args, config, identity, directory, started):
         if recorded != checksums:
             raise ValueError("Completed artifact hashes differ from the completion record.")
         return
-    rollouts = list(rows(verified_path))
     references = list(rows(reference_path))
     write_json(completion_path, {
         "finished_utc": datetime.now(timezone.utc).isoformat(),

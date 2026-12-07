@@ -1,0 +1,123 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.16, pytest-8.4.2, pluggy-1.7.0 -- <VPR_REPO>\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: <VPR_REPO>
+collecting ... collected 94 items
+
+tests/test_cal01.py::test_weighted_matrix_preserves_uncertainty_and_adjudication PASSED [  1%]
+tests/test_cal01.py::test_labels_reject_duplicate_invalid_and_shared_reviewer PASSED [  2%]
+tests/test_cal01.py::test_reviewer_packet_escapes_text_and_excludes_labels PASSED [  3%]
+tests/test_cal01.py::test_review_sample_replay_publishes_only_blind_file_checksums PASSED [  4%]
+tests/test_cal01.py::test_v1_final_extraction[An intermediate value is 42. Continue reasoning.-answer_missing] PASSED [  5%]
+tests/test_cal01.py::test_v1_final_extraction[Final answer: 42-correct] PASSED [  6%]
+tests/test_cal01.py::test_v1_final_extraction[First \\boxed{42} is a subtotal. Continue.-answer_missing] PASSED [  7%]
+tests/test_cal01.py::test_v1_final_extraction[Final answer: 42\nFinal answer: 2-conflicting_final_answers] PASSED [  8%]
+tests/test_cal01.py::test_v1_final_extraction[Final answer: \\fbox{\\frac{84}{2}}-correct] PASSED [  9%]
+tests/test_cal01.py::test_v1_final_extraction[Final answer: \\boxed{42-answer_unparseable] PASSED [ 10%]
+tests/test_cal01.py::test_v1_final_extraction[Final answer: 2, then use 42 as an intermediate value-answer_unparseable] PASSED [ 11%]
+tests/test_cal01.py::test_v1_final_extraction[Final answer: \\boxed{2}-incorrect] PASSED [ 12%]
+tests/test_cal01.py::test_v0_v1_version_and_labels_are_isolated PASSED   [ 13%]
+tests/test_cal01.py::test_paired_frontier_support PASSED                 [ 14%]
+tests/test_cal01.py::test_local_kl_and_variance_ratio PASSED             [ 15%]
+tests/test_cal01.py::test_zero_variance_and_saturation PASSED            [ 17%]
+tests/test_cal01.py::test_nested_sampling_order_rng_and_sharing PASSED   [ 18%]
+tests/test_cal01.py::test_nested_analysis_is_correlated_and_keeps_estimands PASSED [ 19%]
+tests/test_cal01.py::test_formal_draft_and_request_caps PASSED           [ 20%]
+tests/test_cal01.py::test_question_deduplication_also_checks_normalized_content PASSED [ 21%]
+tests/test_frontier.py::test_tilt_normalization_cost_and_kl_monotonicity PASSED [ 22%]
+tests/test_frontier.py::test_cost_derivative_negative_variance PASSED    [ 23%]
+tests/test_frontier.py::test_primal_dual_bisection_match PASSED          [ 24%]
+tests/test_frontier.py::test_small_kl_expansion_has_order_delta_error PASSED [ 25%]
+tests/test_frontier.py::test_constant_zero_and_nonzero_mean[0.0] PASSED  [ 26%]
+tests/test_frontier.py::test_constant_zero_and_nonzero_mean[0.1] PASSED  [ 27%]
+tests/test_frontier.py::test_constant_zero_and_nonzero_mean[3.0] PASSED  [ 28%]
+tests/test_frontier.py::test_zero_budget_and_saturation_with_tied_minima PASSED [ 29%]
+tests/test_frontier.py::test_large_u_and_validation PASSED               [ 30%]
+tests/test_len01.py::test_len_entry_requires_its_own_authorization PASSED [ 31%]
+tests/test_len01.py::test_pair_seed_unique_deterministic_and_length_conditions_share_seed PASSED [ 32%]
+tests/test_len01.py::test_prefix_and_early_eos[short0-long0-True-None-True] PASSED [ 34%]
+tests/test_len01.py::test_prefix_and_early_eos[short1-long1-False-3-False] PASSED [ 35%]
+tests/test_len01.py::test_prefix_and_early_eos[short2-long2-True-None-None] PASSED [ 36%]
+tests/test_len01.py::test_prefix_and_early_eos[short3-long3-False-2-False] PASSED [ 37%]
+tests/test_len01.py::test_prefix_and_early_eos[short4-long4-False-2-False] PASSED [ 38%]
+tests/test_len01.py::test_dual_labels_restore_complete_boundary_without_overwriting PASSED [ 39%]
+tests/test_len01.py::test_dual_labels_preserve_symbolic_timeout PASSED   [ 40%]
+tests/test_len01.py::test_cpu_paired_pipeline_resumes_without_requests PASSED [ 41%]
+tests/test_len01.py::test_ledgers_two_caps_enforce_limits_and_unknown_request_blocks PASSED [ 42%]
+tests/test_len01.py::test_mismatch_checkpoint_preserved_and_replay_stops PASSED [ 43%]
+tests/test_len01.py::test_archived_rows_reproduce_flip_cost_and_missing_cases PASSED [ 44%]
+tests/test_len01.py::test_paired_bootstrap_draw_index_is_common_and_missing_stays_missing PASSED [ 45%]
+tests/test_len01.py::test_e001_draft_remains_blocked_and_cannot_silently_switch PASSED [ 46%]
+tests/test_pre01.py::test_profile_cannot_accept_e001_or_widen_the_budget PASSED [ 47%]
+tests/test_pre01.py::test_execution_gate_precedes_file_and_model_access PASSED [ 48%]
+tests/test_pre01.py::test_one_gpu_time_limited_allocation PASSED         [ 50%]
+tests/test_pre01.py::test_selection_excludes_normalized_content_and_id_across_splits PASSED [ 51%]
+tests/test_pre01.py::test_context_uses_token_boundary_and_keeps_primary_label PASSED [ 52%]
+tests/test_pre01.py::test_model_load_sets_eval_gradients_off_and_uses_offline_snapshot PASSED [ 53%]
+tests/test_pre01.py::test_ledger_budgets_resume_and_preserves_failed_requests PASSED [ 54%]
+tests/test_pre01.py::test_synthetic_run_checks_single_request_before_remaining_stages PASSED [ 55%]
+tests/test_pre01.py::test_pre01_unestimable_zero_and_one_success_retains_plan PASSED [ 56%]
+tests/test_pre01.py::test_linux_math_verify_timeout_uses_real_alarm SKIPPED [ 57%]
+tests/test_rev01_analysis.py::test_dual_batch_coverage_exact_binomial_sum[0.0] PASSED [ 58%]
+tests/test_rev01_analysis.py::test_dual_batch_coverage_exact_binomial_sum[0.05] PASSED [ 59%]
+tests/test_rev01_analysis.py::test_dual_batch_coverage_exact_binomial_sum[0.1] PASSED [ 60%]
+tests/test_rev01_analysis.py::test_dual_batch_coverage_exact_binomial_sum[0.2] PASSED [ 61%]
+tests/test_rev01_analysis.py::test_dual_batch_coverage_exact_binomial_sum[0.25] PASSED [ 62%]
+tests/test_rev01_analysis.py::test_dual_batch_coverage_exact_binomial_sum[0.3] PASSED [ 63%]
+tests/test_rev01_analysis.py::test_dual_batch_coverage_exact_binomial_sum[0.5] PASSED [ 64%]
+tests/test_rev01_analysis.py::test_dual_batch_coverage_exact_binomial_sum[1.0] PASSED [ 65%]
+tests/test_rev01_analysis.py::test_b_frontier_optimizes_independently_and_keeps_fixed_tilt PASSED [ 67%]
+tests/test_rev01_analysis.py::test_exact_saturation_on_b_with_different_minimum PASSED [ 68%]
+tests/test_rev01_analysis.py::test_all_planned_denominator_stratification_and_missing PASSED [ 69%]
+tests/test_rev01_analysis.py::test_prefix_pair_uses_relative_direction_and_records_ties_and_missing PASSED [ 70%]
+tests/test_rev01_analysis.py::test_synthetic_end_to_end_two_estimands PASSED [ 71%]
+tests/test_rev01_math.py::test_kl_frontier_first_and_second_derivatives PASSED [ 72%]
+tests/test_rev01_math.py::test_derivatives_exclude_zero_and_saturation PASSED [ 73%]
+tests/test_sampling.py::test_cpu_generation_overrides_checkpoint_defaults PASSED [ 74%]
+tests/test_statistics.py::test_question_cluster_and_stratum_coverage PASSED [ 75%]
+tests/test_statistics.py::test_conditional_interval_and_wilson_degeneracies PASSED [ 76%]
+tests/test_statistics.py::test_predictor_heldout_question_not_seen_twice PASSED [ 77%]
+tests/test_statistics.py::test_prefix_candidate_selection_preserves_missing_rows PASSED [ 78%]
+tests/test_statistics.py::test_approval_guard_rejects_current_draft PASSED [ 79%]
+tests/test_verification.py::test_gsm8k_verifier[calculation: 9. \\boxed{+1,250.00}-1250-correct] PASSED [ 80%]
+tests/test_verification.py::test_gsm8k_verifier[\\boxed{\\frac{3}{6}}-0.5-correct] PASSED [ 81%]
+tests/test_verification.py::test_gsm8k_verifier[\\boxed{3/0}-3-answer_unparseable] PASSED [ 82%]
+tests/test_verification.py::test_gsm8k_verifier[\\boxed{12,34}-1234-answer_unparseable] PASSED [ 84%]
+tests/test_verification.py::test_gsm8k_verifier[\\boxed{3} but \\boxed{4}-3-incorrect] PASSED [ 85%]
+tests/test_verification.py::test_gsm8k_verifier[\\boxed{3} but \\boxed{4-3-answer_missing] PASSED [ 86%]
+tests/test_verification.py::test_gsm8k_verifier[\\boxed{3 apples}-3-answer_unparseable] PASSED [ 87%]
+tests/test_verification.py::test_gsm8k_verifier[Reasoning mentions 3, no terminal answer.-3-answer_missing] PASSED [ 88%]
+tests/test_verification.py::test_gsm8k_verifier[\\boxed{3}--gold_unparseable] PASSED [ 89%]
+tests/test_verification.py::test_nested_and_escaped_latex_braces PASSED  [ 90%]
+tests/test_verification.py::test_math_symbolic_equivalence_and_wrong_answer PASSED [ 91%]
+tests/test_verifier_calibration.py::test_calibration_strata_weights_and_blind_fields PASSED [ 92%]
+tests/test_verifier_calibration.py::test_human_annotation_schema_requires_labels_and_blocks_primary_fields PASSED [ 93%]
+tests/test_weighting.py::test_full_mass_and_conditional_kl_chain_rule[0.2] PASSED [ 94%]
+tests/test_weighting.py::test_full_mass_and_conditional_kl_chain_rule[0.7] PASSED [ 95%]
+tests/test_weighting.py::test_full_mass_and_conditional_kl_chain_rule[1.0] PASSED [ 96%]
+tests/test_weighting.py::test_no_success_no_zero_fill_and_one_success_flag PASSED [ 97%]
+tests/test_weighting.py::test_independent_batch_validation_calls_optimizer_only_for_A PASSED [ 98%]
+tests/test_weighting.py::test_reference_seed_and_A_B_seeds_are_disjoint_and_reproducible PASSED [100%]
+
+============================== warnings summary ===============================
+tests/test_frontier.py::test_primal_dual_bisection_match
+  <VPR_REPO>\.venv\Lib\site-packages\scipy\optimize\_slsqp_py.py:435: RuntimeWarning: Values in x were outside bounds during a minimize step, clipping to bounds
+    fx = wrapped_fun(x)
+
+tests/test_frontier.py::test_primal_dual_bisection_match
+  <VPR_REPO>\.venv\Lib\site-packages\scipy\optimize\_slsqp_py.py:439: RuntimeWarning: Values in x were outside bounds during a minimize step, clipping to bounds
+    g = append(wrapped_grad(x), 0.0)
+
+tests/test_frontier.py::test_primal_dual_bisection_match
+  <VPR_REPO>\.venv\Lib\site-packages\scipy\optimize\_slsqp_py.py:493: RuntimeWarning: Values in x were outside bounds during a minimize step, clipping to bounds
+    a_eq = vstack([con['jac'](x, *con['args'])
+
+tests/test_frontier.py::test_primal_dual_bisection_match
+  <VPR_REPO>\.venv\Lib\site-packages\scipy\optimize\_slsqp_py.py:499: RuntimeWarning: Values in x were outside bounds during a minimize step, clipping to bounds
+    a_ieq = vstack([con['jac'](x, *con['args'])
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+SKIPPED [1] tests\test_pre01.py:248: Math-Verify signal alarm requires POSIX
+================= 93 passed, 1 skipped, 4 warnings in 13.86s ==================
+exit_code=0

@@ -1,0 +1,12 @@
+task: VPR-RQ01-LEN01
+experiment_id: VPR-LEN01
+pre01_run_id: pre01-gpu-001
+pair_base_seed: 2026120712
+questions: 6
+planned_prefixes: 18
+pairs_per_prefix: 4
+caps: [512, 1024]
+max_requests: 144
+max_new_tokens_total: 110592
+automatic_retries: 0
+conditional_kl_nats: [0.01, 0.05, 0.1, 0.2]
