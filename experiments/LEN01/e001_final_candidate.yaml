@@ -1,0 +1,44 @@
+experiment_id: VPR-E001
+protocol_status: draft
+exploratory_pilot: true
+formal_gpu_run: NOT_RUN
+baseline: experiments/E001/config.yaml
+length_diagnostic_status: NOT_RUN
+generation:
+  length_candidates: [512, 1024]
+  recommended_max_new_tokens: null
+  approved_max_new_tokens: null
+  length_rationale: LEN01 needs an authorized paired GPU run. PRE01 observed truncation only at 512.
+  preferred_rollouts_per_batch: 128
+  resource_alternative_rollouts_per_batch: 64
+  comparison_rollouts_per_batch: [32, 64, 128]
+  nested_sizes: [16, 32, 64, 128]
+  planned_questions: 30
+  planned_prefixes: 90
+  independently_seeded_batches: [A, B]
+verification:
+  exploratory_approval: CONDITIONAL APPROVAL
+  primary: V0
+  sensitivity: CAL01-V1.0
+  integrated: true
+  human_calibration: PENDING
+  preserve_context_raw_and_both_verdicts: true
+analysis:
+  conditional_kl_nats: [0.01, 0.05, 0.1, 0.2]
+  primary_kl_nats: 0.1
+  meaningful_relative_gain: 0.10
+  usable_prefix_fraction: 0.50
+  cross_G_question_bootstrap: true
+budget:
+  reference_requests: 120
+  reference_max_new_tokens_total: 7800
+  G128_max_continuation_requests: 23040
+  G128_max_total_requests: 23160
+  G128_T512_max_new_tokens_total: 11804280
+  G128_T1024_max_new_tokens_total: 23600760
+  estimates: validation/RQ01_LEN01/resource_estimates.json
+pending_approvals:
+  - verified LEN01 allocation and real pairing evidence
+  - E001 generation length
+  - E001 sample size and GPU allocation
+  - E001 formal protocol freeze and execution

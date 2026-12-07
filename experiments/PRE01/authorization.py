@@ -7,12 +7,12 @@ import re
 import subprocess
 
 
-def checked_window(allocation, now=None):
-    if (allocation.get("task") != "VPR-RQ01-PRE01" or allocation.get("server") != "model196"
+def checked_window(allocation, now=None, *, task="VPR-RQ01-PRE01"):
+    if (allocation.get("task") != task or allocation.get("server") != "model196"
             or not re.fullmatch(r"GPU-[0-9a-f-]{36}", str(allocation.get("gpu_uuid", "")))
             or allocation.get("mode") not in {"exclusive", "authorized_shared"}
             or not allocation.get("approval_reference")):
-        raise ValueError("A PRE01-specific, single-GPU allocation reference is required.")
+        raise ValueError(f"A {task.removeprefix('VPR-RQ01-')}-specific, single-GPU allocation reference is required.")
     start = datetime.fromisoformat(allocation["valid_from"])
     end = datetime.fromisoformat(allocation["valid_until"])
     if start.tzinfo is None or end.tzinfo is None or end <= start:
@@ -29,10 +29,10 @@ def _nvidia(selector, query):
     ).strip()
 
 
-def activate_allocation(allocation):
+def activate_allocation(allocation, *, task="VPR-RQ01-PRE01"):
     if platform.system() != "Linux":
-        raise RuntimeError("PRE01 real inference runs on Linux model196.")
-    uuid = checked_window(allocation)
+        raise RuntimeError("The real-model pilot runs on Linux model196.")
+    uuid = checked_window(allocation, task=task)
     existing = os.environ.get("CUDA_VISIBLE_DEVICES")
     if existing is not None and (not existing or "," in existing or _nvidia(existing, "--query-gpu=uuid") != uuid):
         raise PermissionError("Allocation would override an existing CUDA visibility restriction.")

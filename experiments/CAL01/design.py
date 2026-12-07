@@ -5,6 +5,7 @@ from copy import deepcopy
 
 from experiments.E001.analyze_results import analyze
 from experiments.E001.estimate_frontier import estimate
+from experiments.E001.nested_pairs import compare_nested
 from vpr.io import seed_for
 
 
@@ -73,6 +74,7 @@ def nested_analysis(config, prefixes, records, *, scales=SCALES):
         "largest_G_reference_is_empirical": True,
         "sample_order": "zero-based rollout_id within each independently seeded batch",
         "results": results,
+        "paired_cross_G": compare_nested(config, {g: results[str(g)]["per_prefix"] for g in subsamples}),
     }
 
 

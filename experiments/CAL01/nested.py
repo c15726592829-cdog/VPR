@@ -3,7 +3,7 @@
 from argparse import ArgumentParser
 from pathlib import Path
 
-from experiments.CAL01.design import nested_analysis
+from experiments.CAL01.design import SCALES, nested_analysis
 from vpr.io import read_config, rows, write_json
 
 
@@ -15,7 +15,11 @@ def main():
     config = read_config(args.config)
     if config["experiment_id"] != "VPR-E001":
         parser.error("Use the exact configuration of the E001 checkpoint.")
-    result = nested_analysis(config, list(rows(args.prefixes)), list(rows(args.rollouts)))
+    full = config["generation"]["rollouts_per_batch"]
+    if full not in SCALES:
+        parser.error("Expected a reviewed E001 nested size.")
+    result = nested_analysis(config, list(rows(args.prefixes)), list(rows(args.rollouts)),
+                             scales=[size for size in SCALES if size <= full])
     write_json(args.output, result)
 
 
