@@ -3,12 +3,12 @@ protocol_status: draft
 exploratory_pilot: true
 formal_gpu_run: NOT_RUN
 baseline: experiments/E001/config.yaml
-length_diagnostic_status: NOT_RUN
+length_diagnostic_status: EXECUTED_INCOMPLETE
 generation:
   length_candidates: [512, 1024]
   recommended_max_new_tokens: null
   approved_max_new_tokens: null
-  length_rationale: LEN01 needs an authorized paired GPU run. PRE01 observed truncation only at 512.
+  length_rationale: LEN01 stopped at the first uncoupled pair after six GPU requests; evidence is insufficient to choose a cap.
   preferred_rollouts_per_batch: 128
   resource_alternative_rollouts_per_batch: 64
   comparison_rollouts_per_batch: [32, 64, 128]
@@ -38,7 +38,7 @@ budget:
   G128_T1024_max_new_tokens_total: 23600760
   estimates: validation/RQ01_LEN01/resource_estimates.json
 pending_approvals:
-  - verified LEN01 allocation and real pairing evidence
+  - review LEN01 coupling failure and remaining length uncertainty
   - E001 generation length
   - E001 sample size and GPU allocation
   - E001 formal protocol freeze and execution

@@ -1,74 +1,90 @@
 {
-  "LEN01": "NOT_RUN",
+  "LEN01": "EXECUTED_INCOMPLETE",
   "human_calibration": "PENDING",
   "V0": {
     "all": {
       "by_cap": {
         "512": {
           "planned_paths": 72,
-          "observed_paths": 0,
-          "verification_status_counts": {},
-          "termination_counts": {},
-          "automatic_p": null,
-          "eos_fraction": null,
-          "cap_fraction": null,
-          "missing_fraction": null,
-          "unparseable_fraction": null
+          "observed_paths": 3,
+          "verification_status_counts": {
+            "correct": 3
+          },
+          "termination_counts": {
+            "eos": 3
+          },
+          "automatic_p": 1.0,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
         },
         "1024": {
           "planned_paths": 72,
-          "observed_paths": 0,
-          "verification_status_counts": {},
-          "termination_counts": {},
-          "automatic_p": null,
-          "eos_fraction": null,
-          "cap_fraction": null,
-          "missing_fraction": null,
-          "unparseable_fraction": null
+          "observed_paths": 3,
+          "verification_status_counts": {
+            "correct": 3
+          },
+          "termination_counts": {
+            "eos": 3
+          },
+          "automatic_p": 1.0,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
         }
       },
-      "coupled_pairs": 0,
+      "coupled_pairs": 2,
       "paired_flips": {
-        "correct_to_correct": 0,
+        "correct_to_correct": 2,
         "failed_to_correct": 0,
         "correct_to_failed": 0,
         "failed_to_failed": 0
       },
-      "paired_delta_p": null
+      "paired_delta_p": 0.0
     },
     "dataset/gsm8k": {
       "by_cap": {
         "512": {
           "planned_paths": 36,
-          "observed_paths": 0,
-          "verification_status_counts": {},
-          "termination_counts": {},
-          "automatic_p": null,
-          "eos_fraction": null,
-          "cap_fraction": null,
-          "missing_fraction": null,
-          "unparseable_fraction": null
+          "observed_paths": 3,
+          "verification_status_counts": {
+            "correct": 3
+          },
+          "termination_counts": {
+            "eos": 3
+          },
+          "automatic_p": 1.0,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
         },
         "1024": {
           "planned_paths": 36,
-          "observed_paths": 0,
-          "verification_status_counts": {},
-          "termination_counts": {},
-          "automatic_p": null,
-          "eos_fraction": null,
-          "cap_fraction": null,
-          "missing_fraction": null,
-          "unparseable_fraction": null
+          "observed_paths": 3,
+          "verification_status_counts": {
+            "correct": 3
+          },
+          "termination_counts": {
+            "eos": 3
+          },
+          "automatic_p": 1.0,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
         }
       },
-      "coupled_pairs": 0,
+      "coupled_pairs": 2,
       "paired_flips": {
-        "correct_to_correct": 0,
+        "correct_to_correct": 2,
         "failed_to_correct": 0,
         "correct_to_failed": 0,
         "failed_to_failed": 0
       },
-      "paired_delta_p": null
+      "paired_delta_p": 0.0
     },
     "dataset/math": {
       "by_cap": {
@@ -108,35 +124,43 @@
       "by_cap": {
         "512": {
           "planned_paths": 4,
-          "observed_paths": 0,
-          "verification_status_counts": {},
-          "termination_counts": {},
-          "automatic_p": null,
-          "eos_fraction": null,
-          "cap_fraction": null,
-          "missing_fraction": null,
-          "unparseable_fraction": null
+          "observed_paths": 3,
+          "verification_status_counts": {
+            "correct": 3
+          },
+          "termination_counts": {
+            "eos": 3
+          },
+          "automatic_p": 1.0,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
         },
         "1024": {
           "planned_paths": 4,
-          "observed_paths": 0,
-          "verification_status_counts": {},
-          "termination_counts": {},
-          "automatic_p": null,
-          "eos_fraction": null,
-          "cap_fraction": null,
-          "missing_fraction": null,
-          "unparseable_fraction": null
+          "observed_paths": 3,
+          "verification_status_counts": {
+            "correct": 3
+          },
+          "termination_counts": {
+            "eos": 3
+          },
+          "automatic_p": 1.0,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
         }
       },
-      "coupled_pairs": 0,
+      "coupled_pairs": 2,
       "paired_flips": {
-        "correct_to_correct": 0,
+        "correct_to_correct": 2,
         "failed_to_correct": 0,
         "correct_to_failed": 0,
         "failed_to_failed": 0
       },
-      "paired_delta_p": null
+      "paired_delta_p": 0.0
     },
     "prefix/gsm8k:train:main:2791/P1": {
       "by_cap": {
@@ -720,35 +744,43 @@
       "by_cap": {
         "512": {
           "planned_paths": 24,
-          "observed_paths": 0,
-          "verification_status_counts": {},
-          "termination_counts": {},
-          "automatic_p": null,
-          "eos_fraction": null,
-          "cap_fraction": null,
-          "missing_fraction": null,
-          "unparseable_fraction": null
+          "observed_paths": 3,
+          "verification_status_counts": {
+            "correct": 3
+          },
+          "termination_counts": {
+            "eos": 3
+          },
+          "automatic_p": 1.0,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
         },
         "1024": {
           "planned_paths": 24,
-          "observed_paths": 0,
-          "verification_status_counts": {},
-          "termination_counts": {},
-          "automatic_p": null,
-          "eos_fraction": null,
-          "cap_fraction": null,
-          "missing_fraction": null,
-          "unparseable_fraction": null
+          "observed_paths": 3,
+          "verification_status_counts": {
+            "correct": 3
+          },
+          "termination_counts": {
+            "eos": 3
+          },
+          "automatic_p": 1.0,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
         }
       },
-      "coupled_pairs": 0,
+      "coupled_pairs": 2,
       "paired_flips": {
-        "correct_to_correct": 0,
+        "correct_to_correct": 2,
         "failed_to_correct": 0,
         "correct_to_failed": 0,
         "failed_to_failed": 0
       },
-      "paired_delta_p": null
+      "paired_delta_p": 0.0
     },
     "prefix_type/P1": {
       "by_cap": {
@@ -822,35 +854,43 @@
       "by_cap": {
         "512": {
           "planned_paths": 12,
-          "observed_paths": 0,
-          "verification_status_counts": {},
-          "termination_counts": {},
-          "automatic_p": null,
-          "eos_fraction": null,
-          "cap_fraction": null,
-          "missing_fraction": null,
-          "unparseable_fraction": null
+          "observed_paths": 3,
+          "verification_status_counts": {
+            "correct": 3
+          },
+          "termination_counts": {
+            "eos": 3
+          },
+          "automatic_p": 1.0,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
         },
         "1024": {
           "planned_paths": 12,
-          "observed_paths": 0,
-          "verification_status_counts": {},
-          "termination_counts": {},
-          "automatic_p": null,
-          "eos_fraction": null,
-          "cap_fraction": null,
-          "missing_fraction": null,
-          "unparseable_fraction": null
+          "observed_paths": 3,
+          "verification_status_counts": {
+            "correct": 3
+          },
+          "termination_counts": {
+            "eos": 3
+          },
+          "automatic_p": 1.0,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.0,
+          "unparseable_fraction": 0.0
         }
       },
-      "coupled_pairs": 0,
+      "coupled_pairs": 2,
       "paired_flips": {
-        "correct_to_correct": 0,
+        "correct_to_correct": 2,
         "failed_to_correct": 0,
         "correct_to_failed": 0,
         "failed_to_failed": 0
       },
-      "paired_delta_p": null
+      "paired_delta_p": 0.0
     },
     "question/gsm8k:train:main:6413": {
       "by_cap": {
@@ -1028,69 +1068,89 @@
       "by_cap": {
         "512": {
           "planned_paths": 72,
-          "observed_paths": 0,
-          "verification_status_counts": {},
-          "termination_counts": {},
-          "automatic_p": null,
-          "eos_fraction": null,
-          "cap_fraction": null,
-          "missing_fraction": null,
-          "unparseable_fraction": null
+          "observed_paths": 3,
+          "verification_status_counts": {
+            "correct": 2,
+            "answer_missing": 1
+          },
+          "termination_counts": {
+            "eos": 3
+          },
+          "automatic_p": 0.6666666666666666,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.3333333333333333,
+          "unparseable_fraction": 0.0
         },
         "1024": {
           "planned_paths": 72,
-          "observed_paths": 0,
-          "verification_status_counts": {},
-          "termination_counts": {},
-          "automatic_p": null,
-          "eos_fraction": null,
-          "cap_fraction": null,
-          "missing_fraction": null,
-          "unparseable_fraction": null
+          "observed_paths": 3,
+          "verification_status_counts": {
+            "correct": 2,
+            "answer_missing": 1
+          },
+          "termination_counts": {
+            "eos": 3
+          },
+          "automatic_p": 0.6666666666666666,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.3333333333333333,
+          "unparseable_fraction": 0.0
         }
       },
-      "coupled_pairs": 0,
+      "coupled_pairs": 2,
       "paired_flips": {
-        "correct_to_correct": 0,
+        "correct_to_correct": 1,
         "failed_to_correct": 0,
         "correct_to_failed": 0,
-        "failed_to_failed": 0
+        "failed_to_failed": 1
       },
-      "paired_delta_p": null
+      "paired_delta_p": 0.0
     },
     "dataset/gsm8k": {
       "by_cap": {
         "512": {
           "planned_paths": 36,
-          "observed_paths": 0,
-          "verification_status_counts": {},
-          "termination_counts": {},
-          "automatic_p": null,
-          "eos_fraction": null,
-          "cap_fraction": null,
-          "missing_fraction": null,
-          "unparseable_fraction": null
+          "observed_paths": 3,
+          "verification_status_counts": {
+            "correct": 2,
+            "answer_missing": 1
+          },
+          "termination_counts": {
+            "eos": 3
+          },
+          "automatic_p": 0.6666666666666666,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.3333333333333333,
+          "unparseable_fraction": 0.0
         },
         "1024": {
           "planned_paths": 36,
-          "observed_paths": 0,
-          "verification_status_counts": {},
-          "termination_counts": {},
-          "automatic_p": null,
-          "eos_fraction": null,
-          "cap_fraction": null,
-          "missing_fraction": null,
-          "unparseable_fraction": null
+          "observed_paths": 3,
+          "verification_status_counts": {
+            "correct": 2,
+            "answer_missing": 1
+          },
+          "termination_counts": {
+            "eos": 3
+          },
+          "automatic_p": 0.6666666666666666,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.3333333333333333,
+          "unparseable_fraction": 0.0
         }
       },
-      "coupled_pairs": 0,
+      "coupled_pairs": 2,
       "paired_flips": {
-        "correct_to_correct": 0,
+        "correct_to_correct": 1,
         "failed_to_correct": 0,
         "correct_to_failed": 0,
-        "failed_to_failed": 0
+        "failed_to_failed": 1
       },
-      "paired_delta_p": null
+      "paired_delta_p": 0.0
     },
     "dataset/math": {
       "by_cap": {
@@ -1130,35 +1190,45 @@
       "by_cap": {
         "512": {
           "planned_paths": 4,
-          "observed_paths": 0,
-          "verification_status_counts": {},
-          "termination_counts": {},
-          "automatic_p": null,
-          "eos_fraction": null,
-          "cap_fraction": null,
-          "missing_fraction": null,
-          "unparseable_fraction": null
+          "observed_paths": 3,
+          "verification_status_counts": {
+            "correct": 2,
+            "answer_missing": 1
+          },
+          "termination_counts": {
+            "eos": 3
+          },
+          "automatic_p": 0.6666666666666666,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.3333333333333333,
+          "unparseable_fraction": 0.0
         },
         "1024": {
           "planned_paths": 4,
-          "observed_paths": 0,
-          "verification_status_counts": {},
-          "termination_counts": {},
-          "automatic_p": null,
-          "eos_fraction": null,
-          "cap_fraction": null,
-          "missing_fraction": null,
-          "unparseable_fraction": null
+          "observed_paths": 3,
+          "verification_status_counts": {
+            "correct": 2,
+            "answer_missing": 1
+          },
+          "termination_counts": {
+            "eos": 3
+          },
+          "automatic_p": 0.6666666666666666,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.3333333333333333,
+          "unparseable_fraction": 0.0
         }
       },
-      "coupled_pairs": 0,
+      "coupled_pairs": 2,
       "paired_flips": {
-        "correct_to_correct": 0,
+        "correct_to_correct": 1,
         "failed_to_correct": 0,
         "correct_to_failed": 0,
-        "failed_to_failed": 0
+        "failed_to_failed": 1
       },
-      "paired_delta_p": null
+      "paired_delta_p": 0.0
     },
     "prefix/gsm8k:train:main:2791/P1": {
       "by_cap": {
@@ -1742,35 +1812,45 @@
       "by_cap": {
         "512": {
           "planned_paths": 24,
-          "observed_paths": 0,
-          "verification_status_counts": {},
-          "termination_counts": {},
-          "automatic_p": null,
-          "eos_fraction": null,
-          "cap_fraction": null,
-          "missing_fraction": null,
-          "unparseable_fraction": null
+          "observed_paths": 3,
+          "verification_status_counts": {
+            "correct": 2,
+            "answer_missing": 1
+          },
+          "termination_counts": {
+            "eos": 3
+          },
+          "automatic_p": 0.6666666666666666,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.3333333333333333,
+          "unparseable_fraction": 0.0
         },
         "1024": {
           "planned_paths": 24,
-          "observed_paths": 0,
-          "verification_status_counts": {},
-          "termination_counts": {},
-          "automatic_p": null,
-          "eos_fraction": null,
-          "cap_fraction": null,
-          "missing_fraction": null,
-          "unparseable_fraction": null
+          "observed_paths": 3,
+          "verification_status_counts": {
+            "correct": 2,
+            "answer_missing": 1
+          },
+          "termination_counts": {
+            "eos": 3
+          },
+          "automatic_p": 0.6666666666666666,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.3333333333333333,
+          "unparseable_fraction": 0.0
         }
       },
-      "coupled_pairs": 0,
+      "coupled_pairs": 2,
       "paired_flips": {
-        "correct_to_correct": 0,
+        "correct_to_correct": 1,
         "failed_to_correct": 0,
         "correct_to_failed": 0,
-        "failed_to_failed": 0
+        "failed_to_failed": 1
       },
-      "paired_delta_p": null
+      "paired_delta_p": 0.0
     },
     "prefix_type/P1": {
       "by_cap": {
@@ -1844,35 +1924,45 @@
       "by_cap": {
         "512": {
           "planned_paths": 12,
-          "observed_paths": 0,
-          "verification_status_counts": {},
-          "termination_counts": {},
-          "automatic_p": null,
-          "eos_fraction": null,
-          "cap_fraction": null,
-          "missing_fraction": null,
-          "unparseable_fraction": null
+          "observed_paths": 3,
+          "verification_status_counts": {
+            "correct": 2,
+            "answer_missing": 1
+          },
+          "termination_counts": {
+            "eos": 3
+          },
+          "automatic_p": 0.6666666666666666,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.3333333333333333,
+          "unparseable_fraction": 0.0
         },
         "1024": {
           "planned_paths": 12,
-          "observed_paths": 0,
-          "verification_status_counts": {},
-          "termination_counts": {},
-          "automatic_p": null,
-          "eos_fraction": null,
-          "cap_fraction": null,
-          "missing_fraction": null,
-          "unparseable_fraction": null
+          "observed_paths": 3,
+          "verification_status_counts": {
+            "correct": 2,
+            "answer_missing": 1
+          },
+          "termination_counts": {
+            "eos": 3
+          },
+          "automatic_p": 0.6666666666666666,
+          "eos_fraction": 1.0,
+          "cap_fraction": 0.0,
+          "missing_fraction": 0.3333333333333333,
+          "unparseable_fraction": 0.0
         }
       },
-      "coupled_pairs": 0,
+      "coupled_pairs": 2,
       "paired_flips": {
-        "correct_to_correct": 0,
+        "correct_to_correct": 1,
         "failed_to_correct": 0,
         "correct_to_failed": 0,
-        "failed_to_failed": 0
+        "failed_to_failed": 1
       },
-      "paired_delta_p": null
+      "paired_delta_p": 0.0
     },
     "question/gsm8k:train:main:6413": {
       "by_cap": {

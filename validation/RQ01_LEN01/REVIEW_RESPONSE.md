@@ -6,7 +6,7 @@
 | --- | --- |
 | PRE01 原始数据、固定模型、题目及全部前缀 token | [原始数据索引](raw_data_index.json) · [CPU 预检](preflight.log) · [资产、上下文及独立标签](integration_summary.json) |
 | 有界预算、双 cap 种子、轨迹匹配、提前 EOS 及中断 | [协议](LEN01_PROTOCOL.md) · [运行入口](../../experiments/LEN01/run.py) · [测试](../../tests/test_len01.py) |
-| 真实配对、准确率翻转、成本、前沿和缺失 | [NOT_RUN 报告](LEN01_REPORT.md) · [配对核对](PAIRING_CHECK.md) · [144 项计划清单](paired_rollouts_audit.csv) |
+| 真实配对、准确率翻转、成本、前沿和缺失 | [实测及停止报告](LEN01_REPORT.md) · [配对核对](PAIRING_CHECK.md) · [6 条实测和 138 条缺失](paired_rollouts_audit.csv) |
 | CAL01 V0 主验证器及 V1 辅助接线 | [接线结果](VERIFIER_INTEGRATION_REPORT.md) · [schema](../../results/E001/dual_verification.schema.json) |
 | 共同题级 Bootstrap 和配对覆盖 | [跨 G 报告](NESTED_ANALYSIS_REPORT.md) · [CPU 合成结果](synthetic_nested.json) |
 | E001 资源情景及审批范围 | [最终候选](E001_FINAL_DESIGN_REVIEW.md) · [预算](resource_estimates.json) · [限制](LIMITATIONS.md) |

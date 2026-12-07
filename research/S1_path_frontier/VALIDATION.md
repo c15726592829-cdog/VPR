@@ -2,7 +2,7 @@
 
 ## LEN01 CPU 预检与 E001 接线
 
-Linux CPU 94 项通过，Windows 93 项通过及 1 项既有 POSIX 专属用例跳过。两处原 CFVO 数学核验通过。复核 18 个 PRE01 真实前缀及 288 条存量路径的 V0/V1 接线，合成数据核对四种嵌套规模及六种配对。LEN01 真实配对和 E001 均为 NOT_RUN。[LEN01 归档](../../validation/RQ01_LEN01/README.md)
+Linux CPU 94 项通过，Windows 93 项通过及 1 项既有 POSIX 专属用例跳过。两处原 CFVO 数学核验通过。复核 18 个 PRE01 真实前缀、288 条 PRE01 路径和 6 条 LEN01 路径的 V0/V1 接线，合成数据核对四种嵌套规模及六种配对。LEN01 在第 3 对分叉后停止，E001 为 NOT_RUN。[LEN01 归档](../../validation/RQ01_LEN01/README.md)
 
 ## CAL01 离线复算与回归
 

@@ -172,5 +172,5 @@
   "status": "UNAPPROVED",
   "scope": "Developer-set extrapolations, no GPU resource approval or guaranteed runtime.",
   "disk_note": "Observed LEN01 raw fan-out is a scale scenario. If LEN01 was not run, the evidence export adds the prior PRE01 disk scenarios separately.",
-  "LEN01": "NOT_RUN"
+  "LEN01": "EXECUTED_INCOMPLETE"
 }

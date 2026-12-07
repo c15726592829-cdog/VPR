@@ -1,13 +1,14 @@
 {
   "baseline_commit": "e011b877bf1a45cdf30d1b2cf8bb7eef45606824",
   "cpu_tested_commit": "92093431502816db390f37d201ad033fb431bfe9",
-  "actual_gpu_run_commit": null,
-  "LEN01": "NOT_RUN",
+  "actual_gpu_run_commit": "92093431502816db390f37d201ad033fb431bfe9",
+  "prior_cpu_only_archival_commit": "0c08ec8d99049f63367352b6e2bf1443b093c508",
+  "LEN01": "EXECUTED_INCOMPLETE",
   "E001": "NOT_RUN",
   "human_calibration": "PENDING",
   "config_sha256": "6b34461e765b22cf2fddf69c8247b0c7a75039ebdd8ff870468d84f4c095c9eb",
-  "hash_basis": "Canonical Git blob bytes; the manifest excludes itself.",
-  "new_or_updated_files_without_manifest": 54,
+  "hash_basis": "Canonical Git blob bytes; manifest excludes itself.",
+  "new_or_updated_files_without_manifest": 60,
   "historical_reference_files": 5,
   "files": {
     ".gitattributes": {
@@ -16,93 +17,93 @@
       "origin": "LEN01 research or audit documentation."
     },
     "CHANGELOG.md": {
-      "bytes": 2462,
-      "sha256": "77a493aa683b844b029a2612978e4beea32ca12983d48270eda7e8de730a1665",
+      "bytes": 2510,
+      "sha256": "c149bf07bb80a39af9d1f393015e9c02d7a45f195a750ca0955596e7f13299ed",
       "origin": "LEN01 research or audit documentation."
     },
     "PROJECT_STATUS.md": {
-      "bytes": 5251,
-      "sha256": "e05282871abdca172e40c7d9a89f6ef59c1715d58ee486f63f05b366e9b283f7",
+      "bytes": 5347,
+      "sha256": "15fe80df21cc4a5c70521659fcace5313b1261bbd10f88ac914288f4e2462bcb",
       "origin": "LEN01 research or audit documentation."
     },
     "experiments/CAL01/design.py": {
       "bytes": 6773,
       "sha256": "053cf6ce40fa94bf6ea5ab4fecc3a7ad16072150da84ce7ba815d54ed087179b",
-      "origin": "CPU-tested LEN01 or E001 source, schema, test or frozen candidate."
+      "origin": "LEN01 or E001 implementation, schema, test or documented candidate."
     },
     "experiments/CAL01/nested.py": {
       "bytes": 1022,
       "sha256": "c42f0cf710d8ea7943eed30f3bf945af4676f9fc67db75751550540821bc1ea0",
-      "origin": "CPU-tested LEN01 or E001 source, schema, test or frozen candidate."
+      "origin": "LEN01 or E001 implementation, schema, test or documented candidate."
     },
     "experiments/E001/config.yaml": {
       "bytes": 2621,
       "sha256": "f17411462944bbe11d237e0d2576681ef85211189a17f53794961facad3c478b",
-      "origin": "Historical dependency, retained in Git."
+      "origin": "Historical dependency retained in Git."
     },
     "experiments/E001/nested_pairs.py": {
       "bytes": 5482,
       "sha256": "61ef54e2f839818235afb7e373133746e8076773ffb45600cf549f09937d207a",
-      "origin": "CPU-tested LEN01 or E001 source, schema, test or frozen candidate."
+      "origin": "LEN01 or E001 implementation, schema, test or documented candidate."
     },
     "experiments/E001/run.py": {
       "bytes": 10607,
       "sha256": "d71ec2e3f081db5513aceb4e6a4b2f6ece3b02a6a49c1a12a2abfbde2668ef1e",
-      "origin": "CPU-tested LEN01 or E001 source, schema, test or frozen candidate."
+      "origin": "LEN01 or E001 implementation, schema, test or documented candidate."
     },
     "experiments/E001/verify_dual.py": {
       "bytes": 1703,
       "sha256": "a4dfd57e7fe2eaca258884bece2fbe5ddcd5b9e2e0c6b5d08de41338f5c3cd10",
-      "origin": "CPU-tested LEN01 or E001 source, schema, test or frozen candidate."
+      "origin": "LEN01 or E001 implementation, schema, test or documented candidate."
     },
     "experiments/LEN01/analyze.py": {
       "bytes": 10514,
       "sha256": "9b2d9b8fdec46752542419509ae8b21e3ff903ae3561ce82ac8c9d4c0f02144b",
-      "origin": "CPU-tested LEN01 or E001 source, schema, test or frozen candidate."
+      "origin": "LEN01 or E001 implementation, schema, test or documented candidate."
     },
     "experiments/LEN01/config.yaml": {
       "bytes": 285,
       "sha256": "6b34461e765b22cf2fddf69c8247b0c7a75039ebdd8ff870468d84f4c095c9eb",
-      "origin": "CPU-tested LEN01 or E001 source, schema, test or frozen candidate."
+      "origin": "LEN01 or E001 implementation, schema, test or documented candidate."
     },
     "experiments/LEN01/e001_final_candidate.yaml": {
-      "bytes": 1482,
-      "sha256": "c1c14d5587f8193c5d8b8fe460e16b30c738014ef9e519dc847ec7cf07bcc46c",
-      "origin": "CPU-tested LEN01 or E001 source, schema, test or frozen candidate."
+      "bytes": 1532,
+      "sha256": "c63b688775dfc2ab598d9e9e5f9d6a0b56712a218a5606f8a914d3708d7b7ebb",
+      "origin": "LEN01 or E001 implementation, schema, test or documented candidate."
     },
     "experiments/LEN01/evidence.py": {
       "bytes": 6246,
       "sha256": "1599e820128e98b6b5be70773cbfa40eb5ac68f24baf7de11eed187ea8643388",
-      "origin": "CPU-tested LEN01 or E001 source, schema, test or frozen candidate."
+      "origin": "LEN01 or E001 implementation, schema, test or documented candidate."
     },
     "experiments/LEN01/prepare.py": {
       "bytes": 7417,
       "sha256": "8815674438c6fbf6c88be110cbedb323cf589f8acce130e5ddad623feb1814e7",
-      "origin": "CPU-tested LEN01 or E001 source, schema, test or frozen candidate."
+      "origin": "LEN01 or E001 implementation, schema, test or documented candidate."
     },
     "experiments/LEN01/resources.py": {
       "bytes": 4279,
       "sha256": "87cf61f2905c1af9d6a69fb5894a3907de02ea8af7a94987ccdbaffa1ab06830",
-      "origin": "CPU-tested LEN01 or E001 source, schema, test or frozen candidate."
+      "origin": "LEN01 or E001 implementation, schema, test or documented candidate."
     },
     "experiments/LEN01/run.py": {
       "bytes": 12685,
       "sha256": "4ebe8baa24c954cdc49d25121c8c39911e3628586e0451bcfc7ad33690006dec",
-      "origin": "CPU-tested LEN01 or E001 source, schema, test or frozen candidate."
+      "origin": "LEN01 or E001 implementation, schema, test or documented candidate."
     },
     "experiments/LEN01/synthetic.py": {
       "bytes": 2987,
       "sha256": "2aa08067710cf7b7f5c5bc2497de44e1c0f5be28252f6f638a3007c5148a1539",
-      "origin": "CPU-tested LEN01 or E001 source, schema, test or frozen candidate."
+      "origin": "LEN01 or E001 implementation, schema, test or documented candidate."
     },
     "experiments/PRE01/authorization.py": {
       "bytes": 2526,
       "sha256": "ca78d3f687730f3c33e603806a1d967186d4d2fcac60ac32c24ffe5bfcdb7a76",
-      "origin": "CPU-tested LEN01 or E001 source, schema, test or frozen candidate."
+      "origin": "LEN01 or E001 implementation, schema, test or documented candidate."
     },
     "research/S1_path_frontier/E001_PROTOCOL_CANDIDATE_v2.md": {
-      "bytes": 5400,
-      "sha256": "78fdf489ab21e9a0f497936d6268cecef90d1d5656f3a06253301c554b2f9f36",
+      "bytes": 5143,
+      "sha256": "dab6a8360a33c659e80f233b12650887b857e5869331090a1246974536323f84",
       "origin": "LEN01 research or audit documentation."
     },
     "research/S1_path_frontier/E001_STATISTICAL_ANALYSIS_PLAN.md": {
@@ -111,38 +112,38 @@
       "origin": "LEN01 research or audit documentation."
     },
     "research/S1_path_frontier/VALIDATION.md": {
-      "bytes": 6398,
-      "sha256": "77dd1ba4b77d5e73f726c8fee430412a8e0161e0319ee417aea50bc3ec1e7195",
+      "bytes": 6431,
+      "sha256": "4aa58ed843ae9df7f5fcac65b736401351206e0552c7b0a76ad5826e97a600fb",
       "origin": "LEN01 research or audit documentation."
     },
     "results/E001/dual_verification.schema.json": {
       "bytes": 2232,
       "sha256": "8546b3cc8b0a824fbcd97f5c86beea191caab48464b089bf647ecc119dc36a79",
-      "origin": "CPU-tested LEN01 or E001 source, schema, test or frozen candidate."
+      "origin": "LEN01 or E001 implementation, schema, test or documented candidate."
     },
     "tests/test_len01.py": {
       "bytes": 11524,
       "sha256": "0b17f2fd84219d47e64ac67bb18936b926195809167ee9f0ffa24db2c762c923",
-      "origin": "CPU-tested LEN01 or E001 source, schema, test or frozen candidate."
+      "origin": "LEN01 or E001 implementation, schema, test or documented candidate."
     },
     "validation/CFVO_v4.1_math_check.py": {
       "bytes": 3219,
       "sha256": "1aedee8cc20628fddebbe54c609fd588e3c3459ab1f108b6d6f6c8654e5e202b",
-      "origin": "Historical dependency, retained in Git."
+      "origin": "Historical dependency retained in Git."
     },
     "validation/RQ01_CAL01/APPROVAL_DECISION.md": {
       "bytes": 1897,
       "sha256": "1792740abd2162fe5d269845346c002e3e6629a9c98cb541c6e15bfaa68fec96",
-      "origin": "Historical dependency, retained in Git."
+      "origin": "Historical dependency retained in Git."
     },
     "validation/RQ01_CAL01/pre01_rollouts_audit.csv": {
       "bytes": 29330,
       "sha256": "0445d6958e70b779f305b07f6838dbb5f602e96fbf8f359d6237b15db55235f6",
-      "origin": "Historical dependency, retained in Git."
+      "origin": "Historical dependency retained in Git."
     },
     "validation/RQ01_LEN01/E001_FINAL_DESIGN_REVIEW.md": {
-      "bytes": 2282,
-      "sha256": "a54fa855ba02f72056621044e60f1769ab8364335a2a32de7da9deb6b976f10a",
+      "bytes": 2396,
+      "sha256": "3bc5cc06f78776c588af8355c297f82821445f3d5f760b86bdfe716668c65746",
       "origin": "LEN01 research or audit documentation."
     },
     "validation/RQ01_LEN01/LEN01_PROTOCOL.md": {
@@ -151,13 +152,13 @@
       "origin": "LEN01 research or audit documentation."
     },
     "validation/RQ01_LEN01/LEN01_REPORT.md": {
-      "bytes": 1483,
-      "sha256": "ff93ef2d34be1113ae4f555a416e70520d2bdcb9626d29e0596aa399d714473f",
+      "bytes": 2246,
+      "sha256": "0da69b2808c82663cdd6c602bd4f6e929179c9a6db7f1c7ae34f93f3f3f7b98e",
       "origin": "LEN01 research or audit documentation."
     },
     "validation/RQ01_LEN01/LIMITATIONS.md": {
-      "bytes": 866,
-      "sha256": "c7d0fe6aed5480f918bf6a6f3da1d525253f69876dbb22f0f5bbbfba1d6cb538",
+      "bytes": 1066,
+      "sha256": "2b34fc1f74384b7c488fa7c6f764bd02c039bfcf67a352423b87c3803999a654",
       "origin": "LEN01 research or audit documentation."
     },
     "validation/RQ01_LEN01/NESTED_ANALYSIS_REPORT.md": {
@@ -166,144 +167,174 @@
       "origin": "LEN01 research or audit documentation."
     },
     "validation/RQ01_LEN01/PAIRING_CHECK.md": {
-      "bytes": 788,
-      "sha256": "f0f720c6d0775bcff3b2cff357b63a979855b3e582e79c31e8ec78aaa85ce01b",
+      "bytes": 1425,
+      "sha256": "d545f4e2829618b5b01eed0e9976fd571f512f7da045cd40dad1d830c8a81a97",
       "origin": "LEN01 research or audit documentation."
     },
     "validation/RQ01_LEN01/README.md": {
-      "bytes": 2289,
-      "sha256": "9b6721a5e20a00310f67c2b1b862c7bf003c687a30ba4f1de6c5bf796aa6b223",
+      "bytes": 2758,
+      "sha256": "bf0be6448e465791da25a95338dda6aa401408e29bd4ea5044e9bbdc51ecc4fe",
       "origin": "LEN01 research or audit documentation."
     },
     "validation/RQ01_LEN01/REVIEW_RESPONSE.md": {
-      "bytes": 1400,
-      "sha256": "045d9520e169fb5731326417b9a5989e12ba5d9bb5b9b45f706a796e71ec687d",
+      "bytes": 1416,
+      "sha256": "291d8c5f88c8b0bb9833daaf5847a81e3f768c72662f5906ce3e7496e69b9ddf",
       "origin": "LEN01 research or audit documentation."
     },
     "validation/RQ01_LEN01/VERIFIER_INTEGRATION_REPORT.md": {
-      "bytes": 1196,
-      "sha256": "40478233d810143129194ee41ea0ca633ebd707307196a04c141a2a3892dccc5",
+      "bytes": 1287,
+      "sha256": "2c92ab5d9a895292a8ee67f357f66cad0afdfe9675553d617ffbcf98364f476e",
       "origin": "LEN01 research or audit documentation."
     },
     "validation/RQ01_LEN01/accuracy_comparison.json": {
-      "bytes": 58051,
-      "sha256": "552ef67162cf409d2853999bfcde3bfb77a48b97241d1b6c7ab677a9d400658d",
-      "origin": "LEN01 CPU preflight, real PRE01 replay, planned missing rows, or named synthetic validation. No real LEN01 trajectories."
+      "bytes": 59943,
+      "sha256": "390e52167602c6ffbed89b5c9279d7b73dc3bd4c990231aee185a1990252aa21",
+      "origin": "LEN01 archived real partial execution, CPU preflight, historical evidence or identified synthetic check."
+    },
+    "validation/RQ01_LEN01/authorization_summary.json": {
+      "bytes": 599,
+      "sha256": "294149bbb0444626a92a49f87cdebdef049e03ce6e5b8c4283b9bd3260c3db4d",
+      "origin": "LEN01 archived real partial execution, CPU preflight, historical evidence or identified synthetic check."
     },
     "validation/RQ01_LEN01/cost_summary.json": {
-      "bytes": 122263,
-      "sha256": "3c3877400aeb2640ec9fc1eb2bcafb15ccaead64c4d550f80fa6dd07f69fe069",
-      "origin": "LEN01 CPU preflight, real PRE01 replay, planned missing rows, or named synthetic validation. No real LEN01 trajectories."
+      "bytes": 122825,
+      "sha256": "1c30bb29ec59f576822693eaeec3856a3d2c1fa292bc7872c924142b184d854a",
+      "origin": "LEN01 archived real partial execution, CPU preflight, historical evidence or identified synthetic check."
     },
     "validation/RQ01_LEN01/environment.json": {
-      "bytes": 794,
-      "sha256": "1c00b159f51c1eac7013f0393ec81806db757283208363cf3adcd00ef84bee28",
-      "origin": "LEN01 CPU preflight, real PRE01 replay, planned missing rows, or named synthetic validation. No real LEN01 trajectories."
+      "bytes": 1023,
+      "sha256": "ef519e6d889250a3ec8ec07a7d5349894f6b6f1b75083ecd769f0963c5ccd0b4",
+      "origin": "LEN01 archived real partial execution, CPU preflight, historical evidence or identified synthetic check."
     },
     "validation/RQ01_LEN01/export.log": {
       "bytes": 53,
-      "sha256": "c00f0ae30ad63297c3846db32b166537134f91da823a6c6a51efffe21d60f072",
-      "origin": "Captured output or execution gate record; paths sanitized."
+      "sha256": "fb02c9868bd87ce659ae6cca18d62f4dcf1ce2e3fa37688d54aaa5cbf903b561",
+      "origin": "Execution, CPU test or audit output. Private paths removed."
     },
     "validation/RQ01_LEN01/frontier_summary.json": {
-      "bytes": 34697,
-      "sha256": "2607bc7116094e91fc49fa09b5485951ad997e72fc210fbf19eb71e710f9b95c",
-      "origin": "LEN01 CPU preflight, real PRE01 replay, planned missing rows, or named synthetic validation. No real LEN01 trajectories."
+      "bytes": 42306,
+      "sha256": "e32ce12d6182b97ab820976cb88707dec70bb7ce415641e35a4c82c4b574a642",
+      "origin": "LEN01 archived real partial execution, CPU preflight, historical evidence or identified synthetic check."
     },
     "validation/RQ01_LEN01/generation.log": {
-      "bytes": 247,
-      "sha256": "3d9d776e6e6b3092d20381096db027508ba13f0a871c982cfbcabdbb9c9a039d",
-      "origin": "Captured output or execution gate record; paths sanitized."
+      "bytes": 1167,
+      "sha256": "cc35821365aa5f4573e5ef1170f0e440ea642d3f6a592d91e793d16b1ead8c12",
+      "origin": "Execution, CPU test or audit output. Private paths removed."
     },
     "validation/RQ01_LEN01/integration_summary.json": {
       "bytes": 5884,
       "sha256": "77c864f58305157d268bcaf4c65f5eca88ac934d808df6c524915947dfd7b144",
-      "origin": "LEN01 CPU preflight, real PRE01 replay, planned missing rows, or named synthetic validation. No real LEN01 trajectories."
+      "origin": "LEN01 archived real partial execution, CPU preflight, historical evidence or identified synthetic check."
     },
     "validation/RQ01_LEN01/local_development.log": {
       "bytes": 111,
       "sha256": "908fa536fb836db4a510a62c0c616f454f0eced7ce4a0d11e885d7d9424c4547",
-      "origin": "Captured output or execution gate record; paths sanitized."
+      "origin": "Execution, CPU test or audit output. Private paths removed."
     },
     "validation/RQ01_LEN01/math_check.log": {
       "bytes": 413,
       "sha256": "4d6a34d5a917af6852725d8be83081bb9daaddf8974e5860f890698fc1db09df",
-      "origin": "Captured output or execution gate record; paths sanitized."
+      "origin": "Execution, CPU test or audit output. Private paths removed."
     },
     "validation/RQ01_LEN01/paired_rollouts_audit.csv": {
-      "bytes": 17484,
-      "sha256": "8940eb3d3004bee2ee4ded152557712213f65c4878d2912200638fac9650b0cd",
-      "origin": "LEN01 CPU preflight, real PRE01 replay, planned missing rows, or named synthetic validation. No real LEN01 trajectories."
+      "bytes": 16838,
+      "sha256": "c3e6670eb4cdfd4bdfff4db03235dfbd3b6093f00d4384ba6ce3b34be2f42385",
+      "origin": "LEN01 archived real partial execution, CPU preflight, historical evidence or identified synthetic check."
     },
     "validation/RQ01_LEN01/pairing_summary.json": {
-      "bytes": 309,
-      "sha256": "474810bdb96f93851ab1a233fc67552d1261dbf57a0fa62e69d7cc59b7b6f0e4",
-      "origin": "LEN01 CPU preflight, real PRE01 replay, planned missing rows, or named synthetic validation. No real LEN01 trajectories."
+      "bytes": 480,
+      "sha256": "aef31dec4be8cfc903d4b47b482c2b06f5e0fe126d6b6ffa3f066a85bd81247b",
+      "origin": "LEN01 archived real partial execution, CPU preflight, historical evidence or identified synthetic check."
     },
     "validation/RQ01_LEN01/performance.json": {
-      "bytes": 54,
-      "sha256": "21fbc11de06e1cf11e74fe36357ea96c979be7e85a86d0195e5ef62453cd3885",
-      "origin": "LEN01 CPU preflight, real PRE01 replay, planned missing rows, or named synthetic validation. No real LEN01 trajectories."
+      "bytes": 1541,
+      "sha256": "c5f688e833f23cfcc6e4e9b9cf5d81e5d441fcb0e3d2ec13f33dd7ad54c09023",
+      "origin": "LEN01 archived real partial execution, CPU preflight, historical evidence or identified synthetic check."
     },
     "validation/RQ01_LEN01/preflight.log": {
       "bytes": 86,
       "sha256": "d47a64afda67c5b498224cc02a6ea9828a71a15c0f7860813b5ff9b12c69113d",
-      "origin": "Captured output or execution gate record; paths sanitized."
+      "origin": "Execution, CPU test or audit output. Private paths removed."
     },
     "validation/RQ01_LEN01/pytest.log": {
       "bytes": 10321,
       "sha256": "3e01a5564437d3d88c6ea5ef69693d1c7d9c88a51b34f7b257e1b693048907d5",
-      "origin": "Captured output or execution gate record; paths sanitized."
+      "origin": "Execution, CPU test or audit output. Private paths removed."
     },
     "validation/RQ01_LEN01/raw_data_index.json": {
-      "bytes": 1891,
-      "sha256": "fc031832d9a4ecd93a825bd85ca83404aec27158e6ecb7ee46912db28291c1f2",
-      "origin": "LEN01 CPU preflight, real PRE01 replay, planned missing rows, or named synthetic validation. No real LEN01 trajectories."
+      "bytes": 5306,
+      "sha256": "8e83c7441799b7cbfb668912a96d90944853e8132e7bb5e6a30b262662212bec",
+      "origin": "LEN01 archived real partial execution, CPU preflight, historical evidence or identified synthetic check."
+    },
+    "validation/RQ01_LEN01/real_run_recheck.json": {
+      "bytes": 4726,
+      "sha256": "0274fdf9128107e74ddc37c09fa15a7d7396df5b51fc5479c585fa4a00375ea2",
+      "origin": "LEN01 archived real partial execution, CPU preflight, historical evidence or identified synthetic check."
+    },
+    "validation/RQ01_LEN01/recheck.log": {
+      "bytes": 103,
+      "sha256": "1721e84005934d682b891c0867a1a1221ffc22cfe55b3262637c62d7c4a63c9e",
+      "origin": "Execution, CPU test or audit output. Private paths removed."
+    },
+    "validation/RQ01_LEN01/recheck_run.py": {
+      "bytes": 7980,
+      "sha256": "4aeb327d9b178afdffd79d5e9fea206f91a14f760d42e79ac3b3292d3f1458e6",
+      "origin": "LEN01 research or audit documentation."
+    },
+    "validation/RQ01_LEN01/recompute_table.py": {
+      "bytes": 1132,
+      "sha256": "4b03df69d0d40c7ca3a587aed5d7dc659fa820c48d810aa6c8db361ca8e9988e",
+      "origin": "LEN01 research or audit documentation."
     },
     "validation/RQ01_LEN01/reproduction_commands.md": {
-      "bytes": 3564,
-      "sha256": "9290947c53330ed4750605178eb4cf22081faf5ab6d7bd952cd27c1666e5e704",
+      "bytes": 3756,
+      "sha256": "69c21cc5a0a862c2b0488202a6004f5e60323c90dfe8886c50f4a323fd455872",
       "origin": "LEN01 research or audit documentation."
     },
     "validation/RQ01_LEN01/resource_estimates.json": {
-      "bytes": 7072,
-      "sha256": "bb35d7a7dd9912d7bca8feb4b21a5652b0bae5cddd67792d9b14a3e7ee33a4ee",
-      "origin": "LEN01 CPU preflight, real PRE01 replay, planned missing rows, or named synthetic validation. No real LEN01 trajectories."
+      "bytes": 7084,
+      "sha256": "a5ddf7838ec100ab4956ce1e6e0a959a060c6a2f408f01e24eb0f2f82befed7c",
+      "origin": "LEN01 archived real partial execution, CPU preflight, historical evidence or identified synthetic check."
+    },
+    "validation/RQ01_LEN01/sampling_review.log": {
+      "bytes": 1268,
+      "sha256": "dea00b14bf9d4e5627f00ad2626acf0d2b102700d27b0423da197f0bedb55b35",
+      "origin": "Execution, CPU test or audit output. Private paths removed."
     },
     "validation/RQ01_LEN01/standalone_audit_check.log": {
-      "bytes": 104,
-      "sha256": "8740153497ae50ac67a26fafab36f9257cdff6c8d64249901457cdd588cf7fa2",
-      "origin": "Captured output or execution gate record; paths sanitized."
+      "bytes": 132,
+      "sha256": "477053600bde6d8d7f8c1b5a75553ca6e9348c67aed3699e0ddc344569739cf5",
+      "origin": "Execution, CPU test or audit output. Private paths removed."
     },
     "validation/RQ01_LEN01/synthetic.log": {
       "bytes": 93,
       "sha256": "cf004cc4344c50ab46b4b83560c3deff57e3e5dc78edacf44a7cacd4e8bd8bc6",
-      "origin": "Captured output or execution gate record; paths sanitized."
+      "origin": "Execution, CPU test or audit output. Private paths removed."
     },
     "validation/RQ01_LEN01/synthetic_nested.json": {
       "bytes": 28393,
       "sha256": "f03681709d7a389f340590cad09e4a0621c456be33bcc659e5945fdbc53c2595",
-      "origin": "LEN01 CPU preflight, real PRE01 replay, planned missing rows, or named synthetic validation. No real LEN01 trajectories."
+      "origin": "LEN01 archived real partial execution, CPU preflight, historical evidence or identified synthetic check."
     },
     "validation/RQ01_LEN01/truncation_summary.json": {
-      "bytes": 48391,
-      "sha256": "d08bc57b79acd6de2d8f75678fc34614d8aa1a0f853e05f39999421f7e4172b3",
-      "origin": "LEN01 CPU preflight, real PRE01 replay, planned missing rows, or named synthetic validation. No real LEN01 trajectories."
+      "bytes": 50263,
+      "sha256": "27e4e6f8722fadc6b96b1627b38e9f71dc97dbaf445041e67dc02b4ae69c31ea",
+      "origin": "LEN01 archived real partial execution, CPU preflight, historical evidence or identified synthetic check."
     },
     "validation/RQ01_LEN01/windows_math_check.log": {
       "bytes": 412,
       "sha256": "a2428b57b3599245384cbfc695d496e0720f200cc64385613c9376b3ba2b5e0f",
-      "origin": "Captured output or execution gate record; paths sanitized."
+      "origin": "Execution, CPU test or audit output. Private paths removed."
     },
     "validation/RQ01_LEN01/windows_pytest.log": {
       "bytes": 10459,
       "sha256": "7a415679afd601ecdc34b392d45da4a89f9a33cbf11bacb665eed78f57324048",
-      "origin": "Captured output or execution gate record; paths sanitized."
+      "origin": "Execution, CPU test or audit output. Private paths removed."
     },
     "validation/RQ01_PRE01/raw_data_index.json": {
       "bytes": 122915,
       "sha256": "6fd2d9bb65e50dd42978510f31690c0c64faca9c5c8a1c28ebe2d9fbaff85b5c",
-      "origin": "Historical dependency, retained in Git."
+      "origin": "Historical dependency retained in Git."
     }
   }
 }

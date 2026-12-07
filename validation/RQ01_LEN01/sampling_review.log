@@ -1,0 +1,23 @@
+CPU inspection of the exact installed generation path. No generation invoked.
+Runtime versions: 2.13.0+cu130
+FrozenReference
+if not prefix or len(prefix) + decoding["max_new_tokens"] > self.model.config.max_position_embeddings:
+torch.manual_seed(seed)
+max_new_tokens=decoding["max_new_tokens"],
+result = self.model.generate(
+use_model_defaults=False,
+if not eos and len(result) != decoding["max_new_tokens"]:
+GenerationMixin._sample
+logits_processor: LogitsProcessorList,
+stopping_criteria: StoppingCriteriaList,
+logits_processor (`LogitsProcessorList`):
+stopping_criteria (`StoppingCriteriaList`):
+has_eos_stopping_criteria = any(hasattr(criteria, "eos_token_id") for criteria in stopping_criteria)
+next_token_scores = logits_processor(input_ids, next_token_logits)
+next_tokens = torch.multinomial(probs, num_samples=1).squeeze(1)
+if has_eos_stopping_criteria:
+unfinished_sequences = unfinished_sequences & ~stopping_criteria(input_ids, scores)
+Generation defaults relevant to cap coupling: {'min_length': 0, 'min_new_tokens': None, 'forced_bos_token_id': None, 'forced_eos_token_id': None, 'cache_implementation': None, 'max_time': None, 'max_new_tokens': 512}
+Run did not record per-step logits or RNG states. Divergence root cause remains unresolved.
+
+exit_code=0

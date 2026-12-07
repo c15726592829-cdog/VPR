@@ -1,0 +1,163 @@
+{
+  "status": "PASS",
+  "actual_run_commit": "92093431502816db390f37d201ad033fb431bfe9",
+  "config_sha256": "6b34461e765b22cf2fddf69c8247b0c7a75039ebdd8ff870468d84f4c095c9eb",
+  "generation_completed": false,
+  "raw_files_hashed_excluding_completion": 18,
+  "raw_logical_bytes_excluding_completion": 121026,
+  "raw_inventory_basis": "post-stop immutable artifact snapshot",
+  "contexts_verdicts_and_ledger_matches_by_cap": {
+    "512": 3,
+    "1024": 3
+  },
+  "automatic_binary_verdict_disagreements_by_cap": {
+    "512": 1,
+    "1024": 1
+  },
+  "observed_pairs": 3,
+  "coupled_pairs": 2,
+  "coupling_failures": [
+    {
+      "dataset": "gsm8k",
+      "question_id": "gsm8k:train:main:2791",
+      "prefix_id": "P0",
+      "pair_id": "len01-45d46cb0e6e7fb46",
+      "pair_seed": 5031766190723693382,
+      "pair_index": 2,
+      "token_prefix_match": false,
+      "matched_token_count": 185,
+      "short_tokens": 280,
+      "early_eos": true,
+      "early_eos_full_match": false,
+      "coupled": false,
+      "first_difference_1_based": 186,
+      "mismatch_reason": "divergent_token",
+      "divergent_token_ids": [
+        369,
+        421
+      ],
+      "same_seed": true,
+      "same_prefix_ids": true,
+      "decoding_difference": {
+        "max_new_tokens": [
+          512,
+          1024
+        ]
+      },
+      "root_cause": "UNRESOLVED"
+    }
+  ],
+  "observed_stage_performance": {
+    "512": {
+      "requests": 3,
+      "completed": 3,
+      "verified_paths": 3,
+      "new_tokens": 732,
+      "prefill_tokens": 357,
+      "generation_seconds": 22.003787249326706,
+      "tokens_per_second": 33.26700043522728
+    },
+    "1024": {
+      "requests": 3,
+      "completed": 3,
+      "verified_paths": 3,
+      "new_tokens": 774,
+      "prefill_tokens": 357,
+      "generation_seconds": 12.326309353113174,
+      "tokens_per_second": 62.79251784351136
+    }
+  },
+  "sample_selection": "First pair in frozen plan order for each observed coupling status and V0 transition",
+  "text_free_real_samples": [
+    {
+      "pair_id": "len01-377fca3396061442",
+      "dataset": "gsm8k",
+      "question_id": "gsm8k:train:main:2791",
+      "prefix_id": "P0",
+      "pair_seed": 3999137317037413442,
+      "by_cap": {
+        "512": {
+          "token_sequence_sha256": "85601787fccf8445d81443532c24833645ac4297abe8817790444d522d7e9b4a",
+          "generated_tokens": 234,
+          "finish_reason": "eos",
+          "verifiers": {
+            "V0": {
+              "version": "V0",
+              "correct": true,
+              "verification_status": "correct"
+            },
+            "V1": {
+              "version": "CAL01-V1.0",
+              "correct": true,
+              "verification_status": "correct"
+            }
+          }
+        },
+        "1024": {
+          "token_sequence_sha256": "85601787fccf8445d81443532c24833645ac4297abe8817790444d522d7e9b4a",
+          "generated_tokens": 234,
+          "finish_reason": "eos",
+          "verifiers": {
+            "V0": {
+              "version": "V0",
+              "correct": true,
+              "verification_status": "correct"
+            },
+            "V1": {
+              "version": "CAL01-V1.0",
+              "correct": true,
+              "verification_status": "correct"
+            }
+          }
+        }
+      },
+      "token_prefix_match": true,
+      "early_eos_full_match": true
+    },
+    {
+      "pair_id": "len01-45d46cb0e6e7fb46",
+      "dataset": "gsm8k",
+      "question_id": "gsm8k:train:main:2791",
+      "prefix_id": "P0",
+      "pair_seed": 5031766190723693382,
+      "by_cap": {
+        "512": {
+          "token_sequence_sha256": "163dfb387bcc348f3678d332eb53575042a3b81b38b4829cbfb01bb70159631e",
+          "generated_tokens": 280,
+          "finish_reason": "eos",
+          "verifiers": {
+            "V0": {
+              "version": "V0",
+              "correct": true,
+              "verification_status": "correct"
+            },
+            "V1": {
+              "version": "CAL01-V1.0",
+              "correct": true,
+              "verification_status": "correct"
+            }
+          }
+        },
+        "1024": {
+          "token_sequence_sha256": "eda7c823a463d350e33f7ec60183348a164bb664915ce5b6b26ecb25b624af41",
+          "generated_tokens": 322,
+          "finish_reason": "eos",
+          "verifiers": {
+            "V0": {
+              "version": "V0",
+              "correct": true,
+              "verification_status": "correct"
+            },
+            "V1": {
+              "version": "CAL01-V1.0",
+              "correct": true,
+              "verification_status": "correct"
+            }
+          }
+        }
+      },
+      "token_prefix_match": false,
+      "early_eos_full_match": false
+    }
+  ]
+}

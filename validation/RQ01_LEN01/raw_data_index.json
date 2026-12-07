@@ -1,7 +1,82 @@
 {
-  "status": "NOT_RUN",
-  "actual_run_commit": null,
-  "files": {},
+  "status": "EXECUTED_INCOMPLETE",
+  "actual_run_commit": "92093431502816db390f37d201ad033fb431bfe9",
+  "config_sha256": "6b34461e765b22cf2fddf69c8247b0c7a75039ebdd8ff870468d84f4c095c9eb",
+  "files": {
+    "invocations/2e193b40f13149f7945a4737a147e616.json": {
+      "bytes": 769,
+      "sha256": "364df65d1ae490f6e96dfd46f5c051380cdd24dd38dd8dc329614823e8a47638"
+    },
+    "pairs/len01-0bc077db2d422e0a.json": {
+      "bytes": 19184,
+      "sha256": "413434581a0ee2ba8cd29d97e189777c1558b6e3102a2426d9c56cb307cf1c0c"
+    },
+    "pairs/len01-377fca3396061442.json": {
+      "bytes": 20124,
+      "sha256": "036fbd60d9dba925d2abe59b0ed4baafa72702995820d5a0b9352a9984c68f7f"
+    },
+    "pairs/len01-45d46cb0e6e7fb46.json": {
+      "bytes": 23390,
+      "sha256": "880a0471faf3e1e7331fe0763e0f223a9450b62271e9607efb34ee03b9841fe8"
+    },
+    "plan.json": {
+      "bytes": 15608,
+      "sha256": "38846e666fdac3609aa7fddbbdeba3087384b6cd49087d978ec36040ed8698a1"
+    },
+    "request_ledger/1024/3999137317037413442.request.json": {
+      "bytes": 1807,
+      "sha256": "6c917676002dc6f0059bbfceb10acb1bf07d6a9eebc379ae27a9339b8473dc85"
+    },
+    "request_ledger/1024/3999137317037413442.result.json": {
+      "bytes": 3798,
+      "sha256": "2efd390a797cc963c028800f45b7d72d148dbeab9b881fe63ebda3d9c7245e9c"
+    },
+    "request_ledger/1024/5031766190723693382.request.json": {
+      "bytes": 1807,
+      "sha256": "efad1b4b7c0c989826ae3bbf3400966c2e92e8b0306c5867e91efc52b2b8ae67"
+    },
+    "request_ledger/1024/5031766190723693382.result.json": {
+      "bytes": 5122,
+      "sha256": "ada37851794fb054271118965c715e829bed4f0d5e0a9d41bea0f5e8cc79e490"
+    },
+    "request_ledger/1024/846808513186508298.request.json": {
+      "bytes": 1806,
+      "sha256": "9a5577b605fa92461396d0d97271909d10c49628a894e6cbb68ddb1fb1b41c2c"
+    },
+    "request_ledger/1024/846808513186508298.result.json": {
+      "bytes": 3518,
+      "sha256": "6c926cc989e88a5be72d8e924594656f6f8e5e6d35ffb7a304609f07f45e5610"
+    },
+    "request_ledger/512/3999137317037413442.request.json": {
+      "bytes": 1805,
+      "sha256": "225b06a9bc15bea4dfa13b1cbea34ef31cfe8f10d759f0860bf37afc2d063dcf"
+    },
+    "request_ledger/512/3999137317037413442.result.json": {
+      "bytes": 3797,
+      "sha256": "a1560fbe9db3dda61fa73750e7ad6c014ce0b8ca842dc930f19f8a768ac92ef2"
+    },
+    "request_ledger/512/5031766190723693382.request.json": {
+      "bytes": 1806,
+      "sha256": "3916da04bf96c6e4da17eec5982dbb924357a903130861db393d8d2274706ee9"
+    },
+    "request_ledger/512/5031766190723693382.result.json": {
+      "bytes": 4470,
+      "sha256": "7719dba3e2232ed6c103d302b442308a0301b56ae000de243a9e50826cb03dae"
+    },
+    "request_ledger/512/846808513186508298.request.json": {
+      "bytes": 1805,
+      "sha256": "32bd926d3a3b8aeefcd953e4d94efe8caf3b5bb8df3bf79314db2aa52b46d603"
+    },
+    "request_ledger/512/846808513186508298.result.json": {
+      "bytes": 3518,
+      "sha256": "0e0a3d204f22d2c743a56811e12b8d4bfb8f8159c69a2cd3792e6a3d8e466ac2"
+    },
+    "run_manifest.json": {
+      "bytes": 6892,
+      "sha256": "9f70271386f4c87fdf0c6764df170742a6899deb43d2a4cb5e8324a12dcfe05a"
+    }
+  },
+  "source": "Authorized model196 VPR LEN01 run directory",
   "PRE01_read_only_source": {
     "status": "PASS",
     "archive_commit": "11faecca1183c37ca0add04eabf2821517b4209d",
@@ -45,5 +120,10 @@
     "all_file_checksums": "../RQ01_PRE01/raw_data_index.json",
     "source": "$VPR_ROOT/results/PRE01/pre01-gpu-001 on model196 over authorized SSH"
   },
-  "verified_prefix_file_sha256": "88f4b2f42262fb3aaaca66a5721ac8320d8708efaaf5e2d73667b0112f091ddd"
+  "verified_prefix_file_sha256": "88f4b2f42262fb3aaaca66a5721ac8320d8708efaaf5e2d73667b0112f091ddd",
+  "run_id": "len01-gpu-001",
+  "raw_data_root": "$VPR_ROOT/results/LEN01/len01-gpu-001",
+  "indexed_without_completion": 18,
+  "access": "authorized server project directory via authenticated SSH",
+  "configured_execution_status": "EXECUTED_INCOMPLETE"
 }

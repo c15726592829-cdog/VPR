@@ -14,7 +14,7 @@
   "config_sha256": "6b34461e765b22cf2fddf69c8247b0c7a75039ebdd8ff870468d84f4c095c9eb",
   "cpu_cuda_visibility": "",
   "replay_status": "PASS",
-  "LEN01": "NOT_RUN",
+  "LEN01": "EXECUTED_INCOMPLETE",
   "windows_cpu_tests": {
     "platform": "Windows",
     "python": "3.12.16",
@@ -28,5 +28,13 @@
       "pyarrow": "21.0.0"
     },
     "CUDA_VISIBLE_DEVICES": "-1"
+  },
+  "GPU_runtime": {
+    "allocated_memory_limit_bytes": 8589934592,
+    "package_torch": "2.13.0+cu130",
+    "torch_cuda": "13.0",
+    "device_name": "NVIDIA H20-3e",
+    "physical_index": 6,
+    "model196": true
   }
 }

@@ -2,7 +2,7 @@
 
 ## 2026-12-07 · VPR-RQ01-LEN01
 
-- 建立独立的 512/1024 配对入口、阶段账本、token 耦合停止条件及文本最小化归档。CPU 预检通过，GPU 授权待取得，LEN01 为 NOT_RUN。
+- 建立独立的 512/1024 配对入口、阶段账本、token 耦合停止条件及去文本归档。CPU 预检通过。GPU 授权后完成 6 次请求，第 3 对分叉触发停止，LEN01 为 EXECUTED_INCOMPLETE。
 - 接入 E001 的 V0 主判、CAL01-V1.0 辅助判和完整 assistant 上下文，用 288 条 PRE01 存量续写复核。新增跨 G 共同题级 Bootstrap 和配对覆盖。
 - 归档预算、最终候选、CPU 测试及复现材料。E001 保持 draft / NOT_RUN。
 

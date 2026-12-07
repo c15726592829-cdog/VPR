@@ -1,35 +1,35 @@
 {
-  "LEN01": "NOT_RUN",
+  "LEN01": "EXECUTED_INCOMPLETE",
   "human_calibration": "PENDING",
   "V0": {
     "by_budget": {
       "0.01": {
         "planned_prefixes": 18,
-        "estimable_512": 0,
-        "estimable_1024": 0,
-        "shared_estimable": 0,
-        "mean_gain_delta_on_shared": null
+        "estimable_512": 1,
+        "estimable_1024": 1,
+        "shared_estimable": 1,
+        "mean_gain_delta_on_shared": 2.69145681139824
       },
       "0.05": {
         "planned_prefixes": 18,
-        "estimable_512": 0,
-        "estimable_1024": 0,
-        "shared_estimable": 0,
-        "mean_gain_delta_on_shared": null
+        "estimable_512": 1,
+        "estimable_1024": 1,
+        "shared_estimable": 1,
+        "mean_gain_delta_on_shared": 5.820954371501216
       },
       "0.1": {
         "planned_prefixes": 18,
-        "estimable_512": 0,
-        "estimable_1024": 0,
-        "shared_estimable": 0,
-        "mean_gain_delta_on_shared": null
+        "estimable_512": 1,
+        "estimable_1024": 1,
+        "shared_estimable": 1,
+        "mean_gain_delta_on_shared": 7.979938217889185
       },
       "0.2": {
         "planned_prefixes": 18,
-        "estimable_512": 0,
-        "estimable_1024": 0,
-        "shared_estimable": 0,
-        "mean_gain_delta_on_shared": null
+        "estimable_512": 1,
+        "estimable_1024": 1,
+        "shared_estimable": 1,
+        "mean_gain_delta_on_shared": 10.668534453320774
       }
     },
     "by_prefix": [
@@ -40,32 +40,136 @@
         "caps": {
           "512": {
             "success": {
-              "n": 0,
-              "mean": null,
-              "variance": null,
-              "range": null
+              "n": 3,
+              "mean": 244.0,
+              "variance": 690.6666666666666,
+              "range": 62
             },
-            "miss_reason": "fewer_than_two_successes",
+            "miss_reason": null,
             "points": {
-              "0.01": null,
-              "0.05": null,
-              "0.1": null,
-              "0.2": null
+              "0.01": {
+                "u": 0.005542033579073946,
+                "kl": 0.010000000000000678,
+                "saturation_kl": 1.0986122886681098,
+                "gain": 3.6656477353811283,
+                "relative_gain": 0.015023146456480034,
+                "ess": 2.94267374443056,
+                "weights": [
+                  0.3487126334850098,
+                  0.38104623540436516,
+                  0.270241131110625
+                ],
+                "status": "interior"
+              },
+              "0.05": {
+                "u": 0.013058611919072023,
+                "kl": 0.05000000000000017,
+                "saturation_kl": 1.0986122886681098,
+                "gain": 8.018599881780148,
+                "relative_gain": 0.03286311426959077,
+                "ess": 2.7426206665839197,
+                "weights": [
+                  0.3596089983534627,
+                  0.4431707412503371,
+                  0.1972202603962003
+                ],
+                "status": "interior"
+              },
+              "0.1": {
+                "u": 0.019484221654438437,
+                "kl": 0.09999999999999995,
+                "saturation_kl": 1.0986122886681098,
+                "gain": 11.110690962127848,
+                "relative_gain": 0.045535618697245275,
+                "ess": 2.537789227487605,
+                "weights": [
+                  0.36050363555028175,
+                  0.49237941494862736,
+                  0.14711694950109086
+                ],
+                "status": "interior"
+              },
+              "0.2": {
+                "u": 0.030595191066501593,
+                "kl": 0.2000000000000023,
+                "saturation_kl": 1.0986122886681098,
+                "gain": 15.160944766692865,
+                "relative_gain": 0.062135019535626494,
+                "ess": 2.2228894511792507,
+                "weights": [
+                  0.34766622609009556,
+                  0.5672306188152977,
+                  0.08510315509460671
+                ],
+                "status": "interior"
+              }
             }
           },
           "1024": {
             "success": {
-              "n": 0,
-              "mean": null,
-              "variance": null,
-              "range": null
+              "n": 3,
+              "mean": 258.0,
+              "variance": 2090.6666666666665,
+              "range": 104
             },
-            "miss_reason": "fewer_than_two_successes",
+            "miss_reason": null,
             "points": {
-              "0.01": null,
-              "0.05": null,
-              "0.1": null,
-              "0.2": null
+              "0.01": {
+                "u": 0.0032069845034528826,
+                "kl": 0.009999999999999083,
+                "saturation_kl": 1.0986122886681098,
+                "gain": 6.357104546779368,
+                "relative_gain": 0.024639940103796,
+                "ess": 2.9430808676229567,
+                "weights": [
+                  0.3562823315270627,
+                  0.37504095550382555,
+                  0.2686767129691118
+                ],
+                "status": "interior"
+              },
+              "0.05": {
+                "u": 0.007644145662817506,
+                "kl": 0.04999999999999994,
+                "saturation_kl": 1.0986122886681098,
+                "gain": 13.839554253281364,
+                "relative_gain": 0.053641683152253344,
+                "ess": 2.7474736298171667,
+                "weights": [
+                  0.37872521570542717,
+                  0.4279974545308052,
+                  0.19327732976376755
+                ],
+                "status": "interior"
+              },
+              "0.1": {
+                "u": 0.01155237442799963,
+                "kl": 0.09999999999999969,
+                "saturation_kl": 1.0986122886681098,
+                "gain": 19.090629180017032,
+                "relative_gain": 0.07399468674425207,
+                "ess": 2.551576476467584,
+                "weights": [
+                  0.3898873613015107,
+                  0.46904366716811635,
+                  0.141068971530373
+                ],
+                "status": "interior"
+              },
+              "0.2": {
+                "u": 0.018724269799747666,
+                "kl": 0.1999999999999994,
+                "saturation_kl": 1.0986122886681098,
+                "gain": 25.82947922001364,
+                "relative_gain": 0.10011426054268852,
+                "ess": 2.2608241011572217,
+                "weights": [
+                  0.3934237706741136,
+                  0.5308479557758815,
+                  0.07572827355000498
+                ],
+                "status": "interior"
+              }
             }
           }
         }
@@ -705,31 +809,31 @@
     "by_budget": {
       "0.01": {
         "planned_prefixes": 18,
-        "estimable_512": 0,
-        "estimable_1024": 0,
-        "shared_estimable": 0,
-        "mean_gain_delta_on_shared": null
+        "estimable_512": 1,
+        "estimable_1024": 1,
+        "shared_estimable": 1,
+        "mean_gain_delta_on_shared": 2.9648879514867588
       },
       "0.05": {
         "planned_prefixes": 18,
-        "estimable_512": 0,
-        "estimable_1024": 0,
-        "shared_estimable": 0,
-        "mean_gain_delta_on_shared": null
+        "estimable_512": 1,
+        "estimable_1024": 1,
+        "shared_estimable": 1,
+        "mean_gain_delta_on_shared": 6.584827131328581
       },
       "0.1": {
         "planned_prefixes": 18,
-        "estimable_512": 0,
-        "estimable_1024": 0,
-        "shared_estimable": 0,
-        "mean_gain_delta_on_shared": null
+        "estimable_512": 1,
+        "estimable_1024": 1,
+        "shared_estimable": 1,
+        "mean_gain_delta_on_shared": 9.23137429877923
       },
       "0.2": {
         "planned_prefixes": 18,
-        "estimable_512": 0,
-        "estimable_1024": 0,
-        "shared_estimable": 0,
-        "mean_gain_delta_on_shared": null
+        "estimable_512": 1,
+        "estimable_1024": 1,
+        "shared_estimable": 1,
+        "mean_gain_delta_on_shared": 12.817259163652267
       }
     },
     "by_prefix": [
@@ -740,32 +844,128 @@
         "caps": {
           "512": {
             "success": {
-              "n": 0,
-              "mean": null,
-              "variance": null,
-              "range": null
+              "n": 2,
+              "mean": 257.0,
+              "variance": 529.0,
+              "range": 46
             },
-            "miss_reason": "fewer_than_two_successes",
+            "miss_reason": null,
             "points": {
-              "0.01": null,
-              "0.05": null,
-              "0.1": null,
-              "0.2": null
+              "0.01": {
+                "u": 0.0061797658678494904,
+                "kl": 0.00999999999999998,
+                "saturation_kl": 0.6931471805599453,
+                "gain": 3.2472582325807196,
+                "relative_gain": 0.012635246041170115,
+                "ess": 1.960912649861608,
+                "weights": [
+                  0.5705925702734942,
+                  0.42940742972650586
+                ],
+                "status": "interior"
+              },
+              "0.05": {
+                "u": 0.014108359927084717,
+                "kl": 0.049999999999999704,
+                "saturation_kl": 0.6931471805599453,
+                "gain": 7.21195352478847,
+                "relative_gain": 0.028062075971939573,
+                "ess": 1.8209598109949607,
+                "weights": [
+                  0.6567815983649664,
+                  0.34321840163503353
+                ],
+                "status": "interior"
+              },
+              "0.1": {
+                "u": 0.0205096329908227,
+                "kl": 0.10000000000000005,
+                "saturation_kl": 0.6931471805599453,
+                "gain": 10.110552803424838,
+                "relative_gain": 0.03934067238686707,
+                "ess": 1.6761105568976653,
+                "weights": [
+                  0.7197946261614098,
+                  0.28020537383859023
+                ],
+                "status": "interior"
+              },
+              "0.2": {
+                "u": 0.030846611701009895,
+                "kl": 0.19999999999999998,
+                "saturation_kl": 0.6931471805599453,
+                "gain": 14.037950512571513,
+                "relative_gain": 0.05462237553529772,
+                "ess": 1.457171709998061,
+                "weights": [
+                  0.8051728372298154,
+                  0.19482716277018464
+                ],
+                "status": "interior"
+              }
             }
           },
           "1024": {
             "success": {
-              "n": 0,
-              "mean": null,
-              "variance": null,
-              "range": null
+              "n": 2,
+              "mean": 278.0,
+              "variance": 1936.0,
+              "range": 88
             },
-            "miss_reason": "fewer_than_two_successes",
+            "miss_reason": null,
             "points": {
-              "0.01": null,
-              "0.05": null,
-              "0.1": null,
-              "0.2": null
+              "0.01": {
+                "u": 0.003230332158194059,
+                "kl": 0.01000000000000007,
+                "saturation_kl": 0.6931471805599453,
+                "gain": 6.212146184067478,
+                "relative_gain": 0.02234584958297654,
+                "ess": 1.9609126498616076,
+                "weights": [
+                  0.5705925702734944,
+                  0.4294074297265057
+                ],
+                "status": "interior"
+              },
+              "0.05": {
+                "u": 0.007374824507339737,
+                "kl": 0.049999999999999704,
+                "saturation_kl": 0.6931471805599453,
+                "gain": 13.79678065611705,
+                "relative_gain": 0.0496287073961045,
+                "ess": 1.8209598109949607,
+                "weights": [
+                  0.6567815983649664,
+                  0.34321840163503353
+                ],
+                "status": "interior"
+              },
+              "0.1": {
+                "u": 0.010720944517930044,
+                "kl": 0.09999999999999996,
+                "saturation_kl": 0.6931471805599453,
+                "gain": 19.341927102204068,
+                "relative_gain": 0.0695752773460578,
+                "ess": 1.676110556897665,
+                "weights": [
+                  0.7197946261614098,
+                  0.2802053738385903
+                ],
+                "status": "interior"
+              },
+              "0.2": {
+                "u": 0.01612436520734608,
+                "kl": 0.19999999999999993,
+                "saturation_kl": 0.6931471805599453,
+                "gain": 26.85520967622378,
+                "relative_gain": 0.09660147365548122,
+                "ess": 1.457171709998061,
+                "weights": [
+                  0.8051728372298154,
+                  0.19482716277018464
+                ],
+                "status": "interior"
+              }
             }
           }
         }

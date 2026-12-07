@@ -1,0 +1,18 @@
+{
+  "task": "VPR-RQ01-LEN01",
+  "server": "model196",
+  "mode": "authorized_shared",
+  "approval_reference": "Research owner explicitly authorized LEN01 GPU use in this Codex chat on 2026-12-07",
+  "valid_from": "2026-12-07T08:19:53.055935+00:00",
+  "valid_until": "2026-12-07T10:19:53.055935+00:00",
+  "preflight": {
+    "physical_index": 6,
+    "model": "NVIDIA H20-3e",
+    "total_mib": 143771,
+    "used_mib": 4,
+    "free_mib": 143155,
+    "utilization_pct": 0
+  },
+  "restricted_record_sha256": "5d22da9f8810344462a16424cfa680307e651bf019a9ac6ad8f47e3000b007f1",
+  "run_id": "len01-gpu-001"
+}

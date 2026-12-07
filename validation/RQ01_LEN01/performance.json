@@ -1,4 +1,49 @@
 {
-  "LEN01": "NOT_RUN",
-  "actual_run_commit": null
+  "invocations": [
+    {
+      "settings": {
+        "allocated_memory_limit_bytes": 8589934592,
+        "package_torch": "2.13.0+cu130",
+        "torch_cuda": "13.0"
+      },
+      "model_load_seconds": 1.1035716906189919,
+      "weights_allocated_bytes": 3088346624,
+      "peak_allocated_bytes": 3136665600,
+      "peak_reserved_bytes": 3344957440,
+      "elapsed_seconds": 35.867445692420006,
+      "anomaly": "RuntimeError",
+      "gpu_model": "NVIDIA H20-3e",
+      "preload_used_mib": 4,
+      "device_total_mib": 143771
+    }
+  ],
+  "LEN01": "EXECUTED_INCOMPLETE",
+  "actual_run_commit": "92093431502816db390f37d201ad033fb431bfe9",
+  "run_id": "len01-gpu-001",
+  "observed_by_cap": {
+    "512": {
+      "requests": 3,
+      "completed": 3,
+      "verified_paths": 3,
+      "new_tokens": 732,
+      "prefill_tokens": 357,
+      "generation_seconds": 22.003787249326706,
+      "tokens_per_second": 33.26700043522728
+    },
+    "1024": {
+      "requests": 3,
+      "completed": 3,
+      "verified_paths": 3,
+      "new_tokens": 774,
+      "prefill_tokens": 357,
+      "generation_seconds": 12.326309353113174,
+      "tokens_per_second": 62.79251784351136
+    }
+  },
+  "requests": 6,
+  "automatic_retries": 0,
+  "reference_requests": 0,
+  "process_exit_code": 1,
+  "termination_reason": "first pair failing token coupling",
+  "timing_scope": "Per-request decode plus prefill. First T512 request included GPU warm-up. Invocation elapsed includes loading and pairing; the generation.log timestamps also include CPU provenance checks."
 }
