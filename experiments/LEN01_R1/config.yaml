@@ -1,0 +1,10 @@
+task: VPR-RQ01-LEN01-R1
+experiment_id: VPR-LEN01-R1
+generation_cap: 1024
+slice_cap: 512
+paths: 72
+historical_candidates: 3
+max_new_requests: 72
+max_new_tokens: 73728
+fallback_seed_namespace: VPR-RQ01-LEN01-R1-fallback
+conditional_kl_nats: [0.01, 0.05, 0.1, 0.2]

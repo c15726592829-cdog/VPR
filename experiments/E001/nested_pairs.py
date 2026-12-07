@@ -24,6 +24,12 @@ METRICS = {
     "same_budget_relative_gain_B": ("independent_frontier_B", "relative_gain"),
 }
 
+ABS_DRIFT = "fixed_tilt_B_absolute_KL_drift"
+EXCESS = "fixed_tilt_B_KL_budget_excess"
+EXCESS_RATIO = "fixed_tilt_B_KL_budget_excess_fraction_of_target"
+OVER_BUDGET = "fixed_tilt_B_over_budget_indicator"
+KL_COMPARISON_TOLERANCE = 1e-10
+
 
 def prefix_key(row):
     return row["dataset"], row["question_id"], row["prefix_id"]
@@ -42,8 +48,43 @@ def question_bootstrap_index(prefixes, repetitions, seed):
 
 def point_values(prefix, index):
     lookup = prefix["frontier"][index] | {"A": prefix["A"], "B": prefix["B"]}
-    return {name: lookup[section].get(metric) if lookup[section] else None
-            for name, (section, metric) in METRICS.items()}
+    values = {name: lookup[section].get(metric) if lookup[section] else None
+              for name, (section, metric) in METRICS.items()}
+    fixed = lookup["fixed_tilt_B"]
+    target = lookup["target_conditional_kl_nats"]
+    if fixed is None:
+        return values | dict.fromkeys((ABS_DRIFT, EXCESS, EXCESS_RATIO, OVER_BUDGET))
+    signed_excess = fixed["actual_conditional_kl_B"] - target
+    excess = signed_excess if signed_excess > KL_COMPARISON_TOLERANCE else 0.
+    return values | {ABS_DRIFT: abs(fixed["kl_drift_B_minus_A"]), EXCESS: excess,
+                     EXCESS_RATIO: excess / target if target else None, OVER_BUDGET: float(excess > 0)}
+
+
+def absolute_drift_quantiles(old, new, keys, questions, draws, strata_ok, confidence):
+    grouped = defaultdict(list)
+    for key in keys:
+        if old[key] is not None and new[key] is not None:
+            grouped[key[:2]].append((old[key], new[key]))
+    quantiles = (.5, .9, .95)
+    if not grouped:
+        return {"shared_prefixes": 0, "quantiles": None}
+    blocks = [np.array(grouped[q], dtype=float).reshape(-1, 2) for q in questions]
+    observed = np.quantile(np.concatenate(blocks, axis=0), quantiles, axis=0)
+    dataset_counts = defaultdict(int)
+    for dataset, _ in grouped:
+        dataset_counts[dataset] += 1
+    samples = []
+    if strata_ok and all(n >= 2 for n in dataset_counts.values()):
+        for selection in draws:
+            pairs = np.concatenate([blocks[i] for i in selection], axis=0)
+            if len(pairs):
+                q = np.quantile(pairs, quantiles, axis=0)
+                samples.append(q[:, 1] - q[:, 0])
+    return {"shared_prefixes": sum(map(len, grouped.values())), "shared_questions": len(grouped),
+            "quantiles": {str(q): {"low": float(observed[i, 0]), "high": float(observed[i, 1]),
+                                   "high_minus_low": float(observed[i, 1] - observed[i, 0]),
+                                   "question_cluster_ci": interval(np.array(samples)[:, i], confidence) if samples else None}
+                          for i, q in enumerate(quantiles)}}
 
 
 def summarize_changes(old, new, keys, questions, draws, strata_ok, confidence):
@@ -98,14 +139,28 @@ def compare_nested(config, per_scale):
         for k, budget in enumerate(options["conditional_kl_nats"]):
             before = {key: point_values(index[low][key], k) for key in planned}
             after = {key: point_values(index[high][key], k) for key in planned}
-            budgets[str(budget)] = {
+            metrics = {
                 name: summarize_changes({key: before[key][name] for key in planned},
                                         {key: after[key][name] for key in planned},
                                         planned, questions, draws, strata_ok, options["confidence"])
-                for name in METRICS
+                for name in (*METRICS, ABS_DRIFT, EXCESS, EXCESS_RATIO, OVER_BUDGET)
             }
+            for name in (ABS_DRIFT, OVER_BUDGET):
+                common = [key for key in planned if before[key][name] is not None and after[key][name] is not None]
+                grouped = defaultdict(list)
+                for key in common:
+                    grouped[key[:2]].append(key)
+                for key, values in (("low", before), ("high", after)):
+                    levels = [np.mean([values[prefix][name] for prefix in group]) for group in grouped.values()]
+                    metrics[name][key + "_equal_question_mean_on_shared"] = float(np.mean(levels)) if levels else None
+            metrics["fixed_tilt_B_absolute_KL_drift_quantiles"] = absolute_drift_quantiles(
+                {key: before[key][ABS_DRIFT] for key in planned}, {key: after[key][ABS_DRIFT] for key in planned},
+                planned, questions, draws, strata_ok, options["confidence"],
+            )
+            budgets[str(budget)] = metrics
         results[f"{low}_to_{high}"] = budgets
     return {"estimand": "higher minus lower G, equal question weight over common prefixes",
+            "KL_over_budget_rule": {"reference": "target conditional KL", "absolute_tolerance_nats": KL_COMPARISON_TOLERANCE},
             "independent_replicates": False, "largest_G_is_empirical": True,
             "bootstrap": {"unit": "question stratified by dataset", "seed": seed, "common_draws": True,
                           "repetitions": len(draws), "question_order": questions,
