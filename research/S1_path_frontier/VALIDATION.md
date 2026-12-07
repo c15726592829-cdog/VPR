@@ -1,5 +1,9 @@
 # VPR-RQ01 准备阶段核验
 
+## CAL01 离线复算与回归
+
+原始 PRE01 制品逐一核验，四档前沿与历史结果逐项核对。最终 Linux 服务器 CPU 回归 79 项通过，本地 Windows 78 项通过及 1 项 POSIX 专属用例跳过。两处 CFVO 原数学脚本通过。人工校准 PENDING，新增 GPU 运行和 E001 均为 NOT_RUN。[结果与日志](../../validation/RQ01_CAL01/README.md)
+
 ## PRE01 回归与真实模型工程核验
 
 本地 58 项通过，Linux 专属信号超时测试跳过。服务器全套 59 项通过，CFVO 原数值脚本在两处均通过。独立 venv 运行单卡 PRE01 的详细实测状态、日志和报告见 [PRE01 证据](../../validation/RQ01_PRE01/README.md)。该验证不计入 E001 正式实验。

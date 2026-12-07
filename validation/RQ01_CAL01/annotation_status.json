@@ -1,0 +1,12 @@
+{
+  "sample_count": 56,
+  "strata": 17,
+  "weighted_population": 288,
+  "status": "PENDING",
+  "first_records": 0,
+  "second_records": 0,
+  "human_metrics": null,
+  "blocker": "Two complete independent reviews required.",
+  "E001_primary_verifier_approval": "BLOCKED",
+  "released_human_judgments": 0
+}

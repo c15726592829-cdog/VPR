@@ -1,0 +1,301 @@
+{
+  "status": "OFFLINE_REPLAY_PASS",
+  "generated_date": "2026-12-07",
+  "cal01_tested_commit": "df1a2b69afbfd2886bf003adbe55cda4e8cd6e16",
+  "pre01_tested_commit": "9070c1e7eb49f60ecb831ae59ca796b60ac1f5e9",
+  "pre01_reviewed_archive_commit": "11faecca1183c37ca0add04eabf2821517b4209d",
+  "hash_basis": "Canonical Git blob bytes, SHA-256; manifest excludes itself.",
+  "cal01_files": 51,
+  "cross_referenced_files": 6,
+  "files": {
+    ".gitattributes": {
+      "bytes": 413,
+      "sha256": "492d066ae289c02d5495bc91811bce12f2f3f29c2defc7a0589f2fef70dbbb01",
+      "origin": "Updated project or research record."
+    },
+    "CHANGELOG.md": {
+      "bytes": 1992,
+      "sha256": "17d8fdea2436548a43f972a2aa9a8edb8f7f9f2cc9e68c955ceea455b58d11cf",
+      "origin": "Updated project or research record."
+    },
+    "PROJECT_STATUS.md": {
+      "bytes": 4498,
+      "sha256": "0906f57571737a96d91f0f88138c093191b30b66d3c791569f3d955f7aecc02b",
+      "origin": "Updated project or research record."
+    },
+    "experiments/CAL01/annotations.py": {
+      "bytes": 10509,
+      "sha256": "53f3c1e7780d5bdf26e786dd6b8c2963e52d8470254741d29448de2e870cfa04",
+      "origin": "CAL01 source or test file in the final tested commit."
+    },
+    "experiments/CAL01/candidate.yaml": {
+      "bytes": 735,
+      "sha256": "1bb8bc8f20c6579e8975dbda5a143224a4e4ab5771dc39d1cc3815eb43e47a12",
+      "origin": "CAL01 source or test file in the final tested commit."
+    },
+    "experiments/CAL01/design.py": {
+      "bytes": 6610,
+      "sha256": "fe936a477ac36affb398809e030c3ce6ef94c605378245ce8b69450167092efc",
+      "origin": "CAL01 source or test file in the final tested commit."
+    },
+    "experiments/CAL01/frontier.py": {
+      "bytes": 3877,
+      "sha256": "c38bb3138b8555eecb58670a11694a92e5b9e7e7954fcb22166b91916a4b6211",
+      "origin": "CAL01 source or test file in the final tested commit."
+    },
+    "experiments/CAL01/nested.py": {
+      "bytes": 792,
+      "sha256": "0d8b1843144d8dd39d96b58433fbb68520c3cf88e33b470a55463a2ddbdbde1e",
+      "origin": "CAL01 source or test file in the final tested commit."
+    },
+    "experiments/CAL01/provenance.py": {
+      "bytes": 5560,
+      "sha256": "ea515d02826e8b89a79d737180477a04f5743b7ef73024f163c70b6ebbe82185",
+      "origin": "CAL01 source or test file in the final tested commit."
+    },
+    "experiments/CAL01/replay.py": {
+      "bytes": 19893,
+      "sha256": "f9ddd3cb5fb2c82fed8db86dc09d79df860f4a1be21e818f0357348517a61746",
+      "origin": "CAL01 source or test file in the final tested commit."
+    },
+    "experiments/CAL01/verifier.py": {
+      "bytes": 4059,
+      "sha256": "bd23d369739edfc747936cc6e26f3d1cff2d1aa9fc265d35d634f988401c4c21",
+      "origin": "CAL01 source or test file in the final tested commit."
+    },
+    "experiments/E001/config.yaml": {
+      "bytes": 2621,
+      "sha256": "f17411462944bbe11d237e0d2576681ef85211189a17f53794961facad3c478b",
+      "origin": "Existing reviewed PRE01 baseline; retained in Git."
+    },
+    "experiments/E001/run.py": {
+      "bytes": 9694,
+      "sha256": "898fa826189d0dd973803b36d4069b71164f74483576b7777dacb5b304aaa1f0",
+      "origin": "CAL01 source or test file in the final tested commit."
+    },
+    "research/S1_path_frontier/ACCEPTANCE.md": {
+      "bytes": 3124,
+      "sha256": "7f2539764b33ec6706792e4b0a875855fb9c5adc3e911487ef2b42fd845bb970",
+      "origin": "Updated project or research record."
+    },
+    "research/S1_path_frontier/CAL01_PROTOCOL.md": {
+      "bytes": 1898,
+      "sha256": "7c691760ce6f81d72c91b7a43ab61ec521eaa9992e7c526671767c0e6db22209",
+      "origin": "Updated project or research record."
+    },
+    "research/S1_path_frontier/CAL01_REPORT.md": {
+      "bytes": 1288,
+      "sha256": "7c09e68a6b2fdb953bf208d9561fc492187f9a9f9743ca4b1662588e0a735a56",
+      "origin": "Updated project or research record."
+    },
+    "research/S1_path_frontier/E001_PROTOCOL_CANDIDATE_v2.md": {
+      "bytes": 3794,
+      "sha256": "1ddf759294e6333297e158b4c836a945922a28890a5b484eb3136c9ecfaf75fe",
+      "origin": "Updated project or research record."
+    },
+    "research/S1_path_frontier/E001_STATISTICAL_ANALYSIS_PLAN.md": {
+      "bytes": 3445,
+      "sha256": "181ba2134340f2017af68b2e83b721a8c545b87e9a757de7e49642536b058c48",
+      "origin": "Updated project or research record."
+    },
+    "research/S1_path_frontier/PROTOCOL.md": {
+      "bytes": 8921,
+      "sha256": "f841e8a1406cc50d282aeee817c9e9e4901b002c7caf91dc6f79210ebab0397b",
+      "origin": "Updated project or research record."
+    },
+    "research/S1_path_frontier/VALIDATION.md": {
+      "bytes": 6011,
+      "sha256": "592ecc986a45d13c05da1405b170eae371e11f0230e1d8756b39eb9b4759bca2",
+      "origin": "Updated project or research record."
+    },
+    "research/S1_path_frontier/VERIFIER_CALIBRATION_PROTOCOL.md": {
+      "bytes": 4588,
+      "sha256": "eb20c8aaa42efa5351f20a1cea5a84bd620f5e04b331c76c1c89ecb7e080a54c",
+      "origin": "Updated project or research record."
+    },
+    "tests/test_cal01.py": {
+      "bytes": 12061,
+      "sha256": "f6ccbe5bea99fa1781c94d71ee801d92c1a0c8ff37a4c3e4c8bff0f9e77b8236",
+      "origin": "CAL01 source or test file in the final tested commit."
+    },
+    "validation/CFVO_v4.1_math_check.py": {
+      "bytes": 3219,
+      "sha256": "1aedee8cc20628fddebbe54c609fd588e3c3459ab1f108b6d6f6c8654e5e202b",
+      "origin": "Existing reviewed PRE01 baseline; retained in Git."
+    },
+    "validation/RQ01_CAL01/CALIBRATION_REPORT.md": {
+      "bytes": 2499,
+      "sha256": "104d779b582a6f847c27ca4eabd157fc5831f3410ff00a2c74399366ba42f39c",
+      "origin": "CAL01 audit report or reproduction source."
+    },
+    "validation/RQ01_CAL01/E001_DESIGN_REVIEW.md": {
+      "bytes": 2715,
+      "sha256": "268929cd7e19917f135d1e9a80c86d541e66957d60818eb2dace441691bd5f30",
+      "origin": "CAL01 audit report or reproduction source."
+    },
+    "validation/RQ01_CAL01/KL_DRIFT_ANALYSIS.md": {
+      "bytes": 4480,
+      "sha256": "1b5612e9625c6838e60826cb2b63fd8c583f92e9df378e0a05d4242e36250e14",
+      "origin": "CAL01 audit report or reproduction source."
+    },
+    "validation/RQ01_CAL01/LIMITATIONS.md": {
+      "bytes": 1359,
+      "sha256": "fe767e5d136a446341200e3bd23ad3f5929f8cdf649f5c6860b79fe6e70aa984",
+      "origin": "CAL01 audit report or reproduction source."
+    },
+    "validation/RQ01_CAL01/README.md": {
+      "bytes": 2191,
+      "sha256": "522967a6e24791d8553bf5ea1d16ae4eb00ca7bc9be5ba78ed2a5d22c36e6bfc",
+      "origin": "CAL01 audit report or reproduction source."
+    },
+    "validation/RQ01_CAL01/REVIEW_RESPONSE.md": {
+      "bytes": 2403,
+      "sha256": "56549d89f6fc177840a10f1120f21fa3dc7f50be1fda414c0fa944feea14c2f3",
+      "origin": "CAL01 audit report or reproduction source."
+    },
+    "validation/RQ01_CAL01/TRUNCATION_REPORT.md": {
+      "bytes": 1771,
+      "sha256": "c7dce4090ab66af52d23d441229866f64013493b4ccb4d27421f090d1aab6752",
+      "origin": "CAL01 audit report or reproduction source."
+    },
+    "validation/RQ01_CAL01/VERIFIER_SENSITIVITY_REPORT.md": {
+      "bytes": 1813,
+      "sha256": "aa773d6af979586a125c60f2a6e1ce085aaf52e8ab1caf7409ef8b42b5f44814",
+      "origin": "CAL01 audit report or reproduction source."
+    },
+    "validation/RQ01_CAL01/annotation_status.json": {
+      "bytes": 303,
+      "sha256": "0b7bdbe7560169c187f73feada8300d029d78467c620d82fc4d50b460bfc7c9d",
+      "origin": "CAL01 POSIX CPU offline replay or sanitized test environment capture."
+    },
+    "validation/RQ01_CAL01/calibration_summary.json": {
+      "bytes": 511,
+      "sha256": "b9302b417b9d30f2e76e76413109de4ddc49ad42344758981f06b7722934b187",
+      "origin": "CAL01 POSIX CPU offline replay or sanitized test environment capture."
+    },
+    "validation/RQ01_CAL01/development_attempts.log": {
+      "bytes": 4629,
+      "sha256": "5fdae1430bdc4cb1e2db1826fe5e9daf41cb7434714eb0d95a5c3cd9e0120b0b",
+      "origin": "Output from the recorded commands; sanitized for GitHub."
+    },
+    "validation/RQ01_CAL01/environment.json": {
+      "bytes": 1282,
+      "sha256": "5a40f7b06afdf76170875d47e6e84199a874c6b6420e670a1fa6d6d5b72dfa3f",
+      "origin": "CAL01 POSIX CPU offline replay or sanitized test environment capture."
+    },
+    "validation/RQ01_CAL01/kl_drift_diagnostics.json": {
+      "bytes": 308211,
+      "sha256": "d112de2ae35f18ab70a23b7e58d4a7eb2ca414eedc34b45e68d91785d7196cd1",
+      "origin": "CAL01 POSIX CPU offline replay or sanitized test environment capture."
+    },
+    "validation/RQ01_CAL01/math_check.log": {
+      "bytes": 413,
+      "sha256": "4d6a34d5a917af6852725d8be83081bb9daaddf8974e5860f890698fc1db09df",
+      "origin": "Output from the recorded commands; sanitized for GitHub."
+    },
+    "validation/RQ01_CAL01/numerical_results.json": {
+      "bytes": 4205,
+      "sha256": "99547c657e52d0b5f03b57baad55b840fa9292f6e5b33637eae0529d258719af",
+      "origin": "CAL01 POSIX CPU offline replay or sanitized test environment capture."
+    },
+    "validation/RQ01_CAL01/plot_measurements.py": {
+      "bytes": 3720,
+      "sha256": "1631bc7265a4bddf9d6eaec61e5e2dd5596495c342579f4e428a4d57b4f57edd",
+      "origin": "CAL01 audit report or reproduction source."
+    },
+    "validation/RQ01_CAL01/pre01_measurement.svg": {
+      "bytes": 80045,
+      "sha256": "de221952ab57fad53024d582255104f54c11ad5a8e9ae360be302a34fb0c8916",
+      "origin": "Matplotlib chart from CAL01 archived measurement JSON."
+    },
+    "validation/RQ01_CAL01/pre01_rollouts_audit.csv": {
+      "bytes": 29330,
+      "sha256": "0445d6958e70b779f305b07f6838dbb5f602e96fbf8f359d6237b15db55235f6",
+      "origin": "CAL01 POSIX CPU offline replay or sanitized test environment capture."
+    },
+    "validation/RQ01_CAL01/pytest.log": {
+      "bytes": 8950,
+      "sha256": "cda1cb64c1396ace20f2c574db12821fec8eed35a0073e1f9e5df9bc7ccb9106",
+      "origin": "Output from the recorded commands; sanitized for GitHub."
+    },
+    "validation/RQ01_CAL01/raw_data_index.json": {
+      "bytes": 1607,
+      "sha256": "cb0db0343db80c842694617cd254aca5f3da74a9b2977d2faf7ccd64a02d9aed",
+      "origin": "CAL01 POSIX CPU offline replay or sanitized test environment capture."
+    },
+    "validation/RQ01_CAL01/recompute_table.py": {
+      "bytes": 2534,
+      "sha256": "68aa36d8e39622bdea49a4421eeb5288263569314843e20cf29e377bd18f139c",
+      "origin": "CAL01 audit report or reproduction source."
+    },
+    "validation/RQ01_CAL01/replay.log": {
+      "bytes": 77,
+      "sha256": "b0e7a484ca294b9c913525b060de01f5ebebdfc00d2897e91e0727f85199b60f",
+      "origin": "Output from the recorded commands; sanitized for GitHub."
+    },
+    "validation/RQ01_CAL01/reproduction_commands.md": {
+      "bytes": 3519,
+      "sha256": "e7125d681a564380a08f2b6ed953710c5b7830df7a8a8518e4882e5871ac6cfd",
+      "origin": "CAL01 audit report or reproduction source."
+    },
+    "validation/RQ01_CAL01/resource_estimates.json": {
+      "bytes": 7149,
+      "sha256": "ffd81df3f591a5498da781e05cfa007b764ddc46cb18f4d4fa4f16b45b9b18d6",
+      "origin": "CAL01 POSIX CPU offline replay or sanitized test environment capture."
+    },
+    "validation/RQ01_CAL01/sampling_design.json": {
+      "bytes": 7187,
+      "sha256": "0c9ba06f8e76b5d71a6c98197493ec8d3dec452724b881e396f0a36d8a76f691",
+      "origin": "CAL01 POSIX CPU offline replay or sanitized test environment capture."
+    },
+    "validation/RQ01_CAL01/standalone_table_check.log": {
+      "bytes": 180,
+      "sha256": "95e66a35daa982f2424103515a6c2c7bae02301353c1b16161b2525220d5a899",
+      "origin": "Output from the recorded commands; sanitized for GitHub."
+    },
+    "validation/RQ01_CAL01/truncation_summary.json": {
+      "bytes": 144408,
+      "sha256": "ff1298405933303530957c69dc3f78f6df573bbaa0dbb410e617a47d3d2b2ff6",
+      "origin": "CAL01 POSIX CPU offline replay or sanitized test environment capture."
+    },
+    "validation/RQ01_CAL01/verification_comparison.json": {
+      "bytes": 68363,
+      "sha256": "3a631f06af68d961456dbc62f0fb75d30bdd3580f8f42069ba9e0d3e35b8395d",
+      "origin": "CAL01 POSIX CPU offline replay or sanitized test environment capture."
+    },
+    "validation/RQ01_CAL01/windows_math_check.log": {
+      "bytes": 412,
+      "sha256": "a2428b57b3599245384cbfc695d496e0720f200cc64385613c9376b3ba2b5e0f",
+      "origin": "Output from the recorded commands; sanitized for GitHub."
+    },
+    "validation/RQ01_CAL01/windows_pytest.log": {
+      "bytes": 9088,
+      "sha256": "e938d19ee051912061daff1ed4128635e01e6388955701caa5df16820b933d35",
+      "origin": "Output from the recorded commands; sanitized for GitHub."
+    },
+    "validation/RQ01_PRE01/asset_preparation.json": {
+      "bytes": 18578,
+      "sha256": "a18bbc4da70e0b87c3e38bd10841995de5796990665302207af849fbe182c469",
+      "origin": "Existing reviewed PRE01 baseline; retained in Git."
+    },
+    "validation/RQ01_PRE01/coverage_summary.json": {
+      "bytes": 551548,
+      "sha256": "bbca5aee89d9ea4d65ff715ffcd8155825996e2182dce51b7ef391372e268c1c",
+      "origin": "Existing reviewed PRE01 baseline; retained in Git."
+    },
+    "validation/RQ01_PRE01/frontier_summary.json": {
+      "bytes": 255331,
+      "sha256": "7ffa2696a2546490d0947cd5ebcb1980693d7c6eb3dec743c66cfb4d67aa5aa6",
+      "origin": "Existing reviewed PRE01 baseline; retained in Git."
+    },
+    "validation/RQ01_PRE01/raw_data_index.json": {
+      "bytes": 122915,
+      "sha256": "6fd2d9bb65e50dd42978510f31690c0c64faca9c5c8a1c28ebe2d9fbaff85b5c",
+      "origin": "Existing reviewed PRE01 baseline; retained in Git."
+    }
+  },
+  "restricted_material": "Reviewer HTML, blank annotation template, raw prompts/outputs, review linkage and predictions stay outside Git.",
+  "human_labels": "PENDING",
+  "new_gpu_runs": "NOT_RUN",
+  "formal_e001": "NOT_RUN"
+}

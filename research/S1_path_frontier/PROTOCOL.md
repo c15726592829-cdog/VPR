@@ -1,5 +1,7 @@
 # VPR-E001 · Reasoning Compression Frontier Pilot
 
+下述参数记载 REV01 基线草案。CAL01 提出 G128、G64/G32 备选与 512/1024 候选。生成长度和主验证器等待审批，正式采样为 NOT_RUN。[E001 v2 候选](E001_PROTOCOL_CANDIDATE_v2.md) · [统计分析计划](E001_STATISTICAL_ANALYSIS_PLAN.md)
+
 | 字段 | 候选设置 |
 | --- | --- |
 | 状态 | 草案，待负责人审查与冻结 |

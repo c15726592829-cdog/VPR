@@ -1,6 +1,6 @@
 # VPR 项目状态
 
-更新于 2026-12-07。当前工作为 S1 的 [VPR-RQ01](research/S1_path_frontier/README.md)，候选算法仍为 CFVO。REV01 独立二审为 CONDITIONAL PASS，研究负责人批准进入 PRE01 工程验证。正式 E001 审批独立于本次工程工作。S0 共用基础其余验收继续跟踪。
+更新于 2026-12-07。当前工作为 S1 的 [VPR-RQ01](research/S1_path_frontier/README.md)，候选算法仍为 CFVO。REV01 独立二审为 CONDITIONAL PASS，PRE01 的 ChatGPT 独立工程审核为 ENGINEERING PASS。CAL01 离线复算已归档，待独立科研审核。S0 共用基础其余验收继续跟踪。
 
 ## 数学理论与复核
 
@@ -10,7 +10,7 @@
 
 ## 科学猜想
 
-[RQ01-H1.1–H1.3](research/S1_path_frontier/HYPOTHESES.md) 已预登记，均为 EXPERIMENT_PENDING。只有数学和合成测试结果，真实模型的独立验证待启动。
+[RQ01-H1.1–H1.3](research/S1_path_frontier/HYPOTHESES.md) 已预登记，均为 EXPERIMENT_PENDING。PRE01 真实路径用于工程检查与 CAL01 测量诊断，科学猜想等待正式实验。
 
 ## 工程、实验与论文
 
@@ -18,7 +18,8 @@
 - 已建立 VPR-E001 的 [协议草案](research/S1_path_frontier/PROTOCOL.md)、[验收标准草案](research/S1_path_frontier/ACCEPTANCE.md)、[运行代码](experiments/E001/README.md) 和 [结果 schema](results/E001/schema.json)。正式实验运行数为 0，草案尚未冻结。
 - 基线 32 项、REV01 修订后 49 项 CPU 测试通过，原 CFVO 数学检查复跑通过。完整合成流程验证了 432 条 Rollout，缺失压力场景另核对计划分母。研究分支归档完整日志、残差与代码 SHA。[REV01 证据](validation/RQ01_REV01/README.md)
 - E001 正式采样为 NOT_RUN，人工校准为 PENDING。REV01 期间服务器直连 Hugging Face 超时，PRE01 随后完成了固定快照制品准备。正式 E001 的环境和资源仍须按其协议确认。[部署准备](research/S1_path_frontier/SERVER_READINESS.md)
-- PRE01 在经批准共享的 model196 0 号 H20 上完成 6 题、18 前缀、288 条真实续写，候选质量门槛诊断覆盖有限。服务器 59 项测试通过。工程结果已记录，等待独立审核及负责人最终验收。[PRE01 报告](research/S1_path_frontier/PRE01_REPORT.md)
+- PRE01 在经批准共享的 model196 0 号 H20 上完成 6 题、18 前缀、288 条真实续写，候选质量门槛诊断覆盖有限。服务器 59 项测试通过，ChatGPT 工程审核已通过。[PRE01 报告](research/S1_path_frontier/PRE01_REPORT.md)
+- CAL01 在 CPU 上逐文件验证 716 件 PRE01 原始制品并独立复算四档 KL。56 条盲审包就绪，人工判定 PENDING，主验证器审批 BLOCKED，生成长度未冻结。E001 v2 的 G128 为待审优先候选，正式采样 NOT_RUN。[CAL01 证据](validation/RQ01_CAL01/README.md) · [E001 候选协议](research/S1_path_frontier/E001_PROTOCOL_CANDIDATE_v2.md)
 - 历史 EL-GRPO 实验作为历史资料，不计入 VPR 的正式实验和阶段验收。
 - 当前无正式论文计划。
 
