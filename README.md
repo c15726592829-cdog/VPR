@@ -22,4 +22,4 @@ CFVO（Correctness-First Variational Optimization）是 VPR 当前的候选算�
 | [experiments/](experiments/README.md) | 实验编号、协议冻结、运行与复现记录 |
 | [papers/](papers/README.md) | 独立科学贡献与正式论文计划的审查条件 |
 
-VPR 的正式实验编号从 `E001` 开始。历史 EL-GRPO 为背景资料，归入 [archive/](archive/README.md)。当前正在准备 S0 阶段的理论复核和实验协议。
+VPR 的正式实验编号从 `E001` 开始。历史 EL-GRPO 资料归入 [archive/](archive/README.md)。当前 [VPR-RQ01](research/S1_path_frontier/README.md) 正在进行 S1 的实验准备验收，E001 协议待冻结。

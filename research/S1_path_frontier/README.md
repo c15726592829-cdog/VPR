@@ -1,7 +1,14 @@
 # S1 · 理想推理路径及压缩前沿
 
-待开展新实验。本阶段以 S0 的数学与协议基线为前置条件，复核正确性保持下的理论压缩前沿，并审查相关工作与原创性。两项复核完成后制订并冻结首个正式实验协议 `E001`。
+当前课题 VPR-RQ01 研究正确性约束下的推理可压缩性。S1-T01 独立理论复核、E001 协议草案、实现及 CPU 核验已提交待验收。正式模型实验为 0。
 
-当前任务为 S1-T01、S1-T02、S1-T03。阶段产出为 S2 提供理想参考和评估对象。
+| 记录 | 内容 |
+| --- | --- |
+| [THEORY.md](THEORY.md) · [THEORY_REVIEW.md](THEORY_REVIEW.md) | 定义、条件、边界、推导及潜在问题 |
+| [HYPOTHESES.md](HYPOTHESES.md) | H1.1–H1.3，均为 EXPERIMENT_PENDING |
+| [RELATED_WORK.md](RELATED_WORK.md) | S1-T02 定向文献核查，正式原创性审查待验收 |
+| [PROTOCOL.md](PROTOCOL.md) · [ACCEPTANCE.md](ACCEPTANCE.md) | S1-T03 协议与候选验收草案，尚未冻结 |
+| [VALIDATION.md](VALIDATION.md) | CPU 测试、模型与数据可用性和预算 |
+| [E001 实验工程](../../experiments/E001/README.md) | 代码入口、复现、数据与配置 |
 
 [研究路线](../../roadmap/README.md)

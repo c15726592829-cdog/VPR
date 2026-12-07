@@ -1,0 +1,176 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VPR-E001 verified rollout",
+  "type": "object",
+  "required": [
+    "experiment_id",
+    "run_id",
+    "dataset",
+    "dataset_revision",
+    "question_id",
+    "prefix_id",
+    "batch_id",
+    "rollout_id",
+    "seed",
+    "model_revision",
+    "prefix_token_ids",
+    "generated_token_ids",
+    "response_text",
+    "ground_truth",
+    "extracted_answer",
+    "verification_status",
+    "correct",
+    "generated_tokens",
+    "prefix_tokens",
+    "finish_reason",
+    "decoding_config",
+    "elapsed_seconds"
+  ],
+  "properties": {
+    "experiment_id": {
+      "const": "VPR-E001"
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "dataset": {
+      "enum": [
+        "gsm8k",
+        "math"
+      ]
+    },
+    "dataset_revision": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "question_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "prefix_id": {
+      "enum": [
+        "P0",
+        "P1",
+        "P2"
+      ]
+    },
+    "batch_id": {
+      "enum": [
+        "A",
+        "B"
+      ]
+    },
+    "rollout_id": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "seed": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "model_revision": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "prefix_token_ids": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "generated_token_ids": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "response_text": {
+      "type": "string"
+    },
+    "ground_truth": {
+      "type": "string"
+    },
+    "extracted_answer": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "verification_status": {
+      "enum": [
+        "correct",
+        "incorrect",
+        "answer_missing",
+        "answer_unparseable",
+        "gold_unparseable",
+        "verification_timeout",
+        "verification_error"
+      ]
+    },
+    "correct": {
+      "type": "boolean"
+    },
+    "generated_tokens": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "prefix_tokens": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "finish_reason": {
+      "enum": [
+        "eos",
+        "length"
+      ]
+    },
+    "decoding_config": {
+      "type": "object",
+      "required": [
+        "do_sample",
+        "temperature",
+        "top_p",
+        "top_k",
+        "max_new_tokens",
+        "eos_token_ids",
+        "pad_token_id",
+        "repetition_penalty"
+      ]
+    },
+    "elapsed_seconds": {
+      "type": "number",
+      "minimum": 0
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "correct": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "verification_status": {
+            "const": "correct"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "verification_status": {
+            "not": {
+              "const": "correct"
+            }
+          }
+        }
+      }
+    }
+  ]
+}
