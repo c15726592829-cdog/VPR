@@ -6,3 +6,4 @@
 # Keep evidence bytes stable when checking archived SHA-256 across platforms.
 /validation/RQ01_REV01/** text eol=lf
 /validation/RQ01_PRE01/** text eol=lf
+/validation/RQ01_CAL01/** text eol=lf

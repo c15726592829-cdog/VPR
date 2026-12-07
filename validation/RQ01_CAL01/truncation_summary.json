@@ -1,0 +1,5461 @@
+{
+  "observed_cap": 512,
+  "other_caps": "NOT_RUN",
+  "V0": {
+    "all": {
+      "observed": {
+        "n": 288,
+        "success_probability": 0.5416666666666666,
+        "success": {
+          "n": 156,
+          "mean": 282.3397435897436,
+          "variance": 9155.621753780408,
+          "range": 443
+        },
+        "failure": {
+          "n": 132,
+          "mean": 321.25,
+          "variance": 24137.732954545456,
+          "range": 448
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 69,
+          "correct": 156,
+          "incorrect": 60,
+          "answer_unparseable": 3
+        },
+        "status_fractions": {
+          "answer_missing": 0.23958333333333334,
+          "correct": 0.5416666666666666,
+          "incorrect": 0.20833333333333334,
+          "answer_unparseable": 0.010416666666666666
+        }
+      },
+      "EOS_only": {
+        "n": 249,
+        "success_probability": 0.6224899598393574,
+        "success": {
+          "n": 155,
+          "mean": 280.85806451612905,
+          "variance": 8872.212112382935,
+          "range": 439
+        },
+        "failure": {
+          "n": 94,
+          "mean": 244.13829787234042,
+          "variance": 13240.26810774106,
+          "range": 439
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 31,
+          "correct": 155,
+          "incorrect": 60,
+          "answer_unparseable": 3
+        },
+        "status_fractions": {
+          "answer_missing": 0.12449799196787148,
+          "correct": 0.6224899598393574,
+          "incorrect": 0.24096385542168675,
+          "answer_unparseable": 0.012048192771084338
+        }
+      },
+      "length_only": {
+        "n": 39,
+        "success_probability": 0.02564102564102564,
+        "success": {
+          "n": 1,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failure": {
+          "n": 38,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 38,
+          "correct": 1
+        },
+        "status_fractions": {
+          "answer_missing": 0.9743589743589743,
+          "correct": 0.02564102564102564
+        }
+      },
+      "length_count": 39,
+      "length_fraction": 0.13541666666666666
+    },
+    "dataset/gsm8k": {
+      "observed": {
+        "n": 144,
+        "success_probability": 0.5833333333333334,
+        "success": {
+          "n": 84,
+          "mean": 234.63095238095238,
+          "variance": 5874.87570861678,
+          "range": 405
+        },
+        "failure": {
+          "n": 60,
+          "mean": 195.73333333333332,
+          "variance": 9659.028888888888,
+          "range": 448
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 22,
+          "correct": 84,
+          "incorrect": 35,
+          "answer_unparseable": 3
+        },
+        "status_fractions": {
+          "answer_missing": 0.1527777777777778,
+          "correct": 0.5833333333333334,
+          "incorrect": 0.24305555555555555,
+          "answer_unparseable": 0.020833333333333332
+        }
+      },
+      "EOS_only": {
+        "n": 142,
+        "success_probability": 0.5915492957746479,
+        "success": {
+          "n": 84,
+          "mean": 234.63095238095238,
+          "variance": 5874.87570861678,
+          "range": 405
+        },
+        "failure": {
+          "n": 58,
+          "mean": 184.82758620689654,
+          "variance": 6424.03923900119,
+          "range": 323
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 20,
+          "correct": 84,
+          "incorrect": 35,
+          "answer_unparseable": 3
+        },
+        "status_fractions": {
+          "answer_missing": 0.14084507042253522,
+          "correct": 0.5915492957746479,
+          "incorrect": 0.24647887323943662,
+          "answer_unparseable": 0.02112676056338028
+        }
+      },
+      "length_only": {
+        "n": 2,
+        "success_probability": 0.0,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 2,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 2
+        },
+        "status_fractions": {
+          "answer_missing": 1.0
+        }
+      },
+      "length_count": 2,
+      "length_fraction": 0.013888888888888888
+    },
+    "dataset/math": {
+      "observed": {
+        "n": 144,
+        "success_probability": 0.5,
+        "success": {
+          "n": 72,
+          "mean": 338.0,
+          "variance": 7229.611111111111,
+          "range": 311
+        },
+        "failure": {
+          "n": 72,
+          "mean": 425.84722222222223,
+          "variance": 12134.046103395063,
+          "range": 359
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 72,
+          "answer_missing": 47,
+          "incorrect": 25
+        },
+        "status_fractions": {
+          "correct": 0.5,
+          "answer_missing": 0.3263888888888889,
+          "incorrect": 0.1736111111111111
+        }
+      },
+      "EOS_only": {
+        "n": 107,
+        "success_probability": 0.6635514018691588,
+        "success": {
+          "n": 71,
+          "mean": 335.5492957746479,
+          "variance": 6899.008133306883,
+          "range": 307
+        },
+        "failure": {
+          "n": 36,
+          "mean": 339.69444444444446,
+          "variance": 9423.489969135802,
+          "range": 350
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 71,
+          "incorrect": 25,
+          "answer_missing": 11
+        },
+        "status_fractions": {
+          "correct": 0.6635514018691588,
+          "incorrect": 0.2336448598130841,
+          "answer_missing": 0.102803738317757
+        }
+      },
+      "length_only": {
+        "n": 37,
+        "success_probability": 0.02702702702702703,
+        "success": {
+          "n": 1,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failure": {
+          "n": 36,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 36,
+          "correct": 1
+        },
+        "status_fractions": {
+          "answer_missing": 0.972972972972973,
+          "correct": 0.02702702702702703
+        }
+      },
+      "length_count": 37,
+      "length_fraction": 0.2569444444444444
+    },
+    "non_root": {
+      "observed": {
+        "n": 192,
+        "success_probability": 0.515625,
+        "success": {
+          "n": 99,
+          "mean": 264.030303030303,
+          "variance": 8355.382920110193,
+          "range": 439
+        },
+        "failure": {
+          "n": 93,
+          "mean": 293.63440860215053,
+          "variance": 23292.18892357498,
+          "range": 448
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "incorrect": 50,
+          "correct": 99,
+          "answer_missing": 42,
+          "answer_unparseable": 1
+        },
+        "status_fractions": {
+          "incorrect": 0.2604166666666667,
+          "correct": 0.515625,
+          "answer_missing": 0.21875,
+          "answer_unparseable": 0.005208333333333333
+        }
+      },
+      "EOS_only": {
+        "n": 171,
+        "success_probability": 0.5789473684210527,
+        "success": {
+          "n": 99,
+          "mean": 264.030303030303,
+          "variance": 8355.382920110193,
+          "range": 439
+        },
+        "failure": {
+          "n": 72,
+          "mean": 229.94444444444446,
+          "variance": 12121.635802469136,
+          "range": 411
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "incorrect": 50,
+          "correct": 99,
+          "answer_missing": 21,
+          "answer_unparseable": 1
+        },
+        "status_fractions": {
+          "incorrect": 0.29239766081871343,
+          "correct": 0.5789473684210527,
+          "answer_missing": 0.12280701754385964,
+          "answer_unparseable": 0.005847953216374269
+        }
+      },
+      "length_only": {
+        "n": 21,
+        "success_probability": 0.0,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 21,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 21
+        },
+        "status_fractions": {
+          "answer_missing": 1.0
+        }
+      },
+      "length_count": 21,
+      "length_fraction": 0.109375
+    },
+    "prefix/gsm8k:train:main:2791/P0": {
+      "observed": {
+        "n": 16,
+        "success_probability": 0.6875,
+        "success": {
+          "n": 11,
+          "mean": 237.0909090909091,
+          "variance": 1686.9917355371902,
+          "range": 149
+        },
+        "failure": {
+          "n": 5,
+          "mean": 245.0,
+          "variance": 9081.2,
+          "range": 240
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 4,
+          "correct": 11,
+          "incorrect": 1
+        },
+        "status_fractions": {
+          "answer_missing": 0.25,
+          "correct": 0.6875,
+          "incorrect": 0.0625
+        }
+      },
+      "EOS_only": {
+        "n": 16,
+        "success_probability": 0.6875,
+        "success": {
+          "n": 11,
+          "mean": 237.0909090909091,
+          "variance": 1686.9917355371902,
+          "range": 149
+        },
+        "failure": {
+          "n": 5,
+          "mean": 245.0,
+          "variance": 9081.2,
+          "range": 240
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 4,
+          "correct": 11,
+          "incorrect": 1
+        },
+        "status_fractions": {
+          "answer_missing": 0.25,
+          "correct": 0.6875,
+          "incorrect": 0.0625
+        }
+      },
+      "length_only": {
+        "n": 0,
+        "success_probability": null,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {},
+        "status_fractions": {}
+      },
+      "length_count": 0,
+      "length_fraction": 0.0
+    },
+    "prefix/gsm8k:train:main:2791/P1": {
+      "observed": {
+        "n": 16,
+        "success_probability": 0.4375,
+        "success": {
+          "n": 7,
+          "mean": 194.28571428571428,
+          "variance": 1414.4897959183675,
+          "range": 102
+        },
+        "failure": {
+          "n": 9,
+          "mean": 211.11111111111111,
+          "variance": 899.6543209876543,
+          "range": 89
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "incorrect": 9,
+          "correct": 7
+        },
+        "status_fractions": {
+          "incorrect": 0.5625,
+          "correct": 0.4375
+        }
+      },
+      "EOS_only": {
+        "n": 16,
+        "success_probability": 0.4375,
+        "success": {
+          "n": 7,
+          "mean": 194.28571428571428,
+          "variance": 1414.4897959183675,
+          "range": 102
+        },
+        "failure": {
+          "n": 9,
+          "mean": 211.11111111111111,
+          "variance": 899.6543209876543,
+          "range": 89
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "incorrect": 9,
+          "correct": 7
+        },
+        "status_fractions": {
+          "incorrect": 0.5625,
+          "correct": 0.4375
+        }
+      },
+      "length_only": {
+        "n": 0,
+        "success_probability": null,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {},
+        "status_fractions": {}
+      },
+      "length_count": 0,
+      "length_fraction": 0.0
+    },
+    "prefix/gsm8k:train:main:2791/P2": {
+      "observed": {
+        "n": 16,
+        "success_probability": 0.25,
+        "success": {
+          "n": 4,
+          "mean": 76.5,
+          "variance": 103.25,
+          "range": 25
+        },
+        "failure": {
+          "n": 12,
+          "mean": 69.41666666666667,
+          "variance": 31.243055555555554,
+          "range": 17
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 12,
+          "correct": 4
+        },
+        "status_fractions": {
+          "answer_missing": 0.75,
+          "correct": 0.25
+        }
+      },
+      "EOS_only": {
+        "n": 16,
+        "success_probability": 0.25,
+        "success": {
+          "n": 4,
+          "mean": 76.5,
+          "variance": 103.25,
+          "range": 25
+        },
+        "failure": {
+          "n": 12,
+          "mean": 69.41666666666667,
+          "variance": 31.243055555555554,
+          "range": 17
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 12,
+          "correct": 4
+        },
+        "status_fractions": {
+          "answer_missing": 0.75,
+          "correct": 0.25
+        }
+      },
+      "length_only": {
+        "n": 0,
+        "success_probability": null,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {},
+        "status_fractions": {}
+      },
+      "length_count": 0,
+      "length_fraction": 0.0
+    },
+    "prefix/gsm8k:train:main:6413/P0": {
+      "observed": {
+        "n": 16,
+        "success_probability": 0.5625,
+        "success": {
+          "n": 9,
+          "mean": 358.8888888888889,
+          "variance": 5547.432098765432,
+          "range": 233
+        },
+        "failure": {
+          "n": 7,
+          "mean": 314.0,
+          "variance": 19630.0,
+          "range": 362
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 4,
+          "correct": 9,
+          "incorrect": 3
+        },
+        "status_fractions": {
+          "answer_missing": 0.25,
+          "correct": 0.5625,
+          "incorrect": 0.1875
+        }
+      },
+      "EOS_only": {
+        "n": 14,
+        "success_probability": 0.6428571428571429,
+        "success": {
+          "n": 9,
+          "mean": 358.8888888888889,
+          "variance": 5547.432098765432,
+          "range": 233
+        },
+        "failure": {
+          "n": 5,
+          "mean": 234.8,
+          "variance": 5527.76,
+          "range": 216
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 2,
+          "correct": 9,
+          "incorrect": 3
+        },
+        "status_fractions": {
+          "answer_missing": 0.14285714285714285,
+          "correct": 0.6428571428571429,
+          "incorrect": 0.21428571428571427
+        }
+      },
+      "length_only": {
+        "n": 2,
+        "success_probability": 0.0,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 2,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 2
+        },
+        "status_fractions": {
+          "answer_missing": 1.0
+        }
+      },
+      "length_count": 2,
+      "length_fraction": 0.125
+    },
+    "prefix/gsm8k:train:main:6413/P1": {
+      "observed": {
+        "n": 16,
+        "success_probability": 0.5625,
+        "success": {
+          "n": 9,
+          "mean": 237.22222222222223,
+          "variance": 3047.283950617284,
+          "range": 198
+        },
+        "failure": {
+          "n": 7,
+          "mean": 232.0,
+          "variance": 4026.0,
+          "range": 217
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "incorrect": 7,
+          "correct": 9
+        },
+        "status_fractions": {
+          "incorrect": 0.4375,
+          "correct": 0.5625
+        }
+      },
+      "EOS_only": {
+        "n": 16,
+        "success_probability": 0.5625,
+        "success": {
+          "n": 9,
+          "mean": 237.22222222222223,
+          "variance": 3047.283950617284,
+          "range": 198
+        },
+        "failure": {
+          "n": 7,
+          "mean": 232.0,
+          "variance": 4026.0,
+          "range": 217
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "incorrect": 7,
+          "correct": 9
+        },
+        "status_fractions": {
+          "incorrect": 0.4375,
+          "correct": 0.5625
+        }
+      },
+      "length_only": {
+        "n": 0,
+        "success_probability": null,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {},
+        "status_fractions": {}
+      },
+      "length_count": 0,
+      "length_fraction": 0.0
+    },
+    "prefix/gsm8k:train:main:6413/P2": {
+      "observed": {
+        "n": 16,
+        "success_probability": 0.4375,
+        "success": {
+          "n": 7,
+          "mean": 307.14285714285717,
+          "variance": 2942.6938775510207,
+          "range": 144
+        },
+        "failure": {
+          "n": 9,
+          "mean": 202.44444444444446,
+          "variance": 763.8024691358024,
+          "range": 95
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 7,
+          "incorrect": 8,
+          "answer_unparseable": 1
+        },
+        "status_fractions": {
+          "correct": 0.4375,
+          "incorrect": 0.5,
+          "answer_unparseable": 0.0625
+        }
+      },
+      "EOS_only": {
+        "n": 16,
+        "success_probability": 0.4375,
+        "success": {
+          "n": 7,
+          "mean": 307.14285714285717,
+          "variance": 2942.6938775510207,
+          "range": 144
+        },
+        "failure": {
+          "n": 9,
+          "mean": 202.44444444444446,
+          "variance": 763.8024691358024,
+          "range": 95
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 7,
+          "incorrect": 8,
+          "answer_unparseable": 1
+        },
+        "status_fractions": {
+          "correct": 0.4375,
+          "incorrect": 0.5,
+          "answer_unparseable": 0.0625
+        }
+      },
+      "length_only": {
+        "n": 0,
+        "success_probability": null,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {},
+        "status_fractions": {}
+      },
+      "length_count": 0,
+      "length_fraction": 0.0
+    },
+    "prefix/gsm8k:train:main:874/P0": {
+      "observed": {
+        "n": 16,
+        "success_probability": 0.75,
+        "success": {
+          "n": 12,
+          "mean": 231.33333333333334,
+          "variance": 2399.0555555555557,
+          "range": 175
+        },
+        "failure": {
+          "n": 4,
+          "mean": 206.0,
+          "variance": 5535.5,
+          "range": 201
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 2,
+          "correct": 12,
+          "answer_unparseable": 2
+        },
+        "status_fractions": {
+          "answer_missing": 0.125,
+          "correct": 0.75,
+          "answer_unparseable": 0.125
+        }
+      },
+      "EOS_only": {
+        "n": 16,
+        "success_probability": 0.75,
+        "success": {
+          "n": 12,
+          "mean": 231.33333333333334,
+          "variance": 2399.0555555555557,
+          "range": 175
+        },
+        "failure": {
+          "n": 4,
+          "mean": 206.0,
+          "variance": 5535.5,
+          "range": 201
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 2,
+          "correct": 12,
+          "answer_unparseable": 2
+        },
+        "status_fractions": {
+          "answer_missing": 0.125,
+          "correct": 0.75,
+          "answer_unparseable": 0.125
+        }
+      },
+      "length_only": {
+        "n": 0,
+        "success_probability": null,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {},
+        "status_fractions": {}
+      },
+      "length_count": 0,
+      "length_fraction": 0.0
+    },
+    "prefix/gsm8k:train:main:874/P1": {
+      "observed": {
+        "n": 16,
+        "success_probability": 0.5625,
+        "success": {
+          "n": 9,
+          "mean": 181.55555555555554,
+          "variance": 392.69135802469134,
+          "range": 56
+        },
+        "failure": {
+          "n": 7,
+          "mean": 188.28571428571428,
+          "variance": 2427.0612244897957,
+          "range": 145
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "incorrect": 7,
+          "correct": 9
+        },
+        "status_fractions": {
+          "incorrect": 0.4375,
+          "correct": 0.5625
+        }
+      },
+      "EOS_only": {
+        "n": 16,
+        "success_probability": 0.5625,
+        "success": {
+          "n": 9,
+          "mean": 181.55555555555554,
+          "variance": 392.69135802469134,
+          "range": 56
+        },
+        "failure": {
+          "n": 7,
+          "mean": 188.28571428571428,
+          "variance": 2427.0612244897957,
+          "range": 145
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "incorrect": 7,
+          "correct": 9
+        },
+        "status_fractions": {
+          "incorrect": 0.4375,
+          "correct": 0.5625
+        }
+      },
+      "length_only": {
+        "n": 0,
+        "success_probability": null,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {},
+        "status_fractions": {}
+      },
+      "length_count": 0,
+      "length_fraction": 0.0
+    },
+    "prefix/gsm8k:train:main:874/P2": {
+      "observed": {
+        "n": 16,
+        "success_probability": 1.0,
+        "success": {
+          "n": 16,
+          "mean": 219.375,
+          "variance": 1114.234375,
+          "range": 122
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 16
+        },
+        "status_fractions": {
+          "correct": 1.0
+        }
+      },
+      "EOS_only": {
+        "n": 16,
+        "success_probability": 1.0,
+        "success": {
+          "n": 16,
+          "mean": 219.375,
+          "variance": 1114.234375,
+          "range": 122
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 16
+        },
+        "status_fractions": {
+          "correct": 1.0
+        }
+      },
+      "length_only": {
+        "n": 0,
+        "success_probability": null,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {},
+        "status_fractions": {}
+      },
+      "length_count": 0,
+      "length_fraction": 0.0
+    },
+    "prefix/math:train:algebra:1614/P0": {
+      "observed": {
+        "n": 16,
+        "success_probability": 0.5625,
+        "success": {
+          "n": 9,
+          "mean": 365.8888888888889,
+          "variance": 7344.3209876543215,
+          "range": 222
+        },
+        "failure": {
+          "n": 7,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 9,
+          "answer_missing": 7
+        },
+        "status_fractions": {
+          "correct": 0.5625,
+          "answer_missing": 0.4375
+        }
+      },
+      "EOS_only": {
+        "n": 8,
+        "success_probability": 1.0,
+        "success": {
+          "n": 8,
+          "mean": 347.625,
+          "variance": 5260.234375,
+          "range": 218
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 8
+        },
+        "status_fractions": {
+          "correct": 1.0
+        }
+      },
+      "length_only": {
+        "n": 8,
+        "success_probability": 0.125,
+        "success": {
+          "n": 1,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failure": {
+          "n": 7,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 7,
+          "correct": 1
+        },
+        "status_fractions": {
+          "answer_missing": 0.875,
+          "correct": 0.125
+        }
+      },
+      "length_count": 8,
+      "length_fraction": 0.5
+    },
+    "prefix/math:train:algebra:1614/P1": {
+      "observed": {
+        "n": 16,
+        "success_probability": 0.75,
+        "success": {
+          "n": 12,
+          "mean": 296.3333333333333,
+          "variance": 6901.888888888888,
+          "range": 301
+        },
+        "failure": {
+          "n": 4,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 12,
+          "answer_missing": 4
+        },
+        "status_fractions": {
+          "correct": 0.75,
+          "answer_missing": 0.25
+        }
+      },
+      "EOS_only": {
+        "n": 12,
+        "success_probability": 1.0,
+        "success": {
+          "n": 12,
+          "mean": 296.3333333333333,
+          "variance": 6901.888888888888,
+          "range": 301
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 12
+        },
+        "status_fractions": {
+          "correct": 1.0
+        }
+      },
+      "length_only": {
+        "n": 4,
+        "success_probability": 0.0,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 4,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 4
+        },
+        "status_fractions": {
+          "answer_missing": 1.0
+        }
+      },
+      "length_count": 4,
+      "length_fraction": 0.25
+    },
+    "prefix/math:train:algebra:1614/P2": {
+      "observed": {
+        "n": 16,
+        "success_probability": 0.75,
+        "success": {
+          "n": 12,
+          "mean": 280.75,
+          "variance": 4444.020833333333,
+          "range": 211
+        },
+        "failure": {
+          "n": 4,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 12,
+          "answer_missing": 4
+        },
+        "status_fractions": {
+          "correct": 0.75,
+          "answer_missing": 0.25
+        }
+      },
+      "EOS_only": {
+        "n": 12,
+        "success_probability": 1.0,
+        "success": {
+          "n": 12,
+          "mean": 280.75,
+          "variance": 4444.020833333333,
+          "range": 211
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 12
+        },
+        "status_fractions": {
+          "correct": 1.0
+        }
+      },
+      "length_only": {
+        "n": 4,
+        "success_probability": 0.0,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 4,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 4
+        },
+        "status_fractions": {
+          "answer_missing": 1.0
+        }
+      },
+      "length_count": 4,
+      "length_fraction": 0.25
+    },
+    "prefix/math:train:prealgebra:292/P0": {
+      "observed": {
+        "n": 16,
+        "success_probability": 0.8125,
+        "success": {
+          "n": 13,
+          "mean": 358.7692307692308,
+          "variance": 5745.715976331362,
+          "range": 218
+        },
+        "failure": {
+          "n": 3,
+          "mean": 342.3333333333333,
+          "variance": 11803.555555555555,
+          "range": 244
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 13,
+          "incorrect": 1,
+          "answer_missing": 2
+        },
+        "status_fractions": {
+          "correct": 0.8125,
+          "incorrect": 0.0625,
+          "answer_missing": 0.125
+        }
+      },
+      "EOS_only": {
+        "n": 16,
+        "success_probability": 0.8125,
+        "success": {
+          "n": 13,
+          "mean": 358.7692307692308,
+          "variance": 5745.715976331362,
+          "range": 218
+        },
+        "failure": {
+          "n": 3,
+          "mean": 342.3333333333333,
+          "variance": 11803.555555555555,
+          "range": 244
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 13,
+          "incorrect": 1,
+          "answer_missing": 2
+        },
+        "status_fractions": {
+          "correct": 0.8125,
+          "incorrect": 0.0625,
+          "answer_missing": 0.125
+        }
+      },
+      "length_only": {
+        "n": 0,
+        "success_probability": null,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {},
+        "status_fractions": {}
+      },
+      "length_count": 0,
+      "length_fraction": 0.0
+    },
+    "prefix/math:train:prealgebra:292/P1": {
+      "observed": {
+        "n": 16,
+        "success_probability": 0.75,
+        "success": {
+          "n": 12,
+          "mean": 369.75,
+          "variance": 1771.1875,
+          "range": 126
+        },
+        "failure": {
+          "n": 4,
+          "mean": 350.25,
+          "variance": 835.1875,
+          "range": 71
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "incorrect": 3,
+          "correct": 12,
+          "answer_missing": 1
+        },
+        "status_fractions": {
+          "incorrect": 0.1875,
+          "correct": 0.75,
+          "answer_missing": 0.0625
+        }
+      },
+      "EOS_only": {
+        "n": 16,
+        "success_probability": 0.75,
+        "success": {
+          "n": 12,
+          "mean": 369.75,
+          "variance": 1771.1875,
+          "range": 126
+        },
+        "failure": {
+          "n": 4,
+          "mean": 350.25,
+          "variance": 835.1875,
+          "range": 71
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "incorrect": 3,
+          "correct": 12,
+          "answer_missing": 1
+        },
+        "status_fractions": {
+          "incorrect": 0.1875,
+          "correct": 0.75,
+          "answer_missing": 0.0625
+        }
+      },
+      "length_only": {
+        "n": 0,
+        "success_probability": null,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {},
+        "status_fractions": {}
+      },
+      "length_count": 0,
+      "length_fraction": 0.0
+    },
+    "prefix/math:train:prealgebra:292/P2": {
+      "observed": {
+        "n": 16,
+        "success_probability": 0.1875,
+        "success": {
+          "n": 3,
+          "mean": 268.6666666666667,
+          "variance": 1233.5555555555557,
+          "range": 85
+        },
+        "failure": {
+          "n": 13,
+          "mean": 258.3076923076923,
+          "variance": 6011.597633136096,
+          "range": 276
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "incorrect": 5,
+          "answer_missing": 8,
+          "correct": 3
+        },
+        "status_fractions": {
+          "incorrect": 0.3125,
+          "answer_missing": 0.5,
+          "correct": 0.1875
+        }
+      },
+      "EOS_only": {
+        "n": 16,
+        "success_probability": 0.1875,
+        "success": {
+          "n": 3,
+          "mean": 268.6666666666667,
+          "variance": 1233.5555555555557,
+          "range": 85
+        },
+        "failure": {
+          "n": 13,
+          "mean": 258.3076923076923,
+          "variance": 6011.597633136096,
+          "range": 276
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "incorrect": 5,
+          "answer_missing": 8,
+          "correct": 3
+        },
+        "status_fractions": {
+          "incorrect": 0.3125,
+          "answer_missing": 0.5,
+          "correct": 0.1875
+        }
+      },
+      "length_only": {
+        "n": 0,
+        "success_probability": null,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {},
+        "status_fractions": {}
+      },
+      "length_count": 0,
+      "length_fraction": 0.0
+    },
+    "prefix/math:train:precalculus:349/P0": {
+      "observed": {
+        "n": 16,
+        "success_probability": 0.1875,
+        "success": {
+          "n": 3,
+          "mean": 445.0,
+          "variance": 1740.6666666666667,
+          "range": 101
+        },
+        "failure": {
+          "n": 13,
+          "mean": 479.9230769230769,
+          "variance": 3293.1479289940826,
+          "range": 173
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 8,
+          "correct": 3,
+          "incorrect": 5
+        },
+        "status_fractions": {
+          "answer_missing": 0.5,
+          "correct": 0.1875,
+          "incorrect": 0.3125
+        }
+      },
+      "EOS_only": {
+        "n": 8,
+        "success_probability": 0.375,
+        "success": {
+          "n": 3,
+          "mean": 445.0,
+          "variance": 1740.6666666666667,
+          "range": 101
+        },
+        "failure": {
+          "n": 5,
+          "mean": 428.6,
+          "variance": 4281.84,
+          "range": 164
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 3,
+          "incorrect": 5
+        },
+        "status_fractions": {
+          "correct": 0.375,
+          "incorrect": 0.625
+        }
+      },
+      "length_only": {
+        "n": 8,
+        "success_probability": 0.0,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 8,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 8
+        },
+        "status_fractions": {
+          "answer_missing": 1.0
+        }
+      },
+      "length_count": 8,
+      "length_fraction": 0.5
+    },
+    "prefix/math:train:precalculus:349/P1": {
+      "observed": {
+        "n": 16,
+        "success_probability": 0.1875,
+        "success": {
+          "n": 3,
+          "mean": 275.0,
+          "variance": 6004.666666666667,
+          "range": 181
+        },
+        "failure": {
+          "n": 13,
+          "mean": 441.15384615384613,
+          "variance": 7996.28402366864,
+          "range": 254
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 7,
+          "incorrect": 6,
+          "correct": 3
+        },
+        "status_fractions": {
+          "answer_missing": 0.4375,
+          "incorrect": 0.375,
+          "correct": 0.1875
+        }
+      },
+      "EOS_only": {
+        "n": 9,
+        "success_probability": 0.3333333333333333,
+        "success": {
+          "n": 3,
+          "mean": 275.0,
+          "variance": 6004.666666666667,
+          "range": 181
+        },
+        "failure": {
+          "n": 6,
+          "mean": 358.5,
+          "variance": 4637.916666666667,
+          "range": 202
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "incorrect": 6,
+          "correct": 3
+        },
+        "status_fractions": {
+          "incorrect": 0.6666666666666666,
+          "correct": 0.3333333333333333
+        }
+      },
+      "length_only": {
+        "n": 7,
+        "success_probability": 0.0,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 7,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 7
+        },
+        "status_fractions": {
+          "answer_missing": 1.0
+        }
+      },
+      "length_count": 7,
+      "length_fraction": 0.4375
+    },
+    "prefix/math:train:precalculus:349/P2": {
+      "observed": {
+        "n": 16,
+        "success_probability": 0.3125,
+        "success": {
+          "n": 5,
+          "mean": 410.2,
+          "variance": 4757.76,
+          "range": 171
+        },
+        "failure": {
+          "n": 11,
+          "mean": 474.6363636363636,
+          "variance": 2065.5041322314046,
+          "range": 128
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 5,
+          "incorrect": 5,
+          "answer_missing": 6
+        },
+        "status_fractions": {
+          "correct": 0.3125,
+          "incorrect": 0.3125,
+          "answer_missing": 0.375
+        }
+      },
+      "EOS_only": {
+        "n": 10,
+        "success_probability": 0.5,
+        "success": {
+          "n": 5,
+          "mean": 410.2,
+          "variance": 4757.76,
+          "range": 171
+        },
+        "failure": {
+          "n": 5,
+          "mean": 429.8,
+          "variance": 858.5600000000001,
+          "range": 91
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 5,
+          "incorrect": 5
+        },
+        "status_fractions": {
+          "correct": 0.5,
+          "incorrect": 0.5
+        }
+      },
+      "length_only": {
+        "n": 6,
+        "success_probability": 0.0,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 6,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 6
+        },
+        "status_fractions": {
+          "answer_missing": 1.0
+        }
+      },
+      "length_count": 6,
+      "length_fraction": 0.375
+    },
+    "prefix_type/P0": {
+      "observed": {
+        "n": 96,
+        "success_probability": 0.59375,
+        "success": {
+          "n": 57,
+          "mean": 314.140350877193,
+          "variance": 8951.98030163127,
+          "range": 359
+        },
+        "failure": {
+          "n": 39,
+          "mean": 387.1025641025641,
+          "variance": 19998.912557527943,
+          "range": 411
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 27,
+          "correct": 57,
+          "incorrect": 10,
+          "answer_unparseable": 2
+        },
+        "status_fractions": {
+          "answer_missing": 0.28125,
+          "correct": 0.59375,
+          "incorrect": 0.10416666666666667,
+          "answer_unparseable": 0.020833333333333332
+        }
+      },
+      "EOS_only": {
+        "n": 78,
+        "success_probability": 0.717948717948718,
+        "success": {
+          "n": 56,
+          "mean": 310.60714285714283,
+          "variance": 8400.274234693878,
+          "range": 355
+        },
+        "failure": {
+          "n": 22,
+          "mean": 290.59090909090907,
+          "variance": 14084.059917355375,
+          "range": 402
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 10,
+          "correct": 56,
+          "incorrect": 10,
+          "answer_unparseable": 2
+        },
+        "status_fractions": {
+          "answer_missing": 0.1282051282051282,
+          "correct": 0.717948717948718,
+          "incorrect": 0.1282051282051282,
+          "answer_unparseable": 0.02564102564102564
+        }
+      },
+      "length_only": {
+        "n": 18,
+        "success_probability": 0.05555555555555555,
+        "success": {
+          "n": 1,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failure": {
+          "n": 17,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 17,
+          "correct": 1
+        },
+        "status_fractions": {
+          "answer_missing": 0.9444444444444444,
+          "correct": 0.05555555555555555
+        }
+      },
+      "length_count": 18,
+      "length_fraction": 0.1875
+    },
+    "prefix_type/P1": {
+      "observed": {
+        "n": 96,
+        "success_probability": 0.5416666666666666,
+        "success": {
+          "n": 52,
+          "mean": 268.21153846153845,
+          "variance": 7899.6667899408285,
+          "range": 357
+        },
+        "failure": {
+          "n": 44,
+          "mean": 318.77272727272725,
+          "variance": 17836.084710743802,
+          "range": 405
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "incorrect": 32,
+          "correct": 52,
+          "answer_missing": 12
+        },
+        "status_fractions": {
+          "incorrect": 0.3333333333333333,
+          "correct": 0.5416666666666666,
+          "answer_missing": 0.125
+        }
+      },
+      "EOS_only": {
+        "n": 85,
+        "success_probability": 0.611764705882353,
+        "success": {
+          "n": 52,
+          "mean": 268.21153846153845,
+          "variance": 7899.6667899408285,
+          "range": 357
+        },
+        "failure": {
+          "n": 33,
+          "mean": 254.36363636363637,
+          "variance": 7187.322314049586,
+          "range": 353
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "incorrect": 32,
+          "correct": 52,
+          "answer_missing": 1
+        },
+        "status_fractions": {
+          "incorrect": 0.3764705882352941,
+          "correct": 0.611764705882353,
+          "answer_missing": 0.011764705882352941
+        }
+      },
+      "length_only": {
+        "n": 11,
+        "success_probability": 0.0,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 11,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 11
+        },
+        "status_fractions": {
+          "answer_missing": 1.0
+        }
+      },
+      "length_count": 11,
+      "length_fraction": 0.11458333333333333
+    },
+    "prefix_type/P2": {
+      "observed": {
+        "n": 96,
+        "success_probability": 0.4895833333333333,
+        "success": {
+          "n": 47,
+          "mean": 259.40425531914894,
+          "variance": 8818.83657763694,
+          "range": 439
+        },
+        "failure": {
+          "n": 49,
+          "mean": 271.0612244897959,
+          "variance": 27114.547271970012,
+          "range": 448
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 30,
+          "correct": 47,
+          "incorrect": 18,
+          "answer_unparseable": 1
+        },
+        "status_fractions": {
+          "answer_missing": 0.3125,
+          "correct": 0.4895833333333333,
+          "incorrect": 0.1875,
+          "answer_unparseable": 0.010416666666666666
+        }
+      },
+      "EOS_only": {
+        "n": 86,
+        "success_probability": 0.5465116279069767,
+        "success": {
+          "n": 47,
+          "mean": 259.40425531914894,
+          "variance": 8818.83657763694,
+          "range": 439
+        },
+        "failure": {
+          "n": 39,
+          "mean": 209.28205128205127,
+          "variance": 15365.330703484551,
+          "range": 411
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 20,
+          "correct": 47,
+          "incorrect": 18,
+          "answer_unparseable": 1
+        },
+        "status_fractions": {
+          "answer_missing": 0.23255813953488372,
+          "correct": 0.5465116279069767,
+          "incorrect": 0.20930232558139536,
+          "answer_unparseable": 0.011627906976744186
+        }
+      },
+      "length_only": {
+        "n": 10,
+        "success_probability": 0.0,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 10,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 10
+        },
+        "status_fractions": {
+          "answer_missing": 1.0
+        }
+      },
+      "length_count": 10,
+      "length_fraction": 0.10416666666666667
+    },
+    "question/gsm8k:train:main:2791": {
+      "observed": {
+        "n": 48,
+        "success_probability": 0.4583333333333333,
+        "success": {
+          "n": 22,
+          "mean": 194.27272727272728,
+          "variance": 4750.92561983471,
+          "range": 258
+        },
+        "failure": {
+          "n": 26,
+          "mean": 152.23076923076923,
+          "variance": 8092.639053254438,
+          "range": 323
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 16,
+          "correct": 22,
+          "incorrect": 10
+        },
+        "status_fractions": {
+          "answer_missing": 0.3333333333333333,
+          "correct": 0.4583333333333333,
+          "incorrect": 0.20833333333333334
+        }
+      },
+      "EOS_only": {
+        "n": 48,
+        "success_probability": 0.4583333333333333,
+        "success": {
+          "n": 22,
+          "mean": 194.27272727272728,
+          "variance": 4750.92561983471,
+          "range": 258
+        },
+        "failure": {
+          "n": 26,
+          "mean": 152.23076923076923,
+          "variance": 8092.639053254438,
+          "range": 323
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 16,
+          "correct": 22,
+          "incorrect": 10
+        },
+        "status_fractions": {
+          "answer_missing": 0.3333333333333333,
+          "correct": 0.4583333333333333,
+          "incorrect": 0.20833333333333334
+        }
+      },
+      "length_only": {
+        "n": 0,
+        "success_probability": null,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {},
+        "status_fractions": {}
+      },
+      "length_count": 0,
+      "length_fraction": 0.0
+    },
+    "question/gsm8k:train:main:6413": {
+      "observed": {
+        "n": 48,
+        "success_probability": 0.5208333333333334,
+        "success": {
+          "n": 25,
+          "mean": 300.6,
+          "variance": 6599.2,
+          "range": 304
+        },
+        "failure": {
+          "n": 23,
+          "mean": 245.3913043478261,
+          "variance": 9707.455576559543,
+          "range": 362
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 4,
+          "correct": 25,
+          "incorrect": 18,
+          "answer_unparseable": 1
+        },
+        "status_fractions": {
+          "answer_missing": 0.08333333333333333,
+          "correct": 0.5208333333333334,
+          "incorrect": 0.375,
+          "answer_unparseable": 0.020833333333333332
+        }
+      },
+      "EOS_only": {
+        "n": 46,
+        "success_probability": 0.5434782608695652,
+        "success": {
+          "n": 25,
+          "mean": 300.6,
+          "variance": 6599.2,
+          "range": 304
+        },
+        "failure": {
+          "n": 21,
+          "mean": 220.0,
+          "variance": 3217.714285714286,
+          "range": 226
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 2,
+          "correct": 25,
+          "incorrect": 18,
+          "answer_unparseable": 1
+        },
+        "status_fractions": {
+          "answer_missing": 0.043478260869565216,
+          "correct": 0.5434782608695652,
+          "incorrect": 0.391304347826087,
+          "answer_unparseable": 0.021739130434782608
+        }
+      },
+      "length_only": {
+        "n": 2,
+        "success_probability": 0.0,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 2,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 2
+        },
+        "status_fractions": {
+          "answer_missing": 1.0
+        }
+      },
+      "length_count": 2,
+      "length_fraction": 0.041666666666666664
+    },
+    "question/gsm8k:train:main:874": {
+      "observed": {
+        "n": 48,
+        "success_probability": 0.7708333333333334,
+        "success": {
+          "n": 37,
+          "mean": 214.05405405405406,
+          "variance": 1721.4024835646455,
+          "range": 175
+        },
+        "failure": {
+          "n": 11,
+          "mean": 194.72727272727272,
+          "variance": 3630.0165289256197,
+          "range": 201
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 2,
+          "correct": 37,
+          "answer_unparseable": 2,
+          "incorrect": 7
+        },
+        "status_fractions": {
+          "answer_missing": 0.041666666666666664,
+          "correct": 0.7708333333333334,
+          "answer_unparseable": 0.041666666666666664,
+          "incorrect": 0.14583333333333334
+        }
+      },
+      "EOS_only": {
+        "n": 48,
+        "success_probability": 0.7708333333333334,
+        "success": {
+          "n": 37,
+          "mean": 214.05405405405406,
+          "variance": 1721.4024835646455,
+          "range": 175
+        },
+        "failure": {
+          "n": 11,
+          "mean": 194.72727272727272,
+          "variance": 3630.0165289256197,
+          "range": 201
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 2,
+          "correct": 37,
+          "answer_unparseable": 2,
+          "incorrect": 7
+        },
+        "status_fractions": {
+          "answer_missing": 0.041666666666666664,
+          "correct": 0.7708333333333334,
+          "answer_unparseable": 0.041666666666666664,
+          "incorrect": 0.14583333333333334
+        }
+      },
+      "length_only": {
+        "n": 0,
+        "success_probability": null,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {},
+        "status_fractions": {}
+      },
+      "length_count": 0,
+      "length_fraction": 0.0
+    },
+    "question/math:train:algebra:1614": {
+      "observed": {
+        "n": 48,
+        "success_probability": 0.6875,
+        "success": {
+          "n": 33,
+          "mean": 309.6363636363636,
+          "variance": 7359.564738292011,
+          "range": 309
+        },
+        "failure": {
+          "n": 15,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 33,
+          "answer_missing": 15
+        },
+        "status_fractions": {
+          "correct": 0.6875,
+          "answer_missing": 0.3125
+        }
+      },
+      "EOS_only": {
+        "n": 32,
+        "success_probability": 1.0,
+        "success": {
+          "n": 32,
+          "mean": 303.3125,
+          "variance": 6269.83984375,
+          "range": 305
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 32
+        },
+        "status_fractions": {
+          "correct": 1.0
+        }
+      },
+      "length_only": {
+        "n": 16,
+        "success_probability": 0.0625,
+        "success": {
+          "n": 1,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failure": {
+          "n": 15,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 15,
+          "correct": 1
+        },
+        "status_fractions": {
+          "answer_missing": 0.9375,
+          "correct": 0.0625
+        }
+      },
+      "length_count": 16,
+      "length_fraction": 0.3333333333333333
+    },
+    "question/math:train:prealgebra:292": {
+      "observed": {
+        "n": 48,
+        "success_probability": 0.5833333333333334,
+        "success": {
+          "n": 28,
+          "mean": 353.82142857142856,
+          "variance": 4455.932397959184,
+          "range": 238
+        },
+        "failure": {
+          "n": 20,
+          "mean": 289.3,
+          "variance": 7634.3099999999995,
+          "range": 342
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 28,
+          "incorrect": 9,
+          "answer_missing": 11
+        },
+        "status_fractions": {
+          "correct": 0.5833333333333334,
+          "incorrect": 0.1875,
+          "answer_missing": 0.22916666666666666
+        }
+      },
+      "EOS_only": {
+        "n": 48,
+        "success_probability": 0.5833333333333334,
+        "success": {
+          "n": 28,
+          "mean": 353.82142857142856,
+          "variance": 4455.932397959184,
+          "range": 238
+        },
+        "failure": {
+          "n": 20,
+          "mean": 289.3,
+          "variance": 7634.3099999999995,
+          "range": 342
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 28,
+          "incorrect": 9,
+          "answer_missing": 11
+        },
+        "status_fractions": {
+          "correct": 0.5833333333333334,
+          "incorrect": 0.1875,
+          "answer_missing": 0.22916666666666666
+        }
+      },
+      "length_only": {
+        "n": 0,
+        "success_probability": null,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {},
+        "status_fractions": {}
+      },
+      "length_count": 0,
+      "length_fraction": 0.0
+    },
+    "question/math:train:precalculus:349": {
+      "observed": {
+        "n": 48,
+        "success_probability": 0.22916666666666666,
+        "success": {
+          "n": 11,
+          "mean": 382.8181818181818,
+          "variance": 8840.694214876032,
+          "range": 307
+        },
+        "failure": {
+          "n": 37,
+          "mean": 464.72972972972974,
+          "variance": 4886.197224251278,
+          "range": 254
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 21,
+          "correct": 11,
+          "incorrect": 16
+        },
+        "status_fractions": {
+          "answer_missing": 0.4375,
+          "correct": 0.22916666666666666,
+          "incorrect": 0.3333333333333333
+        }
+      },
+      "EOS_only": {
+        "n": 27,
+        "success_probability": 0.4074074074074074,
+        "success": {
+          "n": 11,
+          "mean": 382.8181818181818,
+          "variance": 8840.694214876032,
+          "range": 307
+        },
+        "failure": {
+          "n": 16,
+          "mean": 402.6875,
+          "variance": 4517.33984375,
+          "range": 245
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 11,
+          "incorrect": 16
+        },
+        "status_fractions": {
+          "correct": 0.4074074074074074,
+          "incorrect": 0.5925925925925926
+        }
+      },
+      "length_only": {
+        "n": 21,
+        "success_probability": 0.0,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 21,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 21
+        },
+        "status_fractions": {
+          "answer_missing": 1.0
+        }
+      },
+      "length_count": 21,
+      "length_fraction": 0.4375
+    },
+    "root": {
+      "observed": {
+        "n": 96,
+        "success_probability": 0.59375,
+        "success": {
+          "n": 57,
+          "mean": 314.140350877193,
+          "variance": 8951.98030163127,
+          "range": 359
+        },
+        "failure": {
+          "n": 39,
+          "mean": 387.1025641025641,
+          "variance": 19998.912557527943,
+          "range": 411
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 27,
+          "correct": 57,
+          "incorrect": 10,
+          "answer_unparseable": 2
+        },
+        "status_fractions": {
+          "answer_missing": 0.28125,
+          "correct": 0.59375,
+          "incorrect": 0.10416666666666667,
+          "answer_unparseable": 0.020833333333333332
+        }
+      },
+      "EOS_only": {
+        "n": 78,
+        "success_probability": 0.717948717948718,
+        "success": {
+          "n": 56,
+          "mean": 310.60714285714283,
+          "variance": 8400.274234693878,
+          "range": 355
+        },
+        "failure": {
+          "n": 22,
+          "mean": 290.59090909090907,
+          "variance": 14084.059917355375,
+          "range": 402
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 10,
+          "correct": 56,
+          "incorrect": 10,
+          "answer_unparseable": 2
+        },
+        "status_fractions": {
+          "answer_missing": 0.1282051282051282,
+          "correct": 0.717948717948718,
+          "incorrect": 0.1282051282051282,
+          "answer_unparseable": 0.02564102564102564
+        }
+      },
+      "length_only": {
+        "n": 18,
+        "success_probability": 0.05555555555555555,
+        "success": {
+          "n": 1,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failure": {
+          "n": 17,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 17,
+          "correct": 1
+        },
+        "status_fractions": {
+          "answer_missing": 0.9444444444444444,
+          "correct": 0.05555555555555555
+        }
+      },
+      "length_count": 18,
+      "length_fraction": 0.1875
+    }
+  },
+  "V1": {
+    "all": {
+      "observed": {
+        "n": 288,
+        "success_probability": 0.4965277777777778,
+        "success": {
+          "n": 143,
+          "mean": 282.65034965034965,
+          "variance": 9337.723898479142,
+          "range": 439
+        },
+        "failure": {
+          "n": 145,
+          "mean": 317.4551724137931,
+          "variance": 22759.999714625446,
+          "range": 448
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 84,
+          "correct": 143,
+          "incorrect": 55,
+          "answer_unparseable": 6
+        },
+        "status_fractions": {
+          "answer_missing": 0.2916666666666667,
+          "correct": 0.4965277777777778,
+          "incorrect": 0.1909722222222222,
+          "answer_unparseable": 0.020833333333333332
+        }
+      },
+      "EOS_only": {
+        "n": 249,
+        "success_probability": 0.5742971887550201,
+        "success": {
+          "n": 143,
+          "mean": 282.65034965034965,
+          "variance": 9337.723898479142,
+          "range": 439
+        },
+        "failure": {
+          "n": 106,
+          "mean": 245.87735849056602,
+          "variance": 12085.48495906016,
+          "range": 439
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 45,
+          "correct": 143,
+          "incorrect": 55,
+          "answer_unparseable": 6
+        },
+        "status_fractions": {
+          "answer_missing": 0.18072289156626506,
+          "correct": 0.5742971887550201,
+          "incorrect": 0.22088353413654618,
+          "answer_unparseable": 0.024096385542168676
+        }
+      },
+      "length_only": {
+        "n": 39,
+        "success_probability": 0.0,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 39,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 39
+        },
+        "status_fractions": {
+          "answer_missing": 1.0
+        }
+      },
+      "length_count": 39,
+      "length_fraction": 0.13541666666666666
+    },
+    "dataset/gsm8k": {
+      "observed": {
+        "n": 144,
+        "success_probability": 0.5277777777777778,
+        "success": {
+          "n": 76,
+          "mean": 233.81578947368422,
+          "variance": 6153.466066481993,
+          "range": 405
+        },
+        "failure": {
+          "n": 68,
+          "mean": 201.22058823529412,
+          "variance": 9120.495458477506,
+          "range": 448
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 32,
+          "correct": 76,
+          "incorrect": 32,
+          "answer_unparseable": 4
+        },
+        "status_fractions": {
+          "answer_missing": 0.2222222222222222,
+          "correct": 0.5277777777777778,
+          "incorrect": 0.2222222222222222,
+          "answer_unparseable": 0.027777777777777776
+        }
+      },
+      "EOS_only": {
+        "n": 142,
+        "success_probability": 0.5352112676056338,
+        "success": {
+          "n": 76,
+          "mean": 233.81578947368422,
+          "variance": 6153.466066481993,
+          "range": 405
+        },
+        "failure": {
+          "n": 66,
+          "mean": 191.8030303030303,
+          "variance": 6381.400596877869,
+          "range": 323
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 30,
+          "correct": 76,
+          "incorrect": 32,
+          "answer_unparseable": 4
+        },
+        "status_fractions": {
+          "answer_missing": 0.2112676056338028,
+          "correct": 0.5352112676056338,
+          "incorrect": 0.22535211267605634,
+          "answer_unparseable": 0.028169014084507043
+        }
+      },
+      "length_only": {
+        "n": 2,
+        "success_probability": 0.0,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 2,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 2
+        },
+        "status_fractions": {
+          "answer_missing": 1.0
+        }
+      },
+      "length_count": 2,
+      "length_fraction": 0.013888888888888888
+    },
+    "dataset/math": {
+      "observed": {
+        "n": 144,
+        "success_probability": 0.4652777777777778,
+        "success": {
+          "n": 67,
+          "mean": 338.04477611940297,
+          "variance": 7176.012920472264,
+          "range": 307
+        },
+        "failure": {
+          "n": 77,
+          "mean": 420.1038961038961,
+          "variance": 12337.184010794399,
+          "range": 359
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 67,
+          "answer_missing": 52,
+          "incorrect": 23,
+          "answer_unparseable": 2
+        },
+        "status_fractions": {
+          "correct": 0.4652777777777778,
+          "answer_missing": 0.3611111111111111,
+          "incorrect": 0.1597222222222222,
+          "answer_unparseable": 0.013888888888888888
+        }
+      },
+      "EOS_only": {
+        "n": 107,
+        "success_probability": 0.6261682242990654,
+        "success": {
+          "n": 67,
+          "mean": 338.04477611940297,
+          "variance": 7176.012920472264,
+          "range": 307
+        },
+        "failure": {
+          "n": 40,
+          "mean": 335.1,
+          "variance": 8711.89,
+          "range": 350
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 67,
+          "answer_missing": 15,
+          "incorrect": 23,
+          "answer_unparseable": 2
+        },
+        "status_fractions": {
+          "correct": 0.6261682242990654,
+          "answer_missing": 0.14018691588785046,
+          "incorrect": 0.21495327102803738,
+          "answer_unparseable": 0.018691588785046728
+        }
+      },
+      "length_only": {
+        "n": 37,
+        "success_probability": 0.0,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 37,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 37
+        },
+        "status_fractions": {
+          "answer_missing": 1.0
+        }
+      },
+      "length_count": 37,
+      "length_fraction": 0.2569444444444444
+    },
+    "non_root": {
+      "observed": {
+        "n": 192,
+        "success_probability": 0.4895833333333333,
+        "success": {
+          "n": 94,
+          "mean": 264.9574468085106,
+          "variance": 8587.955636034405,
+          "range": 439
+        },
+        "failure": {
+          "n": 98,
+          "mean": 291.234693877551,
+          "variance": 22397.81226572262,
+          "range": 448
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "incorrect": 45,
+          "correct": 94,
+          "answer_missing": 48,
+          "answer_unparseable": 5
+        },
+        "status_fractions": {
+          "incorrect": 0.234375,
+          "correct": 0.4895833333333333,
+          "answer_missing": 0.25,
+          "answer_unparseable": 0.026041666666666668
+        }
+      },
+      "EOS_only": {
+        "n": 171,
+        "success_probability": 0.5497076023391813,
+        "success": {
+          "n": 94,
+          "mean": 264.9574468085106,
+          "variance": 8587.955636034405,
+          "range": 439
+        },
+        "failure": {
+          "n": 77,
+          "mean": 231.02597402597402,
+          "variance": 11589.220104570752,
+          "range": 411
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "incorrect": 45,
+          "correct": 94,
+          "answer_missing": 27,
+          "answer_unparseable": 5
+        },
+        "status_fractions": {
+          "incorrect": 0.2631578947368421,
+          "correct": 0.5497076023391813,
+          "answer_missing": 0.15789473684210525,
+          "answer_unparseable": 0.029239766081871343
+        }
+      },
+      "length_only": {
+        "n": 21,
+        "success_probability": 0.0,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 21,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 21
+        },
+        "status_fractions": {
+          "answer_missing": 1.0
+        }
+      },
+      "length_count": 21,
+      "length_fraction": 0.109375
+    },
+    "prefix/gsm8k:train:main:2791/P0": {
+      "observed": {
+        "n": 16,
+        "success_probability": 0.4375,
+        "success": {
+          "n": 7,
+          "mean": 221.71428571428572,
+          "variance": 518.7755102040817,
+          "range": 66
+        },
+        "failure": {
+          "n": 9,
+          "mean": 253.44444444444446,
+          "variance": 6286.913580246914,
+          "range": 240
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 8,
+          "correct": 7,
+          "incorrect": 1
+        },
+        "status_fractions": {
+          "answer_missing": 0.5,
+          "correct": 0.4375,
+          "incorrect": 0.0625
+        }
+      },
+      "EOS_only": {
+        "n": 16,
+        "success_probability": 0.4375,
+        "success": {
+          "n": 7,
+          "mean": 221.71428571428572,
+          "variance": 518.7755102040817,
+          "range": 66
+        },
+        "failure": {
+          "n": 9,
+          "mean": 253.44444444444446,
+          "variance": 6286.913580246914,
+          "range": 240
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 8,
+          "correct": 7,
+          "incorrect": 1
+        },
+        "status_fractions": {
+          "answer_missing": 0.5,
+          "correct": 0.4375,
+          "incorrect": 0.0625
+        }
+      },
+      "length_only": {
+        "n": 0,
+        "success_probability": null,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {},
+        "status_fractions": {}
+      },
+      "length_count": 0,
+      "length_fraction": 0.0
+    },
+    "prefix/gsm8k:train:main:2791/P1": {
+      "observed": {
+        "n": 16,
+        "success_probability": 0.375,
+        "success": {
+          "n": 6,
+          "mean": 200.83333333333334,
+          "variance": 1350.138888888889,
+          "range": 102
+        },
+        "failure": {
+          "n": 10,
+          "mean": 205.5,
+          "variance": 1093.05,
+          "range": 95
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "incorrect": 8,
+          "correct": 6,
+          "answer_missing": 2
+        },
+        "status_fractions": {
+          "incorrect": 0.5,
+          "correct": 0.375,
+          "answer_missing": 0.125
+        }
+      },
+      "EOS_only": {
+        "n": 16,
+        "success_probability": 0.375,
+        "success": {
+          "n": 6,
+          "mean": 200.83333333333334,
+          "variance": 1350.138888888889,
+          "range": 102
+        },
+        "failure": {
+          "n": 10,
+          "mean": 205.5,
+          "variance": 1093.05,
+          "range": 95
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "incorrect": 8,
+          "correct": 6,
+          "answer_missing": 2
+        },
+        "status_fractions": {
+          "incorrect": 0.5,
+          "correct": 0.375,
+          "answer_missing": 0.125
+        }
+      },
+      "length_only": {
+        "n": 0,
+        "success_probability": null,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {},
+        "status_fractions": {}
+      },
+      "length_count": 0,
+      "length_fraction": 0.0
+    },
+    "prefix/gsm8k:train:main:2791/P2": {
+      "observed": {
+        "n": 16,
+        "success_probability": 0.25,
+        "success": {
+          "n": 4,
+          "mean": 76.5,
+          "variance": 103.25,
+          "range": 25
+        },
+        "failure": {
+          "n": 12,
+          "mean": 69.41666666666667,
+          "variance": 31.243055555555554,
+          "range": 17
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 12,
+          "correct": 4
+        },
+        "status_fractions": {
+          "answer_missing": 0.75,
+          "correct": 0.25
+        }
+      },
+      "EOS_only": {
+        "n": 16,
+        "success_probability": 0.25,
+        "success": {
+          "n": 4,
+          "mean": 76.5,
+          "variance": 103.25,
+          "range": 25
+        },
+        "failure": {
+          "n": 12,
+          "mean": 69.41666666666667,
+          "variance": 31.243055555555554,
+          "range": 17
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 12,
+          "correct": 4
+        },
+        "status_fractions": {
+          "answer_missing": 0.75,
+          "correct": 0.25
+        }
+      },
+      "length_only": {
+        "n": 0,
+        "success_probability": null,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {},
+        "status_fractions": {}
+      },
+      "length_count": 0,
+      "length_fraction": 0.0
+    },
+    "prefix/gsm8k:train:main:6413/P0": {
+      "observed": {
+        "n": 16,
+        "success_probability": 0.5625,
+        "success": {
+          "n": 9,
+          "mean": 358.8888888888889,
+          "variance": 5547.432098765432,
+          "range": 233
+        },
+        "failure": {
+          "n": 7,
+          "mean": 314.0,
+          "variance": 19630.0,
+          "range": 362
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 4,
+          "correct": 9,
+          "incorrect": 3
+        },
+        "status_fractions": {
+          "answer_missing": 0.25,
+          "correct": 0.5625,
+          "incorrect": 0.1875
+        }
+      },
+      "EOS_only": {
+        "n": 14,
+        "success_probability": 0.6428571428571429,
+        "success": {
+          "n": 9,
+          "mean": 358.8888888888889,
+          "variance": 5547.432098765432,
+          "range": 233
+        },
+        "failure": {
+          "n": 5,
+          "mean": 234.8,
+          "variance": 5527.76,
+          "range": 216
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 2,
+          "correct": 9,
+          "incorrect": 3
+        },
+        "status_fractions": {
+          "answer_missing": 0.14285714285714285,
+          "correct": 0.6428571428571429,
+          "incorrect": 0.21428571428571427
+        }
+      },
+      "length_only": {
+        "n": 2,
+        "success_probability": 0.0,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 2,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 2
+        },
+        "status_fractions": {
+          "answer_missing": 1.0
+        }
+      },
+      "length_count": 2,
+      "length_fraction": 0.125
+    },
+    "prefix/gsm8k:train:main:6413/P1": {
+      "observed": {
+        "n": 16,
+        "success_probability": 0.5625,
+        "success": {
+          "n": 9,
+          "mean": 237.22222222222223,
+          "variance": 3047.283950617284,
+          "range": 198
+        },
+        "failure": {
+          "n": 7,
+          "mean": 232.0,
+          "variance": 4026.0,
+          "range": 217
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "incorrect": 7,
+          "correct": 9
+        },
+        "status_fractions": {
+          "incorrect": 0.4375,
+          "correct": 0.5625
+        }
+      },
+      "EOS_only": {
+        "n": 16,
+        "success_probability": 0.5625,
+        "success": {
+          "n": 9,
+          "mean": 237.22222222222223,
+          "variance": 3047.283950617284,
+          "range": 198
+        },
+        "failure": {
+          "n": 7,
+          "mean": 232.0,
+          "variance": 4026.0,
+          "range": 217
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "incorrect": 7,
+          "correct": 9
+        },
+        "status_fractions": {
+          "incorrect": 0.4375,
+          "correct": 0.5625
+        }
+      },
+      "length_only": {
+        "n": 0,
+        "success_probability": null,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {},
+        "status_fractions": {}
+      },
+      "length_count": 0,
+      "length_fraction": 0.0
+    },
+    "prefix/gsm8k:train:main:6413/P2": {
+      "observed": {
+        "n": 16,
+        "success_probability": 0.4375,
+        "success": {
+          "n": 7,
+          "mean": 307.14285714285717,
+          "variance": 2942.6938775510207,
+          "range": 144
+        },
+        "failure": {
+          "n": 9,
+          "mean": 202.44444444444446,
+          "variance": 763.8024691358024,
+          "range": 95
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 7,
+          "incorrect": 7,
+          "answer_unparseable": 2
+        },
+        "status_fractions": {
+          "correct": 0.4375,
+          "incorrect": 0.4375,
+          "answer_unparseable": 0.125
+        }
+      },
+      "EOS_only": {
+        "n": 16,
+        "success_probability": 0.4375,
+        "success": {
+          "n": 7,
+          "mean": 307.14285714285717,
+          "variance": 2942.6938775510207,
+          "range": 144
+        },
+        "failure": {
+          "n": 9,
+          "mean": 202.44444444444446,
+          "variance": 763.8024691358024,
+          "range": 95
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 7,
+          "incorrect": 7,
+          "answer_unparseable": 2
+        },
+        "status_fractions": {
+          "correct": 0.4375,
+          "incorrect": 0.4375,
+          "answer_unparseable": 0.125
+        }
+      },
+      "length_only": {
+        "n": 0,
+        "success_probability": null,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {},
+        "status_fractions": {}
+      },
+      "length_count": 0,
+      "length_fraction": 0.0
+    },
+    "prefix/gsm8k:train:main:874/P0": {
+      "observed": {
+        "n": 16,
+        "success_probability": 0.6875,
+        "success": {
+          "n": 11,
+          "mean": 231.8181818181818,
+          "variance": 2614.330578512397,
+          "range": 175
+        },
+        "failure": {
+          "n": 5,
+          "mean": 210.0,
+          "variance": 4492.4,
+          "range": 201
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 4,
+          "correct": 11,
+          "answer_unparseable": 1
+        },
+        "status_fractions": {
+          "answer_missing": 0.25,
+          "correct": 0.6875,
+          "answer_unparseable": 0.0625
+        }
+      },
+      "EOS_only": {
+        "n": 16,
+        "success_probability": 0.6875,
+        "success": {
+          "n": 11,
+          "mean": 231.8181818181818,
+          "variance": 2614.330578512397,
+          "range": 175
+        },
+        "failure": {
+          "n": 5,
+          "mean": 210.0,
+          "variance": 4492.4,
+          "range": 201
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 4,
+          "correct": 11,
+          "answer_unparseable": 1
+        },
+        "status_fractions": {
+          "answer_missing": 0.25,
+          "correct": 0.6875,
+          "answer_unparseable": 0.0625
+        }
+      },
+      "length_only": {
+        "n": 0,
+        "success_probability": null,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {},
+        "status_fractions": {}
+      },
+      "length_count": 0,
+      "length_fraction": 0.0
+    },
+    "prefix/gsm8k:train:main:874/P1": {
+      "observed": {
+        "n": 16,
+        "success_probability": 0.5625,
+        "success": {
+          "n": 9,
+          "mean": 181.55555555555554,
+          "variance": 392.69135802469134,
+          "range": 56
+        },
+        "failure": {
+          "n": 7,
+          "mean": 188.28571428571428,
+          "variance": 2427.0612244897957,
+          "range": 145
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "incorrect": 6,
+          "correct": 9,
+          "answer_missing": 1
+        },
+        "status_fractions": {
+          "incorrect": 0.375,
+          "correct": 0.5625,
+          "answer_missing": 0.0625
+        }
+      },
+      "EOS_only": {
+        "n": 16,
+        "success_probability": 0.5625,
+        "success": {
+          "n": 9,
+          "mean": 181.55555555555554,
+          "variance": 392.69135802469134,
+          "range": 56
+        },
+        "failure": {
+          "n": 7,
+          "mean": 188.28571428571428,
+          "variance": 2427.0612244897957,
+          "range": 145
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "incorrect": 6,
+          "correct": 9,
+          "answer_missing": 1
+        },
+        "status_fractions": {
+          "incorrect": 0.375,
+          "correct": 0.5625,
+          "answer_missing": 0.0625
+        }
+      },
+      "length_only": {
+        "n": 0,
+        "success_probability": null,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {},
+        "status_fractions": {}
+      },
+      "length_count": 0,
+      "length_fraction": 0.0
+    },
+    "prefix/gsm8k:train:main:874/P2": {
+      "observed": {
+        "n": 16,
+        "success_probability": 0.875,
+        "success": {
+          "n": 14,
+          "mean": 214.85714285714286,
+          "variance": 752.9795918367347,
+          "range": 82
+        },
+        "failure": {
+          "n": 2,
+          "mean": 251.0,
+          "variance": 2500.0,
+          "range": 100
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 14,
+          "answer_missing": 1,
+          "answer_unparseable": 1
+        },
+        "status_fractions": {
+          "correct": 0.875,
+          "answer_missing": 0.0625,
+          "answer_unparseable": 0.0625
+        }
+      },
+      "EOS_only": {
+        "n": 16,
+        "success_probability": 0.875,
+        "success": {
+          "n": 14,
+          "mean": 214.85714285714286,
+          "variance": 752.9795918367347,
+          "range": 82
+        },
+        "failure": {
+          "n": 2,
+          "mean": 251.0,
+          "variance": 2500.0,
+          "range": 100
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 14,
+          "answer_missing": 1,
+          "answer_unparseable": 1
+        },
+        "status_fractions": {
+          "correct": 0.875,
+          "answer_missing": 0.0625,
+          "answer_unparseable": 0.0625
+        }
+      },
+      "length_only": {
+        "n": 0,
+        "success_probability": null,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {},
+        "status_fractions": {}
+      },
+      "length_count": 0,
+      "length_fraction": 0.0
+    },
+    "prefix/math:train:algebra:1614/P0": {
+      "observed": {
+        "n": 16,
+        "success_probability": 0.5,
+        "success": {
+          "n": 8,
+          "mean": 347.625,
+          "variance": 5260.234375,
+          "range": 218
+        },
+        "failure": {
+          "n": 8,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 8,
+          "answer_missing": 8
+        },
+        "status_fractions": {
+          "correct": 0.5,
+          "answer_missing": 0.5
+        }
+      },
+      "EOS_only": {
+        "n": 8,
+        "success_probability": 1.0,
+        "success": {
+          "n": 8,
+          "mean": 347.625,
+          "variance": 5260.234375,
+          "range": 218
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 8
+        },
+        "status_fractions": {
+          "correct": 1.0
+        }
+      },
+      "length_only": {
+        "n": 8,
+        "success_probability": 0.0,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 8,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 8
+        },
+        "status_fractions": {
+          "answer_missing": 1.0
+        }
+      },
+      "length_count": 8,
+      "length_fraction": 0.5
+    },
+    "prefix/math:train:algebra:1614/P1": {
+      "observed": {
+        "n": 16,
+        "success_probability": 0.75,
+        "success": {
+          "n": 12,
+          "mean": 296.3333333333333,
+          "variance": 6901.888888888888,
+          "range": 301
+        },
+        "failure": {
+          "n": 4,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 12,
+          "answer_missing": 4
+        },
+        "status_fractions": {
+          "correct": 0.75,
+          "answer_missing": 0.25
+        }
+      },
+      "EOS_only": {
+        "n": 12,
+        "success_probability": 1.0,
+        "success": {
+          "n": 12,
+          "mean": 296.3333333333333,
+          "variance": 6901.888888888888,
+          "range": 301
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 12
+        },
+        "status_fractions": {
+          "correct": 1.0
+        }
+      },
+      "length_only": {
+        "n": 4,
+        "success_probability": 0.0,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 4,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 4
+        },
+        "status_fractions": {
+          "answer_missing": 1.0
+        }
+      },
+      "length_count": 4,
+      "length_fraction": 0.25
+    },
+    "prefix/math:train:algebra:1614/P2": {
+      "observed": {
+        "n": 16,
+        "success_probability": 0.75,
+        "success": {
+          "n": 12,
+          "mean": 280.75,
+          "variance": 4444.020833333333,
+          "range": 211
+        },
+        "failure": {
+          "n": 4,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 12,
+          "answer_missing": 4
+        },
+        "status_fractions": {
+          "correct": 0.75,
+          "answer_missing": 0.25
+        }
+      },
+      "EOS_only": {
+        "n": 12,
+        "success_probability": 1.0,
+        "success": {
+          "n": 12,
+          "mean": 280.75,
+          "variance": 4444.020833333333,
+          "range": 211
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 12
+        },
+        "status_fractions": {
+          "correct": 1.0
+        }
+      },
+      "length_only": {
+        "n": 4,
+        "success_probability": 0.0,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 4,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 4
+        },
+        "status_fractions": {
+          "answer_missing": 1.0
+        }
+      },
+      "length_count": 4,
+      "length_fraction": 0.25
+    },
+    "prefix/math:train:prealgebra:292/P0": {
+      "observed": {
+        "n": 16,
+        "success_probability": 0.6875,
+        "success": {
+          "n": 11,
+          "mean": 369.54545454545456,
+          "variance": 6031.884297520662,
+          "range": 218
+        },
+        "failure": {
+          "n": 5,
+          "mean": 325.2,
+          "variance": 7530.56,
+          "range": 244
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 4,
+          "correct": 11,
+          "incorrect": 1
+        },
+        "status_fractions": {
+          "answer_missing": 0.25,
+          "correct": 0.6875,
+          "incorrect": 0.0625
+        }
+      },
+      "EOS_only": {
+        "n": 16,
+        "success_probability": 0.6875,
+        "success": {
+          "n": 11,
+          "mean": 369.54545454545456,
+          "variance": 6031.884297520662,
+          "range": 218
+        },
+        "failure": {
+          "n": 5,
+          "mean": 325.2,
+          "variance": 7530.56,
+          "range": 244
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 4,
+          "correct": 11,
+          "incorrect": 1
+        },
+        "status_fractions": {
+          "answer_missing": 0.25,
+          "correct": 0.6875,
+          "incorrect": 0.0625
+        }
+      },
+      "length_only": {
+        "n": 0,
+        "success_probability": null,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {},
+        "status_fractions": {}
+      },
+      "length_count": 0,
+      "length_fraction": 0.0
+    },
+    "prefix/math:train:prealgebra:292/P1": {
+      "observed": {
+        "n": 16,
+        "success_probability": 0.75,
+        "success": {
+          "n": 12,
+          "mean": 369.75,
+          "variance": 1771.1875,
+          "range": 126
+        },
+        "failure": {
+          "n": 4,
+          "mean": 350.25,
+          "variance": 835.1875,
+          "range": 71
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "incorrect": 2,
+          "answer_missing": 2,
+          "correct": 12
+        },
+        "status_fractions": {
+          "incorrect": 0.125,
+          "answer_missing": 0.125,
+          "correct": 0.75
+        }
+      },
+      "EOS_only": {
+        "n": 16,
+        "success_probability": 0.75,
+        "success": {
+          "n": 12,
+          "mean": 369.75,
+          "variance": 1771.1875,
+          "range": 126
+        },
+        "failure": {
+          "n": 4,
+          "mean": 350.25,
+          "variance": 835.1875,
+          "range": 71
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "incorrect": 2,
+          "answer_missing": 2,
+          "correct": 12
+        },
+        "status_fractions": {
+          "incorrect": 0.125,
+          "answer_missing": 0.125,
+          "correct": 0.75
+        }
+      },
+      "length_only": {
+        "n": 0,
+        "success_probability": null,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {},
+        "status_fractions": {}
+      },
+      "length_count": 0,
+      "length_fraction": 0.0
+    },
+    "prefix/math:train:prealgebra:292/P2": {
+      "observed": {
+        "n": 16,
+        "success_probability": 0.0625,
+        "success": {
+          "n": 1,
+          "mean": 230.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failure": {
+          "n": 15,
+          "mean": 262.26666666666665,
+          "variance": 5409.128888888888,
+          "range": 276
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "incorrect": 5,
+          "answer_missing": 8,
+          "correct": 1,
+          "answer_unparseable": 2
+        },
+        "status_fractions": {
+          "incorrect": 0.3125,
+          "answer_missing": 0.5,
+          "correct": 0.0625,
+          "answer_unparseable": 0.125
+        }
+      },
+      "EOS_only": {
+        "n": 16,
+        "success_probability": 0.0625,
+        "success": {
+          "n": 1,
+          "mean": 230.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "failure": {
+          "n": 15,
+          "mean": 262.26666666666665,
+          "variance": 5409.128888888888,
+          "range": 276
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "incorrect": 5,
+          "answer_missing": 8,
+          "correct": 1,
+          "answer_unparseable": 2
+        },
+        "status_fractions": {
+          "incorrect": 0.3125,
+          "answer_missing": 0.5,
+          "correct": 0.0625,
+          "answer_unparseable": 0.125
+        }
+      },
+      "length_only": {
+        "n": 0,
+        "success_probability": null,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {},
+        "status_fractions": {}
+      },
+      "length_count": 0,
+      "length_fraction": 0.0
+    },
+    "prefix/math:train:precalculus:349/P0": {
+      "observed": {
+        "n": 16,
+        "success_probability": 0.1875,
+        "success": {
+          "n": 3,
+          "mean": 445.0,
+          "variance": 1740.6666666666667,
+          "range": 101
+        },
+        "failure": {
+          "n": 13,
+          "mean": 479.9230769230769,
+          "variance": 3293.1479289940826,
+          "range": 173
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 8,
+          "correct": 3,
+          "incorrect": 5
+        },
+        "status_fractions": {
+          "answer_missing": 0.5,
+          "correct": 0.1875,
+          "incorrect": 0.3125
+        }
+      },
+      "EOS_only": {
+        "n": 8,
+        "success_probability": 0.375,
+        "success": {
+          "n": 3,
+          "mean": 445.0,
+          "variance": 1740.6666666666667,
+          "range": 101
+        },
+        "failure": {
+          "n": 5,
+          "mean": 428.6,
+          "variance": 4281.84,
+          "range": 164
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 3,
+          "incorrect": 5
+        },
+        "status_fractions": {
+          "correct": 0.375,
+          "incorrect": 0.625
+        }
+      },
+      "length_only": {
+        "n": 8,
+        "success_probability": 0.0,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 8,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 8
+        },
+        "status_fractions": {
+          "answer_missing": 1.0
+        }
+      },
+      "length_count": 8,
+      "length_fraction": 0.5
+    },
+    "prefix/math:train:precalculus:349/P1": {
+      "observed": {
+        "n": 16,
+        "success_probability": 0.1875,
+        "success": {
+          "n": 3,
+          "mean": 275.0,
+          "variance": 6004.666666666667,
+          "range": 181
+        },
+        "failure": {
+          "n": 13,
+          "mean": 441.15384615384613,
+          "variance": 7996.28402366864,
+          "range": 254
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 8,
+          "incorrect": 5,
+          "correct": 3
+        },
+        "status_fractions": {
+          "answer_missing": 0.5,
+          "incorrect": 0.3125,
+          "correct": 0.1875
+        }
+      },
+      "EOS_only": {
+        "n": 9,
+        "success_probability": 0.3333333333333333,
+        "success": {
+          "n": 3,
+          "mean": 275.0,
+          "variance": 6004.666666666667,
+          "range": 181
+        },
+        "failure": {
+          "n": 6,
+          "mean": 358.5,
+          "variance": 4637.916666666667,
+          "range": 202
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 1,
+          "incorrect": 5,
+          "correct": 3
+        },
+        "status_fractions": {
+          "answer_missing": 0.1111111111111111,
+          "incorrect": 0.5555555555555556,
+          "correct": 0.3333333333333333
+        }
+      },
+      "length_only": {
+        "n": 7,
+        "success_probability": 0.0,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 7,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 7
+        },
+        "status_fractions": {
+          "answer_missing": 1.0
+        }
+      },
+      "length_count": 7,
+      "length_fraction": 0.4375
+    },
+    "prefix/math:train:precalculus:349/P2": {
+      "observed": {
+        "n": 16,
+        "success_probability": 0.3125,
+        "success": {
+          "n": 5,
+          "mean": 410.2,
+          "variance": 4757.76,
+          "range": 171
+        },
+        "failure": {
+          "n": 11,
+          "mean": 474.6363636363636,
+          "variance": 2065.5041322314046,
+          "range": 128
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 5,
+          "incorrect": 5,
+          "answer_missing": 6
+        },
+        "status_fractions": {
+          "correct": 0.3125,
+          "incorrect": 0.3125,
+          "answer_missing": 0.375
+        }
+      },
+      "EOS_only": {
+        "n": 10,
+        "success_probability": 0.5,
+        "success": {
+          "n": 5,
+          "mean": 410.2,
+          "variance": 4757.76,
+          "range": 171
+        },
+        "failure": {
+          "n": 5,
+          "mean": 429.8,
+          "variance": 858.5600000000001,
+          "range": 91
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 5,
+          "incorrect": 5
+        },
+        "status_fractions": {
+          "correct": 0.5,
+          "incorrect": 0.5
+        }
+      },
+      "length_only": {
+        "n": 6,
+        "success_probability": 0.0,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 6,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 6
+        },
+        "status_fractions": {
+          "answer_missing": 1.0
+        }
+      },
+      "length_count": 6,
+      "length_fraction": 0.375
+    },
+    "prefix_type/P0": {
+      "observed": {
+        "n": 96,
+        "success_probability": 0.5104166666666666,
+        "success": {
+          "n": 49,
+          "mean": 316.59183673469386,
+          "variance": 9023.506872136611,
+          "range": 355
+        },
+        "failure": {
+          "n": 47,
+          "mean": 372.1276595744681,
+          "variance": 19092.5794477139,
+          "range": 411
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 36,
+          "correct": 49,
+          "incorrect": 10,
+          "answer_unparseable": 1
+        },
+        "status_fractions": {
+          "answer_missing": 0.375,
+          "correct": 0.5104166666666666,
+          "incorrect": 0.10416666666666667,
+          "answer_unparseable": 0.010416666666666666
+        }
+      },
+      "EOS_only": {
+        "n": 78,
+        "success_probability": 0.6282051282051282,
+        "success": {
+          "n": 49,
+          "mean": 316.59183673469386,
+          "variance": 9023.506872136611,
+          "range": 355
+        },
+        "failure": {
+          "n": 29,
+          "mean": 285.3103448275862,
+          "variance": 11262.558858501785,
+          "range": 402
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 18,
+          "correct": 49,
+          "incorrect": 10,
+          "answer_unparseable": 1
+        },
+        "status_fractions": {
+          "answer_missing": 0.23076923076923078,
+          "correct": 0.6282051282051282,
+          "incorrect": 0.1282051282051282,
+          "answer_unparseable": 0.01282051282051282
+        }
+      },
+      "length_only": {
+        "n": 18,
+        "success_probability": 0.0,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 18,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 18
+        },
+        "status_fractions": {
+          "answer_missing": 1.0
+        }
+      },
+      "length_count": 18,
+      "length_fraction": 0.1875
+    },
+    "prefix_type/P1": {
+      "observed": {
+        "n": 96,
+        "success_probability": 0.53125,
+        "success": {
+          "n": 51,
+          "mean": 270.4313725490196,
+          "variance": 7798.323721645521,
+          "range": 357
+        },
+        "failure": {
+          "n": 45,
+          "mean": 315.1333333333333,
+          "variance": 18022.51555555555,
+          "range": 405
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "incorrect": 28,
+          "correct": 51,
+          "answer_missing": 17
+        },
+        "status_fractions": {
+          "incorrect": 0.2916666666666667,
+          "correct": 0.53125,
+          "answer_missing": 0.17708333333333334
+        }
+      },
+      "EOS_only": {
+        "n": 85,
+        "success_probability": 0.6,
+        "success": {
+          "n": 51,
+          "mean": 270.4313725490196,
+          "variance": 7798.323721645521,
+          "range": 357
+        },
+        "failure": {
+          "n": 34,
+          "mean": 251.44117647058823,
+          "variance": 7257.775951557092,
+          "range": 353
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "incorrect": 28,
+          "correct": 51,
+          "answer_missing": 6
+        },
+        "status_fractions": {
+          "incorrect": 0.32941176470588235,
+          "correct": 0.6,
+          "answer_missing": 0.07058823529411765
+        }
+      },
+      "length_only": {
+        "n": 11,
+        "success_probability": 0.0,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 11,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 11
+        },
+        "status_fractions": {
+          "answer_missing": 1.0
+        }
+      },
+      "length_count": 11,
+      "length_fraction": 0.11458333333333333
+    },
+    "prefix_type/P2": {
+      "observed": {
+        "n": 96,
+        "success_probability": 0.4479166666666667,
+        "success": {
+          "n": 43,
+          "mean": 258.4651162790698,
+          "variance": 9446.806922660897,
+          "range": 439
+        },
+        "failure": {
+          "n": 53,
+          "mean": 270.9433962264151,
+          "variance": 25216.015663937345,
+          "range": 448
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 31,
+          "correct": 43,
+          "incorrect": 17,
+          "answer_unparseable": 5
+        },
+        "status_fractions": {
+          "answer_missing": 0.3229166666666667,
+          "correct": 0.4479166666666667,
+          "incorrect": 0.17708333333333334,
+          "answer_unparseable": 0.052083333333333336
+        }
+      },
+      "EOS_only": {
+        "n": 86,
+        "success_probability": 0.5,
+        "success": {
+          "n": 43,
+          "mean": 258.4651162790698,
+          "variance": 9446.806922660897,
+          "range": 439
+        },
+        "failure": {
+          "n": 43,
+          "mean": 214.88372093023256,
+          "variance": 14423.963223363979,
+          "range": 411
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 21,
+          "correct": 43,
+          "incorrect": 17,
+          "answer_unparseable": 5
+        },
+        "status_fractions": {
+          "answer_missing": 0.2441860465116279,
+          "correct": 0.5,
+          "incorrect": 0.19767441860465115,
+          "answer_unparseable": 0.05813953488372093
+        }
+      },
+      "length_only": {
+        "n": 10,
+        "success_probability": 0.0,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 10,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 10
+        },
+        "status_fractions": {
+          "answer_missing": 1.0
+        }
+      },
+      "length_count": 10,
+      "length_fraction": 0.10416666666666667
+    },
+    "question/gsm8k:train:main:2791": {
+      "observed": {
+        "n": 48,
+        "success_probability": 0.3541666666666667,
+        "success": {
+          "n": 17,
+          "mean": 180.1764705882353,
+          "variance": 4104.615916955017,
+          "range": 183
+        },
+        "failure": {
+          "n": 31,
+          "mean": 166.74193548387098,
+          "variance": 8523.610822060353,
+          "range": 323
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 22,
+          "correct": 17,
+          "incorrect": 9
+        },
+        "status_fractions": {
+          "answer_missing": 0.4583333333333333,
+          "correct": 0.3541666666666667,
+          "incorrect": 0.1875
+        }
+      },
+      "EOS_only": {
+        "n": 48,
+        "success_probability": 0.3541666666666667,
+        "success": {
+          "n": 17,
+          "mean": 180.1764705882353,
+          "variance": 4104.615916955017,
+          "range": 183
+        },
+        "failure": {
+          "n": 31,
+          "mean": 166.74193548387098,
+          "variance": 8523.610822060353,
+          "range": 323
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 22,
+          "correct": 17,
+          "incorrect": 9
+        },
+        "status_fractions": {
+          "answer_missing": 0.4583333333333333,
+          "correct": 0.3541666666666667,
+          "incorrect": 0.1875
+        }
+      },
+      "length_only": {
+        "n": 0,
+        "success_probability": null,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {},
+        "status_fractions": {}
+      },
+      "length_count": 0,
+      "length_fraction": 0.0
+    },
+    "question/gsm8k:train:main:6413": {
+      "observed": {
+        "n": 48,
+        "success_probability": 0.5208333333333334,
+        "success": {
+          "n": 25,
+          "mean": 300.6,
+          "variance": 6599.2,
+          "range": 304
+        },
+        "failure": {
+          "n": 23,
+          "mean": 245.3913043478261,
+          "variance": 9707.455576559543,
+          "range": 362
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 4,
+          "correct": 25,
+          "incorrect": 17,
+          "answer_unparseable": 2
+        },
+        "status_fractions": {
+          "answer_missing": 0.08333333333333333,
+          "correct": 0.5208333333333334,
+          "incorrect": 0.3541666666666667,
+          "answer_unparseable": 0.041666666666666664
+        }
+      },
+      "EOS_only": {
+        "n": 46,
+        "success_probability": 0.5434782608695652,
+        "success": {
+          "n": 25,
+          "mean": 300.6,
+          "variance": 6599.2,
+          "range": 304
+        },
+        "failure": {
+          "n": 21,
+          "mean": 220.0,
+          "variance": 3217.714285714286,
+          "range": 226
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 2,
+          "correct": 25,
+          "incorrect": 17,
+          "answer_unparseable": 2
+        },
+        "status_fractions": {
+          "answer_missing": 0.043478260869565216,
+          "correct": 0.5434782608695652,
+          "incorrect": 0.3695652173913043,
+          "answer_unparseable": 0.043478260869565216
+        }
+      },
+      "length_only": {
+        "n": 2,
+        "success_probability": 0.0,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 2,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 2
+        },
+        "status_fractions": {
+          "answer_missing": 1.0
+        }
+      },
+      "length_count": 2,
+      "length_fraction": 0.041666666666666664
+    },
+    "question/gsm8k:train:main:874": {
+      "observed": {
+        "n": 48,
+        "success_probability": 0.7083333333333334,
+        "success": {
+          "n": 34,
+          "mean": 211.52941176470588,
+          "variance": 1635.3667820069204,
+          "range": 175
+        },
+        "failure": {
+          "n": 14,
+          "mean": 205.0,
+          "variance": 3626.0,
+          "range": 201
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 6,
+          "correct": 34,
+          "answer_unparseable": 2,
+          "incorrect": 6
+        },
+        "status_fractions": {
+          "answer_missing": 0.125,
+          "correct": 0.7083333333333334,
+          "answer_unparseable": 0.041666666666666664,
+          "incorrect": 0.125
+        }
+      },
+      "EOS_only": {
+        "n": 48,
+        "success_probability": 0.7083333333333334,
+        "success": {
+          "n": 34,
+          "mean": 211.52941176470588,
+          "variance": 1635.3667820069204,
+          "range": 175
+        },
+        "failure": {
+          "n": 14,
+          "mean": 205.0,
+          "variance": 3626.0,
+          "range": 201
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 6,
+          "correct": 34,
+          "answer_unparseable": 2,
+          "incorrect": 6
+        },
+        "status_fractions": {
+          "answer_missing": 0.125,
+          "correct": 0.7083333333333334,
+          "answer_unparseable": 0.041666666666666664,
+          "incorrect": 0.125
+        }
+      },
+      "length_only": {
+        "n": 0,
+        "success_probability": null,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {},
+        "status_fractions": {}
+      },
+      "length_count": 0,
+      "length_fraction": 0.0
+    },
+    "question/math:train:algebra:1614": {
+      "observed": {
+        "n": 48,
+        "success_probability": 0.6666666666666666,
+        "success": {
+          "n": 32,
+          "mean": 303.3125,
+          "variance": 6269.83984375,
+          "range": 305
+        },
+        "failure": {
+          "n": 16,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 32,
+          "answer_missing": 16
+        },
+        "status_fractions": {
+          "correct": 0.6666666666666666,
+          "answer_missing": 0.3333333333333333
+        }
+      },
+      "EOS_only": {
+        "n": 32,
+        "success_probability": 1.0,
+        "success": {
+          "n": 32,
+          "mean": 303.3125,
+          "variance": 6269.83984375,
+          "range": 305
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 32
+        },
+        "status_fractions": {
+          "correct": 1.0
+        }
+      },
+      "length_only": {
+        "n": 16,
+        "success_probability": 0.0,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 16,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 16
+        },
+        "status_fractions": {
+          "answer_missing": 1.0
+        }
+      },
+      "length_count": 16,
+      "length_fraction": 0.3333333333333333
+    },
+    "question/math:train:prealgebra:292": {
+      "observed": {
+        "n": 48,
+        "success_probability": 0.5,
+        "success": {
+          "n": 24,
+          "mean": 363.8333333333333,
+          "variance": 4428.972222222223,
+          "range": 238
+        },
+        "failure": {
+          "n": 24,
+          "mean": 290.0416666666667,
+          "variance": 6432.623263888888,
+          "range": 342
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 14,
+          "correct": 24,
+          "incorrect": 8,
+          "answer_unparseable": 2
+        },
+        "status_fractions": {
+          "answer_missing": 0.2916666666666667,
+          "correct": 0.5,
+          "incorrect": 0.16666666666666666,
+          "answer_unparseable": 0.041666666666666664
+        }
+      },
+      "EOS_only": {
+        "n": 48,
+        "success_probability": 0.5,
+        "success": {
+          "n": 24,
+          "mean": 363.8333333333333,
+          "variance": 4428.972222222223,
+          "range": 238
+        },
+        "failure": {
+          "n": 24,
+          "mean": 290.0416666666667,
+          "variance": 6432.623263888888,
+          "range": 342
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 14,
+          "correct": 24,
+          "incorrect": 8,
+          "answer_unparseable": 2
+        },
+        "status_fractions": {
+          "answer_missing": 0.2916666666666667,
+          "correct": 0.5,
+          "incorrect": 0.16666666666666666,
+          "answer_unparseable": 0.041666666666666664
+        }
+      },
+      "length_only": {
+        "n": 0,
+        "success_probability": null,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {},
+        "status_fractions": {}
+      },
+      "length_count": 0,
+      "length_fraction": 0.0
+    },
+    "question/math:train:precalculus:349": {
+      "observed": {
+        "n": 48,
+        "success_probability": 0.22916666666666666,
+        "success": {
+          "n": 11,
+          "mean": 382.8181818181818,
+          "variance": 8840.694214876032,
+          "range": 307
+        },
+        "failure": {
+          "n": 37,
+          "mean": 464.72972972972974,
+          "variance": 4886.197224251278,
+          "range": 254
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 22,
+          "correct": 11,
+          "incorrect": 15
+        },
+        "status_fractions": {
+          "answer_missing": 0.4583333333333333,
+          "correct": 0.22916666666666666,
+          "incorrect": 0.3125
+        }
+      },
+      "EOS_only": {
+        "n": 27,
+        "success_probability": 0.4074074074074074,
+        "success": {
+          "n": 11,
+          "mean": 382.8181818181818,
+          "variance": 8840.694214876032,
+          "range": 307
+        },
+        "failure": {
+          "n": 16,
+          "mean": 402.6875,
+          "variance": 4517.33984375,
+          "range": 245
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "correct": 11,
+          "incorrect": 15,
+          "answer_missing": 1
+        },
+        "status_fractions": {
+          "correct": 0.4074074074074074,
+          "incorrect": 0.5555555555555556,
+          "answer_missing": 0.037037037037037035
+        }
+      },
+      "length_only": {
+        "n": 21,
+        "success_probability": 0.0,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 21,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 21
+        },
+        "status_fractions": {
+          "answer_missing": 1.0
+        }
+      },
+      "length_count": 21,
+      "length_fraction": 0.4375
+    },
+    "root": {
+      "observed": {
+        "n": 96,
+        "success_probability": 0.5104166666666666,
+        "success": {
+          "n": 49,
+          "mean": 316.59183673469386,
+          "variance": 9023.506872136611,
+          "range": 355
+        },
+        "failure": {
+          "n": 47,
+          "mean": 372.1276595744681,
+          "variance": 19092.5794477139,
+          "range": 411
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 36,
+          "correct": 49,
+          "incorrect": 10,
+          "answer_unparseable": 1
+        },
+        "status_fractions": {
+          "answer_missing": 0.375,
+          "correct": 0.5104166666666666,
+          "incorrect": 0.10416666666666667,
+          "answer_unparseable": 0.010416666666666666
+        }
+      },
+      "EOS_only": {
+        "n": 78,
+        "success_probability": 0.6282051282051282,
+        "success": {
+          "n": 49,
+          "mean": 316.59183673469386,
+          "variance": 9023.506872136611,
+          "range": 355
+        },
+        "failure": {
+          "n": 29,
+          "mean": 285.3103448275862,
+          "variance": 11262.558858501785,
+          "range": 402
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 18,
+          "correct": 49,
+          "incorrect": 10,
+          "answer_unparseable": 1
+        },
+        "status_fractions": {
+          "answer_missing": 0.23076923076923078,
+          "correct": 0.6282051282051282,
+          "incorrect": 0.1282051282051282,
+          "answer_unparseable": 0.01282051282051282
+        }
+      },
+      "length_only": {
+        "n": 18,
+        "success_probability": 0.0,
+        "success": {
+          "n": 0,
+          "mean": null,
+          "variance": null,
+          "range": null
+        },
+        "failure": {
+          "n": 18,
+          "mean": 512.0,
+          "variance": 0.0,
+          "range": 0
+        },
+        "low_cost_success_count": null,
+        "low_cost_success_conditional_mass": null,
+        "low_cost_success_full_mass": null,
+        "status_counts": {
+          "answer_missing": 18
+        },
+        "status_fractions": {
+          "answer_missing": 1.0
+        }
+      },
+      "length_count": 18,
+      "length_fraction": 0.1875
+    }
+  },
+  "EOS_only_interpretation": "Selection on observed ending; no causal identification at other caps."
+}

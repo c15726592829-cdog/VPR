@@ -12,12 +12,15 @@ import subprocess
 import sys
 import time
 
+from experiments.CAL01.design import request_budget
 from experiments.E001.analyze_results import analyze
 from experiments.E001.construct_prefixes import construct
 from experiments.E001.estimate_frontier import estimate
 from experiments.E001.generate_rollouts import generate
 from experiments.E001.prepare_data import prepare
 from experiments.E001.verify_answers import verify_rollouts
+from experiments.PRE01.budget import RequestLedger
+from experiments.PRE01.run import preserve_incomplete_materializations, run_lock
 from vpr.io import read_config, rows, sha256, write_json, write_rows
 from vpr.sampling import FrozenReference
 
@@ -69,8 +72,6 @@ def verify_snapshot(config, meta_path, identity):
 
 
 def run(args):
-    from jsonschema import Draft202012Validator
-
     started = time.perf_counter()
     output = args.output.resolve()
     if output.is_relative_to(ROOT) or not re.fullmatch(r"[A-Za-z0-9_-]+", args.run_id):
@@ -94,7 +95,32 @@ def run(args):
         "config_sha256": sha256(args.config),
     }
     directory = output / args.run_id
+    with run_lock(directory):
+        run_pipeline(args, config, identity, directory, started)
+
+
+def make_request_ledger(config, directory):
+    generation = config["generation"]
+    prefixes = config["prefixes"]
+    questions = sum(item["count"] for item in config["datasets"].values())
+    limits = request_budget(generation["rollouts_per_batch"], generation["max_new_tokens"], questions,
+                            3 * questions, prefixes["reference_count"], prefixes["reference_max_new_tokens"])
+    return RequestLedger(directory, {
+        "minimal_check_max_new_tokens": 0,
+        "max_prefix_tokens": limits["reference_new_token_cap"],
+        "reference_max_new_tokens": prefixes["reference_max_new_tokens"],
+        "max_rollouts": limits["rollout_requests"],
+        "max_new_tokens": generation["max_new_tokens"],
+    })
+
+
+def run_pipeline(args, config, identity, directory, started):
+    from jsonschema import Draft202012Validator
+
     verify_snapshot(config, directory / "run_manifest.json", identity)
+    preserve_incomplete_materializations(directory)
+    ledger_dir = directory / "request_ledger"
+    ledger = make_request_ledger(config, ledger_dir)
     questions_path = directory / "questions.jsonl"
     data_manifest = directory / "data_manifest.json"
     if not questions_path.exists() or not data_manifest.exists():
@@ -107,8 +133,10 @@ def run(args):
     verified_path = directory / "rollouts.jsonl"
     if not verified_path.exists():
         reference = FrozenReference(config["model"], args.device)
-        write_prefix_artifacts(config, rows(questions_path), reference, construction_path, prefix_path, reference_path)
-        parts = generate(config, args.run_id, rows(prefix_path), directory / "rollout_parts", reference)
+        write_prefix_artifacts(config, rows(questions_path), ledger.wrap("reference", reference),
+                               construction_path, prefix_path, reference_path)
+        parts = generate(config, args.run_id, rows(prefix_path), directory / "rollout_parts",
+                         ledger.wrap("rollout", reference))
         schema = json.loads((ROOT / "results/E001/schema.json").read_text(encoding="utf-8"))
         validator = Draft202012Validator(schema)
 
@@ -124,14 +152,19 @@ def run(args):
     analysis_path = directory / "analysis.json"
     if not analysis_path.exists():
         write_json(analysis_path, analyze(config, rows(estimate_path)))
+    performance = directory / "request_performance.json"
+    if not performance.exists():
+        write_json(performance, ledger.performance())
     artifact_paths = (
-        questions_path, data_manifest, construction_path, prefix_path, reference_path,
+        directory / "run_manifest.json", questions_path, data_manifest, construction_path, prefix_path, reference_path,
         verified_path, estimate_path, analysis_path,
+        performance, *sorted(ledger_dir.glob("*.json")),
     )
+    checksums = {path.relative_to(directory).as_posix(): sha256(path) for path in artifact_paths}
     completion_path = directory / "completion.json"
     if completion_path.exists():
         recorded = json.loads(completion_path.read_text(encoding="utf-8"))["sha256"]
-        if recorded != {path.name: sha256(path) for path in artifact_paths}:
+        if recorded != checksums:
             raise ValueError("Completed artifact hashes differ from the completion record.")
         return
     rollouts = list(rows(verified_path))
@@ -147,7 +180,7 @@ def run(args):
         "rollout_generation_seconds": sum(row["elapsed_seconds"] for row in rollouts),
         "prefix_generation_seconds": sum(row["elapsed_seconds"] for row in references),
         "this_invocation_seconds": time.perf_counter() - started,
-        "sha256": {path.name: sha256(path) for path in artifact_paths},
+        "sha256": checksums,
     })
 
 

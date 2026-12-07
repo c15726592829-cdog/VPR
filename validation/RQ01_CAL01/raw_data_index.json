@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "archive_commit": "11faecca1183c37ca0add04eabf2821517b4209d",
+  "tested_commit": "9070c1e7eb49f60ecb831ae59ca796b60ac1f5e9",
+  "run_id": "pre01-gpu-001",
+  "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "dataset_revisions": {
+    "gsm8k": "740312add88f781978c0658806c59bc2815b9866",
+    "math": "21a5633873b6a120296cce3e2df9d5550074f4a3"
+  },
+  "config_sha256": "73aec1742d7e59d55d64dbf0026fa023e550a527c822afacf1904e101d63045d",
+  "questions_sha256": "93acfcb3c00bee97164db141827f7d310a7533a22c9989fc3349e722c76e5bd2",
+  "checked_files": 716,
+  "logical_bytes": 8546753,
+  "checksums": {
+    "completion.json": {
+      "bytes": 122583,
+      "sha256": "e96eb5c6342b353cff1afec64961ded0a3d4a704f2dabc5221b084087b5cabac"
+    },
+    "run_manifest.json": {
+      "bytes": 3640,
+      "sha256": "0941d2fb99a45d23772ebd6e7bfa8bff90aac95516d143df9f90c0ec0fe51295"
+    },
+    "rollouts.jsonl": {
+      "bytes": 2035694,
+      "sha256": "9289d05120f15e8cae3406ddb4093de7322a105d5c2da9cd98b5619652ff69a3"
+    },
+    "questions.jsonl": {
+      "bytes": 2489,
+      "sha256": "93acfcb3c00bee97164db141827f7d310a7533a22c9989fc3349e722c76e5bd2"
+    },
+    "prefixes.jsonl": {
+      "bytes": 22673,
+      "sha256": "88f4b2f42262fb3aaaca66a5721ac8320d8708efaaf5e2d73667b0112f091ddd"
+    },
+    "data_manifest.json": {
+      "bytes": 15136,
+      "sha256": "24782892103003a9ebeb8a13a401dd8b68c645c441c61e92e0910509f859f5b7"
+    }
+  },
+  "all_file_checksums": "../RQ01_PRE01/raw_data_index.json",
+  "source": "$VPR_ROOT/results/PRE01/pre01-gpu-001 on model196 over authorized SSH"
+}

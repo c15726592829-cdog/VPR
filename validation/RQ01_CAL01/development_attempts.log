@@ -1,0 +1,89 @@
+Windows setup without PYTHONPATH=src
+
+=================================== ERRORS ====================================
+____________________ ERROR collecting tests/test_cal01.py _____________________
+ImportError while importing test module '<VPR_REPO>\tests\test_cal01.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+<WINDOWS_PYTHON>\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_cal01.py:8: in <module>
+    from experiments.CAL01.annotations import COLUMNS, review_packet, summarize
+experiments\CAL01\annotations.py:10: in <module>
+    from vpr.io import _new_file, rows, write_json
+E   ModuleNotFoundError: No module named 'vpr'
+=========================== short test summary info ===========================
+ERROR tests/test_cal01.py
+!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.10s
+pytest exit code: 2
+
+Windows synthetic test fixture G below existing minimum-success gate
+
+................F..                                                      [100%]
+================================== FAILURES ===================================
+___________ test_nested_analysis_is_correlated_and_keeps_estimands ____________
+
+    def test_nested_analysis_is_correlated_and_keeps_estimands():
+        cfg = read_config(ROOT / "experiments/E001/config.yaml")
+        cfg["generation"]["rollouts_per_batch"] = 4
+        cfg["analysis"].update(conditional_bootstrap_repetitions=2, clustered_bootstrap_repetitions=4)
+        p, rows = sample(cfg)
+>       result = nested_analysis(cfg, [p], rows, scales=(2, 4))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_cal01.py:170:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+experiments\CAL01\design.py:70: in nested_analysis
+    results[str(g)] = {"per_prefix": points, "clustered_analysis": analyze(specification, points)}
+                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+experiments\E001\analyze_results.py:37: in analyze
+    {"p": p, "probability_both_meet_count": dual_batch_coverage(p, samples_per_batch, minimum)}
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+p = 0, samples_per_batch = 2, minimum_successes = 8
+
+    def dual_batch_coverage(p, samples_per_batch, minimum_successes):
+        """Probability that each of two independent binomial batches meets the count cutoff."""
+        if not 0 <= p <= 1 or not 0 <= minimum_successes <= samples_per_batch:
+>           raise ValueError("Expected a success probability and a feasible minimum success count.")
+E           ValueError: Expected a success probability and a feasible minimum success count.
+
+src\vpr\statistics.py:15: ValueError
+=========================== short test summary info ===========================
+FAILED tests/test_cal01.py::test_nested_analysis_is_correlated_and_keeps_estimands
+1 failed, 18 passed in 1.20s
+pytest exit code: 1
+
+First server replay at d95233c8364664d2d37d3e33036cb37226ada5ba: missing hash import
+
+Traceback (most recent call last):
+  File "<SHARED_PYTHON_RUNTIME>/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "<SHARED_PYTHON_RUNTIME>/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "<VPR_REPO>/experiments/CAL01/replay.py", line 335, in <module>
+    main()
+  File "<VPR_REPO>/experiments/CAL01/replay.py", line 330, in main
+    replay(**paths)
+  File "<VPR_REPO>/experiments/CAL01/replay.py", line 250, in replay
+    status, calibration = verify_review_sample(raw, config, questions, records, table, reviewer, restricted)
+  File "<VPR_REPO>/experiments/CAL01/replay.py", line 218, in verify_review_sample
+    "packet_files": {name: sha256(reviewer / name) for name in
+  File "<VPR_REPO>/experiments/CAL01/replay.py", line 218, in <dictcomp>
+    "packet_files": {name: sha256(reviewer / name) for name in
+NameError: name 'sha256' is not defined
+
+exit_code=1
+
+First independent Windows check attempted bitwise equality against the Linux numerical JSON.
+
+Traceback (most recent call last):
+  File "<stdin>", line 9, in <module>
+AssertionError
+exit_code=1
+
+Replaced bitwise equality for real-valued diagnostics with explicit numerical tolerances.
+Integer and categorical results still use exact equality. See standalone_table_check.log.

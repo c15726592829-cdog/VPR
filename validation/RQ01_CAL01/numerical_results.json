@@ -1,0 +1,149 @@
+{
+  "status": "PASS",
+  "structural_cells_checked": 216,
+  "numeric_comparisons": {
+    "conditional_kl": 192,
+    "frozen_u": 192,
+    "gain": 192,
+    "relative_gain": 192,
+    "saturation_kl": 132,
+    "ess": 128
+  },
+  "max_absolute_residual": {
+    "conditional_kl": 6.300515664747763e-15,
+    "frozen_u": 1.5543122344752192e-15,
+    "gain": 1.580957587066223e-12,
+    "relative_gain": 4.503342143635791e-15,
+    "saturation_kl": 2.220446049250313e-16,
+    "ess": 4.796163466380676e-14
+  },
+  "absolute_tolerances": {
+    "conditional_kl": 1e-10,
+    "frozen_u": 1e-09,
+    "gain": 1e-07,
+    "relative_gain": 1e-09,
+    "ess": 1e-07,
+    "saturation_kl": 1e-10
+  },
+  "planned_prefixes": 18,
+  "present_prefixes": 18,
+  "length_finishes": 39,
+  "historical_V0": {
+    "n": 288,
+    "success_probability": 0.5416666666666666,
+    "success": {
+      "n": 156,
+      "mean": 282.3397435897436,
+      "variance": 9155.621753780408,
+      "range": 443
+    },
+    "failure": {
+      "n": 132,
+      "mean": 321.25,
+      "variance": 24137.732954545456,
+      "range": 448
+    },
+    "low_cost_success_count": 47,
+    "low_cost_success_conditional_mass": 0.30128205128205127,
+    "low_cost_success_full_mass": 0.16319444444444445,
+    "status_counts": {
+      "answer_missing": 69,
+      "correct": 156,
+      "incorrect": 60,
+      "answer_unparseable": 3
+    },
+    "status_fractions": {
+      "answer_missing": 0.23958333333333334,
+      "correct": 0.5416666666666666,
+      "incorrect": 0.20833333333333334,
+      "answer_unparseable": 0.010416666666666666
+    }
+  },
+  "BUDGETS": {
+    "0.01": {
+      "dual_batch_estimable": 15,
+      "planned": 18,
+      "mean_gain_tokens": {
+        "fit_A": 7.277626991666635,
+        "fit_B": 6.362803843893417,
+        "B_fixed": 7.222109541839459
+      },
+      "mean_relative_gain": {
+        "fit_A": 0.024814269366940287,
+        "fit_B": 0.023041065648183593,
+        "B_fixed": 0.03170931380446489
+      },
+      "mean_fixed_B_actual_kl": 0.054703413577817626,
+      "local_classification_counts": {
+        "outside_conservative_10pct_bound": 14,
+        "B_near_saturation": 1,
+        "missing_success_support": 3
+      },
+      "within_10pct_observed": 12
+    },
+    "0.05": {
+      "dual_batch_estimable": 15,
+      "planned": 18,
+      "mean_gain_tokens": {
+        "fit_A": 15.966450647433525,
+        "fit_B": 14.001811697943303,
+        "B_fixed": 14.882718613462476
+      },
+      "mean_relative_gain": {
+        "fit_A": 0.05438719932079516,
+        "fit_B": 0.05071486635214047,
+        "B_fixed": 0.05746668604432745
+      },
+      "mean_fixed_B_actual_kl": 0.0907040995642658,
+      "local_classification_counts": {
+        "outside_conservative_10pct_bound": 14,
+        "B_near_saturation": 1,
+        "missing_success_support": 3
+      },
+      "within_10pct_observed": 7
+    },
+    "0.1": {
+      "dual_batch_estimable": 15,
+      "planned": 18,
+      "mean_gain_tokens": {
+        "fit_A": 22.185130445534785,
+        "fit_B": 19.498405745010167,
+        "B_fixed": 20.392148476540637
+      },
+      "mean_relative_gain": {
+        "fit_A": 0.0755102355435393,
+        "fit_B": 0.07063844966129022,
+        "B_fixed": 0.07602020612125761
+      },
+      "mean_fixed_B_actual_kl": 0.1353307146679035,
+      "local_classification_counts": {
+        "outside_conservative_10pct_bound": 14,
+        "B_near_saturation": 1,
+        "missing_success_support": 3
+      },
+      "within_10pct_observed": 6
+    },
+    "0.2": {
+      "dual_batch_estimable": 15,
+      "planned": 18,
+      "mean_gain_tokens": {
+        "fit_A": 30.428480572769143,
+        "fit_B": 26.823337400111303,
+        "B_fixed": 27.774743700632392
+      },
+      "mean_relative_gain": {
+        "fit_A": 0.10343670528941068,
+        "fit_B": 0.09721452223174262,
+        "B_fixed": 0.10106275364713298
+      },
+      "mean_fixed_B_actual_kl": 0.22713749346125936,
+      "local_classification_counts": {
+        "outside_conservative_10pct_bound": 14,
+        "B_near_saturation": 1,
+        "missing_success_support": 3
+      },
+      "within_10pct_observed": 6
+    }
+  },
+  "independent_solver": "centered exponential tilt with SciPy brentq and exact saturation limit"
+}

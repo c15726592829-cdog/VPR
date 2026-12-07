@@ -2,9 +2,10 @@
 
 | 项目 | 状态 |
 | --- | --- |
-| 主验证器 | 沿用冻结前的 boxed/fbox 规则，人工标签独立保存 |
-| 校准方案及数据结构 | 已实现，待研究负责人审查 |
-| 真实抽样、人工标注、误判率 | NOT_RUN |
+| 历史主验证器与候选 | PRE01 后缀 V0 保存原判，完整 assistant 的 V1 为候选 |
+| PRE01 校准抽样 | 56 条原始盲审样本已重放，评审文件就绪 |
+| 人工标注及误判率 | PENDING |
+| E001 主验证器 | BLOCKED，等待盲审与负责人审批 |
 
 ## 抽样
 
@@ -20,6 +21,8 @@ PRE01 修复了非根输入缺少上下文的问题。主标签仍以生成后�
 两名评审独立输出每条记录的 review ID、匿名评审号、正确 / 错误 / 不确定、原因代码和短备注。判断生成文本明确给出的最后答案与标准答案在题意和单位上是否等价，认可明确的非 boxed 终答。符号等价要留简要依据，截断仍可判定明确的已给终答。答复含互相冲突的结论、gold 有歧义、或缺少前缀上下文导致无法判断时记不确定，并区分缺失终答、截断和不等价。自动错误不可推定为人工错误。前两轮分歧交第三位评审独立裁决，保留初始记录和裁决；在合并自动状态前锁定人工结果。
 
 [盲审队列 schema](../../results/E001/calibration_review_item.schema.json) · [人工标注 schema](../../results/E001/calibration_annotation.schema.json) · [采样代码](../../experiments/E001/calibrate_verifier.py) · [抽样与隔离测试](../../tests/test_verifier_calibration.py)
+
+CAL01 的两份独立 UTF-8 CSV 填写 review_id、reviewer_id、human_verdict、reason_code、extracted_final_answer、reviewer_notes。裁决员仅处理存在分歧的 ID，并用第三个匿名 reviewer_id。锁定原稿与裁决 SHA 后，由协调员在受限目录导入，V0/V1 比较使用同一最终人工集合。[CAL01 手册](../../validation/RQ01_CAL01/CALIBRATION_REPORT.md) · [导入与统计](../../experiments/CAL01/annotations.py)
 
 ## 后续统计
 

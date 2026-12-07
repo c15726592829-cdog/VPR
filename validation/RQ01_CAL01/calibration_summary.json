@@ -1,0 +1,16 @@
+{
+  "draw": "PASS",
+  "item_count": 56,
+  "sampling_frame": 288,
+  "nonempty_strata": 17,
+  "weighted_population": 288,
+  "unique_review_ids": 56,
+  "min_inclusion_probability": 0.05333333333333334,
+  "max_sampling_weight": 18.75,
+  "packet_files": {
+    "review.html": "81d4fa8e90d3366eb2841884ed4684e893265a27cc10542114c62048388b56ae",
+    "annotations_template.csv": "dabfab416abdee10c85a9bcc43a3e1aa900c63ef924d3f16c0950c32ff78be5f"
+  },
+  "packet_and_linkage_separated": true,
+  "annotations": "PENDING"
+}

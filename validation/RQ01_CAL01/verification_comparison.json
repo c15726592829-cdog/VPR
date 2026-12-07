@@ -1,0 +1,1921 @@
+{
+  "candidate_version": "CAL01-V1.0",
+  "human_comparison": "PENDING",
+  "n": 288,
+  "unchanged_historical_v0": true,
+  "fresh_V0_disagreements": {},
+  "counts_by_transition": {
+    "answer_missing -> answer_missing": 67,
+    "correct -> correct": 143,
+    "correct -> answer_missing": 12,
+    "incorrect -> incorrect": 55,
+    "incorrect -> answer_missing": 4,
+    "answer_unparseable -> answer_unparseable": 2,
+    "incorrect -> answer_unparseable": 1,
+    "answer_unparseable -> answer_missing": 1,
+    "correct -> answer_unparseable": 1,
+    "answer_missing -> answer_unparseable": 2
+  },
+  "V0": {
+    "n": 288,
+    "success_probability": 0.5416666666666666,
+    "success": {
+      "n": 156,
+      "mean": 282.3397435897436,
+      "variance": 9155.621753780408,
+      "range": 443
+    },
+    "failure": {
+      "n": 132,
+      "mean": 321.25,
+      "variance": 24137.732954545456,
+      "range": 448
+    },
+    "low_cost_success_count": 47,
+    "low_cost_success_conditional_mass": 0.30128205128205127,
+    "low_cost_success_full_mass": 0.16319444444444445,
+    "status_counts": {
+      "answer_missing": 69,
+      "correct": 156,
+      "incorrect": 60,
+      "answer_unparseable": 3
+    },
+    "status_fractions": {
+      "answer_missing": 0.23958333333333334,
+      "correct": 0.5416666666666666,
+      "incorrect": 0.20833333333333334,
+      "answer_unparseable": 0.010416666666666666
+    }
+  },
+  "V1": {
+    "n": 288,
+    "success_probability": 0.4965277777777778,
+    "success": {
+      "n": 143,
+      "mean": 282.65034965034965,
+      "variance": 9337.723898479142,
+      "range": 439
+    },
+    "failure": {
+      "n": 145,
+      "mean": 317.4551724137931,
+      "variance": 22759.999714625446,
+      "range": 448
+    },
+    "low_cost_success_count": 44,
+    "low_cost_success_conditional_mass": 0.3076923076923077,
+    "low_cost_success_full_mass": 0.1527777777777778,
+    "status_counts": {
+      "answer_missing": 84,
+      "correct": 143,
+      "incorrect": 55,
+      "answer_unparseable": 6
+    },
+    "status_fractions": {
+      "answer_missing": 0.2916666666666667,
+      "correct": 0.4965277777777778,
+      "incorrect": 0.1909722222222222,
+      "answer_unparseable": 0.020833333333333332
+    }
+  },
+  "shared_low_cost_cutoff_tokens": 225.8717948717949,
+  "paired_frontier_differences": {
+    "0.01": {
+      "fit_A": {
+        "support_counts": {
+          "V0_estimable:True/V1_estimable:True": 16,
+          "V0_estimable:False/V1_estimable:False": 2
+        },
+        "common_estimable": 16,
+        "pairs": [
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:2791",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 8.352152544840607,
+            "V1_gain_tokens": 1.4824439757433936,
+            "delta_gain_tokens": -6.869708569097213,
+            "delta_relative_gain": -0.027556069978428015
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:2791",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 5.456874529351438,
+            "V1_gain_tokens": 5.456874529351438,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:2791",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 0.07059257027350441,
+            "V1_gain_tokens": 0.07059257027350441,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:6413",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 8.510503836011821,
+            "V1_gain_tokens": 8.510503836011821,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:6413",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 7.763866784519905,
+            "V1_gain_tokens": 7.763866784519905,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:6413",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 6.355401251494925,
+            "V1_gain_tokens": 6.355401251494925,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:874",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 7.424069665326385,
+            "V1_gain_tokens": 7.424069665326385,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:874",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 2.541332529845789,
+            "V1_gain_tokens": 2.541332529845789,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:874",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 3.6863520025789853,
+            "V1_gain_tokens": 3.884269404152917,
+            "delta_gain_tokens": 0.19791740157393178,
+            "delta_relative_gain": 0.0007631623762739612
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:algebra:1614",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 11.282049815499192,
+            "V1_gain_tokens": 11.282049815499192,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:algebra:1614",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 13.64872858279,
+            "V1_gain_tokens": 13.64872858279,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:algebra:1614",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 9.537247719308084,
+            "V1_gain_tokens": 9.537247719308084,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:prealgebra:292",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 9.269214718684907,
+            "V1_gain_tokens": 9.555166782861363,
+            "delta_gain_tokens": 0.28595206417645613,
+            "delta_relative_gain": 2.9193915053009334e-05
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:prealgebra:292",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 5.501769790802541,
+            "V1_gain_tokens": 5.501769790802541,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:precalculus:349",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 4.517924497503657,
+            "V1_gain_tokens": 4.517924497503657,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:precalculus:349",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 9.764248533671434,
+            "V1_gain_tokens": 9.764248533671434,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          }
+        ],
+        "mean_delta_gain_tokens": -0.39911494395917657,
+        "mean_delta_relative_gain": -0.0016727321054438153
+      },
+      "fit_B": {
+        "support_counts": {
+          "V0_estimable:True/V1_estimable:True": 16,
+          "V0_estimable:True/V1_estimable:False": 1,
+          "V0_estimable:False/V1_estimable:False": 1
+        },
+        "common_estimable": 16,
+        "pairs": [
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:2791",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 1.440939690892975,
+            "V1_gain_tokens": 1.1437423997708152,
+            "delta_gain_tokens": -0.29719729112215987,
+            "delta_relative_gain": -0.0011831427270568616
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:2791",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 5.000490696459963,
+            "V1_gain_tokens": 4.023776505589183,
+            "delta_gain_tokens": -0.9767141908707799,
+            "delta_relative_gain": -0.006929188200823531
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:2791",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 1.7648142568373686,
+            "V1_gain_tokens": 1.7648142568373686,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:6413",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 12.477697502643991,
+            "V1_gain_tokens": 12.477697502643991,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:6413",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 4.912228088395466,
+            "V1_gain_tokens": 4.912228088395466,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:6413",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 6.156574848783237,
+            "V1_gain_tokens": 6.156574848783237,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:874",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 5.718981146325092,
+            "V1_gain_tokens": 6.204272773385213,
+            "delta_gain_tokens": 0.4852916270601213,
+            "delta_relative_gain": 0.002508508170559559
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:874",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 2.655596152826348,
+            "V1_gain_tokens": 2.655596152826348,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:874",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 5.3503040026697875,
+            "V1_gain_tokens": 3.789266063277779,
+            "delta_gain_tokens": -1.5610379393920084,
+            "delta_relative_gain": -0.006091107365329099
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:algebra:1614",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 12.431991794855094,
+            "V1_gain_tokens": 2.323271288541548,
+            "delta_gain_tokens": -10.108720506313546,
+            "delta_relative_gain": -0.027182412391535765
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:algebra:1614",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 8.175568909757374,
+            "V1_gain_tokens": 8.175568909757374,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:algebra:1614",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 8.28945770421717,
+            "V1_gain_tokens": 8.28945770421717,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:prealgebra:292",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 11.81255902654783,
+            "V1_gain_tokens": 12.179785060829317,
+            "delta_gain_tokens": 0.3672260342814866,
+            "delta_relative_gain": 2.8224881147405345e-05
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:prealgebra:292",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 6.219373315429323,
+            "V1_gain_tokens": 6.219373315429323,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:precalculus:349",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 12.777255219502479,
+            "V1_gain_tokens": 12.777255219502479,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:precalculus:349",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 3.0354805217602348,
+            "V1_gain_tokens": 3.0354805217602348,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          }
+        ],
+        "mean_delta_gain_tokens": -0.7556970166473054,
+        "mean_delta_relative_gain": -0.002428069852064893
+      },
+      "B_fixed": {
+        "support_counts": {
+          "V0_estimable:True/V1_estimable:True": 15,
+          "V0_estimable:False/V1_estimable:False": 3
+        },
+        "common_estimable": 15,
+        "pairs": [
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:2791",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 0.2525132510574508,
+            "V1_gain_tokens": 0.8875794756700941,
+            "delta_gain_tokens": 0.6350662246126433,
+            "delta_relative_gain": 0.0027166963558553333
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:2791",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 4.591677109106399,
+            "V1_gain_tokens": 2.99802362314324,
+            "delta_gain_tokens": -1.5936534859631593,
+            "delta_relative_gain": -0.009641707550768763
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:2791",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 12.479527528675249,
+            "V1_gain_tokens": 12.479527528675249,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:6413",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 17.969864951098202,
+            "V1_gain_tokens": 17.969864951098202,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:6413",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 3.204094749963474,
+            "V1_gain_tokens": 3.204094749963474,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:6413",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 6.185310598136596,
+            "V1_gain_tokens": 6.185310598136596,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:874",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 4.383949178869187,
+            "V1_gain_tokens": 5.153390958921364,
+            "delta_gain_tokens": 0.7694417800521762,
+            "delta_relative_gain": 0.0037783687740160603
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:874",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 2.766736376193961,
+            "V1_gain_tokens": 2.766736376193961,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:874",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 7.412449029756516,
+            "V1_gain_tokens": 3.6324711363734252,
+            "delta_gain_tokens": -3.7799778933830908,
+            "delta_relative_gain": -0.01601637412234557
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:algebra:1614",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 13.433665273978477,
+            "V1_gain_tokens": 0.49794544804206,
+            "delta_gain_tokens": -12.935719825936417,
+            "delta_relative_gain": -0.035949413375038874
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:algebra:1614",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 5.0538714319424685,
+            "V1_gain_tokens": 5.0538714319424685,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:algebra:1614",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 7.360575568383979,
+            "V1_gain_tokens": 7.360575568383979,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:prealgebra:292",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 15.18907223149472,
+            "V1_gain_tokens": 15.74835747031932,
+            "delta_gain_tokens": 0.5592852388246001,
+            "delta_relative_gain": 0.0002709338288442442
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:prealgebra:292",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 7.112037263283298,
+            "V1_gain_tokens": 7.112037263283298,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:precalculus:349",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 0.9362985856519117,
+            "V1_gain_tokens": 0.9362985856519117,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          }
+        ],
+        "mean_delta_gain_tokens": -1.0897038641195498,
+        "mean_delta_relative_gain": -0.003656099739295838
+      }
+    },
+    "0.05": {
+      "fit_A": {
+        "support_counts": {
+          "V0_estimable:True/V1_estimable:True": 16,
+          "V0_estimable:False/V1_estimable:False": 2
+        },
+        "common_estimable": 16,
+        "pairs": [
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:2791",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 18.27436493109107,
+            "V1_gain_tokens": 3.2924135656643045,
+            "delta_gain_tokens": -14.981951365426767,
+            "delta_relative_gain": -0.06003304222494502
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:2791",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 12.016070690714457,
+            "V1_gain_tokens": 12.016070690714457,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:2791",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 0.1567815983649723,
+            "V1_gain_tokens": 0.1567815983649723,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:6413",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 19.014451582585366,
+            "V1_gain_tokens": 19.014451582585366,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:6413",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 16.67219389081788,
+            "V1_gain_tokens": 16.67219389081788,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:6413",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 13.66440400818476,
+            "V1_gain_tokens": 13.66440400818476,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:874",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 16.720183603579216,
+            "V1_gain_tokens": 16.720183603579216,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:874",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 5.644137541138804,
+            "V1_gain_tokens": 5.644137541138804,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:874",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 8.165030046777986,
+            "V1_gain_tokens": 8.650531959879288,
+            "delta_gain_tokens": 0.4855019131013023,
+            "delta_relative_gain": 0.0019082507873167814
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:algebra:1614",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 24.580298064655608,
+            "V1_gain_tokens": 24.580298064655608,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:algebra:1614",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 29.49496051798866,
+            "V1_gain_tokens": 29.49496051798866,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:algebra:1614",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 20.272829013949604,
+            "V1_gain_tokens": 20.272829013949604,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:prealgebra:292",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 20.50007630659104,
+            "V1_gain_tokens": 21.357734026292917,
+            "delta_gain_tokens": 0.8576577197018764,
+            "delta_relative_gain": 0.0006772904804859189
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:prealgebra:292",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 12.253730868889932,
+            "V1_gain_tokens": 12.253730868889932,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:precalculus:349",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 10.034022295357886,
+            "V1_gain_tokens": 10.034022295357886,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:precalculus:349",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 22.06724704617352,
+            "V1_gain_tokens": 22.06724704617352,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          }
+        ],
+        "mean_delta_gain_tokens": -0.8524244832889742,
+        "mean_delta_relative_gain": -0.003590468809821395
+      },
+      "fit_B": {
+        "support_counts": {
+          "V0_estimable:True/V1_estimable:True": 16,
+          "V0_estimable:True/V1_estimable:False": 1,
+          "V0_estimable:False/V1_estimable:False": 1
+        },
+        "common_estimable": 16,
+        "pairs": [
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:2791",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 3.2153111038015822,
+            "V1_gain_tokens": 2.574407978169745,
+            "delta_gain_tokens": -0.6409031256318372,
+            "delta_relative_gain": -0.0025453289923191794
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:2791",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 10.993633579420418,
+            "V1_gain_tokens": 8.936551106803108,
+            "delta_gain_tokens": -2.05708247261731,
+            "delta_relative_gain": -0.014809263812857715
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:2791",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 3.9195399591241653,
+            "V1_gain_tokens": 3.9195399591241653,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:6413",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 27.629710558599413,
+            "V1_gain_tokens": 27.629710558599413,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:6413",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 10.853831073968621,
+            "V1_gain_tokens": 10.853831073968621,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:6413",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 13.863145962130659,
+            "V1_gain_tokens": 13.863145962130659,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:874",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 12.820481259554356,
+            "V1_gain_tokens": 13.838940849177106,
+            "delta_gain_tokens": 1.0184595896227506,
+            "delta_relative_gain": 0.005299249674798799
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:874",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 5.883873271556638,
+            "V1_gain_tokens": 5.883873271556638,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:874",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 11.602866367299924,
+            "V1_gain_tokens": 8.222106439638424,
+            "delta_gain_tokens": -3.380759927661501,
+            "delta_relative_gain": -0.013188013486783494
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:algebra:1614",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 26.671662551113968,
+            "V1_gain_tokens": 5.074624614369611,
+            "delta_gain_tokens": -21.597037936744357,
+            "delta_relative_gain": -0.058022308524189756
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:algebra:1614",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 17.53007288591357,
+            "V1_gain_tokens": 17.53007288591357,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:algebra:1614",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 17.89924084776544,
+            "V1_gain_tokens": 17.89924084776544,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:prealgebra:292",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 26.40407150260245,
+            "V1_gain_tokens": 27.473790184768802,
+            "delta_gain_tokens": 1.0697186821663536,
+            "delta_relative_gain": 0.0007336111143093627
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:prealgebra:292",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 13.998125816604727,
+            "V1_gain_tokens": 13.998125816604727,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:precalculus:349",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 28.377469304058934,
+            "V1_gain_tokens": 28.377469304058934,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:precalculus:349",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 6.74160872969361,
+            "V1_gain_tokens": 6.74160872969361,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          }
+        ],
+        "mean_delta_gain_tokens": -1.5992253244291188,
+        "mean_delta_relative_gain": -0.005158253376690124
+      },
+      "B_fixed": {
+        "support_counts": {
+          "V0_estimable:True/V1_estimable:True": 15,
+          "V0_estimable:False/V1_estimable:False": 3
+        },
+        "common_estimable": 15,
+        "pairs": [
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:2791",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 0.5949513213527382,
+            "V1_gain_tokens": 2.058163392859967,
+            "delta_gain_tokens": 1.463212071507229,
+            "delta_relative_gain": 0.006260095961435707
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:2791",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 10.122886555410957,
+            "V1_gain_tokens": 6.844928668275173,
+            "delta_gain_tokens": -3.277957887135784,
+            "delta_relative_gain": -0.020148329018051803
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:2791",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 12.499997752603633,
+            "V1_gain_tokens": 12.499997752603633,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:6413",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 38.12101669655175,
+            "V1_gain_tokens": 38.12101669655175,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:6413",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 7.681277381831109,
+            "V1_gain_tokens": 7.681277381831109,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:6413",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 15.413468572566785,
+            "V1_gain_tokens": 15.413468572566785,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:874",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 9.735551326722714,
+            "V1_gain_tokens": 11.298492806607953,
+            "delta_gain_tokens": 1.5629414798852395,
+            "delta_relative_gain": 0.0077101528020436585
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:874",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 6.091830351433742,
+            "V1_gain_tokens": 6.091830351433742,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:874",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 14.798160507846006,
+            "V1_gain_tokens": 7.556627685279096,
+            "delta_gain_tokens": -7.24153282256691,
+            "delta_relative_gain": -0.030546918416187917
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:algebra:1614",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 27.653879077204408,
+            "V1_gain_tokens": 1.1681483716665753,
+            "delta_gain_tokens": -26.485730705537833,
+            "delta_relative_gain": -0.07353602956948442
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:algebra:1614",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 11.279312203820268,
+            "V1_gain_tokens": 11.279312203820268,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:algebra:1614",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 16.634224488229393,
+            "V1_gain_tokens": 16.634224488229393,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:prealgebra:292",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 34.2582353159367,
+            "V1_gain_tokens": 36.00517259341319,
+            "delta_gain_tokens": 1.7469372774764906,
+            "delta_relative_gain": 0.001919104933325158
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:prealgebra:292",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 16.298275039085752,
+            "V1_gain_tokens": 16.298275039085752,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:precalculus:349",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 2.0577126113411737,
+            "V1_gain_tokens": 2.0577126113411737,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          }
+        ],
+        "mean_delta_gain_tokens": -2.1488087057581047,
+        "mean_delta_relative_gain": -0.007222794887127975
+      }
+    },
+    "0.1": {
+      "fit_A": {
+        "support_counts": {
+          "V0_estimable:True/V1_estimable:True": 16,
+          "V0_estimable:False/V1_estimable:False": 2
+        },
+        "common_estimable": 16,
+        "pairs": [
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:2791",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 25.321436596976724,
+            "V1_gain_tokens": 4.615687149389601,
+            "delta_gain_tokens": -20.705749447587124,
+            "delta_relative_gain": -0.08289882332291773
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:2791",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 16.749400328264073,
+            "V1_gain_tokens": 16.749400328264073,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:2791",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 0.2197946261614021,
+            "V1_gain_tokens": 0.2197946261614021,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:6413",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 26.801116062329584,
+            "V1_gain_tokens": 26.801116062329584,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:6413",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 22.729699210420875,
+            "V1_gain_tokens": 22.729699210420875,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:6413",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 18.65061144791406,
+            "V1_gain_tokens": 18.65061144791406,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:874",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 23.749619606961943,
+            "V1_gain_tokens": 23.749619606961943,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:874",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 7.912606541810732,
+            "V1_gain_tokens": 7.912606541810732,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:874",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 11.433791745556391,
+            "V1_gain_tokens": 12.162710719774964,
+            "delta_gain_tokens": 0.7289189742185727,
+            "delta_relative_gain": 0.002898990016876282
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:algebra:1614",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 33.956498547286,
+            "V1_gain_tokens": 33.956498547286,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:algebra:1614",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 40.53118657591375,
+            "V1_gain_tokens": 40.53118657591375,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:algebra:1614",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 27.428198471590036,
+            "V1_gain_tokens": 27.428198471590036,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:prealgebra:292",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 28.684355790394022,
+            "V1_gain_tokens": 30.130774716961696,
+            "delta_gain_tokens": 1.4464189265676737,
+            "delta_relative_gain": 0.001617863356273272
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:prealgebra:292",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 17.250341702029914,
+            "V1_gain_tokens": 17.250341702029914,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:precalculus:349",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 14.066856074330246,
+            "V1_gain_tokens": 14.066856074330246,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:precalculus:349",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 31.358299429412284,
+            "V1_gain_tokens": 31.358299429412284,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          }
+        ],
+        "mean_delta_gain_tokens": -1.1581507216750548,
+        "mean_delta_relative_gain": -0.004898873121860511
+      },
+      "fit_B": {
+        "support_counts": {
+          "V0_estimable:True/V1_estimable:True": 16,
+          "V0_estimable:True/V1_estimable:False": 1,
+          "V0_estimable:False/V1_estimable:False": 1
+        },
+        "common_estimable": 16,
+        "pairs": [
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:2791",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 4.532804253084038,
+            "V1_gain_tokens": 3.6509533332767603,
+            "delta_gain_tokens": -0.8818509198072775,
+            "delta_relative_gain": -0.0034960966115152783
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:2791",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 15.300351192676942,
+            "V1_gain_tokens": 12.528293691200332,
+            "delta_gain_tokens": -2.77205750147661,
+            "delta_relative_gain": -0.020183071354445088
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:2791",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 5.494865654035237,
+            "V1_gain_tokens": 5.494865654035237,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:6413",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 38.68434248182888,
+            "V1_gain_tokens": 38.68434248182888,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:6413",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 15.173664926552618,
+            "V1_gain_tokens": 15.173664926552618,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:6413",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 19.65085283474167,
+            "V1_gain_tokens": 19.65085283474167,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:874",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 18.11713083994067,
+            "V1_gain_tokens": 19.475916385016205,
+            "delta_gain_tokens": 1.3587855450755342,
+            "delta_relative_gain": 0.00711304258075364
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:874",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 8.236887314771707,
+            "V1_gain_tokens": 8.236887314771707,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:874",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 15.97333424359212,
+            "V1_gain_tokens": 11.316519514466705,
+            "delta_gain_tokens": -4.656814729125415,
+            "delta_relative_gain": -0.018167833145073843
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:algebra:1614",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 36.323141404868124,
+            "V1_gain_tokens": 7.021962845713119,
+            "delta_gain_tokens": -29.301178559155005,
+            "delta_relative_gain": -0.07865560174182737
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:algebra:1614",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 23.923731029654732,
+            "V1_gain_tokens": 23.923731029654732,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:algebra:1614",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 24.549410856592885,
+            "V1_gain_tokens": 24.549410856592885,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:prealgebra:292",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 37.22123445549596,
+            "V1_gain_tokens": 38.99206833705114,
+            "delta_gain_tokens": 1.770833881555177,
+            "delta_relative_gain": 0.0017423955495245308
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:prealgebra:292",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 19.84316576237626,
+            "V1_gain_tokens": 19.84316576237626,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:precalculus:349",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 39.78282733521516,
+            "V1_gain_tokens": 39.78282733521516,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:precalculus:349",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 9.451168924940646,
+            "V1_gain_tokens": 9.451168924940646,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          }
+        ],
+        "mean_delta_gain_tokens": -2.1551426426833498,
+        "mean_delta_relative_gain": -0.006977947795161463
+      },
+      "B_fixed": {
+        "support_counts": {
+          "V0_estimable:True/V1_estimable:True": 15,
+          "V0_estimable:False/V1_estimable:False": 3
+        },
+        "common_estimable": 15,
+        "pairs": [
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:2791",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 0.888107289898926,
+            "V1_gain_tokens": 3.0105741269269117,
+            "delta_gain_tokens": 2.1224668370279858,
+            "delta_relative_gain": 0.009082021793609788
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:2791",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 14.132721096999575,
+            "V1_gain_tokens": 9.83155771069778,
+            "delta_gain_tokens": -4.301163386301795,
+            "delta_relative_gain": -0.026834127603509263
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:2791",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 12.499999998572306,
+            "V1_gain_tokens": 12.499999998572306,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:6413",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 51.37315754083977,
+            "V1_gain_tokens": 51.37315754083977,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:6413",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 11.620135700163189,
+            "V1_gain_tokens": 11.620135700163189,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:6413",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 23.767237347248397,
+            "V1_gain_tokens": 23.767237347248397,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:874",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 13.661426395268023,
+            "V1_gain_tokens": 15.68289217815456,
+            "delta_gain_tokens": 2.021465782886537,
+            "delta_relative_gain": 0.010017536525314827
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:874",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 8.491582782376554,
+            "V1_gain_tokens": 8.491582782376554,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:874",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 19.147112402619854,
+            "V1_gain_tokens": 10.117515220210123,
+            "delta_gain_tokens": -9.02959718240973,
+            "delta_relative_gain": -0.03793063011346119
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:algebra:1614",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 36.46312153618953,
+            "V1_gain_tokens": 1.7340578435175757,
+            "delta_gain_tokens": -34.72906369267196,
+            "delta_relative_gain": -0.09632788985800507
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:algebra:1614",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 15.937036451658855,
+            "V1_gain_tokens": 15.937036451658855,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:algebra:1614",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 23.657296188285272,
+            "V1_gain_tokens": 23.657296188285272,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:prealgebra:292",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 48.08825085835582,
+            "V1_gain_tokens": 51.02413666435052,
+            "delta_gain_tokens": 2.935885805994701,
+            "delta_relative_gain": 0.003997065317623977
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:prealgebra:292",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 23.258964792158793,
+            "V1_gain_tokens": 23.258964792158793,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:precalculus:349",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 2.8960767674747103,
+            "V1_gain_tokens": 2.8960767674747103,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          }
+        ],
+        "mean_delta_gain_tokens": -2.7320003890316173,
+        "mean_delta_relative_gain": -0.009199734929228463
+      }
+    },
+    "0.2": {
+      "fit_A": {
+        "support_counts": {
+          "V0_estimable:True/V1_estimable:True": 16,
+          "V0_estimable:False/V1_estimable:False": 2
+        },
+        "common_estimable": 16,
+        "pairs": [
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:2791",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 34.53418597440384,
+            "V1_gain_tokens": 6.408629581826119,
+            "delta_gain_tokens": -28.12555639257772,
+            "delta_relative_gain": -0.11245737634016428
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:2791",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 23.09623004357124,
+            "V1_gain_tokens": 23.09623004357124,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:2791",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 0.3051728372298186,
+            "V1_gain_tokens": 0.3051728372298186,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:6413",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 37.565000213378426,
+            "V1_gain_tokens": 37.565000213378426,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:6413",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 30.14370799098819,
+            "V1_gain_tokens": 30.14370799098819,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:6413",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 24.788077287143835,
+            "V1_gain_tokens": 24.788077287143835,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:874",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 33.73757012159513,
+            "V1_gain_tokens": 33.73757012159513,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:874",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 10.986222140273355,
+            "V1_gain_tokens": 10.986222140273355,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:874",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 15.87617829540116,
+            "V1_gain_tokens": 16.984345823354744,
+            "delta_gain_tokens": 1.108167527953583,
+            "delta_relative_gain": 0.004469383940548993
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:algebra:1614",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 46.13267845244013,
+            "V1_gain_tokens": 46.13267845244013,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:algebra:1614",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 54.786065726291724,
+            "V1_gain_tokens": 54.786065726291724,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:algebra:1614",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 36.04799713997167,
+            "V1_gain_tokens": 36.04799713997167,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:prealgebra:292",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 39.806955255026935,
+            "V1_gain_tokens": 42.32389552942652,
+            "delta_gain_tokens": 2.5169402743995875,
+            "delta_relative_gain": 0.0036316568692782436
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:prealgebra:292",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 24.179215679541414,
+            "V1_gain_tokens": 24.179215679541414,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:precalculus:349",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 19.531061582708162,
+            "V1_gain_tokens": 19.531061582708162,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:precalculus:349",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 44.44195143428027,
+            "V1_gain_tokens": 44.44195143428027,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          }
+        ],
+        "mean_delta_gain_tokens": -1.5312780368890344,
+        "mean_delta_relative_gain": -0.006522270970646065
+      },
+      "fit_B": {
+        "support_counts": {
+          "V0_estimable:True/V1_estimable:True": 16,
+          "V0_estimable:True/V1_estimable:False": 1,
+          "V0_estimable:False/V1_estimable:False": 1
+        },
+        "common_estimable": 16,
+        "pairs": [
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:2791",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 6.366350057105194,
+            "V1_gain_tokens": 5.167230354642527,
+            "delta_gain_tokens": -1.1991197024626672,
+            "delta_relative_gain": -0.004742436769453875
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:2791",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 21.03797528740276,
+            "V1_gain_tokens": 17.394851722099475,
+            "delta_gain_tokens": -3.6431235653032843,
+            "delta_relative_gain": -0.026958987804475157
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:2791",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 7.629320930745379,
+            "V1_gain_tokens": 7.629320930745379,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:6413",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 53.704510273201606,
+            "V1_gain_tokens": 53.704510273201606,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:6413",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 21.021962331855576,
+            "V1_gain_tokens": 21.021962331855576,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:6413",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 27.758703897549424,
+            "V1_gain_tokens": 27.758703897549424,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:874",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 25.489727418039053,
+            "V1_gain_tokens": 27.22295693447265,
+            "delta_gain_tokens": 1.733229516433596,
+            "delta_relative_gain": 0.009174290258087636
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:874",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 11.420484128169903,
+            "V1_gain_tokens": 11.420484128169903,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:874",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 21.59422979796952,
+            "V1_gain_tokens": 15.272960218353973,
+            "delta_gain_tokens": -6.321269579615546,
+            "delta_relative_gain": -0.024681638122299412
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:algebra:1614",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 48.03362913004116,
+            "V1_gain_tokens": 9.558015631543014,
+            "delta_gain_tokens": -38.47561349849815,
+            "delta_relative_gain": -0.10312445656123194
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:algebra:1614",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 31.972410012435518,
+            "V1_gain_tokens": 31.972410012435518,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:algebra:1614",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 32.9882678711902,
+            "V1_gain_tokens": 32.9882678711902,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:prealgebra:292",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 52.15959360072884,
+            "V1_gain_tokens": 55.1733043879035,
+            "delta_gain_tokens": 3.0137107871746593,
+            "delta_relative_gain": 0.0038754670361962062
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:prealgebra:292",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 28.050464264353366,
+            "V1_gain_tokens": 28.050464264353366,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:precalculus:349",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 55.23628353859658,
+            "V1_gain_tokens": 55.23628353859658,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:precalculus:349",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 13.122432000882043,
+            "V1_gain_tokens": 13.122432000882043,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          }
+        ],
+        "mean_delta_gain_tokens": -2.805761627641962,
+        "mean_delta_relative_gain": -0.009153610122698533
+      },
+      "B_fixed": {
+        "support_counts": {
+          "V0_estimable:True/V1_estimable:True": 15,
+          "V0_estimable:False/V1_estimable:False": 3
+        },
+        "common_estimable": 15,
+        "pairs": [
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:2791",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 1.3992964048583474,
+            "V1_gain_tokens": 4.518356984119066,
+            "delta_gain_tokens": 3.1190605792607187,
+            "delta_relative_gain": 0.013351768680540999
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:2791",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 19.551193286654467,
+            "V1_gain_tokens": 14.189094898744713,
+            "delta_gain_tokens": -5.362098387909754,
+            "delta_relative_gain": -0.03435465053931269
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:2791",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 12.499999999999986,
+            "V1_gain_tokens": 12.499999999999986,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:6413",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 67.24719127828553,
+            "V1_gain_tokens": 67.24719127828553,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:6413",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 18.659062458396022,
+            "V1_gain_tokens": 18.659062458396022,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:6413",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 37.94333483306815,
+            "V1_gain_tokens": 37.94333483306815,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:874",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 19.059878499754433,
+            "V1_gain_tokens": 21.513933023345544,
+            "delta_gain_tokens": 2.454054523591111,
+            "delta_relative_gain": 0.012266385343015856
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:874",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 11.71553380402051,
+            "V1_gain_tokens": 11.71553380402051,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "gsm8k",
+            "question_id": "gsm8k:train:main:874",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 23.839440659207412,
+            "V1_gain_tokens": 13.239240803853022,
+            "delta_gain_tokens": -10.60019985535439,
+            "delta_relative_gain": -0.04421695474877551
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:algebra:1614",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 46.187819920746506,
+            "V1_gain_tokens": 2.692951199202298,
+            "delta_gain_tokens": -43.49486872154421,
+            "delta_relative_gain": -0.12039620496397102
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:algebra:1614",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 22.457693396430727,
+            "V1_gain_tokens": 22.457693396430727,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:algebra:1614",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 33.244524124823215,
+            "V1_gain_tokens": 33.244524124823215,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:prealgebra:292",
+            "prefix_id": "P0",
+            "V0_gain_tokens": 65.86035819039574,
+            "V1_gain_tokens": 70.81194691914578,
+            "delta_gain_tokens": 4.951588728750039,
+            "delta_relative_gain": 0.007981715452813565
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:prealgebra:292",
+            "prefix_id": "P1",
+            "V0_gain_tokens": 32.83715315273673,
+            "V1_gain_tokens": 32.83715315273673,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          },
+          {
+            "dataset": "math",
+            "question_id": "math:train:precalculus:349",
+            "prefix_id": "P2",
+            "V0_gain_tokens": 4.118675500108111,
+            "V1_gain_tokens": 4.118675500108111,
+            "delta_gain_tokens": 0.0,
+            "delta_relative_gain": 0.0
+          }
+        ],
+        "mean_delta_gain_tokens": -3.2621642088804323,
+        "mean_delta_relative_gain": -0.01102452938504592
+      }
+    }
+  },
+  "fit_A_and_fit_B": "Analysis B within-batch same budget; B_fixed is Analysis A with re-fitted A."
+}

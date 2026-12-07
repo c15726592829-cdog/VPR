@@ -1,0 +1,50 @@
+{
+  "tested_source_commit": "df1a2b69afbfd2886bf003adbe55cda4e8cd6e16",
+  "offline_replay_and_tests": {
+    "platform": "Linux",
+    "architecture": "x86_64",
+    "python": "3.10.21",
+    "packages": {
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "pytest": "8.4.2",
+      "PyYAML": "6.0.2",
+      "jsonschema": "4.25.1",
+      "math-verify": "0.8.0",
+      "latex2sympy2-extended": "1.10.2",
+      "antlr4-python3-runtime": "4.13.2",
+      "pyarrow": "21.0.0",
+      "huggingface-hub": "0.36.0",
+      "torch": "2.13.0",
+      "transformers": "4.57.6"
+    },
+    "CUDA_VISIBLE_DEVICES": "",
+    "cpu_threads": 2,
+    "HuggingFace_offline": true
+  },
+  "windows_cpu_tests": {
+    "platform": "Windows",
+    "architecture": "AMD64",
+    "python": "3.12.16",
+    "packages": {
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "pytest": "8.4.2",
+      "PyYAML": "6.0.2",
+      "jsonschema": "4.25.1",
+      "math-verify": "0.8.0",
+      "latex2sympy2-extended": "1.10.2",
+      "antlr4-python3-runtime": "4.13.2",
+      "pyarrow": "21.0.0",
+      "huggingface-hub": "0.36.0",
+      "torch": "2.9.1+cpu",
+      "transformers": "4.57.6"
+    },
+    "CUDA_VISIBLE_DEVICES": "-1",
+    "cpu_threads": 2
+  },
+  "chart": {
+    "matplotlib": "3.10.8",
+    "numpy": "2.5.5"
+  }
+}
