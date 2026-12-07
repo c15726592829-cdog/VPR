@@ -1,0 +1,311 @@
+{
+  "by_cap_and_prompt_tokens": {
+    "512": {
+      "76": {
+        "processors": [],
+        "stops": [
+          "MaxLengthCriteria",
+          "EosTokenCriteria"
+        ],
+        "max_length": 588,
+        "forced_eos": null,
+        "min_length": 0,
+        "native_eos": [
+          151645,
+          151643
+        ],
+        "pad_token": 151643
+      },
+      "86": {
+        "processors": [],
+        "stops": [
+          "MaxLengthCriteria",
+          "EosTokenCriteria"
+        ],
+        "max_length": 598,
+        "forced_eos": null,
+        "min_length": 0,
+        "native_eos": [
+          151645,
+          151643
+        ],
+        "pad_token": 151643
+      },
+      "101": {
+        "processors": [],
+        "stops": [
+          "MaxLengthCriteria",
+          "EosTokenCriteria"
+        ],
+        "max_length": 613,
+        "forced_eos": null,
+        "min_length": 0,
+        "native_eos": [
+          151645,
+          151643
+        ],
+        "pad_token": 151643
+      },
+      "107": {
+        "processors": [],
+        "stops": [
+          "MaxLengthCriteria",
+          "EosTokenCriteria"
+        ],
+        "max_length": 619,
+        "forced_eos": null,
+        "min_length": 0,
+        "native_eos": [
+          151645,
+          151643
+        ],
+        "pad_token": 151643
+      },
+      "119": {
+        "processors": [],
+        "stops": [
+          "MaxLengthCriteria",
+          "EosTokenCriteria"
+        ],
+        "max_length": 631,
+        "forced_eos": null,
+        "min_length": 0,
+        "native_eos": [
+          151645,
+          151643
+        ],
+        "pad_token": 151643
+      },
+      "140": {
+        "processors": [],
+        "stops": [
+          "MaxLengthCriteria",
+          "EosTokenCriteria"
+        ],
+        "max_length": 652,
+        "forced_eos": null,
+        "min_length": 0,
+        "native_eos": [
+          151645,
+          151643
+        ],
+        "pad_token": 151643
+      },
+      "150": {
+        "processors": [],
+        "stops": [
+          "MaxLengthCriteria",
+          "EosTokenCriteria"
+        ],
+        "max_length": 662,
+        "forced_eos": null,
+        "min_length": 0,
+        "native_eos": [
+          151645,
+          151643
+        ],
+        "pad_token": 151643
+      },
+      "165": {
+        "processors": [],
+        "stops": [
+          "MaxLengthCriteria",
+          "EosTokenCriteria"
+        ],
+        "max_length": 677,
+        "forced_eos": null,
+        "min_length": 0,
+        "native_eos": [
+          151645,
+          151643
+        ],
+        "pad_token": 151643
+      },
+      "171": {
+        "processors": [],
+        "stops": [
+          "MaxLengthCriteria",
+          "EosTokenCriteria"
+        ],
+        "max_length": 683,
+        "forced_eos": null,
+        "min_length": 0,
+        "native_eos": [
+          151645,
+          151643
+        ],
+        "pad_token": 151643
+      },
+      "183": {
+        "processors": [],
+        "stops": [
+          "MaxLengthCriteria",
+          "EosTokenCriteria"
+        ],
+        "max_length": 695,
+        "forced_eos": null,
+        "min_length": 0,
+        "native_eos": [
+          151645,
+          151643
+        ],
+        "pad_token": 151643
+      }
+    },
+    "1024": {
+      "76": {
+        "processors": [],
+        "stops": [
+          "MaxLengthCriteria",
+          "EosTokenCriteria"
+        ],
+        "max_length": 1100,
+        "forced_eos": null,
+        "min_length": 0,
+        "native_eos": [
+          151645,
+          151643
+        ],
+        "pad_token": 151643
+      },
+      "86": {
+        "processors": [],
+        "stops": [
+          "MaxLengthCriteria",
+          "EosTokenCriteria"
+        ],
+        "max_length": 1110,
+        "forced_eos": null,
+        "min_length": 0,
+        "native_eos": [
+          151645,
+          151643
+        ],
+        "pad_token": 151643
+      },
+      "101": {
+        "processors": [],
+        "stops": [
+          "MaxLengthCriteria",
+          "EosTokenCriteria"
+        ],
+        "max_length": 1125,
+        "forced_eos": null,
+        "min_length": 0,
+        "native_eos": [
+          151645,
+          151643
+        ],
+        "pad_token": 151643
+      },
+      "107": {
+        "processors": [],
+        "stops": [
+          "MaxLengthCriteria",
+          "EosTokenCriteria"
+        ],
+        "max_length": 1131,
+        "forced_eos": null,
+        "min_length": 0,
+        "native_eos": [
+          151645,
+          151643
+        ],
+        "pad_token": 151643
+      },
+      "119": {
+        "processors": [],
+        "stops": [
+          "MaxLengthCriteria",
+          "EosTokenCriteria"
+        ],
+        "max_length": 1143,
+        "forced_eos": null,
+        "min_length": 0,
+        "native_eos": [
+          151645,
+          151643
+        ],
+        "pad_token": 151643
+      },
+      "140": {
+        "processors": [],
+        "stops": [
+          "MaxLengthCriteria",
+          "EosTokenCriteria"
+        ],
+        "max_length": 1164,
+        "forced_eos": null,
+        "min_length": 0,
+        "native_eos": [
+          151645,
+          151643
+        ],
+        "pad_token": 151643
+      },
+      "150": {
+        "processors": [],
+        "stops": [
+          "MaxLengthCriteria",
+          "EosTokenCriteria"
+        ],
+        "max_length": 1174,
+        "forced_eos": null,
+        "min_length": 0,
+        "native_eos": [
+          151645,
+          151643
+        ],
+        "pad_token": 151643
+      },
+      "165": {
+        "processors": [],
+        "stops": [
+          "MaxLengthCriteria",
+          "EosTokenCriteria"
+        ],
+        "max_length": 1189,
+        "forced_eos": null,
+        "min_length": 0,
+        "native_eos": [
+          151645,
+          151643
+        ],
+        "pad_token": 151643
+      },
+      "171": {
+        "processors": [],
+        "stops": [
+          "MaxLengthCriteria",
+          "EosTokenCriteria"
+        ],
+        "max_length": 1195,
+        "forced_eos": null,
+        "min_length": 0,
+        "native_eos": [
+          151645,
+          151643
+        ],
+        "pad_token": 151643
+      },
+      "183": {
+        "processors": [],
+        "stops": [
+          "MaxLengthCriteria",
+          "EosTokenCriteria"
+        ],
+        "max_length": 1207,
+        "forced_eos": null,
+        "min_length": 0,
+        "native_eos": [
+          151645,
+          151643
+        ],
+        "pad_token": 151643
+      }
+    }
+  },
+  "max_context_tokens": 32768,
+  "cap_independent_configured_processors": true,
+  "scope": "Installed processor and stopping stacks only; numerical kernel invariance is unproven."
+}

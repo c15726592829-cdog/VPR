@@ -41,14 +41,8 @@ class FrozenReference:
     def render(self, ids):
         return self.tokenizer.decode(ids, skip_special_tokens=True, clean_up_tokenization_spaces=False)
 
-    def __call__(self, prefix, seed, decoding):
-        torch = self.torch
-        if not prefix or len(prefix) + decoding["max_new_tokens"] > self.model.config.max_position_embeddings:
-            raise ValueError("Prefix and continuation exceed the model context, truncation is disabled.")
-        start = time.perf_counter()
-        torch.manual_seed(seed)
-        source = torch.tensor([prefix], device=self.device)
-        generation = self.generation_class(
+    def generation_config(self, decoding):
+        return self.generation_class(
             max_new_tokens=decoding["max_new_tokens"],
             do_sample=decoding["do_sample"],
             temperature=decoding["temperature"],
@@ -59,6 +53,15 @@ class FrozenReference:
             pad_token_id=self.model_config["pad_token_id"],
             use_cache=True,
         )
+
+    def __call__(self, prefix, seed, decoding):
+        torch = self.torch
+        if not prefix or len(prefix) + decoding["max_new_tokens"] > self.model.config.max_position_embeddings:
+            raise ValueError("Prefix and continuation exceed the model context, truncation is disabled.")
+        start = time.perf_counter()
+        torch.manual_seed(seed)
+        source = torch.tensor([prefix], device=self.device)
+        generation = self.generation_config(decoding)
         with torch.inference_mode():
             result = self.model.generate(
                 source,

@@ -44,6 +44,7 @@ def main():
     summary = {comparison: {name: {k: value[k] for k in ("common_prefixes", "planned_prefixes",
                 "low_plan_coverage", "high_plan_coverage", "paired_plan_coverage",
                 "equal_question_mean_high_minus_low", "question_cluster_ci")}
+                if "common_prefixes" in value else value
                 for name, value in budgets["0.1"].items()}
                 for comparison, budgets in paired["comparisons"].items()}
     write_json(args.output, {"kind": "SYNTHETIC_CPU_ONLY", "constructed_prefixes": 11,

@@ -1,0 +1,30 @@
+{
+  "invocations": [
+    {
+      "model_load_seconds": 1.078080203384161,
+      "elapsed_seconds": 352.30982849374413,
+      "peak_allocated_bytes": 3151733248,
+      "peak_reserved_bytes": 3363831808,
+      "torch_cuda": "13.0",
+      "allocator_limit_bytes": 8589934592,
+      "error": null,
+      "device_name": "NVIDIA H20-3e",
+      "preload_memory_used_mib": 4
+    }
+  ],
+  "new_GPU_requests": {
+    "requests": 69,
+    "completed": 69,
+    "reserved_new_tokens": 70656,
+    "prefill_tokens": 9615,
+    "generated_tokens": 22952,
+    "seconds": 350.3700113669038,
+    "tokens_per_second": 65.50788953214636,
+    "latency_seconds_p50_p95": [
+      3.966507613658905,
+      11.967519649118183
+    ]
+  },
+  "reused_parents": 3,
+  "automatic_retries": 0
+}
