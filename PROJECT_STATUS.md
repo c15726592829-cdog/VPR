@@ -19,7 +19,8 @@
 - 基线 32 项、REV01 修订后 49 项 CPU 测试通过，原 CFVO 数学检查复跑通过。完整合成流程验证了 432 条 Rollout，缺失压力场景另核对计划分母。研究分支归档完整日志、残差与代码 SHA。[REV01 证据](validation/RQ01_REV01/README.md)
 - E001 正式采样为 NOT_RUN，人工校准为 PENDING。REV01 期间服务器直连 Hugging Face 超时，PRE01 随后完成了固定快照制品准备。正式 E001 的环境和资源仍须按其协议确认。[部署准备](research/S1_path_frontier/SERVER_READINESS.md)
 - PRE01 在经批准共享的 model196 0 号 H20 上完成 6 题、18 前缀、288 条真实续写，候选质量门槛诊断覆盖有限。服务器 59 项测试通过，ChatGPT 工程审核已通过。[PRE01 报告](research/S1_path_frontier/PRE01_REPORT.md)
-- CAL01 在 CPU 上逐文件验证 716 件 PRE01 原始制品并独立复算四档 KL。56 条盲审包就绪，人工判定 PENDING，主验证器审批 BLOCKED，生成长度未冻结。E001 v2 的 G128 为待审优先候选，正式采样 NOT_RUN。[CAL01 证据](validation/RQ01_CAL01/README.md) · [E001 候选协议](research/S1_path_frontier/E001_PROTOCOL_CANDIDATE_v2.md)
+- CAL01 在 CPU 上逐文件验证 716 件 PRE01 原始制品并独立复算四档 KL。56 条盲审样本继续保留，人工校准为 PENDING。[CAL01 历史证据](https://github.com/c15726592829-cdog/VPR/tree/24ffa2708f45472efcecd90df25e06803077f0e5/validation/RQ01_CAL01)
+- E001 探索性实验验证器选择获 CONDITIONAL APPROVAL。V0 为主验证器，CAL01-V1.0 用于辅助敏感性分析，暂时解除人工校准的前置阻塞。E001 协议为 draft，生成长度、采样规模和 GPU 资源待审批，采样为 NOT_RUN。[审批决定](validation/RQ01_CAL01/APPROVAL_DECISION.md) · [E001 候选协议](research/S1_path_frontier/E001_PROTOCOL_CANDIDATE_v2.md)
 - 历史 EL-GRPO 实验作为历史资料，不计入 VPR 的正式实验和阶段验收。
 - 当前无正式论文计划。
 
@@ -42,6 +43,6 @@
 | S0-T03 | 建立正式实验管理规范 | 规范已建立，待结合 S0 协议审阅 |
 | S1-T01 | 复核正确性保持的理论压缩前沿 | REV01 补充边际收益与曲率，待独立二审 |
 | S1-T02 | 开展相关工作与原创性审查 | 已完成首轮定向核查，原创性边界待评审 |
-| S1-T03 | 制定并冻结 E001 实验协议 | REV01 已修订估计目标、分母与验证器校准，协议仍为草案，待审批冻结 |
+| S1-T03 | 制定并冻结 E001 实验协议 | 探索性主验证器 V0 已获条件批准，协议整体仍为草案，待审批冻结 |
 
 研究顺序和阶段依赖见 [VPR 研究路线](roadmap/README.md)。
