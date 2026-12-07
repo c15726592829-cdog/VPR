@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "E001 blinded human verifier annotation",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "review_id",
+    "annotator_id",
+    "verdict",
+    "reason_code",
+    "note"
+  ],
+  "properties": {
+    "review_id": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{16}$"
+    },
+    "annotator_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_-]{1,32}$"
+    },
+    "verdict": {
+      "enum": [
+        "correct",
+        "incorrect",
+        "indeterminate"
+      ]
+    },
+    "reason_code": {
+      "enum": [
+        "none",
+        "unboxed_final",
+        "malformed_notation",
+        "symbolic_equivalence",
+        "symbolic_difference",
+        "answer_missing",
+        "ambiguous_output",
+        "gold_ambiguous",
+        "needs_prefix_context",
+        "other"
+      ]
+    },
+    "note": {
+      "type": "string",
+      "maxLength": 600
+    },
+    "adjudication": {
+      "type": "boolean"
+    }
+  }
+}

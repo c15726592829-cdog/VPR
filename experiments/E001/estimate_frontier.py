@@ -1,4 +1,4 @@
-"""Compare an empirical Batch A frontier with a fixed-tilt Batch B estimate."""
+"""Estimate fixed-tilt validation and same-budget frontiers on disjoint batches."""
 
 from collections import defaultdict
 import math
@@ -39,69 +39,123 @@ def describe(batch, low_cost_cutoff, confidence):
         "low_cost_success_count": low_count,
         "low_cost_success_conditional_mass": low_count / len(success) if low_count is not None and success else None,
         "low_cost_success_full_mass": low_count / count if low_count is not None and count else None,
+        "low_cost_success_conditional_mass_ci": wilson(low_count, len(success), confidence)
+        if low_count is not None else None,
     }, success
 
 
-def evaluate_point(config, a, b, a_stats, b_stats, delta, rng):
-    result = {"target_conditional_kl_nats": delta, "fit_A": None, "validation_B": None, "eligible": False}
-    short = []
-    for name, costs in (("A", a), ("B", b)):
-        if len(costs) < 2:
-            short.append(f"{name}_{'no_success' if not costs else 'one_success'}")
-    if len(a) >= 2:
-        prop = SuccessCosts(a)
-        fit = prop.solve(delta)
-        result["fit_A"] = fit.to_dict() | {
-            "full_path_kl": fit.conditional_kl * a_stats["success_probability"],
-            "local_asymptotic_gain": math.sqrt(2. * delta * prop.variance),
-        }
-    if short:
-        return result | {"flags": short}
-    assessment = SuccessCosts(b)
-    weights, kl, gain = assessment.tilt(fit.frozen_u)
+def fixed_tilt_validation(options, reference_a, reference_b, fit_a, p_b, rng):
+    """Analysis A. Accept a frozen tilt from A and do not call the B solver."""
+    u_a = fit_a.frozen_u
+    _, kl_a, gain_a = reference_a.tilt(u_a)
+    weights, kl_b, gain_b = reference_b.tilt(u_a)
     ess = 1. / float(weights @ weights)
-    relative = gain / assessment.mean if assessment.mean else None
-    result["validation_B"] = {
-        "frozen_u": fit.frozen_u,
-        "conditional_kl": kl,
-        "full_path_kl": kl * b_stats["success_probability"],
-        "gain": gain,
-        "relative_gain": relative,
+    rho_a = gain_a / reference_a.mean if reference_a.mean else None
+    rho_b = gain_b / reference_b.mean if reference_b.mean else None
+    return {
+        "frozen_u_A": u_a,
+        "actual_conditional_kl_A": kl_a,
+        "actual_conditional_kl_B": kl_b,
+        "kl_drift_B_minus_A": kl_b - kl_a,
+        "full_path_kl_B": kl_b * p_b,
+        "gain_A_at_frozen_u": gain_a,
+        "relative_gain_A_at_frozen_u": rho_a,
+        "gain": gain_b,
+        "gain_gap_B_minus_A": gain_b - gain_a,
+        "relative_gain": rho_b,
+        "relative_gain_gap_B_minus_A": rho_b - rho_a if rho_b is not None and rho_a is not None else None,
         "ess": ess,
-        "relative_ess": ess / len(b),
+        "relative_ess": ess / len(weights),
         "intervals_conditional_on_fit_and_success_count": conditional_intervals(
-            b, fit.frozen_u, config["conditional_bootstrap_repetitions"], config["confidence"], rng,
+            reference_b.cost, u_a, options["conditional_bootstrap_repetitions"], options["confidence"], rng,
         ),
-        "relative_gain_gap_B_minus_A": relative - fit.relative_gain
-        if relative is not None and fit.relative_gain is not None else None,
     }
-    flags = []
-    if min(len(a), len(b)) < config["min_success_per_batch"]:
-        flags.append("low_success_count")
-    if ess < config["min_ess"] or ess / len(b) < config["min_relative_ess"]:
-        flags.append("low_ess")
-    tolerance = max(config["kl_abs_tolerance"], config["kl_relative_tolerance"] * delta)
-    if abs(kl - fit.applied_fit_kl) > tolerance or kl > delta + tolerance:
-        flags.append("validation_kl_drift")
-    if relative is None:
-        flags.append("undefined_relative_gain")
+
+
+def independent_frontier(reference_b, delta, fit_a, p_b):
+    """Analysis B. Refit only to measure empirical repeatability at the same KL budget."""
+    fit_b = reference_b.solve(delta)
+    weights = reference_b.frontier_weights(fit_b)
+    ess = 1. / float(weights @ weights)
+    return {
+        "status": fit_b.status,
+        "finite_tilt_u_B": fit_b.frozen_u,
+        "conditional_kl": fit_b.conditional_kl,
+        "saturation_kl": fit_b.saturation_kl,
+        "full_path_kl_B": p_b * fit_b.conditional_kl,
+        "gain": fit_b.gain,
+        "relative_gain": fit_b.relative_gain,
+        "gain_gap_B_minus_A": fit_b.gain - fit_a.gain if fit_a is not None else None,
+        "relative_gain_gap_B_minus_A": fit_b.relative_gain - fit_a.relative_gain
+        if fit_a is not None and fit_b.relative_gain is not None and fit_a.relative_gain is not None else None,
+        "ess": ess,
+        "relative_ess": ess / len(weights),
+    }
+
+
+def _quality(options, common, fit_a, result, *, fixed, delta):
+    flags = list(common)
+    if fit_a is not None and fit_a.relative_gain is None:
+        flags.append("undefined_relative_gain_A")
+    if result is not None:
+        if result["relative_gain"] is None:
+            flags.append("undefined_relative_gain_B")
+        if result["ess"] < options["min_ess"] or result["relative_ess"] < options["min_relative_ess"]:
+            flags.append("low_ess")
+        if fixed:
+            tolerance = max(options["kl_abs_tolerance"], options["kl_relative_tolerance"] * delta)
+            if abs(result["kl_drift_B_minus_A"]) > tolerance or result["actual_conditional_kl_B"] > delta + tolerance:
+                flags.append("validation_kl_drift")
+    return {"passed": fit_a is not None and result is not None and not flags, "exclusion_reasons": flags}
+
+
+def evaluate_point(options, a, b, a_stats, b_stats, delta, rng, *, unavailable=()):
+    common = list(unavailable)
+    for name, costs in (("A", a), ("B", b)):
+        if f"{name}_incomplete" in unavailable or "not_constructed" in unavailable:
+            continue
+        if len(costs) < 2:
+            common.append(f"{name}_{'no_success' if not costs else 'one_success'}")
+        if len(costs) < options["min_success_per_batch"]:
+            common.append(f"{name}_low_success_count")
     if a_stats["gold_unparseable_count"] or b_stats["gold_unparseable_count"]:
-        flags.append("gold_unparseable")
+        common.append("gold_unparseable")
+    ref_a = SuccessCosts(a) if len(a) >= 2 else None
+    ref_b = SuccessCosts(b) if len(b) >= 2 else None
+    fit = ref_a.solve(delta) if ref_a is not None else None
+    fit_a = fit.to_dict() | {
+        "full_path_kl": fit.conditional_kl * a_stats["success_probability"],
+        "local_asymptotic_gain": math.sqrt(2. * delta * ref_a.variance),
+    } if fit is not None else None
+    # These analyses share reference data. Only the second calls the B solver.
+    fixed = fixed_tilt_validation(options, ref_a, ref_b, fit, b_stats["success_probability"], rng) \
+        if fit is not None and ref_b is not None else None
+    independent = independent_frontier(ref_b, delta, fit, b_stats["success_probability"]) if ref_b is not None else None
     notes = []
-    if fit.status == "saturated":
+    if fit is not None and fit.status == "saturated":
         notes.append("finite_proxy_for_saturated_A")
-    if assessment.minimum < prop.minimum:
-        notes.append("B_minimum_below_A_support")
-    if fit.status == "constant_cost":
+    if fit is not None and fit.status == "constant_cost":
         notes.append("constant_A_cost")
-    return result | {"eligible": not flags, "flags": flags, "notes": notes}
+    if ref_a is not None and ref_b is not None and ref_b.minimum < ref_a.minimum:
+        notes.append("B_minimum_below_A_support")
+    return {
+        "target_conditional_kl_nats": delta,
+        "fit_A": fit_a,
+        "fixed_tilt_B": fixed,
+        "independent_frontier_B": independent,
+        "quality": {
+            "fixed_tilt": _quality(options, common, fit, fixed, fixed=True, delta=delta),
+            "independent_frontier": _quality(options, common, fit, independent, fixed=False, delta=delta),
+        },
+        "notes": notes,
+    }
 
 
-def estimate(config, prefixes, records):
+def estimate(config, prefixes, records, *, require_complete=False):
     options = config["analysis"]
     expected = config["generation"]["rollouts_per_batch"]
     by_key = defaultdict(list)
-    seeds = set()
+    seeds, planned = set(), set()
     for row in records:
         key = row["question_id"], row["prefix_id"], row["batch_id"]
         if row["seed"] in seeds:
@@ -110,23 +164,44 @@ def estimate(config, prefixes, records):
         seeds.add(row["seed"])
     for prefix in prefixes:
         qid, pid = prefix["question_id"], prefix["prefix_id"]
+        if (qid, pid) in planned:
+            raise ValueError(f"Duplicate planned prefix: {qid}/{pid}.")
+        planned.add((qid, pid))
         a = by_key.pop((qid, pid, "A"), [])
         b = by_key.pop((qid, pid, "B"), [])
         present = prefix["prefix_token_ids"] is not None
+        if not present and (a or b):
+            raise ValueError(f"Rollouts exist for a missing prefix: {qid}/{pid}.")
         for batch in (a, b):
-            if len(batch) != (expected if present else 0) or {r["rollout_id"] for r in batch} != set(range(len(batch))):
-                raise ValueError(f"Incomplete or repeated batch: {qid}/{pid}.")
-        a_success = [r["generated_tokens"] for r in a if r["correct"]]
-        cutoff = options["low_cost_mean_fraction"] * float(np.mean(a_success)) if a_success else None
+            ids = {row["rollout_id"] for row in batch}
+            if len(ids) != len(batch) or not all(0 <= index < expected for index in ids):
+                raise ValueError(f"Invalid or repeated rollout: {qid}/{pid}.")
+        complete_a, complete_b = len(a) == expected, len(b) == expected
+        complete = present and complete_a and complete_b
+        if require_complete and present and not complete:
+            raise ValueError(f"Incomplete batch: {qid}/{pid}.")
+        unavailable = []
+        if present:
+            if not complete_a:
+                unavailable.append("A_incomplete")
+            if not complete_b:
+                unavailable.append("B_incomplete")
+        else:
+            unavailable.append("not_constructed")
+        a_success = [row["generated_tokens"] for row in a if row["correct"]]
+        cutoff = options["low_cost_mean_fraction"] * float(np.mean(a_success)) if complete_a and a_success else None
         stats_a, costs_a = describe(a, cutoff, options["confidence"])
         stats_b, costs_b = describe(b, cutoff, options["confidence"])
         points = [
-            evaluate_point(options, costs_a, costs_b, stats_a, stats_b, delta,
-                           np.random.default_rng(seed_for(config["base_seed"], "conditional_ci", qid, pid, delta)))
+            evaluate_point(options, costs_a if complete_a else [], costs_b if complete_b else [],
+                           stats_a, stats_b, delta,
+                           np.random.default_rng(seed_for(config["base_seed"], "conditional_ci", qid, pid, delta)),
+                           unavailable=unavailable)
             for delta in options["conditional_kl_nats"]
         ]
         yield {
-            "dataset": prefix["dataset"], "question_id": qid, "prefix_id": pid, "present": present,
+            "dataset": prefix["dataset"], "question_id": qid, "prefix_id": pid,
+            "present": present, "fully_sampled": complete, "A_complete": complete_a, "B_complete": complete_b,
             "prefix_tokens": len(prefix["prefix_token_ids"]) if present else None,
             "remaining_budget": config["generation"]["max_new_tokens"],
             "A": stats_a, "B": stats_b, "frontier": points,

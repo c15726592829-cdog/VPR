@@ -1,0 +1,620 @@
+{
+  "input": "synthetic_only",
+  "formal_experiment": "NOT_RUN",
+  "human_annotation": "NOT_RUN",
+  "closed_fixture_example": {
+    "dataset": "gsm8k",
+    "question_id": "gsm8k:train:main:1",
+    "prefix_id": "P0",
+    "present": true,
+    "fully_sampled": true,
+    "A_complete": true,
+    "B_complete": true,
+    "prefix_tokens": 3,
+    "remaining_budget": 512,
+    "A": {
+      "sample_count": 12,
+      "correct_count": 7,
+      "incorrect_count": 5,
+      "success_probability": 0.5833333333333334,
+      "success_probability_ci": [
+        0.3195113125495498,
+        0.8067396863412434
+      ],
+      "answer_parse_failure_fraction": 0.0,
+      "gold_unparseable_count": 0,
+      "eos_fraction": 1.0,
+      "length_fraction": 0.0,
+      "mean_all": 24.083333333333332,
+      "mean_success": 25.571428571428573,
+      "mean_failure": 22.0,
+      "variance_success": 81.10204081632652,
+      "minimum_success": 15,
+      "maximum_success": 38,
+      "quantiles_success": [
+        15.0,
+        17.0,
+        24.0,
+        34.0,
+        36.2
+      ],
+      "empirical_sample_min_gain": 10.571428571428573,
+      "low_cost_cutoff": 20.45714285714286,
+      "low_cost_success_count": 3,
+      "low_cost_success_conditional_mass": 0.42857142857142855,
+      "low_cost_success_full_mass": 0.25,
+      "low_cost_success_conditional_mass_ci": [
+        0.1582198552514697,
+        0.7495416354723428
+      ]
+    },
+    "B": {
+      "sample_count": 12,
+      "correct_count": 10,
+      "incorrect_count": 2,
+      "success_probability": 0.8333333333333334,
+      "success_probability_ci": [
+        0.5519691377470267,
+        0.9530348578161462
+      ],
+      "answer_parse_failure_fraction": 0.0,
+      "gold_unparseable_count": 0,
+      "eos_fraction": 1.0,
+      "length_fraction": 0.0,
+      "mean_all": 29.416666666666668,
+      "mean_success": 29.8,
+      "mean_failure": 27.5,
+      "variance_success": 118.76000000000002,
+      "minimum_success": 13,
+      "maximum_success": 42,
+      "quantiles_success": [
+        15.7,
+        20.5,
+        30.0,
+        41.0,
+        41.1
+      ],
+      "empirical_sample_min_gain": 16.8,
+      "low_cost_cutoff": 20.45714285714286,
+      "low_cost_success_count": 3,
+      "low_cost_success_conditional_mass": 0.3,
+      "low_cost_success_full_mass": 0.25,
+      "low_cost_success_conditional_mass_ci": [
+        0.10779126740630102,
+        0.6032218525388546
+      ]
+    },
+    "frontier": [
+      {
+        "target_conditional_kl_nats": 0.01,
+        "fit_A": {
+          "status": "interior",
+          "target_kl": 0.01,
+          "saturation_kl": 1.252762968495368,
+          "conditional_kl": 0.009999999999999775,
+          "gain": 1.2687719944689446,
+          "relative_gain": 0.04961678190660676,
+          "frozen_u": 0.01584587491496409,
+          "applied_fit_kl": 0.009999999999999775,
+          "full_path_kl": 0.005833333333333203,
+          "local_asymptotic_gain": 1.2735936621727242
+        },
+        "fixed_tilt_B": {
+          "frozen_u_A": 0.01584587491496409,
+          "actual_conditional_kl_A": 0.009999999999999775,
+          "actual_conditional_kl_B": 0.015085280915205538,
+          "kl_drift_B_minus_A": 0.005085280915205763,
+          "full_path_kl_B": 0.012571067429337949,
+          "gain_A_at_frozen_u": 1.2687719944689446,
+          "relative_gain_A_at_frozen_u": 0.04961678190660676,
+          "gain": 1.9003745823503646,
+          "gain_gap_B_minus_A": 0.63160258788142,
+          "relative_gain": 0.063770959139274,
+          "relative_gain_gap_B_minus_A": 0.014154177232667237,
+          "ess": 9.704033336035296,
+          "relative_ess": 0.9704033336035296,
+          "intervals_conditional_on_fit_and_success_count": {
+            "gain": [
+              1.2235210771815508,
+              2.4163621533795108
+            ],
+            "relative_gain": [
+              0.03739338862779824,
+              0.08644658294868854
+            ],
+            "conditional_kl": [
+              0.009706221366480325,
+              0.01899285223858949
+            ]
+          }
+        },
+        "independent_frontier_B": {
+          "status": "interior",
+          "finite_tilt_u_B": 0.012903626792906502,
+          "conditional_kl": 0.00999999999999995,
+          "saturation_kl": 2.302585092994046,
+          "full_path_kl_B": 0.008333333333333292,
+          "gain": 1.546600457802657,
+          "relative_gain": 0.05189934422156568,
+          "gain_gap_B_minus_A": 0.27782846333371247,
+          "relative_gain_gap_B_minus_A": 0.002282562314958922,
+          "ess": 9.802187574508103,
+          "relative_ess": 0.9802187574508103
+        },
+        "quality": {
+          "fixed_tilt": {
+            "passed": false,
+            "exclusion_reasons": [
+              "A_low_success_count"
+            ]
+          },
+          "independent_frontier": {
+            "passed": false,
+            "exclusion_reasons": [
+              "A_low_success_count"
+            ]
+          }
+        },
+        "notes": [
+          "B_minimum_below_A_support"
+        ]
+      },
+      {
+        "target_conditional_kl_nats": 0.05,
+        "fit_A": {
+          "status": "interior",
+          "target_kl": 0.05,
+          "saturation_kl": 1.252762968495368,
+          "conditional_kl": 0.04999999999999998,
+          "gain": 2.812541600587398,
+          "relative_gain": 0.10998766035816639,
+          "frozen_u": 0.036274809926351015,
+          "applied_fit_kl": 0.04999999999999998,
+          "full_path_kl": 0.029166666666666657,
+          "local_asymptotic_gain": 2.8478420043311137
+        },
+        "fixed_tilt_B": {
+          "frozen_u_A": 0.036274809926351015,
+          "actual_conditional_kl_A": 0.04999999999999998,
+          "actual_conditional_kl_B": 0.07746592886238454,
+          "kl_drift_B_minus_A": 0.02746592886238456,
+          "full_path_kl_B": 0.0645549407186538,
+          "gain_A_at_frozen_u": 2.812541600587398,
+          "relative_gain_A_at_frozen_u": 0.10998766035816639,
+          "gain": 4.302815679950571,
+          "gain_gap_B_minus_A": 1.4902740793631732,
+          "relative_gain": 0.14438978791780444,
+          "relative_gain_gap_B_minus_A": 0.03440212755963805,
+          "ess": 8.632447422509957,
+          "relative_ess": 0.8632447422509957,
+          "intervals_conditional_on_fit_and_success_count": {
+            "gain": [
+              2.3479824337116426,
+              5.65045756171321
+            ],
+            "relative_gain": [
+              0.08463953996233839,
+              0.18976664166271745
+            ],
+            "conditional_kl": [
+              0.04177244717065447,
+              0.10408603333405123
+            ]
+          }
+        },
+        "independent_frontier_B": {
+          "status": "interior",
+          "finite_tilt_u_B": 0.028972922115218548,
+          "conditional_kl": 0.04999999999999968,
+          "saturation_kl": 2.302585092994046,
+          "full_path_kl_B": 0.0416666666666664,
+          "gain": 3.4604672407487453,
+          "relative_gain": 0.11612306177009216,
+          "gain_gap_B_minus_A": 0.6479256401613473,
+          "relative_gain_gap_B_minus_A": 0.00613540141192577,
+          "ess": 9.075571577255523,
+          "relative_ess": 0.9075571577255523
+        },
+        "quality": {
+          "fixed_tilt": {
+            "passed": false,
+            "exclusion_reasons": [
+              "A_low_success_count",
+              "validation_kl_drift"
+            ]
+          },
+          "independent_frontier": {
+            "passed": false,
+            "exclusion_reasons": [
+              "A_low_success_count"
+            ]
+          }
+        },
+        "notes": [
+          "B_minimum_below_A_support"
+        ]
+      },
+      {
+        "target_conditional_kl_nats": 0.1,
+        "fit_A": {
+          "status": "interior",
+          "target_kl": 0.1,
+          "saturation_kl": 1.252762968495368,
+          "conditional_kl": 0.09999999999999992,
+          "gain": 3.9396451012038356,
+          "relative_gain": 0.1540643335666304,
+          "frozen_u": 0.052739604279884694,
+          "applied_fit_kl": 0.09999999999999992,
+          "full_path_kl": 0.05833333333333329,
+          "local_asymptotic_gain": 4.0274567860208395
+        },
+        "fixed_tilt_B": {
+          "frozen_u_A": 0.052739604279884694,
+          "actual_conditional_kl_A": 0.09999999999999992,
+          "actual_conditional_kl_B": 0.15682822266406762,
+          "kl_drift_B_minus_A": 0.0568282226640677,
+          "full_path_kl_B": 0.13069018555338968,
+          "gain_A_at_frozen_u": 3.9396451012038356,
+          "relative_gain_A_at_frozen_u": 0.1540643335666304,
+          "gain": 6.0913490138160835,
+          "gain_gap_B_minus_A": 2.151703912612248,
+          "relative_gain": 0.2044076850273854,
+          "relative_gain_gap_B_minus_A": 0.050343351460755,
+          "ess": 7.556280080820185,
+          "relative_ess": 0.7556280080820186,
+          "intervals_conditional_on_fit_and_success_count": {
+            "gain": [
+              3.33998371014705,
+              8.481902584266079
+            ],
+            "relative_gain": [
+              0.10214568896969717,
+              0.28830401228809327
+            ],
+            "conditional_kl": [
+              0.08259742922699535,
+              0.2186818884158843
+            ]
+          }
+        },
+        "independent_frontier_B": {
+          "status": "interior",
+          "finite_tilt_u_B": 0.04144465778989798,
+          "conditional_kl": 0.09999999999999996,
+          "saturation_kl": 2.302585092994046,
+          "full_path_kl_B": 0.0833333333333333,
+          "gain": 4.882865112812531,
+          "relative_gain": 0.1638545339869977,
+          "gain_gap_B_minus_A": 0.9432200116086951,
+          "relative_gain_gap_B_minus_A": 0.009790200420367295,
+          "ess": 8.298466111032537,
+          "relative_ess": 0.8298466111032538
+        },
+        "quality": {
+          "fixed_tilt": {
+            "passed": false,
+            "exclusion_reasons": [
+              "A_low_success_count",
+              "validation_kl_drift"
+            ]
+          },
+          "independent_frontier": {
+            "passed": false,
+            "exclusion_reasons": [
+              "A_low_success_count"
+            ]
+          }
+        },
+        "notes": [
+          "B_minimum_below_A_support"
+        ]
+      },
+      {
+        "target_conditional_kl_nats": 0.2,
+        "fit_A": {
+          "status": "interior",
+          "target_kl": 0.2,
+          "saturation_kl": 1.252762968495368,
+          "conditional_kl": 0.19999999999999984,
+          "gain": 5.469360458003761,
+          "relative_gain": 0.21388560450294034,
+          "frozen_u": 0.0789772829041019,
+          "applied_fit_kl": 0.19999999999999984,
+          "full_path_kl": 0.11666666666666659,
+          "local_asymptotic_gain": 5.695684008662227
+        },
+        "fixed_tilt_B": {
+          "frozen_u_A": 0.0789772829041019,
+          "actual_conditional_kl_A": 0.19999999999999984,
+          "actual_conditional_kl_B": 0.3153402727890294,
+          "kl_drift_B_minus_A": 0.11534027278902953,
+          "full_path_kl_B": 0.2627835606575245,
+          "gain_A_at_frozen_u": 5.469360458003761,
+          "relative_gain_A_at_frozen_u": 0.21388560450294034,
+          "gain": 8.517107874687099,
+          "gain_gap_B_minus_A": 3.047747416683338,
+          "relative_gain": 0.28580898908345975,
+          "relative_gain_gap_B_minus_A": 0.07192338458051942,
+          "ess": 6.023950963799975,
+          "relative_ess": 0.6023950963799976,
+          "intervals_conditional_on_fit_and_success_count": {
+            "gain": [
+              4.297642321629271,
+              10.163278544518873
+            ],
+            "relative_gain": [
+              0.1658292940297331,
+              0.3244852184016416
+            ],
+            "conditional_kl": [
+              0.15095344531818033,
+              0.3986999462263362
+            ]
+          }
+        },
+        "independent_frontier_B": {
+          "status": "interior",
+          "finite_tilt_u_B": 0.060371920798630976,
+          "conditional_kl": 0.19999999999999982,
+          "saturation_kl": 2.302585092994046,
+          "full_path_kl_B": 0.16666666666666652,
+          "gain": 6.85520848211908,
+          "relative_gain": 0.23004055309124435,
+          "gain_gap_B_minus_A": 1.3858480241153188,
+          "relative_gain_gap_B_minus_A": 0.01615494858830402,
+          "ess": 7.071767392104636,
+          "relative_ess": 0.7071767392104636
+        },
+        "quality": {
+          "fixed_tilt": {
+            "passed": false,
+            "exclusion_reasons": [
+              "A_low_success_count",
+              "validation_kl_drift"
+            ]
+          },
+          "independent_frontier": {
+            "passed": false,
+            "exclusion_reasons": [
+              "A_low_success_count"
+            ]
+          }
+        },
+        "notes": [
+          "B_minimum_below_A_support"
+        ]
+      }
+    ]
+  },
+  "missing_prefix_example": {
+    "dataset": "gsm8k",
+    "question_id": "gsm8k:train:main:1",
+    "prefix_id": "P2",
+    "present": false,
+    "fully_sampled": false,
+    "A_complete": false,
+    "B_complete": false,
+    "prefix_tokens": null,
+    "remaining_budget": 512,
+    "A": {
+      "sample_count": 0,
+      "correct_count": 0,
+      "incorrect_count": 0,
+      "success_probability": null,
+      "success_probability_ci": null,
+      "answer_parse_failure_fraction": null,
+      "gold_unparseable_count": 0,
+      "eos_fraction": null,
+      "length_fraction": null,
+      "mean_all": null,
+      "mean_success": null,
+      "mean_failure": null,
+      "variance_success": null,
+      "minimum_success": null,
+      "maximum_success": null,
+      "quantiles_success": null,
+      "empirical_sample_min_gain": null,
+      "low_cost_cutoff": null,
+      "low_cost_success_count": null,
+      "low_cost_success_conditional_mass": null,
+      "low_cost_success_full_mass": null,
+      "low_cost_success_conditional_mass_ci": null
+    },
+    "B": {
+      "sample_count": 0,
+      "correct_count": 0,
+      "incorrect_count": 0,
+      "success_probability": null,
+      "success_probability_ci": null,
+      "answer_parse_failure_fraction": null,
+      "gold_unparseable_count": 0,
+      "eos_fraction": null,
+      "length_fraction": null,
+      "mean_all": null,
+      "mean_success": null,
+      "mean_failure": null,
+      "variance_success": null,
+      "minimum_success": null,
+      "maximum_success": null,
+      "quantiles_success": null,
+      "empirical_sample_min_gain": null,
+      "low_cost_cutoff": null,
+      "low_cost_success_count": null,
+      "low_cost_success_conditional_mass": null,
+      "low_cost_success_full_mass": null,
+      "low_cost_success_conditional_mass_ci": null
+    },
+    "frontier": [
+      {
+        "target_conditional_kl_nats": 0.01,
+        "fit_A": null,
+        "fixed_tilt_B": null,
+        "independent_frontier_B": null,
+        "quality": {
+          "fixed_tilt": {
+            "passed": false,
+            "exclusion_reasons": [
+              "not_constructed"
+            ]
+          },
+          "independent_frontier": {
+            "passed": false,
+            "exclusion_reasons": [
+              "not_constructed"
+            ]
+          }
+        },
+        "notes": []
+      },
+      {
+        "target_conditional_kl_nats": 0.05,
+        "fit_A": null,
+        "fixed_tilt_B": null,
+        "independent_frontier_B": null,
+        "quality": {
+          "fixed_tilt": {
+            "passed": false,
+            "exclusion_reasons": [
+              "not_constructed"
+            ]
+          },
+          "independent_frontier": {
+            "passed": false,
+            "exclusion_reasons": [
+              "not_constructed"
+            ]
+          }
+        },
+        "notes": []
+      },
+      {
+        "target_conditional_kl_nats": 0.1,
+        "fit_A": null,
+        "fixed_tilt_B": null,
+        "independent_frontier_B": null,
+        "quality": {
+          "fixed_tilt": {
+            "passed": false,
+            "exclusion_reasons": [
+              "not_constructed"
+            ]
+          },
+          "independent_frontier": {
+            "passed": false,
+            "exclusion_reasons": [
+              "not_constructed"
+            ]
+          }
+        },
+        "notes": []
+      },
+      {
+        "target_conditional_kl_nats": 0.2,
+        "fit_A": null,
+        "fixed_tilt_B": null,
+        "independent_frontier_B": null,
+        "quality": {
+          "fixed_tilt": {
+            "passed": false,
+            "exclusion_reasons": [
+              "not_constructed"
+            ]
+          },
+          "independent_frontier": {
+            "passed": false,
+            "exclusion_reasons": [
+              "not_constructed"
+            ]
+          }
+        },
+        "notes": []
+      }
+    ]
+  },
+  "verified_rollout_example": {
+    "generated_token_ids": [
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      151645
+    ],
+    "response_text": "Only synthetic data. \\boxed{7}",
+    "finish_reason": "eos",
+    "elapsed_seconds": 0.0,
+    "experiment_id": "VPR-E001",
+    "run_id": "smoke-synthetic",
+    "dataset": "gsm8k",
+    "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+    "question_id": "gsm8k:train:main:1",
+    "prefix_id": "P0",
+    "batch_id": "A",
+    "rollout_id": 0,
+    "seed": 5374653014868743729,
+    "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "prefix_token_ids": [
+      101,
+      116,
+      102
+    ],
+    "ground_truth": "7",
+    "generated_tokens": 15,
+    "prefix_tokens": 3,
+    "decoding_config": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "top_k": 0,
+      "do_sample": true,
+      "max_new_tokens": 512,
+      "eos_token_ids": [
+        151645,
+        151643
+      ],
+      "pad_token_id": 151643,
+      "repetition_penalty": 1.0
+    },
+    "extracted_answer": "7",
+    "verification_status": "correct",
+    "correct": true
+  },
+  "unlabelled_blind_queue_example": {
+    "review_id": "059f6a9137c08617",
+    "question": "Synthetic question 5",
+    "response_text": "Only synthetic data. \\boxed{7}",
+    "ground_truth": "7"
+  },
+  "restricted_linkage_example_synthetic_only": {
+    "review_id": "059f6a9137c08617",
+    "rollout_key": [
+      "smoke-synthetic",
+      "gsm8k",
+      "gsm8k:train:main:5",
+      "P0",
+      "A",
+      7
+    ],
+    "stratum": [
+      "gsm8k",
+      "<128",
+      "auto_correct",
+      "eos"
+    ],
+    "generated_tokens": 20,
+    "automatic_status": "correct",
+    "automatic_correct": true,
+    "population_count": 287,
+    "sample_count": 4,
+    "inclusion_probability": 0.013937282229965157,
+    "sampling_weight": 71.75
+  }
+}

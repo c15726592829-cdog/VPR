@@ -1,0 +1,120 @@
+baseline=c8366150de416894770a2b8528c3de0b4ce892a3
+============================= test session starts =============================
+platform win32 -- Python 3.12.16, pytest-8.4.2, pluggy-1.7.0 -- <VPR_ROOT>\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: <VPR_ROOT>
+collecting ... collected 32 items
+
+tests/test_frontier.py::test_tilt_normalization_cost_and_kl_monotonicity PASSED [  3%]
+tests/test_frontier.py::test_cost_derivative_negative_variance PASSED    [  6%]
+tests/test_frontier.py::test_primal_dual_bisection_match PASSED          [  9%]
+tests/test_frontier.py::test_small_kl_expansion_has_order_delta_error PASSED [ 12%]
+tests/test_frontier.py::test_constant_zero_and_nonzero_mean[0.0] PASSED  [ 15%]
+tests/test_frontier.py::test_constant_zero_and_nonzero_mean[0.1] PASSED  [ 18%]
+tests/test_frontier.py::test_constant_zero_and_nonzero_mean[3.0] PASSED  [ 21%]
+tests/test_frontier.py::test_zero_budget_and_saturation_with_tied_minima PASSED [ 25%]
+tests/test_frontier.py::test_large_u_and_validation PASSED               [ 28%]
+tests/test_sampling.py::test_cpu_generation_overrides_checkpoint_defaults PASSED [ 31%]
+tests/test_statistics.py::test_question_cluster_and_stratum_coverage PASSED [ 34%]
+tests/test_statistics.py::test_conditional_interval_and_wilson_degeneracies PASSED [ 37%]
+tests/test_statistics.py::test_predictor_heldout_question_not_seen_twice PASSED [ 40%]
+tests/test_statistics.py::test_prefix_candidate_selection_preserves_missing_rows PASSED [ 43%]
+tests/test_statistics.py::test_approval_guard_rejects_current_draft PASSED [ 46%]
+tests/test_verification.py::test_gsm8k_verifier[calculation: 9. \\boxed{+1,250.00}-1250-correct] PASSED [ 50%]
+tests/test_verification.py::test_gsm8k_verifier[\\boxed{\\frac{3}{6}}-0.5-correct] PASSED [ 53%]
+tests/test_verification.py::test_gsm8k_verifier[\\boxed{3/0}-3-answer_unparseable] PASSED [ 56%]
+tests/test_verification.py::test_gsm8k_verifier[\\boxed{12,34}-1234-answer_unparseable] PASSED [ 59%]
+tests/test_verification.py::test_gsm8k_verifier[\\boxed{3} but \\boxed{4}-3-incorrect] PASSED [ 62%]
+tests/test_verification.py::test_gsm8k_verifier[\\boxed{3} but \\boxed{4-3-answer_missing] PASSED [ 65%]
+tests/test_verification.py::test_gsm8k_verifier[\\boxed{3 apples}-3-answer_unparseable] PASSED [ 68%]
+tests/test_verification.py::test_gsm8k_verifier[Reasoning mentions 3, no terminal answer.-3-answer_missing] PASSED [ 71%]
+tests/test_verification.py::test_gsm8k_verifier[\\boxed{3}--gold_unparseable] PASSED [ 75%]
+tests/test_verification.py::test_nested_and_escaped_latex_braces PASSED  [ 78%]
+tests/test_verification.py::test_math_symbolic_equivalence_and_wrong_answer PASSED [ 81%]
+tests/test_weighting.py::test_full_mass_and_conditional_kl_chain_rule[0.2] PASSED [ 84%]
+tests/test_weighting.py::test_full_mass_and_conditional_kl_chain_rule[0.7] PASSED [ 87%]
+tests/test_weighting.py::test_full_mass_and_conditional_kl_chain_rule[1.0] PASSED [ 90%]
+tests/test_weighting.py::test_no_success_no_zero_fill_and_one_success_flag PASSED [ 93%]
+tests/test_weighting.py::test_independent_batch_validation_calls_optimizer_only_for_A PASSED [ 96%]
+tests/test_weighting.py::test_reference_seed_and_A_B_seeds_are_disjoint_and_reproducible PASSED [100%]
+
+============================== warnings summary ===============================
+tests/test_frontier.py::test_primal_dual_bisection_match
+  <VPR_ROOT>\.venv\Lib\site-packages\scipy\optimize\_slsqp_py.py:435: RuntimeWarning: Values in x were outside bounds during a minimize step, clipping to bounds
+    fx = wrapped_fun(x)
+
+tests/test_frontier.py::test_primal_dual_bisection_match
+  <VPR_ROOT>\.venv\Lib\site-packages\scipy\optimize\_slsqp_py.py:439: RuntimeWarning: Values in x were outside bounds during a minimize step, clipping to bounds
+    g = append(wrapped_grad(x), 0.0)
+
+tests/test_frontier.py::test_primal_dual_bisection_match
+  <VPR_ROOT>\.venv\Lib\site-packages\scipy\optimize\_slsqp_py.py:493: RuntimeWarning: Values in x were outside bounds during a minimize step, clipping to bounds
+    a_eq = vstack([con['jac'](x, *con['args'])
+
+tests/test_frontier.py::test_primal_dual_bisection_match
+  <VPR_ROOT>\.venv\Lib\site-packages\scipy\optimize\_slsqp_py.py:499: RuntimeWarning: Values in x were outside bounds during a minimize step, clipping to bounds
+    a_ieq = vstack([con['jac'](x, *con['args'])
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=================================== PASSES ====================================
+______________ test_tilt_normalization_cost_and_kl_monotonicity _______________
+---------------------------- Captured stdout call -----------------------------
+normalization residual=2.220e-16 (tol=1e-14)
+___________________ test_cost_derivative_negative_variance ____________________
+---------------------------- Captured stdout call -----------------------------
+cost derivative residual=6.225e-10 (tol=1e-7)
+______________________ test_primal_dual_bisection_match _______________________
+---------------------------- Captured stdout call -----------------------------
+direct primal residual=5.773e-14; scalar dual residual=8.349e-14 (tol=1e-8)
+________________ test_small_kl_expansion_has_order_delta_error ________________
+---------------------------- Captured stdout call -----------------------------
+max small-KL remainder divided by delta=0.0810049 tokens (tol=2)
+_______________ test_math_symbolic_equivalence_and_wrong_answer _______________
+------------------------------ Captured log call ------------------------------
+WARNING  math_verify.parser:parser.py:696 Timeout is disabled as parsing_timeout is None or <= 0, you must provide                         the logic for timeout interuption yourself to prevent code getting stuck.
+WARNING  math_verify.grader:grader.py:808 Timeout is disabled as timeout_seconds is None or <= 0, you must provide                         the logic for timeout interuption yourself to prevent code getting stuck.
+______________ test_full_mass_and_conditional_kl_chain_rule[0.2] ______________
+---------------------------- Captured stdout call -----------------------------
+p=0.2 full-path KL chain residual=1.214e-17 (tol=1e-14)
+______________ test_full_mass_and_conditional_kl_chain_rule[0.7] ______________
+---------------------------- Captured stdout call -----------------------------
+p=0.7 full-path KL chain residual=2.082e-17 (tol=1e-14)
+______________ test_full_mass_and_conditional_kl_chain_rule[1.0] ______________
+---------------------------- Captured stdout call -----------------------------
+p=1.0 full-path KL chain residual=4.163e-17 (tol=1e-14)
+=========================== short test summary info ===========================
+PASSED tests/test_frontier.py::test_tilt_normalization_cost_and_kl_monotonicity
+PASSED tests/test_frontier.py::test_cost_derivative_negative_variance
+PASSED tests/test_frontier.py::test_primal_dual_bisection_match
+PASSED tests/test_frontier.py::test_small_kl_expansion_has_order_delta_error
+PASSED tests/test_frontier.py::test_constant_zero_and_nonzero_mean[0.0]
+PASSED tests/test_frontier.py::test_constant_zero_and_nonzero_mean[0.1]
+PASSED tests/test_frontier.py::test_constant_zero_and_nonzero_mean[3.0]
+PASSED tests/test_frontier.py::test_zero_budget_and_saturation_with_tied_minima
+PASSED tests/test_frontier.py::test_large_u_and_validation
+PASSED tests/test_sampling.py::test_cpu_generation_overrides_checkpoint_defaults
+PASSED tests/test_statistics.py::test_question_cluster_and_stratum_coverage
+PASSED tests/test_statistics.py::test_conditional_interval_and_wilson_degeneracies
+PASSED tests/test_statistics.py::test_predictor_heldout_question_not_seen_twice
+PASSED tests/test_statistics.py::test_prefix_candidate_selection_preserves_missing_rows
+PASSED tests/test_statistics.py::test_approval_guard_rejects_current_draft
+PASSED tests/test_verification.py::test_gsm8k_verifier[calculation: 9. \\boxed{+1,250.00}-1250-correct]
+PASSED tests/test_verification.py::test_gsm8k_verifier[\\boxed{\\frac{3}{6}}-0.5-correct]
+PASSED tests/test_verification.py::test_gsm8k_verifier[\\boxed{3/0}-3-answer_unparseable]
+PASSED tests/test_verification.py::test_gsm8k_verifier[\\boxed{12,34}-1234-answer_unparseable]
+PASSED tests/test_verification.py::test_gsm8k_verifier[\\boxed{3} but \\boxed{4}-3-incorrect]
+PASSED tests/test_verification.py::test_gsm8k_verifier[\\boxed{3} but \\boxed{4-3-answer_missing]
+PASSED tests/test_verification.py::test_gsm8k_verifier[\\boxed{3 apples}-3-answer_unparseable]
+PASSED tests/test_verification.py::test_gsm8k_verifier[Reasoning mentions 3, no terminal answer.-3-answer_missing]
+PASSED tests/test_verification.py::test_gsm8k_verifier[\\boxed{3}--gold_unparseable]
+PASSED tests/test_verification.py::test_nested_and_escaped_latex_braces
+PASSED tests/test_verification.py::test_math_symbolic_equivalence_and_wrong_answer
+PASSED tests/test_weighting.py::test_full_mass_and_conditional_kl_chain_rule[0.2]
+PASSED tests/test_weighting.py::test_full_mass_and_conditional_kl_chain_rule[0.7]
+PASSED tests/test_weighting.py::test_full_mass_and_conditional_kl_chain_rule[1.0]
+PASSED tests/test_weighting.py::test_no_success_no_zero_fill_and_one_success_flag
+PASSED tests/test_weighting.py::test_independent_batch_validation_calls_optimizer_only_for_A
+PASSED tests/test_weighting.py::test_reference_seed_and_A_B_seeds_are_disjoint_and_reproducible
+======================= 32 passed, 4 warnings in 4.96s ========================
+
+exit_code=0

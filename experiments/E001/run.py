@@ -120,7 +120,7 @@ def run(args):
         write_rows(verified_path, verify_parts())
     estimate_path = directory / "frontier.jsonl"
     if not estimate_path.exists():
-        write_rows(estimate_path, estimate(config, rows(prefix_path), rows(verified_path)))
+        write_rows(estimate_path, estimate(config, rows(prefix_path), rows(verified_path), require_complete=True))
     analysis_path = directory / "analysis.json"
     if not analysis_path.exists():
         write_json(analysis_path, analyze(config, rows(estimate_path)))

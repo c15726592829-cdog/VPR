@@ -1,0 +1,75 @@
+{
+  "tested_commit": "e897e9de230f4def7b4bb94ef3b2c879ab23a8d3",
+  "tested_git_tree": "031b351c2e83b68c2618e80fdf0c05b7c4fa83a1",
+  "baseline_commit": "c8366150de416894770a2b8528c3de0b4ce892a3",
+  "formal_experiment": "NOT_RUN",
+  "human_calibration": "PENDING",
+  "scope": "Directory files with SHA-256 over UTF-8/LF bytes; the manifest cannot list its own hash.",
+  "sources": {
+    "pytest.log": "pytest -v -rA --color=no on tested_commit; stdout and stderr",
+    "baseline_pytest.log": "same invocation before editing, on baseline_commit",
+    "math_check.log": "original CFVO script on tested_commit; stdout and stderr",
+    "numerical_results.json": "original CFVO stdout, regression test stdout, independent synthetic numerical checks",
+    "synthetic_test_summary.json": "E001 CPU synthetic pipeline and missingness stress diagnostic",
+    "synthetic_sample.json": "small synthetic-only records selected by the same smoke entry point",
+    "environment.json": "allowlisted local version metadata and read-only model196 probe"
+  },
+  "artifacts": {
+    "baseline_pytest.log": {
+      "sha256": "e866fe45ff5f9a7883ceca0328cacb431695762d229fc782746b73eb614787c7",
+      "bytes": 9441
+    },
+    "capture_evidence.py": {
+      "sha256": "34367ee059213e7ffef9b07b180d81476bc75ec450973e514fb6977ac2bbacd0",
+      "bytes": 8254
+    },
+    "environment.json": {
+      "sha256": "d19451358299901277baaf49001d774a6440ca60490a596082951846dbda229e",
+      "bytes": 5082
+    },
+    "LIMITATIONS.md": {
+      "sha256": "e86c79d30135eb30c6b782fd3971fe39a81342952a29456e3efb6533a589318f",
+      "bytes": 1610
+    },
+    "math_check.log": {
+      "sha256": "931341d6ac5a13b3d99a2c8c1f895a193b7d31bc1b7d67b1e82722f5aa2ea119",
+      "bytes": 518
+    },
+    "numerical_checks.py": {
+      "sha256": "01521385adedc5d9542932958c3a58e67abbde950c1bf9c072942d10aeee4936",
+      "bytes": 2165
+    },
+    "numerical_results.json": {
+      "sha256": "32a51e2c20317affce2b21605d7ad40c10435b1769b6da74f12fe9f5ae83ce24",
+      "bytes": 6758
+    },
+    "pytest.log": {
+      "sha256": "ccdd1944f6330c5874d05a696631d7f37c049deafabcc79a70d441e62a4801b1",
+      "bytes": 13186
+    },
+    "README.md": {
+      "sha256": "cac8008de283ba37806f8c8d714641b6d99e462030b54b86b4cada255c8c2d2d",
+      "bytes": 1464
+    },
+    "reproduction_commands.md": {
+      "sha256": "6924541fac03778a41cb8b6f76e2054ca9fc05e6371f5c95a03b5596a38b2ab2",
+      "bytes": 3156
+    },
+    "REVIEW_RESPONSE.md": {
+      "sha256": "ebbe7f6f097946661f4b796379615c10686387951383049e1f309b24ca532adf",
+      "bytes": 4131
+    },
+    "server_readonly_probe.sh": {
+      "sha256": "9695d6cc3bd8bf85a87491ffca0e2564694bfd3569cc622f1ae2c23160630d17",
+      "bytes": 4337
+    },
+    "synthetic_sample.json": {
+      "sha256": "551ca5b8981b1f69267d3acdd8423ea8c69bcdc85aa671220b081c2f1919e719",
+      "bytes": 18744
+    },
+    "synthetic_test_summary.json": {
+      "sha256": "8a40258529409fdc07f1ba2264e00c65f537b1741c3d216a156c1ca64ccdaf7d",
+      "bytes": 297805
+    }
+  }
+}

@@ -1,6 +1,6 @@
 # VPR 项目状态
 
-更新于 2026-12-07。当前工作为 S1 的 [VPR-RQ01](research/S1_path_frontier/README.md)，候选算法仍为 CFVO。RQ01 数学复核、E001 工程与 CPU 核验已完成，待研究负责人验收。S0 共用基础的其余验收待办继续跟踪。
+更新于 2026-12-07。当前工作为 S1 的 [VPR-RQ01](research/S1_path_frontier/README.md)，候选算法仍为 CFVO。独立初审要求修订，REV01 已完成工程与 CPU 核验，等待独立二审和研究负责人批准。S0 共用基础其余验收继续跟踪。
 
 ## 数学理论与复核
 
@@ -16,7 +16,8 @@
 
 - 已建立 S0–S6 阶段目录、实验管理规范、论文审查规则和八类 Issue 模板。
 - 已建立 VPR-E001 的 [协议草案](research/S1_path_frontier/PROTOCOL.md)、[验收标准草案](research/S1_path_frontier/ACCEPTANCE.md)、[运行代码](experiments/E001/README.md) 和 [结果 schema](results/E001/schema.json)。正式实验运行数为 0，草案尚未冻结。
-- CFVO 原脚本复跑通过，新测试 32 项通过，合成流程验证 432 条合成 Rollout。已核验 30 道候选数据及 tokenizer，完整模型权重和服务器运行栈尚待部署。[核验报告](research/S1_path_frontier/VALIDATION.md)
+- 基线 32 项、REV01 修订后 49 项 CPU 测试通过，原 CFVO 数学检查复跑通过。完整合成流程验证了 432 条 Rollout，缺失压力场景另核对计划分母。研究分支归档完整日志、残差与代码 SHA。[REV01 证据](validation/RQ01_REV01/README.md)
+- E001 正式采样为 NOT_RUN，真实校准为 PENDING。model196 的只读核验确认环境与固定快照尚未部署，候选 Hub 地址的 HEAD 在服务器超时。[部署准备](research/S1_path_frontier/SERVER_READINESS.md)
 - 历史 EL-GRPO 实验作为历史资料，不计入 VPR 的正式实验和阶段验收。
 - 当前无正式论文计划。
 
@@ -37,8 +38,8 @@
 | S0-T01 | 迁移并复核现有数学理论 | 已迁移并完成 RQ01 相关独立复核，其他理论及阶段验收待办 |
 | S0-T02 | 迁移研究路线文件 | 已迁移，待核对原有编号与 VPR 阶段对应关系 |
 | S0-T03 | 建立正式实验管理规范 | 规范已建立，待结合 S0 协议审阅 |
-| S1-T01 | 复核正确性保持的理论压缩前沿 | 复核已完成，待负责人验收 |
+| S1-T01 | 复核正确性保持的理论压缩前沿 | REV01 补充边际收益与曲率，待独立二审 |
 | S1-T02 | 开展相关工作与原创性审查 | 已完成首轮定向核查，原创性边界待评审 |
-| S1-T03 | 制定并冻结 E001 实验协议 | 草案、配置、实现及 CPU 核验齐备，待负责人确认阈值、数据、验证器和资源，并冻结 |
+| S1-T03 | 制定并冻结 E001 实验协议 | REV01 已修订估计目标、分母与验证器校准，协议仍为草案，待审批冻结 |
 
 研究顺序和阶段依赖见 [VPR 研究路线](roadmap/README.md)。

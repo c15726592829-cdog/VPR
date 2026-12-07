@@ -1,0 +1,256 @@
+{
+  "tested_commit": "e897e9de230f4def7b4bb94ef3b2c879ab23a8d3",
+  "formal_experiment": "NOT_RUN",
+  "cfvo_original": {
+    "source": "validation/CFVO_v4.1_math_check.py",
+    "synthetic_repetitions": 1000,
+    "derivative_sign_upper_tolerance": 1e-09,
+    "residuals": {
+      "local_normalization": {
+        "absolute_error": 5.55111512e-16,
+        "absolute_tolerance": 1e-08
+      },
+      "root_H": {
+        "absolute_error": 4.4408921e-16,
+        "absolute_tolerance": 1e-08
+      },
+      "leaf_measure": {
+        "absolute_error": 3.33066907e-16,
+        "absolute_tolerance": 1e-08
+      },
+      "root_success_mass": {
+        "absolute_error": 4.4408921e-16,
+        "absolute_tolerance": 1e-08
+      },
+      "amplitude_derivative": {
+        "absolute_error": 2.2150104e-10,
+        "absolute_tolerance": 1e-06
+      },
+      "single_constraint": {
+        "absolute_error": 9.08103712e-16,
+        "absolute_tolerance": 1e-08
+      },
+      "KKT": {
+        "absolute_error": 1.16573418e-14,
+        "absolute_tolerance": 1e-08
+      },
+      "cost_identity": {
+        "absolute_error": 2.84217094e-13,
+        "absolute_tolerance": 1e-08
+      },
+      "multi_constraint": {
+        "absolute_error": 1.64105283e-14,
+        "absolute_tolerance": 1e-08
+      },
+      "multi_KKT": {
+        "absolute_error": 8.43769499e-15,
+        "absolute_tolerance": 1e-08
+      },
+      "multi_cost_identity": {
+        "absolute_error": 1.02318154e-12,
+        "absolute_tolerance": 1e-08
+      },
+      "finite_difference_p": {
+        "absolute_error": 2.22044605e-11,
+        "absolute_tolerance": 1e-06
+      },
+      "finite_difference_cost": {
+        "absolute_error": 4.71788297e-09,
+        "absolute_tolerance": 1e-06
+      }
+    }
+  },
+  "regression_residuals_from_pytest_stdout": {
+    "normalization": {
+      "observations": [
+        2.22e-16
+      ],
+      "absolute_tolerance": 1e-14
+    },
+    "conditional_cost_derivative": {
+      "observations": [
+        6.225e-10
+      ],
+      "absolute_tolerance": 1e-07
+    },
+    "direct_primal": {
+      "observations": [
+        5.773e-14
+      ],
+      "absolute_tolerance": 1e-08
+    },
+    "scalar_dual": {
+      "observations": [
+        8.349e-14
+      ],
+      "absolute_tolerance": 1e-08
+    },
+    "small_kl_remainder_over_budget": {
+      "observations": [
+        0.0810049
+      ],
+      "absolute_tolerance": 2.0
+    },
+    "full_path_kl_chain_rule": {
+      "observations": [
+        1.214e-17,
+        2.082e-17,
+        4.163e-17
+      ],
+      "absolute_tolerance": 1e-14
+    }
+  },
+  "rev01_marginal_gain_and_curvature": {
+    "costs": [
+      2,
+      3,
+      9,
+      11
+    ],
+    "reference_probabilities": [
+      0.1,
+      0.2,
+      0.3,
+      0.4
+    ],
+    "interior_checks": [
+      {
+        "delta": 0.03,
+        "finite_difference_step": 6e-05,
+        "u": 0.0663505436490664,
+        "tilted_variance": 14.041774431981807,
+        "first": {
+          "actual": 15.071473810319517,
+          "expected": 15.071466562340229,
+          "absolute_error": 7.247979288749207e-06,
+          "absolute_tolerance": 0.0001
+        },
+        "second": {
+          "actual": -243.80639288310334,
+          "expected": -243.80609069780792,
+          "absolute_error": 0.0003021852954248061,
+          "absolute_tolerance": 0.003
+        }
+      },
+      {
+        "delta": 0.12,
+        "finite_difference_step": 6e-05,
+        "u": 0.13059788689952934,
+        "tilted_variance": 14.143128577281342,
+        "first": {
+          "actual": 7.657091961379055,
+          "expected": 7.6570917320378475,
+          "absolute_error": 2.2934120735840224e-07,
+          "absolute_tolerance": 0.0001
+        },
+        "second": {
+          "actual": -31.742861734191447,
+          "expected": -31.742860484136077,
+          "absolute_error": 1.2500553694394512e-06,
+          "absolute_tolerance": 0.003
+        }
+      },
+      {
+        "delta": 0.3,
+        "finite_difference_step": 6e-05,
+        "u": 0.2099738700162268,
+        "tilted_variance": 12.329698819007353,
+        "first": {
+          "actual": 4.762497375857914,
+          "expected": 4.7624973522787375,
+          "absolute_error": 2.3579176833266047e-08,
+          "absolute_tolerance": 0.0001
+        },
+        "second": {
+          "actual": -8.760962079258483,
+          "expected": -8.76096153598478,
+          "absolute_error": 5.432737033572721e-07,
+          "absolute_tolerance": 0.003
+        }
+      }
+    ]
+  },
+  "rev01_dual_batch_binomial": {
+    "G": 32,
+    "m": 8,
+    "grid": [
+      {
+        "p": 0,
+        "probability_both": 0.0,
+        "exact_sum": 0.0,
+        "absolute_error": 0.0,
+        "absolute_tolerance": 1e-14
+      },
+      {
+        "p": 0.05,
+        "probability_both": 1.934381125410422e-08,
+        "exact_sum": 1.9343811254104187e-08,
+        "absolute_error": 3.3087224502121107e-23,
+        "absolute_tolerance": 1e-14
+      },
+      {
+        "p": 0.1,
+        "probability_both": 0.00013654984981300645,
+        "exact_sum": 0.00013654984981300574,
+        "absolute_error": 7.047314121155779e-19,
+        "absolute_tolerance": 1e-14
+      },
+      {
+        "p": 0.15,
+        "probability_both": 0.009185275973461393,
+        "exact_sum": 0.0091852759734614,
+        "absolute_error": 6.938893903907228e-18,
+        "absolute_tolerance": 1e-14
+      },
+      {
+        "p": 0.2,
+        "probability_both": 0.09106098796530539,
+        "exact_sum": 0.0910609879653047,
+        "absolute_error": 6.938893903907228e-16,
+        "absolute_tolerance": 1e-14
+      },
+      {
+        "p": 0.25,
+        "probability_both": 0.3220893448878734,
+        "exact_sum": 0.3220893448878734,
+        "absolute_error": 0.0,
+        "absolute_tolerance": 1e-14
+      },
+      {
+        "p": 0.3,
+        "probability_both": 0.6213100528019857,
+        "exact_sum": 0.621310052801985,
+        "absolute_error": 6.661338147750939e-16,
+        "absolute_tolerance": 1e-14
+      },
+      {
+        "p": 0.4,
+        "probability_both": 0.9509722443044274,
+        "exact_sum": 0.9509722443044273,
+        "absolute_error": 1.1102230246251565e-16,
+        "absolute_tolerance": 1e-14
+      },
+      {
+        "p": 0.5,
+        "probability_both": 0.9978987034498829,
+        "exact_sum": 0.9978987034498829,
+        "absolute_error": 0.0,
+        "absolute_tolerance": 1e-14
+      },
+      {
+        "p": 0.75,
+        "probability_both": 0.9999999991246449,
+        "exact_sum": 0.9999999991246448,
+        "absolute_error": 1.1102230246251565e-16,
+        "absolute_tolerance": 1e-14
+      },
+      {
+        "p": 1.0,
+        "probability_both": 1.0,
+        "exact_sum": 1.0,
+        "absolute_error": 0.0,
+        "absolute_tolerance": 1e-14
+      }
+    ]
+  }
+}
