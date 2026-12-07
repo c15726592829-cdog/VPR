@@ -77,6 +77,12 @@ class SuccessCosts:
                 upper = middle
         return lower
 
+    def frontier_weights(self, point):
+        if point.status == "saturated":
+            logits = np.where(self.minimum_mask, self.log_q, -np.inf)
+            return np.exp(logits - logsumexp(logits))
+        return self.tilt(point.frozen_u)[0]
+
     def solve(self, budget):
         if not math.isfinite(budget) or budget < 0:
             raise ValueError("Budget must be finite and nonnegative.")

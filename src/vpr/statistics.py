@@ -1,10 +1,30 @@
 """Uncertainty summaries with questions as the sampling unit."""
 
+from bisect import bisect_right
 from collections import defaultdict
 from statistics import NormalDist
 
 import numpy as np
 from scipy.special import logsumexp
+from scipy.stats import binom
+
+
+def dual_batch_coverage(p, samples_per_batch, minimum_successes):
+    """Probability that each of two independent binomial batches meets the count cutoff."""
+    if not 0 <= p <= 1 or not 0 <= minimum_successes <= samples_per_batch:
+        raise ValueError("Expected a success probability and a feasible minimum success count.")
+    return float(binom.sf(minimum_successes - 1, samples_per_batch, p) ** 2)
+
+
+def numeric_band(value, breaks):
+    if value is None:
+        return "unavailable"
+    index = bisect_right(breaks, value)
+    if index == 0:
+        return f"<{breaks[0]:g}"
+    if index == len(breaks):
+        return f">={breaks[-1]:g}"
+    return f"[{breaks[index - 1]:g},{breaks[index]:g})"
 
 
 def interval(values, confidence):
@@ -88,7 +108,9 @@ def cross_validated_predictions(records, fold_by_question):
     for fold in folds:
         train = [r for r in records if fold_by_question[r["question_id"]] != fold]
         test = [r for r in records if fold_by_question[r["question_id"]] == fold]
+        # Analytic predictions still exist when a fold cannot fit a regression.
         if not train:
+            output.extend(row | {"predictions": {}} for row in test)
             continue
         target = np.array([r["observed"] for r in train])
         # Give each question equal total weight across its eligible prefixes.

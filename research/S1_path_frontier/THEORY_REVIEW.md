@@ -41,6 +41,29 @@ D(u)=\tfrac12\sigma^2u^2+O(u^3).
 $$
 反解 $u=\sqrt{2\delta/\sigma^2}+O(\delta)$，从而 $B_s(\delta)=\sqrt{2\sigma^2\delta}+O(\delta)$。常数依赖参考成功成本分布。这是固定分布的局部结论。很小的方差、极稀有的短路径或有限预算接近饱和时，仅靠方差无法解释完整前沿。
 
+## REV01 · KL 预算的边际收益与曲率
+
+固定非恒定的有限支持成本及 $q=q_0^+$，并取 $0<\delta<-\log q(C=c_{\min})$。以 $u(\delta)$ 表示 $D(u)=\delta$ 的有限正解。由上一节的导数，$B(u)=\mu_0-\mu_u$ 满足 $B'(u)=\operatorname{Var}_{q_u}(C)$，且 $D'(u)=u\operatorname{Var}_{q_u}(C)>0$。反函数定理给出 $\mathrm du/\mathrm d\delta=1/D'(u)$。因此
+$$
+\frac{\mathrm d B_s}{\mathrm d\delta}
+=\frac{B'(u)}{D'(u)}=\frac1u=\eta,\qquad
+\frac{\mathrm d^2 B_s}{\mathrm d\delta^2}
+=-\frac1{u^2}\frac{\mathrm du}{\mathrm d\delta}
+=-\frac1{u^3\operatorname{Var}_{q_u}(C)}<0 .
+$$
+
+前沿内部的边际收益严格递减。$\delta\downarrow 0$ 时 $u\downarrow 0$，正方差下斜率的右极限为无穷；上端接近饱和时 $u\uparrow\infty$，斜率趋零；超过饱和预算后前沿为常数。边界及常数成本不适用内部曲率公式。该推导是指数族矩关系、反函数定理和凸对偶的推论。三组内部点的有限差分及误差阈值见 [数值证据](../../validation/RQ01_REV01/numerical_results.json)。
+
+## REV01 · 双批成功计数覆盖
+
+固定前缀，若每条续写独立且具有同一成功概率 $p$，一批中成功数 $M\sim\operatorname{Binomial}(G,p)$。两批互相独立，故
+$$
+\Pr(M_A\ge m,M_B\ge m)=
+\left[\sum_{k=m}^{G}\binom Gk p^{k}(1-p)^{G-k}\right]^2 .
+$$
+
+目前候选 $G=32,m=8$。当 $p$ 为 0.10、0.20、0.25、0.30、0.40 时，概率约为 0.0137%、9.11%、32.21%、62.13%、95.10%。该概率只覆盖计数门槛，适用相互独立、同概率的 Bernoulli 成功；ESS、KL 漂移、答案验证器误差和前缀构造失败均另计。预定概率网格和独立精确和式核验见 [数值证据](../../validation/RQ01_REV01/numerical_results.json)。
+
 ## 全路径分解
 
 当参考及目标成功质量同为 $p_0$ 时，按 $R$ 分组可得

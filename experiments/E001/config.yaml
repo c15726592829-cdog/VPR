@@ -61,3 +61,12 @@ analysis:
   clustered_bootstrap_repetitions: 2000
   folds: 5
   confidence: 0.95
+  coverage_success_grid: [0, 0.05, 0.10, 0.15, 0.20, 0.25, 0.30, 0.40, 0.50, 0.75, 1.0]
+  success_probability_breaks: [0.10, 0.25, 0.50, 0.75]
+  correct_count_breaks: [1, 2, 8, 16, 24]
+  ess_breaks: [5, 10, 20]
+  relative_ess_breaks: [0.25, 0.50, 0.75]
+  prefix_tie_tolerance: 1.0e-12
+verifier_calibration:
+  length_breaks_tokens: [128, 384]
+  per_stratum: 4

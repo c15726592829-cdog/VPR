@@ -2,3 +2,6 @@
 /theory/foundations/PROJECT_THEORY_v4.1_CFVO.md -text
 /roadmap/CFVO_RESEARCH_ROADMAP_v1.0.md -text
 /validation/CFVO_v4.1_math_check.py -text
+
+# Keep evidence bytes stable when checking archived SHA-256 across platforms.
+/validation/RQ01_REV01/** text eol=lf

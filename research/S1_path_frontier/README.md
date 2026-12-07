@@ -10,5 +10,6 @@
 | [PROTOCOL.md](PROTOCOL.md) · [ACCEPTANCE.md](ACCEPTANCE.md) | S1-T03 协议与候选验收草案，尚未冻结 |
 | [VALIDATION.md](VALIDATION.md) | CPU 测试、模型与数据可用性和预算 |
 | [E001 实验工程](../../experiments/E001/README.md) | 代码入口、复现、数据与配置 |
+| [REV01](REVISION_REVIEW_01.md) · [审核证据](../../validation/RQ01_REV01/README.md) | 独立初审回应、修订证据与二审入口 |
 
 [研究路线](../../roadmap/README.md)

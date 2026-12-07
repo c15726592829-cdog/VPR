@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "E001 blinded review item",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "review_id",
+    "question",
+    "response_text",
+    "ground_truth"
+  ],
+  "properties": {
+    "review_id": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{16}$"
+    },
+    "question": {
+      "type": "string",
+      "minLength": 1
+    },
+    "response_text": {
+      "type": "string"
+    },
+    "ground_truth": {
+      "type": "string"
+    }
+  }
+}
