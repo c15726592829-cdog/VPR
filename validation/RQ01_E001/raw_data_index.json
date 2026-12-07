@@ -1,0 +1,10 @@
+{
+  "status": "RUNNING",
+  "source": "$VPR_ROOT/results/E001",
+  "run_id": "e001-g128-001",
+  "actual_run_commit": "a46821850058700f9bc136b5f71173c0e354567b",
+  "config_sha256": "5cf457d4b19e07c31826a0f02d009ef0793182f0eae6899f102c86bfb838ea3c",
+  "protocol_sha256": "f0116b4fd43352458348c337040835ecec435de63f62f95df92073dd4263467c",
+  "files": "PENDING_COMPLETION_HASHES",
+  "access": "authorized model196 project account"
+}

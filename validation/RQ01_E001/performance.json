@@ -1,0 +1,20 @@
+{
+  "status": "RUNNING",
+  "capture_scope": "early immutable checkpoint, not the final request count",
+  "sampling_snapshot": {
+    "reference_request": 120,
+    "reference_result": 120,
+    "rollout_request": 23,
+    "rollout_result": 22
+  },
+  "batch_checkpoints": 0,
+  "approved_budget": {
+    "rollout_requests": 23040,
+    "reference_requests": 120,
+    "max_total_requests": 23160,
+    "rollout_new_token_cap": 23592960,
+    "reference_new_token_cap": 7800,
+    "max_total_new_tokens": 23600760
+  },
+  "analysis": "PENDING"
+}

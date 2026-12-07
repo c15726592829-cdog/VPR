@@ -1,0 +1,306 @@
+{
+  "git_commit": "a46821850058700f9bc136b5f71173c0e354567b",
+  "protocol_commit": "a46821850058700f9bc136b5f71173c0e354567b",
+  "run_id": "e001-g128-001",
+  "python": "3.10.21",
+  "platform": "Linux-5.15.0-164-generic-x86_64-with-glibc2.35",
+  "packages": {
+    "torch": "2.13.0",
+    "transformers": "4.57.6",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "pyarrow": "21.0.0",
+    "huggingface-hub": "0.36.0",
+    "math-verify": "0.8.0",
+    "latex2sympy2-extended": "1.10.2"
+  },
+  "device": "cuda:0",
+  "device_name": "NVIDIA H20-3e",
+  "torch_cuda": "13.0",
+  "config_sha256": "5cf457d4b19e07c31826a0f02d009ef0793182f0eae6899f102c86bfb838ea3c",
+  "protocol_sha256": "f0116b4fd43352458348c337040835ecec435de63f62f95df92073dd4263467c",
+  "authorization": {
+    "task": "VPR-E001",
+    "server": "model196",
+    "mode": "authorized_shared",
+    "freeze_commit": "a46821850058700f9bc136b5f71173c0e354567b",
+    "config_sha256": "5cf457d4b19e07c31826a0f02d009ef0793182f0eae6899f102c86bfb838ea3c",
+    "protocol_sha256": "f0116b4fd43352458348c337040835ecec435de63f62f95df92073dd4263467c",
+    "run_id": "e001-g128-001",
+    "rollouts_per_batch": 128,
+    "max_new_tokens": 1024,
+    "valid_from": "2026-12-07T09:22:38.839482+00:00",
+    "valid_until": "2026-12-12T09:22:38.839482+00:00",
+    "device_index": 6,
+    "device_model": "NVIDIA H20-3e",
+    "preload_used_mib": 4,
+    "preload_free_mib": 143155,
+    "total_mib": 143771
+  },
+  "preflight": {
+    "status": "PASS",
+    "model": {
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "model_inference": "NOT_RUN",
+      "files": {
+        "LICENSE": {
+          "status": "VERIFIED",
+          "sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+          "bytes": 11343,
+          "upstream_digest": "6634c8cc3133b3848ec74b9f275acaaa1ea618ab"
+        },
+        "config.json": {
+          "status": "VERIFIED",
+          "sha256": "98d2ff8cc47488d08a2b0b3acf4eb99ef210779b42bd48605f6b8e36acdbf670",
+          "bytes": 660,
+          "upstream_digest": "f81ead14ab072d65a07817f83a3ee0e5a1890d10"
+        },
+        "generation_config.json": {
+          "status": "VERIFIED",
+          "sha256": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6",
+          "bytes": 242,
+          "upstream_digest": "dfc11073787daf1b0f9c0f1499487ab5f4c93738"
+        },
+        "merges.txt": {
+          "status": "VERIFIED",
+          "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+          "bytes": 1671839,
+          "upstream_digest": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0"
+        },
+        "tokenizer.json": {
+          "status": "VERIFIED",
+          "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+          "bytes": 7031645,
+          "upstream_digest": "443909a61d429dff23010e5bddd28ff530edda00"
+        },
+        "tokenizer_config.json": {
+          "status": "VERIFIED",
+          "sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+          "bytes": 7305,
+          "upstream_digest": "07bfe0640cb5a0037f9322287fbfc682806cf672"
+        },
+        "vocab.json": {
+          "status": "VERIFIED",
+          "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+          "bytes": 2776833,
+          "upstream_digest": "4783fe10ac3adce15ac8f358ef5462739852c569"
+        },
+        "model.safetensors": {
+          "status": "VERIFIED",
+          "sha256": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee",
+          "bytes": 3087467144,
+          "upstream_digest": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee"
+        }
+      },
+      "chat_template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+      "eos_token_ids": [
+        151645,
+        151643
+      ],
+      "pad_token_id": 151643,
+      "tokenizer_probe_input_tokens": 34
+    },
+    "dataset_shard_sha256": {
+      "gsm8k/main/train-00000-of-00001.parquet": "ea82612ea9582142387730c793eb67d3b12849002bc0b7fa6f8efafa7351419d",
+      "math/algebra/train-00000-of-00001.parquet": "73347f5b55869f21ff094361025dbd12d291e971aa4d72142eacee10438e449f",
+      "math/counting_and_probability/train-00000-of-00001.parquet": "d37ae017930df41678edee50dcde18c17fb06afaff9eb505c1b95f1002bfcb31",
+      "math/geometry/train-00000-of-00001.parquet": "9dbf5e5b55499e696e0ba72da9d85d4f0be3acbf7eaa6cb014b0fc78bb63784f",
+      "math/intermediate_algebra/train-00000-of-00001.parquet": "0c87f3798ebdfb915b1f9b6fc13c1a8d064c3cb91631ccbe85b83ed5d71150f6",
+      "math/number_theory/train-00000-of-00001.parquet": "81c08649149b39811f2d1d7ddf5dfccf6c4c8044a2e169cfb24db09160c941f4",
+      "math/prealgebra/train-00000-of-00001.parquet": "765b526fb5c0b8385cb7be2c16bf4f6f28cf71f2bc15c826abfbb5fa7f8616cc",
+      "math/precalculus/train-00000-of-00001.parquet": "28bb1ff95525c8d32521509bef91de76339659f5467a381e6e8deea204538f0e"
+    },
+    "questions": {
+      "status": "PASS",
+      "PRE01_question_count": 6,
+      "E001_question_count": 30,
+      "E001_by_dataset": {
+        "gsm8k": 15,
+        "math": 15
+      },
+      "question_id_overlap": 0,
+      "normalized_content_overlap": 0,
+      "E001_preselected_order": [
+        {
+          "dataset": "gsm8k",
+          "question_id": "gsm8k:train:main:3190",
+          "normalized_question_sha256": "0097bef68814f6f5d62800344802bd067684498eed18a7af7e6bc16c8257c56e"
+        },
+        {
+          "dataset": "gsm8k",
+          "question_id": "gsm8k:train:main:7092",
+          "normalized_question_sha256": "f5091a9065b4669a4b25c0bb868995b8267633d421327bd5891a0b076734b57b"
+        },
+        {
+          "dataset": "gsm8k",
+          "question_id": "gsm8k:train:main:1745",
+          "normalized_question_sha256": "5181d797e28c847c68049f0441beefc0940d0fd2cf03fac86f7e1a7f601a085f"
+        },
+        {
+          "dataset": "gsm8k",
+          "question_id": "gsm8k:train:main:6252",
+          "normalized_question_sha256": "43205ff60970414b669561b94457ef3d6d674e71a3534e0fb76aa9ec4a19eee4"
+        },
+        {
+          "dataset": "gsm8k",
+          "question_id": "gsm8k:train:main:2495",
+          "normalized_question_sha256": "ab493fe931a468b66cbc5cbcdb0930955aea5253739b15e56bff3fd6a204ba38"
+        },
+        {
+          "dataset": "gsm8k",
+          "question_id": "gsm8k:train:main:164",
+          "normalized_question_sha256": "6aaa5f461b411552e6eeabf28511fe09be93b96f8d234ebde424851be13436c1"
+        },
+        {
+          "dataset": "gsm8k",
+          "question_id": "gsm8k:train:main:3671",
+          "normalized_question_sha256": "d6bffbb3cc4b5014189b03498a7fa60340fe15c856dce0ea4fbb21d1e4641b82"
+        },
+        {
+          "dataset": "gsm8k",
+          "question_id": "gsm8k:train:main:467",
+          "normalized_question_sha256": "0a3a9a6040f3e82f02b2f9e2e3442982ac61dafa4c92acc19bdfe38b6b3f1f4d"
+        },
+        {
+          "dataset": "gsm8k",
+          "question_id": "gsm8k:train:main:1991",
+          "normalized_question_sha256": "3ac4e12fc3f74ad114b986c45d9a5062241a2c4af6d88311a776a24e73c04888"
+        },
+        {
+          "dataset": "gsm8k",
+          "question_id": "gsm8k:train:main:210",
+          "normalized_question_sha256": "a41f84155a8d0bb9e8ec596c8dd175f1df8609e2235622c0427e06a2a7da8a3a"
+        },
+        {
+          "dataset": "gsm8k",
+          "question_id": "gsm8k:train:main:2157",
+          "normalized_question_sha256": "a7cc92188565609e8d7ef404d667c08b9e92310dee3b52b9fe9d2cb381e277ee"
+        },
+        {
+          "dataset": "gsm8k",
+          "question_id": "gsm8k:train:main:703",
+          "normalized_question_sha256": "2e902e1f55a3138425516154501f3271b4c04d4b739d4f1fde5c4f7eeba593df"
+        },
+        {
+          "dataset": "gsm8k",
+          "question_id": "gsm8k:train:main:6068",
+          "normalized_question_sha256": "a5735bf45c683c5e14caa0b577416a52d05fded20df4c6629f2c7bd9731c7644"
+        },
+        {
+          "dataset": "gsm8k",
+          "question_id": "gsm8k:train:main:3741",
+          "normalized_question_sha256": "855e23eadfdc8277c40e0230c53660ef12474b515d87d181ee26e58f7790e49f"
+        },
+        {
+          "dataset": "gsm8k",
+          "question_id": "gsm8k:train:main:5454",
+          "normalized_question_sha256": "d56a995f91c3424a8b32406dbbbd03561642841c541e3182dffe671c893fd9b2"
+        },
+        {
+          "dataset": "math",
+          "question_id": "math:train:prealgebra:382",
+          "normalized_question_sha256": "af404fb967ace1a962b0550b9e572ecc05ca55455a2b1f52ec6f7b782f3ba329"
+        },
+        {
+          "dataset": "math",
+          "question_id": "math:train:algebra:936",
+          "normalized_question_sha256": "a5a38b21761cbfa33dabcf68cc65e13a5a03861c89b00470dd16ca9af1dc7470"
+        },
+        {
+          "dataset": "math",
+          "question_id": "math:train:algebra:1172",
+          "normalized_question_sha256": "be281302639159c4d928f3b7e2311a3aab495f7d351e82b1de43bb2a90c1c67a"
+        },
+        {
+          "dataset": "math",
+          "question_id": "math:train:algebra:1094",
+          "normalized_question_sha256": "08b0c5ffab66f090eec2b94dca738085aa9584854a2f69d230243e3ec3eda9f0"
+        },
+        {
+          "dataset": "math",
+          "question_id": "math:train:intermediate_algebra:19",
+          "normalized_question_sha256": "c649a4f61bf25985df1f63fa58a4af40e43716a4934f96b107482daf4cf3698a"
+        },
+        {
+          "dataset": "math",
+          "question_id": "math:train:algebra:549",
+          "normalized_question_sha256": "eaff67205aa6a7d51adaed3b844f05afbbf41ae2f19bd3d81b5dd433aa74aa34"
+        },
+        {
+          "dataset": "math",
+          "question_id": "math:train:algebra:1065",
+          "normalized_question_sha256": "b2287b8433c0d3d252532db77930c59607c61fbaaae580d3b9ae68d0afe3dd0b"
+        },
+        {
+          "dataset": "math",
+          "question_id": "math:train:precalculus:712",
+          "normalized_question_sha256": "fe5d9a21531f3c5124dc63055c4dd468472cba9bfe5d34870996047cf1d6643d"
+        },
+        {
+          "dataset": "math",
+          "question_id": "math:train:geometry:351",
+          "normalized_question_sha256": "6c48d37c317257470547527d9b8f8fedaab5d2bf285bd474242c4e564c839168"
+        },
+        {
+          "dataset": "math",
+          "question_id": "math:train:number_theory:463",
+          "normalized_question_sha256": "9cff5d2bf1b8356fe554fa8d04c2ccc330b33652430f424b49d6a6186860be04"
+        },
+        {
+          "dataset": "math",
+          "question_id": "math:train:algebra:1379",
+          "normalized_question_sha256": "1b1111c275358a1cf0cf590b4a30d927830cb0331dadb78d990828fa5468d237"
+        },
+        {
+          "dataset": "math",
+          "question_id": "math:train:number_theory:309",
+          "normalized_question_sha256": "119aa4d64d02fc3f214592d530cc32c5f8f9d559c57415faecf5c343cb8d998d"
+        },
+        {
+          "dataset": "math",
+          "question_id": "math:train:precalculus:17",
+          "normalized_question_sha256": "f96d1819a4ac0fad9c36e140e2a253f20b9e656ef32cef9f6b1e30f26e58103f"
+        },
+        {
+          "dataset": "math",
+          "question_id": "math:train:intermediate_algebra:37",
+          "normalized_question_sha256": "df24b9cb0c1b759491a7be4de535f67f42bdb81f8be643e22fff3d6cff465684"
+        },
+        {
+          "dataset": "math",
+          "question_id": "math:train:intermediate_algebra:990",
+          "normalized_question_sha256": "0047a005546f0a78951ad210263a13006ccfcfb7c8bf25403299954e7d6b800a"
+        }
+      ]
+    },
+    "gold_self_checks": 30,
+    "gold_self_check_failures": [],
+    "seed_streams": {
+      "counts": {
+        "references": 120,
+        "A": 11520,
+        "B": 11520
+      },
+      "SHA256": {
+        "references": "2a0a674f58865a33150bdd587c745c4def416e48c681ff1dfbf39614ec801de0",
+        "A": "ed9bf9e0384b7c4ef4860dd01c7bbf66061bc639b25a5b3ebeb59aa590037f78",
+        "B": "9ea682ef8540412dabfc0c32dc55f5f1b68458314637767aa00afac3421e5c6f"
+      },
+      "unique": 23160,
+      "development_seed_inventory": 390,
+      "overlap": 0
+    },
+    "candidate_budget": {
+      "rollout_requests": 23040,
+      "reference_requests": 120,
+      "max_total_requests": 23160,
+      "rollout_new_token_cap": 23592960,
+      "reference_new_token_cap": 7800,
+      "max_total_new_tokens": 23600760
+    },
+    "new_GPU_requests": 0,
+    "config_sha256": "5cf457d4b19e07c31826a0f02d009ef0793182f0eae6899f102c86bfb838ea3c",
+    "protocol_sha256": "f0116b4fd43352458348c337040835ecec435de63f62f95df92073dd4263467c"
+  }
+}
