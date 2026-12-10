@@ -1,0 +1,15 @@
+{
+  "h": 0.00390625,
+  "plus_logp": -19.43224852895823,
+  "minus_logp": -19.432390927344887,
+  "center_slope": 0.01822699349213508,
+  "positive_changed": 2355753,
+  "negative_changed": 2355747,
+  "center_relative_error": 0.0003352713454526954,
+  "plus_sha256": "794b22a300a9c3c7e8bffeda4dbea79b6fc9cdc26b2a59834b1e1cb1425a636c",
+  "minus_sha256": "cad32ed8d2875d0215bd7a707b069ce7df0f08c01afb62a6472b87eda256d3fd",
+  "restored_parameter_sha256": "d5a3b3c2b026de13214b34cfd6512064a54231315afd0a13e7ed84543e01a0d1",
+  "calls": 114,
+  "forward_seconds": 2.7300292253494263,
+  "seconds": 2.7469803392887115
+}

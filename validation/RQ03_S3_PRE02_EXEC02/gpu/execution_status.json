@@ -1,0 +1,42 @@
+{
+  "baseline": "b9bf27f34d74419029fcd456be9bc25b19a20084",
+  "protocol_commit": "77a5ba9c672958a8562604d07917ab58ebae91ae",
+  "execution_commit": "6061a2e9fa4b346ae3deea35cb4ad656afbf1df9",
+  "design_sha256": "f7c08ce8ea73a817b288b40cbda60089bb75057b2a98e5382294444e9f644674",
+  "status": "SCORE_EXECUTED_AWAITING_NUMERICAL_GATE",
+  "phase": "score_finite_difference",
+  "old_exec01": "STOPPED_REFERENCE_KERNEL_GATE_FAILED",
+  "batch_equivalence": "BATCH_EQUIVALENCE_FAILED",
+  "reference_gate": "PASS",
+  "planned_probe_positions": 18,
+  "probe_positions": 18,
+  "score_status": "EXECUTED_PENDING_AUDIT",
+  "planned_ad_positions": 624,
+  "ad_positions": 624,
+  "planned_fd_pairs": 144,
+  "fd_pairs": 144,
+  "fd_forwards_completed": 44928,
+  "new_generation_requests": 0,
+  "training_steps": 0,
+  "persistent_parameter_updates": 0,
+  "fisher": "NOT_RUN",
+  "weights_unchanged": true,
+  "wall_seconds": 3151.8341958522797,
+  "io": {
+    "rchar": 4075484099,
+    "wchar": 1328618,
+    "read_bytes": 6713344,
+    "write_bytes": 2826240
+  },
+  "resource": {
+    "gpu": "NVIDIA H20-3e",
+    "physical_index": 6,
+    "driver": "595.71.05",
+    "initial_free_bytes": 142949416960,
+    "minimum_checked_free_bytes": 135210926080,
+    "total_bytes": 150111977472,
+    "peak_allocated_bytes": 7301581312,
+    "peak_reserved_bytes": 7444889600,
+    "host_peak_rss_bytes": 10169671680
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "devices": [
+    {
+      "index": 0,
+      "gpu": "NVIDIA H20-3e",
+      "total_mib": 143771,
+      "used_mib": 102296,
+      "free_mib": 40863,
+      "utilization_pct": 100,
+      "driver": "595.71.05",
+      "compute_processes": 5
+    },
+    {
+      "index": 1,
+      "gpu": "NVIDIA H20-3e",
+      "total_mib": 143771,
+      "used_mib": 6664,
+      "free_mib": 136495,
+      "utilization_pct": 74,
+      "driver": "595.71.05",
+      "compute_processes": 1
+    },
+    {
+      "index": 2,
+      "gpu": "NVIDIA H20-3e",
+      "total_mib": 143771,
+      "used_mib": 58486,
+      "free_mib": 84673,
+      "utilization_pct": 100,
+      "driver": "595.71.05",
+      "compute_processes": 1
+    },
+    {
+      "index": 3,
+      "gpu": "NVIDIA H20-3e",
+      "total_mib": 143771,
+      "used_mib": 2013,
+      "free_mib": 141146,
+      "utilization_pct": 98,
+      "driver": "595.71.05",
+      "compute_processes": 1
+    },
+    {
+      "index": 4,
+      "gpu": "NVIDIA H20-3e",
+      "total_mib": 143771,
+      "used_mib": 53441,
+      "free_mib": 89718,
+      "utilization_pct": 55,
+      "driver": "595.71.05",
+      "compute_processes": 1
+    },
+    {
+      "index": 5,
+      "gpu": "NVIDIA H20-3e",
+      "total_mib": 143771,
+      "used_mib": 58484,
+      "free_mib": 84675,
+      "utilization_pct": 100,
+      "driver": "595.71.05",
+      "compute_processes": 1
+    },
+    {
+      "index": 6,
+      "gpu": "NVIDIA H20-3e",
+      "total_mib": 143771,
+      "used_mib": 506,
+      "free_mib": 142653,
+      "utilization_pct": 0,
+      "driver": "595.71.05",
+      "compute_processes": 1
+    },
+    {
+      "index": 7,
+      "gpu": "NVIDIA H20-3e",
+      "total_mib": 143771,
+      "used_mib": 66102,
+      "free_mib": 77057,
+      "utilization_pct": 87,
+      "driver": "595.71.05",
+      "compute_processes": 1
+    }
+  ],
+  "eligible_count": 8,
+  "selected": {
+    "index": 6,
+    "gpu": "NVIDIA H20-3e",
+    "total_mib": 143771,
+    "used_mib": 506,
+    "free_mib": 142653,
+    "utilization_pct": 0,
+    "driver": "595.71.05",
+    "compute_processes": 1
+  }
+}

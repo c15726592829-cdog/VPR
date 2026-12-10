@@ -1,0 +1,63 @@
+{
+  "baseline": "b9bf27f34d74419029fcd456be9bc25b19a20084",
+  "historical_execution": "7c23f9805e6e0ad2ff967b6a7125c43c74fc8a39",
+  "historical_status": "STOPPED_REFERENCE_KERNEL_GATE_FAILED",
+  "batch_equivalence": "BATCH_EQUIVALENCE_FAILED",
+  "scope": "POST_EXEC01_CANONICAL_B1_UNPADDED_NO_CACHE",
+  "reference_inherited_from": "research/S3_parameter_realizability/PRE02/design.json",
+  "probe_paths": [
+    "O1",
+    "O5",
+    "gsm8k.SHORT_EOS",
+    "math.SHORT_EOS",
+    "math.CAP_LOW_PREFIX",
+    "math.CAP_HIGH_PREFIX"
+  ],
+  "probe_offsets": [
+    "0",
+    "floor((T-1)/2)",
+    "T-1"
+  ],
+  "probe_count": 18,
+  "probe_primal_hash_policy": "EXACT_MATCH_TO_REPEATED_NO_GRAD_AND_EXEC01_CANONICAL_ROW",
+  "probe_modes": [
+    "no_grad_first",
+    "no_grad_repeat",
+    "future_tail_control",
+    "autograd_functional_forward",
+    "vjp_primal",
+    "jvp_primal_for_each_frozen_direction"
+  ],
+  "score_paths": [
+    "O1",
+    "O5",
+    "gsm8k.SHORT_EOS",
+    "math.SHORT_EOS"
+  ],
+  "score_directions_one_based": [
+    1,
+    16,
+    32,
+    64
+  ],
+  "score_positions": 624,
+  "score_main_items": 16,
+  "fd_work_packages": 144,
+  "fd_canonical_forwards": 44928,
+  "approval": {
+    "approval": "APPROVED",
+    "scope": "研究负责人已回复：批准完整条件执行",
+    "gpu_count": 1,
+    "initial_free_gib": 32,
+    "stop_free_gib": 4,
+    "allocator_gib": 24,
+    "max_seconds": 14400
+  },
+  "disallowed": [
+    "real_model_generation",
+    "training",
+    "persistent_updates",
+    "formal_fisher",
+    "batched_reference"
+  ]
+}

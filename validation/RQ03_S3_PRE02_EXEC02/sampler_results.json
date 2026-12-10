@@ -1,0 +1,117 @@
+{
+  "status": "ARTIFICIAL_CERTIFIED_SAMPLER_VALIDATED",
+  "real_generation": 0,
+  "device": "CPU exact rational arithmetic on artificial logits",
+  "dyadic_grid_bits": 10,
+  "dyadic_cells_count": 4096,
+  "exact_grid": {
+    "1": {
+      "0": 1024
+    },
+    "2": {
+      "0": 512,
+      "1": 512
+    },
+    "3": {
+      "0": 341,
+      "unresolved": 2,
+      "1": 340,
+      "2": 341
+    },
+    "5": {
+      "0": 204,
+      "unresolved": 4,
+      "1": 204,
+      "2": 204,
+      "3": 204,
+      "4": 204
+    }
+  },
+  "cases": {
+    "balanced": {
+      "draws": 2048,
+      "counts": [
+        647,
+        693,
+        708
+      ],
+      "expected": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "normal_residual_by_cell": [
+        -1.671874999999998,
+        0.4843750000000017,
+        1.1875000000000016
+      ],
+      "consumed_bits": 6161,
+      "max_cdf_interval_width": 0.0
+    },
+    "skew": {
+      "draws": 2048,
+      "counts": [
+        1464,
+        504,
+        80
+      ],
+      "expected": [
+        0.7053845126982412,
+        0.25949646034241913,
+        0.03511902695933973
+      ],
+      "normal_residual_by_cell": [
+        0.9390319091133269,
+        -1.3836566012753326,
+        0.9694730568443252
+      ],
+      "consumed_bits": 5196,
+      "max_cdf_interval_width": 2.240621645099712e-19
+    },
+    "rare_tail": {
+      "draws": 2048,
+      "counts": [
+        1817,
+        231,
+        0
+      ],
+      "expected": [
+        0.880797066162411,
+        0.11920292042306739,
+        1.341452147685583e-08
+      ],
+      "normal_residual_by_cell": [
+        0.8952395048262781,
+        -0.895237674860064,
+        -0.005241463569761511
+      ],
+      "consumed_bits": 4300,
+      "max_cdf_interval_width": 2.3874052124148224e-19
+    },
+    "extreme": {
+      "draws": 2048,
+      "counts": [
+        2048,
+        0,
+        0
+      ],
+      "expected": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "normal_residual_by_cell": [
+        null,
+        null,
+        null
+      ],
+      "consumed_bits": 4285,
+      "max_cdf_interval_width": 1.0842021724855044e-19
+    }
+  },
+  "checkpoint_split_agreement": true,
+  "cross_stream_rejected": true,
+  "modified_checkpoint_rejected": true,
+  "one_third_boundary_unresolved": true,
+  "wall_seconds": 0.22303590000228724
+}

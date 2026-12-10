@@ -1,0 +1,49 @@
+{
+  "EXEC01": {
+    "review": "VERIFIED",
+    "batch_equivalence": "BATCH_EQUIVALENCE_FAILED",
+    "status": "STOPPED_REFERENCE_KERNEL_GATE_FAILED",
+    "shape_failures": 4
+  },
+  "mathematical_necessity": {
+    "P1": "PROVED_WITH_CONDITIONS",
+    "P2": "PROVED_WITH_CONDITIONS",
+    "P3": "PROVED_WITH_CONDITIONS",
+    "P4": "BATCH_EQUIVALENCE_NOT_NECESSARY"
+  },
+  "canonical_reference": {
+    "status": "CANONICAL_REFERENCE_VALIDATED_WITHIN_RESTRICTED_SCOPE",
+    "planned_positions": 18,
+    "positions": 18,
+    "matching_primal_logits": 162
+  },
+  "score": {
+    "status": "PASS",
+    "planned_positions": 624,
+    "positions": 624,
+    "planned_main_items": 16,
+    "passing_main_items": 16,
+    "vjp_jvp_max_abs": 6.957254294892579e-08
+  },
+  "finite_difference": {
+    "planned_pairs": 144,
+    "pairs": 144,
+    "planned_forwards": 44928,
+    "forwards": 44928,
+    "perturbation_valid_pairs": 144,
+    "single_step_vjp_agreement_pairs": 88,
+    "passing_contiguous_windows": 16,
+    "longest_window_range": [
+      3,
+      7
+    ],
+    "max_center_direction_relative_error": 0.002683348072331573,
+    "aggregate_model_forward_seconds": 2867.6629164256155,
+    "aggregate_model_forwards_per_second": 15.667113363519128
+  },
+  "sampler": "ARTIFICIAL_CERTIFIED_SAMPLER_VALIDATED",
+  "new_real_model_generation": 0,
+  "formal_fisher": "NOT_RUN",
+  "training": 0,
+  "persistent_updates": 0
+}

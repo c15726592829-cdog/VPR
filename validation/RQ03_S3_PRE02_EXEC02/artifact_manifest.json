@@ -1,0 +1,1167 @@
+{
+  "task": "VPR-S3-PRE02-EXEC02",
+  "status": "CANONICAL_SCORE_VALIDATION_COMPLETE_PENDING_REVIEW",
+  "baseline_commit": "b9bf27f34d74419029fcd456be9bc25b19a20084",
+  "protocol_commit": "77a5ba9c672958a8562604d07917ab58ebae91ae",
+  "execution_commit": "6061a2e9fa4b346ae3deea35cb4ad656afbf1df9",
+  "old_exec01": "STOPPED_REFERENCE_KERNEL_GATE_FAILED",
+  "batch_equivalence": "BATCH_EQUIVALENCE_FAILED",
+  "restricted_reference": "CANONICAL_REFERENCE_VALIDATED_WITHIN_RESTRICTED_SCOPE",
+  "score": "PASS",
+  "sampler_readiness": "ARTIFICIAL_CERTIFIED_SAMPLER_VALIDATED",
+  "server_bitwise_checks": 161,
+  "checksum_scope": "Git blob bytes changed from EXEC01 fixed baseline, excluding this manifest.",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 2187,
+      "sha256": "0bd2b4dff4801a4aeee7ff4e812f32d808e3367d0f3587012f0b3dbd4c6402c7"
+    },
+    {
+      "path": "PROJECT_STATUS.md",
+      "bytes": 10162,
+      "sha256": "58cf4c19f55777c8639c6dd3b288d5fbfd1d2b1af0126c42f798deeef3a25ca9"
+    },
+    {
+      "path": "research/S3_parameter_realizability/PRE02_EXEC02/ACCEPTANCE_CRITERIA.md",
+      "bytes": 1174,
+      "sha256": "b6dc256c86948362a4d0b594eabc011bbee6da26b399e4e23247c447e9a5cf8d"
+    },
+    {
+      "path": "research/S3_parameter_realizability/PRE02_EXEC02/EXEC01_DEVIATION_RECORD.md",
+      "bytes": 802,
+      "sha256": "afa04ec396b1b5b2de24bd36e36526644f310fb186f8ba95daaa15a07fd9df06"
+    },
+    {
+      "path": "research/S3_parameter_realizability/PRE02_EXEC02/PROTOCOL.md",
+      "bytes": 2183,
+      "sha256": "61cc2bf27df6b965c4e45a1391697c140dc2a8040c141603f7795f3b31feccf6"
+    },
+    {
+      "path": "research/S3_parameter_realizability/PRE02_EXEC02/THEORY_SCOPE.md",
+      "bytes": 869,
+      "sha256": "1eca270a26bd6fbb96c5e3a597d165b7fd83e7f698288a2400bdb7f56a79bdd4"
+    },
+    {
+      "path": "research/S3_parameter_realizability/PRE02_EXEC02/audit_exec01.py",
+      "bytes": 8618,
+      "sha256": "bc0e67abc07d8b5332a2a0964b68a656d2436b56f9db055d3e5c88f991d481ff"
+    },
+    {
+      "path": "research/S3_parameter_realizability/PRE02_EXEC02/certified_sampler.py",
+      "bytes": 5333,
+      "sha256": "038183d25f05c625824798865db98ef71881f8e3e9cbc26d74456a8418f853ec"
+    },
+    {
+      "path": "research/S3_parameter_realizability/PRE02_EXEC02/design.json",
+      "bytes": 1548,
+      "sha256": "f7c08ce8ea73a817b288b40cbda60089bb75057b2a98e5382294444e9f644674"
+    },
+    {
+      "path": "research/S3_parameter_realizability/PRE02_EXEC02/execute.py",
+      "bytes": 12851,
+      "sha256": "607ef9fcb1e5557cd1967843d8fc2f29fefeade03abd642369c4500c18528606"
+    },
+    {
+      "path": "research/S3_parameter_realizability/PRE02_EXEC02/launch.sh",
+      "bytes": 2861,
+      "sha256": "76645fcc3943a41cc33e264f92ed4bc283accf905c4d05f5188ee8d645e2ba0a"
+    },
+    {
+      "path": "research/S3_parameter_realizability/PRE02_EXEC02/sampler_validate.py",
+      "bytes": 4942,
+      "sha256": "1450ef7f96430e74fde967ae6559bdbe6b7031b79164260f45c42550d00a99d5"
+    },
+    {
+      "path": "research/S3_parameter_realizability/PRE02_EXEC02/verify_score.py",
+      "bytes": 12241,
+      "sha256": "8ae3ebbbd5ab1a23a70a55f57b8fe107094fd6d257c5bfd9660777f869d3a79f"
+    },
+    {
+      "path": "research/S3_parameter_realizability/README.md",
+      "bytes": 1556,
+      "sha256": "98f8e19de59d6190b63ae06f822008ca31c6d593e5c24ae389c042b26aea1770"
+    },
+    {
+      "path": "tests/test_s3_pre02_exec02.py",
+      "bytes": 1391,
+      "sha256": "abc44fc3936bcc1e01194e836de925f711e6cbcacd5a6303538b2f7876c5b62f"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC01/REVIEW01.md",
+      "bytes": 1572,
+      "sha256": "2ffcacf5c2a207cb924473a0a4f9dd85a6ba55186da8012510f446ac6f5bdbaa"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/EXEC01_DEVIATION_RECORD.md",
+      "bytes": 944,
+      "sha256": "0fa092ca233221ab289419b1ece2a6c7001adab4527c1ea864ab2e3c122ac32d"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/EXECUTION_REPORT.md",
+      "bytes": 1946,
+      "sha256": "0c07f3416461e1083e66a453a10117d3a24ef57184e400e39eef3b4ff5dcbbd9"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/FINITE_DIFFERENCE_REPORT.md",
+      "bytes": 2510,
+      "sha256": "e12be2f85c918ab43d2cec6716c097d5d421c9b533e6ba32bbc8ee281bc018ff"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/INDEPENDENT_VERIFICATION.md",
+      "bytes": 1405,
+      "sha256": "35119d8122e5edc61ee6fddbdaab5cc8d101275088432acec4094b06d21ce4d3"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/LIMITATIONS.md",
+      "bytes": 1170,
+      "sha256": "7948dc9f83ff3e876457dffea73956d8eedcff98f5862d2b0eacd326043cb7db"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/MATHEMATICAL_NECESSITY_REVIEW.md",
+      "bytes": 3667,
+      "sha256": "467bf1fdc228c65624505a81550885159c7f40c5897c81860aac2e533f02df76"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/NEXT_STAGE_RESOURCE_PLAN.md",
+      "bytes": 2134,
+      "sha256": "c441977b2e40893d1902394aaec35e28dccc9e3fc470a8a89987277a47e7f498"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/RESTRICTED_REFERENCE_KERNEL_REPORT.md",
+      "bytes": 1154,
+      "sha256": "a5bd3ab4543f4b1afef6fc79d469acc6432958048034c706b2bb49f4fab1ab9d"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/SAMPLER_READINESS_REPORT.md",
+      "bytes": 2358,
+      "sha256": "33016aa9ec5eb48ac1f02d9d78313f89301288dc09b4e4c5d292239028c55f1d"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/SCORE_VALIDATION_REPORT.md",
+      "bytes": 2020,
+      "sha256": "f903b8900d719e3b18fee9391ef8751b112dfe39ae63542336c51c4b78ecc645"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/coverage.json",
+      "bytes": 1399,
+      "sha256": "76532e9bcd078bf5a5846582fd23aad96ca3eb3dc96b4e9171cbae35d7614145"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/execution_status.json",
+      "bytes": 1528,
+      "sha256": "2c75308e0d78c3238fcb291afff4da44d095b3d1f64aabaa18f2b9595945a94d",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O1.D1.h10.fd.json",
+      "bytes": 606,
+      "sha256": "910270ae4ba385b51d0664c27ea4768072292e6affcb9be580b3e4cc7d7358c6",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O1.D1.h11.fd.json",
+      "bytes": 607,
+      "sha256": "c740eb96ddf47fe6658ca608deb3ee9088197e9aa9b8567ffe5a9e0d8ab77b2d",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O1.D1.h3.fd.json",
+      "bytes": 601,
+      "sha256": "219a6ee722bf068506747af344237059441c05c49a7c3ef9fc73c0b64b9d9b9d",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O1.D1.h4.fd.json",
+      "bytes": 602,
+      "sha256": "a521bf58f43591e3fc01409b95526fdcee39a835e3a94978a78e7124a351fa47",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O1.D1.h5.fd.json",
+      "bytes": 600,
+      "sha256": "c062b685084ac5516e7a5a283c5f1ff6f9519f5b9d6c70bf209ee6c1714bfa8a",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O1.D1.h6.fd.json",
+      "bytes": 602,
+      "sha256": "fe46afa5e6cf7d20a5b19e7133f917723bc619a5b64c5a83d90b28b60bdbee1d",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O1.D1.h7.fd.json",
+      "bytes": 606,
+      "sha256": "6e663fd9746f33d8704824b9e2f45701a81e327d72393ab00ba7554003557729",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O1.D1.h8.fd.json",
+      "bytes": 608,
+      "sha256": "607c6a825bb999a8ef9f61791f6d4431fc191fcd8582c06eaf83d5e8275015c7",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O1.D1.h9.fd.json",
+      "bytes": 605,
+      "sha256": "51059c9eb13d6761de34f0a4328257bd04444863f27325f3658798f222cc40f5",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O1.D16.h10.fd.json",
+      "bytes": 604,
+      "sha256": "2db19767e8aca0b82f07cfe2b4a53e338245247f18521135fa459ca8e6febc7c",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O1.D16.h11.fd.json",
+      "bytes": 603,
+      "sha256": "69e638d51018e239d2834c23c56c0cc4a24bc6482c9b9e5f4a1e5b0b8ab2c495",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O1.D16.h3.fd.json",
+      "bytes": 596,
+      "sha256": "9c003ae60c6948f531ea0659b04aa6067ece484625975072aa7523a2a42cd153",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O1.D16.h4.fd.json",
+      "bytes": 598,
+      "sha256": "eaed7ed09cadbbb928b46981afa0c32bf7ec064f0aa239d1a9c6e68891b09cc5",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O1.D16.h5.fd.json",
+      "bytes": 601,
+      "sha256": "8fdb03e9d4378d87ae04aeb53083316de45e0ca003f35283dabda5734811f2a5",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O1.D16.h6.fd.json",
+      "bytes": 601,
+      "sha256": "c0911eaed2e21d6e9fe20662fb0276bb939bd75715117153a09b06509e067a64",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O1.D16.h7.fd.json",
+      "bytes": 604,
+      "sha256": "c147f7b5c0146cee61cf46e91d7d65add65d4f1df86817a036f35980ecc5317f",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O1.D16.h8.fd.json",
+      "bytes": 605,
+      "sha256": "25bf9d10112ef006fb0033a77c99efdc5c535eabe0b44c2577e128f92cb4b29a",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O1.D16.h9.fd.json",
+      "bytes": 603,
+      "sha256": "3ea019807f448f87864b7a2e52bef4147994f5e8748e68611262aa90658edf29",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O1.D32.h10.fd.json",
+      "bytes": 607,
+      "sha256": "fa2788a9005a43f407ea62cc6a72e8a00ea93b02cf6e79c8f9eecbaae3b57d92",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O1.D32.h11.fd.json",
+      "bytes": 608,
+      "sha256": "d48530e3ca1981f24079f386763f57a73811ce898ebfa8a4ade75fd50eb1cabc",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O1.D32.h3.fd.json",
+      "bytes": 599,
+      "sha256": "ce03c46995ee3e0d764c2e1e1239bb1edf4ab08ee28d5538eff7f840bd8f89da",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O1.D32.h4.fd.json",
+      "bytes": 601,
+      "sha256": "7b1585fb4b59ba29774fcd9b97a82c8cae2ec9c35bad64903b2dce5ce229c1b4",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O1.D32.h5.fd.json",
+      "bytes": 600,
+      "sha256": "267ec333e64268684b5915da8b2e27d730312b80176a073d311af18133a8cd3a",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O1.D32.h6.fd.json",
+      "bytes": 601,
+      "sha256": "c1b53c8b7403fce9ff921ef29fc3f0c0104f72e4d5bb58ee1a9c6943a874a2c5",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O1.D32.h7.fd.json",
+      "bytes": 602,
+      "sha256": "0b61db4891a7938ac7288b5bf09082e877b674766a5f5ae7d979798f918cac78",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O1.D32.h8.fd.json",
+      "bytes": 606,
+      "sha256": "19eb35f6b23c2a005a93d0e4a99be233f74b835e6710ec053684ee9fe347d92c",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O1.D32.h9.fd.json",
+      "bytes": 605,
+      "sha256": "03938e445c8f6d0da8955060c34931b3c1e7520af0582494c10b73de1aff3ba6",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O1.D64.h10.fd.json",
+      "bytes": 607,
+      "sha256": "68474f0f63982a91078d401b24580244e12bc40564713ab97550f6e2e4ad7e18",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O1.D64.h11.fd.json",
+      "bytes": 609,
+      "sha256": "fcb1a899a63e9f59c0343544264fcf898ab81d07b85a6472be4d06babb932c71",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O1.D64.h3.fd.json",
+      "bytes": 600,
+      "sha256": "e1519b97a3f62e29d3315bdee0e1fc8d31b9ecf53af523a0b4532d43db1bd7cc",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O1.D64.h4.fd.json",
+      "bytes": 603,
+      "sha256": "3e3ec43bab63160d777057883b573585c4d0245a506c0e497227a60c101fec06",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O1.D64.h5.fd.json",
+      "bytes": 599,
+      "sha256": "6dcefda2f91e3e2e3356d98fea686459aaffd3ba2a188d9ae6e02e8872cf9ac0",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O1.D64.h6.fd.json",
+      "bytes": 604,
+      "sha256": "f3c4a02f601be603c96cfaf2cb56e2d7bf57808c0d43cbb59e1df2f0735e8dd0",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O1.D64.h7.fd.json",
+      "bytes": 606,
+      "sha256": "d3473aae3be353cfc5a806b915fcb2332ff1e5872244a774928f1a0d853f8acc",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O1.D64.h8.fd.json",
+      "bytes": 603,
+      "sha256": "d2d984322c78ce03de82b4279336866f4b76453076a041024d42664ad6852a9e",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O1.D64.h9.fd.json",
+      "bytes": 604,
+      "sha256": "967678eae770c215a49bbdcc085292977b6d92c6b88cdb32c0895fc7f3d51ded",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O1.ad.json",
+      "bytes": 243816,
+      "sha256": "1a13a70817aa524a06c66530a7e4dc2ad1c66b2eb1f06d75ea4a2f6af7a62064",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O5.D1.h10.fd.json",
+      "bytes": 604,
+      "sha256": "8a58715447dc4848edaf70059087981065e2994b00d3a77cd41a4bdf85fb68c4",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O5.D1.h11.fd.json",
+      "bytes": 608,
+      "sha256": "bf2b825f0b1945abf4b1dd2bf3bb97cbf3ba9906e729585b9e16e02ccec7e047",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O5.D1.h3.fd.json",
+      "bytes": 600,
+      "sha256": "902bccd5ca443ec2ced30a0f4715cf9c0757a363b95515f20586302a89cf26ae",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O5.D1.h4.fd.json",
+      "bytes": 601,
+      "sha256": "aa54dcc2ffa4435bdb06bb19cf6fa613343eb59920bb8a6eaa03dfa381ad0f0d",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O5.D1.h5.fd.json",
+      "bytes": 602,
+      "sha256": "6647dba1ba37a35f9032b7c4c1f4779b4e8c68fc167ecbb34994db8b8074b8da",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O5.D1.h6.fd.json",
+      "bytes": 603,
+      "sha256": "9e13badaeb9cc70b79d0852efa24f443c917fdbf33824f210c9367b4aa3b5c5f",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O5.D1.h7.fd.json",
+      "bytes": 604,
+      "sha256": "aae7281a6021be849e6f85d4244e422119592e83a0e5fb56c2e54833839926f8",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O5.D1.h8.fd.json",
+      "bytes": 606,
+      "sha256": "256fbeb3a42562c61c5e4eaba4beb42b86bbcbfcc2a7b034791e60adc336a255",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O5.D1.h9.fd.json",
+      "bytes": 605,
+      "sha256": "0ea25cea4125a2631f5e2c6cf8dc038582a0f01af1f472ed25b907687b171e7e",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O5.D16.h10.fd.json",
+      "bytes": 608,
+      "sha256": "80b30e9c27882daedacf25c850dcb32b36f3f9b819480d192399fd38fc37eb26",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O5.D16.h11.fd.json",
+      "bytes": 606,
+      "sha256": "3ec283291a809e41125e00c9cad75899a2c2b4705cc570058d4bb2a7495fa230",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O5.D16.h3.fd.json",
+      "bytes": 600,
+      "sha256": "97418f6b43b8d41422ba625c2c995316d2d252330eddd5aebadb59868d5d589d",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O5.D16.h4.fd.json",
+      "bytes": 599,
+      "sha256": "8ef17120edc4c493c22dce8a464caf741fee1a05a14111ef90b56155e4429756",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O5.D16.h5.fd.json",
+      "bytes": 604,
+      "sha256": "9c0975acf404f3421b852935acffeab0cba8f5c801c4f1d39b82094a4083165e",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O5.D16.h6.fd.json",
+      "bytes": 603,
+      "sha256": "ae4aed615f96f5018711a14b4176699bfa64a14bb701042e3ace8af5f7cd1d60",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O5.D16.h7.fd.json",
+      "bytes": 605,
+      "sha256": "fe38ae0d8991496582536976f77a9051ee7527d02684b1657734c35e24976993",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O5.D16.h8.fd.json",
+      "bytes": 605,
+      "sha256": "f65b18c530bd912eb3125c5bbb5c70c3f2ccbd9938f76ba0f4fc23598adff2f4",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O5.D16.h9.fd.json",
+      "bytes": 607,
+      "sha256": "36573f9a4af4dd61c4079fff71c6f1cdabf643f836862bf9338c8d439136b045",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O5.D32.h10.fd.json",
+      "bytes": 608,
+      "sha256": "f32de8824107764661db5216414a01defc0ea42bb3f14580ef2dad1851ad2234",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O5.D32.h11.fd.json",
+      "bytes": 609,
+      "sha256": "ee874f0eca1e28434f67e3de179e3344e075a262f2e9746280db9a4a20e65449",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O5.D32.h3.fd.json",
+      "bytes": 602,
+      "sha256": "2ddd24c706531bb72fa7a431fd0a9732e6d012e339dd806ac3c1cdfd10ef4ac2",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O5.D32.h4.fd.json",
+      "bytes": 602,
+      "sha256": "f94f637ec05bdcd674a360ad34e78b97be3dbab1451c8da90748ffdd93c5f0ed",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O5.D32.h5.fd.json",
+      "bytes": 603,
+      "sha256": "f1c1485d41cd9ca7faac6a701ff24a3497012d92b201f4a4330a1c59d6b950db",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O5.D32.h6.fd.json",
+      "bytes": 604,
+      "sha256": "ef53e4aa298f42abc07c1cc61dbb359eb1ec5200128895836610aad35ad6a318",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O5.D32.h7.fd.json",
+      "bytes": 608,
+      "sha256": "0160456c8f18f49d2016d18c04305513607711e9d9d85ab6edc304b5e967dc04",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O5.D32.h8.fd.json",
+      "bytes": 606,
+      "sha256": "82d54a08044a0f3dd964022c592fce3a8d77258a4916f6831c490b9fc21fa554",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O5.D32.h9.fd.json",
+      "bytes": 606,
+      "sha256": "56b17ffa07d31ddab3678e8ac8c4d115ff77ce06b60a05977cef4af9107f56ed",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O5.D64.h10.fd.json",
+      "bytes": 609,
+      "sha256": "cb54a3cb8a3de481250acc2880f1ec997e0807515009b2478c5d5b9830321e43",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O5.D64.h11.fd.json",
+      "bytes": 609,
+      "sha256": "c2e9cd922d7f54c2ad0fa9bce744f2a7b11cf3f24c2c01aec6362d2ead13c7d9",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O5.D64.h3.fd.json",
+      "bytes": 602,
+      "sha256": "137008b807e032773aa60c762150f2da136b3e5a3d3b868f8451bf12f20a0e3a",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O5.D64.h4.fd.json",
+      "bytes": 605,
+      "sha256": "670dd4bbe668d749d6544546cef775812a5e1d60d0d0eee767c0f2e33c93488c",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O5.D64.h5.fd.json",
+      "bytes": 605,
+      "sha256": "8819c2b1f5ea1a05429bf56e41616043cfba09909d43754bf1e67c8ff01b837d",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O5.D64.h6.fd.json",
+      "bytes": 602,
+      "sha256": "cfcca3aebcef534612312ad302806ed2d81ae5f68651a18607c7346a519a9201",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O5.D64.h7.fd.json",
+      "bytes": 608,
+      "sha256": "396a4a3d367584085ce11cc8f643335d8d5e952c77ac8b26e596ec9829d7cc39",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O5.D64.h8.fd.json",
+      "bytes": 604,
+      "sha256": "b443e3a79ef428a5596e085959e93f71202501a5d465c47fdf62ce571a1fa745",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O5.D64.h9.fd.json",
+      "bytes": 608,
+      "sha256": "1b63854c7174a70f048b648c9068b895038ea33a3904afed37ef66d8abc8579e",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/O5.ad.json",
+      "bytes": 113762,
+      "sha256": "0922ea76a1b0c5344f4abacfb020198716d0fecd6788df8549d481e67a2db61b",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/execution_status.json",
+      "bytes": 1380,
+      "sha256": "46bdc30bbe1eae7c92be86e42350c131551c11c1b9f56e9e8a59fb5dcda1880c",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/gsm8k.SHORT_EOS.D1.h10.fd.json",
+      "bytes": 606,
+      "sha256": "64d6bfba96c5c45a8720be8df86d72dda58736073ce740b4ba6c46285a0921c8",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/gsm8k.SHORT_EOS.D1.h11.fd.json",
+      "bytes": 608,
+      "sha256": "59af666e03f530cac58ceadc3e22eb0603f5db2d69312efc6c81a36b172a6adf",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/gsm8k.SHORT_EOS.D1.h3.fd.json",
+      "bytes": 601,
+      "sha256": "d541eafa8ed860b1b05c4843889f5968b0908d19bb3ff0ce860a09321a1b5642",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/gsm8k.SHORT_EOS.D1.h4.fd.json",
+      "bytes": 602,
+      "sha256": "b671537716a6182f7d6f1513c00a270e73d9392e167c9ecfbf69745804969e09",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/gsm8k.SHORT_EOS.D1.h5.fd.json",
+      "bytes": 601,
+      "sha256": "c3431873c759b1a8557969ff74984c49139903d196634d5a7e288e0d825c7627",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/gsm8k.SHORT_EOS.D1.h6.fd.json",
+      "bytes": 603,
+      "sha256": "5814da0a45d7c76c39370c6423c18b5f91d9070f95559f1d78ae3272215ff79d",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/gsm8k.SHORT_EOS.D1.h7.fd.json",
+      "bytes": 605,
+      "sha256": "df2fe3d8d18a87245166d1272004bbb83473ddd25a50c4c0a8dcc91cad38a52b",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/gsm8k.SHORT_EOS.D1.h8.fd.json",
+      "bytes": 607,
+      "sha256": "d783474e822d2686f3d51d0727cbb7e65a8127b5338209ccdd43bbfa5e46465a",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/gsm8k.SHORT_EOS.D1.h9.fd.json",
+      "bytes": 605,
+      "sha256": "fcb05b8c125a55d5696f7c0996baf65e314a5ff9d40e1a26c886aebe8ea9bc12",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/gsm8k.SHORT_EOS.D16.h10.fd.json",
+      "bytes": 607,
+      "sha256": "6ae6f611346b7799ac606e7ac7252c59d4c976f8ac90a2335763bd100c6e7a43",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/gsm8k.SHORT_EOS.D16.h11.fd.json",
+      "bytes": 608,
+      "sha256": "bee03b1e870062f85a32a5458084abbe8d58f5476156962413bd01ef99d6e266",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/gsm8k.SHORT_EOS.D16.h3.fd.json",
+      "bytes": 604,
+      "sha256": "510d2acec54d44698ee31b4d108dc667948226bdf9121dcb1322c6f8341f0743",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/gsm8k.SHORT_EOS.D16.h4.fd.json",
+      "bytes": 600,
+      "sha256": "92ab35bb11449344dc792093ac298a9f36897b6bb770c0f2d17f888855dd3ad1",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/gsm8k.SHORT_EOS.D16.h5.fd.json",
+      "bytes": 602,
+      "sha256": "ddce3e88c8a369020723b2915e0e48af367fe003c3bf13b96172be2485d8e75f",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/gsm8k.SHORT_EOS.D16.h6.fd.json",
+      "bytes": 603,
+      "sha256": "1b22c190416d7ab58772583e419e49037ad6a718619dd471159f42ca12ef6717",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/gsm8k.SHORT_EOS.D16.h7.fd.json",
+      "bytes": 604,
+      "sha256": "63a9168b2b3153924f433e4ce6ae7c9597658e4283acc98bf7eb592b9db55ec3",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/gsm8k.SHORT_EOS.D16.h8.fd.json",
+      "bytes": 606,
+      "sha256": "ecbcccefd3f799fef72b6a6df0c0445718900d66dc1f51f9fad24163e1a92d6f",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/gsm8k.SHORT_EOS.D16.h9.fd.json",
+      "bytes": 607,
+      "sha256": "1101aadc2c1edbf866dfa445767e8cb1b34d30812c5535d5a9da13eb463fa12e",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/gsm8k.SHORT_EOS.D32.h10.fd.json",
+      "bytes": 605,
+      "sha256": "7656c62ead68e0a2bbace3acc598c63bea8813a1a60b528e136c885e49af105f",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/gsm8k.SHORT_EOS.D32.h11.fd.json",
+      "bytes": 604,
+      "sha256": "abdcd8bb84d3ffd03dcb2ff66df4ea9d4e434816f06f43d78251b6a6b7c13107",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/gsm8k.SHORT_EOS.D32.h3.fd.json",
+      "bytes": 602,
+      "sha256": "2bb4d77a5ace1b83ffd3e72d0e257dc371f770dde521a345da307b1660c2e90c",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/gsm8k.SHORT_EOS.D32.h4.fd.json",
+      "bytes": 603,
+      "sha256": "ab164489f87747c9adf71f1a4095d421f6eb9332cb2a5dd03d6647f45b15bfda",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/gsm8k.SHORT_EOS.D32.h5.fd.json",
+      "bytes": 599,
+      "sha256": "376d283518acd9a52eb343943b2aa1e5c976f89589ee47fc8ffeb3fd207b5708",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/gsm8k.SHORT_EOS.D32.h6.fd.json",
+      "bytes": 603,
+      "sha256": "8bccfc12ab636c9db5fc983c4606c83a29e8b2f12f9710463424f81d4e9c5265",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/gsm8k.SHORT_EOS.D32.h7.fd.json",
+      "bytes": 604,
+      "sha256": "28ffc0a85d8063c6cf55d944b9865e8b0a3fe835755c7d5fa4da4cbaebaa0a23",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/gsm8k.SHORT_EOS.D32.h8.fd.json",
+      "bytes": 604,
+      "sha256": "31fb1308dc0d793db56c0c61253c6534f6c319ad6e2a947259db6da45cc3fba4",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/gsm8k.SHORT_EOS.D32.h9.fd.json",
+      "bytes": 606,
+      "sha256": "a4e591bad1b4e256c31b983707b4e3a12b308541b111d85a290addab736d8390",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/gsm8k.SHORT_EOS.D64.h10.fd.json",
+      "bytes": 606,
+      "sha256": "e190c1393c682db8235b368eb9e9d1ca08f1b5d1e4d9e5767fc04ea3436e836b",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/gsm8k.SHORT_EOS.D64.h11.fd.json",
+      "bytes": 606,
+      "sha256": "df060f3ab5bb4103d2a85fc4f0199618233e9ad292371f920033d908ec4ff6ad",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/gsm8k.SHORT_EOS.D64.h3.fd.json",
+      "bytes": 599,
+      "sha256": "082a53071ca51df1a7ccbfe999a9ae3d641013993ec080f8b2b53245226ba0d0",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/gsm8k.SHORT_EOS.D64.h4.fd.json",
+      "bytes": 600,
+      "sha256": "eb7182f5164fe37981e12a112ce90dd1990de08f9a1e245f6d7c6adc54d7cd14",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/gsm8k.SHORT_EOS.D64.h5.fd.json",
+      "bytes": 601,
+      "sha256": "7af9fe10626c63f8892c0c7c25ef5d1fa02eceaacdbaf5ef1e78ec9fcbc3d020",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/gsm8k.SHORT_EOS.D64.h6.fd.json",
+      "bytes": 601,
+      "sha256": "109e041bf8c7797110a61b782353b70b31b98201c3b2c8d3c6bd3a9abbc3dc36",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/gsm8k.SHORT_EOS.D64.h7.fd.json",
+      "bytes": 603,
+      "sha256": "e24dc00f2769c7d843e6c2f8ba39e8dd4ed2d4fdbe80079cb893b5c7f4b3f290",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/gsm8k.SHORT_EOS.D64.h8.fd.json",
+      "bytes": 603,
+      "sha256": "540ef095d7ae3567b5834a2c6d92ff8d4857690cbaee9a23100f41756f697798",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/gsm8k.SHORT_EOS.D64.h9.fd.json",
+      "bytes": 606,
+      "sha256": "e4a8e8ab30ad39fecabad608ef83c10b6061fde822cc0b341b2c9ec137791b21",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/gsm8k.SHORT_EOS.ad.json",
+      "bytes": 87841,
+      "sha256": "170a386ddad244dc917d3ca45b592236d0157a08f348602e9da1278972903e40",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/math.SHORT_EOS.D1.h10.fd.json",
+      "bytes": 606,
+      "sha256": "1f59446d63be5ae512f155abe9421d229ddfd09b87ab4074e32b728a682ea163",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/math.SHORT_EOS.D1.h11.fd.json",
+      "bytes": 607,
+      "sha256": "cc23a5507634d0fc2cf3ec68be7c9abf7a389da83a1e035a75977db874bce648",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/math.SHORT_EOS.D1.h3.fd.json",
+      "bytes": 600,
+      "sha256": "533b2fc55c41b4ac8214785d8539ea99c0d2cdf8273c1c90bcb2792aec2b9388",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/math.SHORT_EOS.D1.h4.fd.json",
+      "bytes": 601,
+      "sha256": "01dfbf2e1a077210eb2a2df32d69fab9cf59db34eec24b5669dce10d7b4ed5d1",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/math.SHORT_EOS.D1.h5.fd.json",
+      "bytes": 598,
+      "sha256": "67525ba6a562f3b2f5d54c8f587ff2bcec46a24634abf4553000b8416353b509",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/math.SHORT_EOS.D1.h6.fd.json",
+      "bytes": 603,
+      "sha256": "7654233ef616adbeb8812e37ab5fb2376306e0e9fbc823eef28a37fb51970e6e",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/math.SHORT_EOS.D1.h7.fd.json",
+      "bytes": 604,
+      "sha256": "a20cf32d6ed37d73edd32db2717abcbbdda52cf4fed6fd447c5cae3e965ec71f",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/math.SHORT_EOS.D1.h8.fd.json",
+      "bytes": 605,
+      "sha256": "9b5fdcc20c517fe18defd19eee7388e36fa474154c4c0d0a1cf5d3ac2f223295",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/math.SHORT_EOS.D1.h9.fd.json",
+      "bytes": 604,
+      "sha256": "1ca0ce6f3e78b3bdf63255e690046abcbc1c505f7724d451a1fc87e4fff6656f",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/math.SHORT_EOS.D16.h10.fd.json",
+      "bytes": 607,
+      "sha256": "6d56ab6a62d56c6310e2c97a9e374767bb0a9eaba180db33be45056590a2ec75",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/math.SHORT_EOS.D16.h11.fd.json",
+      "bytes": 608,
+      "sha256": "c3c03f4065866b5969f3a4bcb2f03f403dbc4bcc2c4083fe37517f1e53304a48",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/math.SHORT_EOS.D16.h3.fd.json",
+      "bytes": 603,
+      "sha256": "f8ae450be0c1a0a68ef864595b7b2cdf7499f3c229ada61f7e6a67b93749af7d",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/math.SHORT_EOS.D16.h4.fd.json",
+      "bytes": 601,
+      "sha256": "caa498d91051bfe29ac1cfdaa5b74ba5e6bd5b5bf73c2a8737b89232ee5065da",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/math.SHORT_EOS.D16.h5.fd.json",
+      "bytes": 605,
+      "sha256": "c5cbf373fbfdc335be1dea739e58849f36b1c2341772df17f3dce4bca445c34a",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/math.SHORT_EOS.D16.h6.fd.json",
+      "bytes": 605,
+      "sha256": "34f1073bfd2ce89d169d70fb463ce38740dea268c3ce315e33d01bca4b9d0154",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/math.SHORT_EOS.D16.h7.fd.json",
+      "bytes": 606,
+      "sha256": "af62bc7c11f766ef01b7ec5483c2b83ce695952e2874d4eb39cdac00c5a1d5b7",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/math.SHORT_EOS.D16.h8.fd.json",
+      "bytes": 604,
+      "sha256": "dd9e608170c1e97d6beb9017b41b69ea9bad962eab5665451472e2783ab91ffe",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/math.SHORT_EOS.D16.h9.fd.json",
+      "bytes": 608,
+      "sha256": "4f03ad7a326114c59ffc3ff0b0205c0db4f0bd2980cb212db1c21380a32d85cd",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/math.SHORT_EOS.D32.h10.fd.json",
+      "bytes": 608,
+      "sha256": "09560513d24e9c0efa361afb8ad38cca7884c9ec1b49b392aa45db4c2db660b0",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/math.SHORT_EOS.D32.h11.fd.json",
+      "bytes": 608,
+      "sha256": "498fca9d2603d5b079bb822afab8948e1a7bc51a362b8682c935095a763fa329",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/math.SHORT_EOS.D32.h3.fd.json",
+      "bytes": 601,
+      "sha256": "7e704866c3475fc99d0e99e5e3c849cc299b94a9cfae56fe185ae4ca4def5c55",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/math.SHORT_EOS.D32.h4.fd.json",
+      "bytes": 600,
+      "sha256": "e1d56615a1a001ddc7b887637ed075276b0caad2e0595a19d2493e62ccbd496a",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/math.SHORT_EOS.D32.h5.fd.json",
+      "bytes": 601,
+      "sha256": "71bf7fe22a24b489bcd16f559c059dee50ada5229a2264091a72411d2dfb3626",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/math.SHORT_EOS.D32.h6.fd.json",
+      "bytes": 605,
+      "sha256": "b0cee8384e9921b379faa219c2052338667631b00ca4552035b6b2836d5ca883",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/math.SHORT_EOS.D32.h7.fd.json",
+      "bytes": 603,
+      "sha256": "15df350890b39cf52b636cc3c10f0f25f682a6f78a6f62865e39415827af820f",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/math.SHORT_EOS.D32.h8.fd.json",
+      "bytes": 605,
+      "sha256": "0a048f4333f168bf6ffbaed29427b43eff69bdeb61dbd50e927e285755e13f6b",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/math.SHORT_EOS.D32.h9.fd.json",
+      "bytes": 602,
+      "sha256": "cc18443b544565ac4c5a623574eef1d7ce110aa0d8fbfa27266e1f0964dd66fa",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/math.SHORT_EOS.D64.h10.fd.json",
+      "bytes": 607,
+      "sha256": "2668a87760b673a2fdd9c787763a4e27532b004f6408ac8908635514b62f64a1",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/math.SHORT_EOS.D64.h11.fd.json",
+      "bytes": 606,
+      "sha256": "f56e27066e83efc14f73d1b9db8b8b4dd6c718f3146000e9149fd9d0df8f5665",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/math.SHORT_EOS.D64.h3.fd.json",
+      "bytes": 602,
+      "sha256": "a632dfc06eb6de26d9327bbc87b496483aa45f69590db565eb2121228055328e",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/math.SHORT_EOS.D64.h4.fd.json",
+      "bytes": 602,
+      "sha256": "fc5d075bbba408cb4e3b6f8881ec3dfe5695b7ab23ba2b9683bb0843e4444e1f",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/math.SHORT_EOS.D64.h5.fd.json",
+      "bytes": 601,
+      "sha256": "53588eb43138669bd20767078fba5a8fa91d32d32666a48eab979270e306e6c8",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/math.SHORT_EOS.D64.h6.fd.json",
+      "bytes": 600,
+      "sha256": "d95402feb17db4c5b46b7b4ad2d51ab721edee836dd4dbd3fa29780c2114907e",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/math.SHORT_EOS.D64.h7.fd.json",
+      "bytes": 605,
+      "sha256": "9e8f26b7a3fa13cf35bd36f586561f1d278e586127ef3c64f15d0bcc818b96a5",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/math.SHORT_EOS.D64.h8.fd.json",
+      "bytes": 605,
+      "sha256": "f3e365ba591c21c9f05e5aadfb4ab8aa7837b03415e9bd195ed9660ffa61b1e5",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/math.SHORT_EOS.D64.h9.fd.json",
+      "bytes": 605,
+      "sha256": "a4c6ecc52ecfc14813e03ccb8ec557e05e0ad76f01bc0ff171d428b13e2a815b",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/math.SHORT_EOS.ad.json",
+      "bytes": 44747,
+      "sha256": "349f71956c087450234c85b709350d75586f56af56f6876bf5c572d69f1bbb56",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/progress.json",
+      "bytes": 811,
+      "sha256": "1a5cfb826b9927755ef4a1e488d4d2775fec044b5d7189331bc3de2e11193b8a",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/reference_weight_manifest.json",
+      "bytes": 2366,
+      "sha256": "d5b950c32f033da2cbe982e824492b0b8a590dbca7e0cf5314dd53151bc66b11",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/restricted_reference.json",
+      "bytes": 52262,
+      "sha256": "067fe63131e842974d771c4e08f0139272ebf995da36ea21c75e60a118e9f6dd",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu/validated_inputs.json",
+      "bytes": 1444,
+      "sha256": "e402e91a97222f729ae3d50dc110f0ab24358453be8e7e921848caab1454ba49",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu_claim.txt",
+      "bytes": 41,
+      "sha256": "43e3b3db4810689ac4bc587267872b3edddd95883ffd2e8b0459ed74629549f0",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu_execution.log",
+      "bytes": 8950,
+      "sha256": "241049f2c2a9c319a7bf7e2236d3b6c06a67876e9ad99291397d6c349d00d3de"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu_exit.txt",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu_finish_utc.txt",
+      "bytes": 21,
+      "sha256": "d84f1b20b197abb77c09552d892eb814ac32c908ee0cff4e0c92a0979107af07",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu_inventory.json",
+      "bytes": 2062,
+      "sha256": "aff9432dbc4a0bf51b65d93bb4297e49c3de5e3c3d4a4634add36eece1c2a7a0",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu_resource_summary.json",
+      "bytes": 1365,
+      "sha256": "e812c51bcd2353fcfada88f4929b6b4f44ac5b934e4fa984f16d3fe1e37b5219",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/gpu_start_utc.txt",
+      "bytes": 21,
+      "sha256": "a691566e32791551614fdda45bfe6910985a96c3a8e7abaf2766c5ca8dacad64",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/historical_public_review.json",
+      "bytes": 512,
+      "sha256": "d3f5ef40c7bd0765abe66375a76743cef225315404d4f5c07830cb2dadc3c42b"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/historical_raw_review.json",
+      "bytes": 232906,
+      "sha256": "e88fed85e7c44ad309e64d06678c46f2ff393507150da0b158ed295945aa63b0"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/historical_raw_review.log",
+      "bytes": 83,
+      "sha256": "efa3c7b5a4cde2d1b038b0a39d266d378b3be662f8daa7a56d202e94cd749073"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/independent_audit.log",
+      "bytes": 62,
+      "sha256": "61399a0088029144194224955b4b5fde12a0f521f15357e254d91a07d87b139e"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/math_check.log",
+      "bytes": 400,
+      "sha256": "4ad9c143839d471d7ec6653ba6e1fd68d84c47f390cb1b1e6da38823c8d283f2"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/numerical_results.json",
+      "bytes": 84053,
+      "sha256": "646be7671f1a7762ff0ddfa210aec758e1a7b7d31c7fc3f08fc2fda4c4c57dfc",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/pytest.log",
+      "bytes": 1459,
+      "sha256": "073fbfb26f9b5b087325169bf0bb9a1facd6f1140dc06f12b2d16a24dd9c36be"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/reproduction_commands.md",
+      "bytes": 1839,
+      "sha256": "9f3f5b2ae21f93fdde72a8a43e6265fbb915f7b505e6351be8e1b7a1a6bc0b13"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/sampler_results.json",
+      "bytes": 2354,
+      "sha256": "dd9191d25e5243f90f95d959af48fef6e8e4590d2fd637fbc1f86487b742064f"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02_EXEC02/server_sha256.txt",
+      "bytes": 15082,
+      "sha256": "affeb7bfdcbb4d535b098903b8f4395d4b34a32e0876b0c8bc881ee443a0e8dc"
+    }
+  ]
+}
