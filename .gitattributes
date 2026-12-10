@@ -1,4 +1,40 @@
-# Preserve the exact bytes of the imported research sources on every platform.\n/theory/foundations/PROJECT_THEORY_v4.1_CFVO.md -text\n/roadmap/CFVO_RESEARCH_ROADMAP_v1.0.md -text\n/validation/CFVO_v4.1_math_check.py -text\n\n# Keep evidence bytes stable when checking archived SHA-256 across platforms.\n/validation/RQ01_REV01/** text eol=lf\n/validation/RQ01_PRE01/** text eol=lf\n/validation/RQ01_CAL01/** text eol=lf\n/validation/RQ01_LEN01/** text eol=lf\n/validation/RQ01_LEN01_R1/** text eol=lf\n/validation/RQ01_E001/** text eol=lf\n/experiments/E001/formal.yaml text eol=lf\n\n/validation/RQ02_T001/** text eol=lf\n/research/S2_finite_sampling/** text eol=lf\n/tests/test_rq02_t001.py text eol=lf\n\n/validation/RQ02_T002/** text eol=lf\n/tests/test_rq02_t002.py text eol=lf\n\n/validation/RQ02_T003/** text eol=lf\n/tests/test_rq02_t003.py text eol=lf\n\n/validation/RQ03_T001/** text eol=lf\n/research/S3_parameter_realizability/T001/** text eol=lf\n/tests/test_rq03_t001.py text eol=lf\n\n# Preserve supplement protocol and review evidence hashes on all platforms.\n/research/S3_parameter_realizability/T001_SUPPLEMENT01/** text eol=lf\n/validation/RQ03_T001_SUPPLEMENT01/** text eol=lf\n/validation/RQ03_T001_SUPPLEMENT01/**/*.gz -text\n/validation/RQ03_T001_SUPPLEMENT01/*.npy -text\n/tests/test_rq03_supplement01.py text eol=lf\n/RESEARCH_HANDOVER_SUPPLEMENT01.md text eol=lf\n/research/S3_parameter_realizability/PRE01/** text eol=lf\n/validation/RQ03_S3_PRE01/** text eol=lf
+# Preserve the exact bytes of the imported research sources on every platform.
+/theory/foundations/PROJECT_THEORY_v4.1_CFVO.md -text
+/roadmap/CFVO_RESEARCH_ROADMAP_v1.0.md -text
+/validation/CFVO_v4.1_math_check.py -text
+
+# Keep evidence bytes stable when checking archived SHA-256 across platforms.
+/validation/RQ01_REV01/** text eol=lf
+/validation/RQ01_PRE01/** text eol=lf
+/validation/RQ01_CAL01/** text eol=lf
+/validation/RQ01_LEN01/** text eol=lf
+/validation/RQ01_LEN01_R1/** text eol=lf
+/validation/RQ01_E001/** text eol=lf
+/experiments/E001/formal.yaml text eol=lf
+
+/validation/RQ02_T001/** text eol=lf
+/research/S2_finite_sampling/** text eol=lf
+/tests/test_rq02_t001.py text eol=lf
+
+/validation/RQ02_T002/** text eol=lf
+/tests/test_rq02_t002.py text eol=lf
+
+/validation/RQ02_T003/** text eol=lf
+/tests/test_rq02_t003.py text eol=lf
+
+/validation/RQ03_T001/** text eol=lf
+/research/S3_parameter_realizability/T001/** text eol=lf
+/tests/test_rq03_t001.py text eol=lf
+
+# Preserve supplement protocol and review evidence hashes on all platforms.
+/research/S3_parameter_realizability/T001_SUPPLEMENT01/** text eol=lf
+/validation/RQ03_T001_SUPPLEMENT01/** text eol=lf
+/validation/RQ03_T001_SUPPLEMENT01/**/*.gz -text
+/validation/RQ03_T001_SUPPLEMENT01/*.npy -text
+/tests/test_rq03_supplement01.py text eol=lf
+/RESEARCH_HANDOVER_SUPPLEMENT01.md text eol=lf
+/research/S3_parameter_realizability/PRE01/** text eol=lf
+/validation/RQ03_S3_PRE01/** text eol=lf
 /research/S3_parameter_realizability/PRE01_DIAG01/** text eol=lf
 /validation/RQ03_S3_PRE01_DIAG01/** text eol=lf
 /tests/test_s3_pre01_diag01.py text eol=lf

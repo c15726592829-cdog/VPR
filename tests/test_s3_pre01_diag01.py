@@ -7,6 +7,7 @@ import torch
 from transformers import Qwen2Config, Qwen2ForCausalLM
 
 from research.S3_parameter_realizability.PRE01 import run
+from research.S3_parameter_realizability.PRE01_DIAG01.probes import probe_path
 
 EOS, PAD, VOCAB = 6, 7, 8
 
@@ -58,7 +59,7 @@ class ArtificialModel:
     ([1, 2, 3], [EOS]),
     ([1, 2, 3], [2, 4, EOS]),
     ([1, 2, 3], [2, 4, 5]),
-    ([3, 2], [1, 2]),
+    ([3, 2], [2, 1]),
 ])
 def test_exact_first_last_and_every_position(monkeypatch, prompt, suffix):
     monkeypatch.setattr(run, "DynamicCache", ArtificialCache)
@@ -119,7 +120,12 @@ def test_tiny_random_qwen_causal_and_native_cache(backend):
         changed_future = seq.clone()
         changed_future[0, -2:] = torch.tensor([10, 11])
         alternate = run.full_logp(model, changed_future, 3)
+        probes = probe_path(model, seq, 3, [0, 1, 2], lambda: None)
     assert len(tf) == 3 and len(kv) == 3
     assert tf.tolist() == pytest.approx(oracle, abs=1e-6)
     assert kv.tolist() == pytest.approx(oracle, abs=1e-6)
     assert float(tf[0]) == pytest.approx(float(alternate[0]), abs=1e-7)
+
+    assert [x["causal_cache_slots"] for x in probes] == [3, 4, 5]
+    assert all(abs(x["conditionals"]["target_delta_nat"]) <= 1e-6 for x in probes)
+    assert all("layer.00.visible_value_slots" in x["components"] for x in probes)

@@ -21,8 +21,11 @@ def read(path):
 
 
 def digest(path):
+    h = hashlib.sha256()
     with path.open("rb") as file:
-        return hashlib.file_digest(file, "sha256").hexdigest()
+        for chunk in iter(lambda: file.read(1024 * 1024), b""):
+            h.update(chunk)
+    return h.hexdigest()
 
 
 def key(row):
