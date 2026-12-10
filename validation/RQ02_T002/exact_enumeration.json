@@ -1,0 +1,3897 @@
+{
+  "REVIEW01": {
+    "costs": [
+      20,
+      70
+    ],
+    "M_A": 8,
+    "M_B": 8,
+    "low_cost_probability": "2/5",
+    "delta": 0.1,
+    "excess_margin": 0.025,
+    "joint_count_states": 81,
+    "probabilities": {
+      "A_interior": {
+        "rational": "383808/390625",
+        "value": 0.98254848
+      },
+      "population_over_given_A_interior": {
+        "rational": "1432/1999",
+        "value": 0.7163581790895448
+      },
+      "B_over_given_A_interior": {
+        "rational": "303973164/780859375",
+        "value": 0.3892802900650325
+      },
+      "B_over_margin_given_A_interior": {
+        "rational": "119448684/780859375",
+        "value": 0.15297080092046023
+      }
+    },
+    "min_nonstructural_threshold_gap_nat": 1.1877952381618428e-05,
+    "binomial_mass_by_K_B": [
+      "6561/390625",
+      "34992/390625",
+      "81648/390625",
+      "108864/390625",
+      "18144/78125",
+      "48384/390625",
+      "16128/390625",
+      "3072/390625",
+      "256/390625"
+    ],
+    "A_states": [
+      {
+        "K_A": 0,
+        "P_K_A": "6561/390625",
+        "status": "no_interior_root"
+      },
+      {
+        "K_A": 1,
+        "P_K_A": "34992/390625",
+        "tilt_t": 1.070169545441956,
+        "population_kl": 0.13773547642182252,
+        "B_kl_by_K_B": [
+          0.0,
+          0.1,
+          0.13613078950018806,
+          0.13952537013336364,
+          0.12498812204761839,
+          0.10025573686813885,
+          0.06965283901492784,
+          0.03571886430253856,
+          0.0
+        ]
+      },
+      {
+        "K_A": 2,
+        "P_K_A": "81648/390625",
+        "tilt_t": 0.9248657834773057,
+        "population_kl": 0.10452624040776443,
+        "B_kl_by_K_B": [
+          0.0,
+          0.0708126872015151,
+          0.1,
+          0.10538026061211087,
+          0.09648564433844742,
+          0.07877456936283442,
+          0.055536779773511444,
+          0.02883440824315356,
+          0.0
+        ]
+      },
+      {
+        "K_A": 3,
+        "P_K_A": "108864/390625",
+        "tilt_t": 0.900318407119738,
+        "population_kl": 0.09927111754688492,
+        "B_kl_by_K_B": [
+          0.0,
+          0.06647637855607147,
+          0.09444777479435837,
+          0.1,
+          0.09190675413571561,
+          0.07527012408909381,
+          0.05320483231388043,
+          0.02768520998661559,
+          0.0
+        ]
+      },
+      {
+        "K_A": 4,
+        "P_K_A": "18144/78125",
+        "tilt_t": 0.943443117577844,
+        "population_kl": 0.1085751254911882,
+        "B_kl_by_K_B": [
+          0.0,
+          0.07420617289663378,
+          0.1043093017416244,
+          0.10953002054151625,
+          0.1,
+          0.08145364894884313,
+          0.05731371103720678,
+          0.0297077065789201,
+          0.0
+        ]
+      },
+      {
+        "K_A": 5,
+        "P_K_A": "48384/390625",
+        "tilt_t": 1.0684807047058684,
+        "population_kl": 0.13733030145223965,
+        "B_kl_by_K_B": [
+          0.0,
+          0.09962524091732014,
+          0.13567940636672154,
+          0.1391073442493416,
+          0.1246445727021924,
+          0.1,
+          0.06948646613403348,
+          0.03563839708182333,
+          0.0
+        ]
+      },
+      {
+        "K_A": 6,
+        "P_K_A": "16128/390625",
+        "tilt_t": 1.3761281367289595,
+        "population_kl": 0.21696517119150138,
+        "B_kl_by_K_B": [
+          0.0,
+          0.1824085101220984,
+          0.22911116764452194,
+          0.22186760872300257,
+          0.19049123932527945,
+          0.14782206643191206,
+          0.1,
+          0.050167102547321346,
+          0.0
+        ]
+      },
+      {
+        "K_A": 7,
+        "P_K_A": "3072/390625",
+        "tilt_t": 2.768225154353151,
+        "population_kl": 0.5880790257233254,
+        "B_kl_by_K_B": [
+          0.0,
+          0.8701430594868791,
+          0.7750571547437098,
+          0.619138679187413,
+          0.4687585356046543,
+          0.33255359919856586,
+          0.21023715915507052,
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "K_A": 8,
+        "P_K_A": "256/390625",
+        "status": "no_interior_root"
+      }
+    ]
+  },
+  "additional_grid": [
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 4,
+      "M_B": 4,
+      "low_cost_probability": "1/100",
+      "delta": 0.01,
+      "excess_margin": 0.025,
+      "joint_count_states": 25,
+      "probabilities": {
+        "A_interior": {
+          "rational": "1970199/50000000",
+          "value": 0.03940398
+        },
+        "population_over_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        },
+        "B_over_given_A_interior": {
+          "rational": "72537201/124381250000",
+          "value": 0.0005831843706346415
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 0.0017329137952264689
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 4,
+      "M_B": 4,
+      "low_cost_probability": "1/100",
+      "delta": 0.1,
+      "excess_margin": 0.025,
+      "joint_count_states": 25,
+      "probabilities": {
+        "A_interior": {
+          "rational": "1970199/50000000",
+          "value": 0.03940398
+        },
+        "population_over_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        },
+        "B_over_given_A_interior": {
+          "rational": "72537201/124381250000",
+          "value": 0.0005831843706346415
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "1970001/497525000000",
+          "value": 3.959602030048741e-06
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 0.0035143556615525873
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 4,
+      "M_B": 4,
+      "low_cost_probability": "1/100",
+      "delta": 0.2,
+      "excess_margin": 0.025,
+      "joint_count_states": 25,
+      "probabilities": {
+        "A_interior": {
+          "rational": "1970199/50000000",
+          "value": 0.03940398
+        },
+        "population_over_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        },
+        "B_over_given_A_interior": {
+          "rational": "72537201/124381250000",
+          "value": 0.0005831843706346415
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "72537201/124381250000",
+          "value": 0.0005831843706346415
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 0.00802265790129808
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 4,
+      "M_B": 4,
+      "low_cost_probability": "1/100",
+      "delta": 0.22,
+      "excess_margin": 0.025,
+      "joint_count_states": 25,
+      "probabilities": {
+        "A_interior": {
+          "rational": "1970199/50000000",
+          "value": 0.03940398
+        },
+        "population_over_given_A_interior": {
+          "rational": "2/19901",
+          "value": 0.00010049746243907341
+        },
+        "B_over_given_A_interior": {
+          "rational": "72537201/124381250000",
+          "value": 0.0005831843706346415
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "72537201/124381250000",
+          "value": 0.0005831843706346415
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 0.025
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 4,
+      "M_B": 4,
+      "low_cost_probability": "1/10",
+      "delta": 0.01,
+      "excess_margin": 0.025,
+      "joint_count_states": 25,
+      "probabilities": {
+        "A_interior": {
+          "rational": "1719/5000",
+          "value": 0.3438
+        },
+        "population_over_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        },
+        "B_over_given_A_interior": {
+          "rational": "5346/119375",
+          "value": 0.04478324607329843
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 0.0017329137952264689
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 4,
+      "M_B": 4,
+      "low_cost_probability": "1/10",
+      "delta": 0.1,
+      "excess_margin": 0.025,
+      "joint_count_states": 25,
+      "probabilities": {
+        "A_interior": {
+          "rational": "1719/5000",
+          "value": 0.3438
+        },
+        "population_over_given_A_interior": {
+          "rational": "2/191",
+          "value": 0.010471204188481676
+        },
+        "B_over_given_A_interior": {
+          "rational": "5346/119375",
+          "value": 0.04478324607329843
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "1701/477500",
+          "value": 0.003562303664921466
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 0.0035143556615525873
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 4,
+      "M_B": 4,
+      "low_cost_probability": "1/10",
+      "delta": 0.2,
+      "excess_margin": 0.025,
+      "joint_count_states": 25,
+      "probabilities": {
+        "A_interior": {
+          "rational": "1719/5000",
+          "value": 0.3438
+        },
+        "population_over_given_A_interior": {
+          "rational": "2/191",
+          "value": 0.010471204188481676
+        },
+        "B_over_given_A_interior": {
+          "rational": "5346/119375",
+          "value": 0.04478324607329843
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "5346/119375",
+          "value": 0.04478324607329843
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 0.018740378145728258
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 4,
+      "M_B": 4,
+      "low_cost_probability": "1/10",
+      "delta": 0.22,
+      "excess_margin": 0.025,
+      "joint_count_states": 25,
+      "probabilities": {
+        "A_interior": {
+          "rational": "1719/5000",
+          "value": 0.3438
+        },
+        "population_over_given_A_interior": {
+          "rational": "2/191",
+          "value": 0.010471204188481676
+        },
+        "B_over_given_A_interior": {
+          "rational": "5346/119375",
+          "value": 0.04478324607329843
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "5346/119375",
+          "value": 0.04478324607329843
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 0.017260195683128643
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 4,
+      "M_B": 4,
+      "low_cost_probability": "2/5",
+      "delta": 0.01,
+      "excess_margin": 0.025,
+      "joint_count_states": 25,
+      "probabilities": {
+        "A_interior": {
+          "rational": "528/625",
+          "value": 0.8448
+        },
+        "population_over_given_A_interior": {
+          "rational": "13/22",
+          "value": 0.5909090909090909
+        },
+        "B_over_given_A_interior": {
+          "rational": "1836/6875",
+          "value": 0.26705454545454543
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 2.6472746123279087e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 4,
+      "M_B": 4,
+      "low_cost_probability": "2/5",
+      "delta": 0.1,
+      "excess_margin": 0.025,
+      "joint_count_states": 25,
+      "probabilities": {
+        "A_interior": {
+          "rational": "528/625",
+          "value": 0.8448
+        },
+        "population_over_given_A_interior": {
+          "rational": "1",
+          "value": 1.0
+        },
+        "B_over_given_A_interior": {
+          "rational": "1836/6875",
+          "value": 0.26705454545454543
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "864/6875",
+          "value": 0.12567272727272727
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 0.0035143556615525873
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 4,
+      "M_B": 4,
+      "low_cost_probability": "2/5",
+      "delta": 0.2,
+      "excess_margin": 0.025,
+      "joint_count_states": 25,
+      "probabilities": {
+        "A_interior": {
+          "rational": "528/625",
+          "value": 0.8448
+        },
+        "population_over_given_A_interior": {
+          "rational": "13/22",
+          "value": 0.5909090909090909
+        },
+        "B_over_given_A_interior": {
+          "rational": "1836/6875",
+          "value": 0.26705454545454543
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "1836/6875",
+          "value": 0.26705454545454543
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 0.007017880387021197
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 4,
+      "M_B": 4,
+      "low_cost_probability": "2/5",
+      "delta": 0.22,
+      "excess_margin": 0.025,
+      "joint_count_states": 25,
+      "probabilities": {
+        "A_interior": {
+          "rational": "528/625",
+          "value": 0.8448
+        },
+        "population_over_given_A_interior": {
+          "rational": "13/22",
+          "value": 0.5909090909090909
+        },
+        "B_over_given_A_interior": {
+          "rational": "1836/6875",
+          "value": 0.26705454545454543
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "1836/6875",
+          "value": 0.26705454545454543
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 0.010469157812550284
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 4,
+      "M_B": 4,
+      "low_cost_probability": "4/5",
+      "delta": 0.01,
+      "excess_margin": 0.025,
+      "joint_count_states": 25,
+      "probabilities": {
+        "A_interior": {
+          "rational": "368/625",
+          "value": 0.5888
+        },
+        "population_over_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        },
+        "B_over_given_A_interior": {
+          "rational": "1888/14375",
+          "value": 0.1313391304347826
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 0.0016452353278813402
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 4,
+      "M_B": 4,
+      "low_cost_probability": "4/5",
+      "delta": 0.1,
+      "excess_margin": 0.025,
+      "joint_count_states": 25,
+      "probabilities": {
+        "A_interior": {
+          "rational": "368/625",
+          "value": 0.5888
+        },
+        "population_over_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        },
+        "B_over_given_A_interior": {
+          "rational": "1888/14375",
+          "value": 0.1313391304347826
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "1792/14375",
+          "value": 0.1246608695652174
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 0.0035143556615525873
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 4,
+      "M_B": 4,
+      "low_cost_probability": "4/5",
+      "delta": 0.2,
+      "excess_margin": 0.025,
+      "joint_count_states": 25,
+      "probabilities": {
+        "A_interior": {
+          "rational": "368/625",
+          "value": 0.5888
+        },
+        "population_over_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        },
+        "B_over_given_A_interior": {
+          "rational": "1888/14375",
+          "value": 0.1313391304347826
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "1888/14375",
+          "value": 0.1313391304347826
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 0.018740378145728258
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 4,
+      "M_B": 4,
+      "low_cost_probability": "4/5",
+      "delta": 0.22,
+      "excess_margin": 0.025,
+      "joint_count_states": 25,
+      "probabilities": {
+        "A_interior": {
+          "rational": "368/625",
+          "value": 0.5888
+        },
+        "population_over_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        },
+        "B_over_given_A_interior": {
+          "rational": "1888/14375",
+          "value": 0.1313391304347826
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "1888/14375",
+          "value": 0.1313391304347826
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 0.025
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 4,
+      "M_B": 4,
+      "low_cost_probability": "9/10",
+      "delta": 0.01,
+      "excess_margin": 0.025,
+      "joint_count_states": 25,
+      "probabilities": {
+        "A_interior": {
+          "rational": "1719/5000",
+          "value": 0.3438
+        },
+        "population_over_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        },
+        "B_over_given_A_interior": {
+          "rational": "5346/119375",
+          "value": 0.04478324607329843
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 0.0017329137952264689
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 4,
+      "M_B": 4,
+      "low_cost_probability": "9/10",
+      "delta": 0.1,
+      "excess_margin": 0.025,
+      "joint_count_states": 25,
+      "probabilities": {
+        "A_interior": {
+          "rational": "1719/5000",
+          "value": 0.3438
+        },
+        "population_over_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        },
+        "B_over_given_A_interior": {
+          "rational": "5346/119375",
+          "value": 0.04478324607329843
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "21141/477500",
+          "value": 0.04427434554973822
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 0.0035143556615525873
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 4,
+      "M_B": 4,
+      "low_cost_probability": "9/10",
+      "delta": 0.2,
+      "excess_margin": 0.025,
+      "joint_count_states": 25,
+      "probabilities": {
+        "A_interior": {
+          "rational": "1719/5000",
+          "value": 0.3438
+        },
+        "population_over_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        },
+        "B_over_given_A_interior": {
+          "rational": "5346/119375",
+          "value": 0.04478324607329843
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "5346/119375",
+          "value": 0.04478324607329843
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 0.018740378145728258
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 4,
+      "M_B": 4,
+      "low_cost_probability": "9/10",
+      "delta": 0.22,
+      "excess_margin": 0.025,
+      "joint_count_states": 25,
+      "probabilities": {
+        "A_interior": {
+          "rational": "1719/5000",
+          "value": 0.3438
+        },
+        "population_over_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        },
+        "B_over_given_A_interior": {
+          "rational": "5346/119375",
+          "value": 0.04478324607329843
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "5346/119375",
+          "value": 0.04478324607329843
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 0.025
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 8,
+      "M_B": 8,
+      "low_cost_probability": "1/100",
+      "delta": 0.01,
+      "excess_margin": 0.025,
+      "joint_count_states": 81,
+      "probabilities": {
+        "A_interior": {
+          "rational": "386276527860399/5000000000000000",
+          "value": 0.0772553055720798
+        },
+        "population_over_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        },
+        "B_over_given_A_interior": {
+          "rational": "6336125999453076324339501/2438614443563125000000000000",
+          "value": 0.0025982483685265114
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 0.00016402014249799514
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 8,
+      "M_B": 8,
+      "low_cost_probability": "1/100",
+      "delta": 0.1,
+      "excess_margin": 0.025,
+      "joint_count_states": 81,
+      "probabilities": {
+        "A_interior": {
+          "rational": "386276527860399/5000000000000000",
+          "value": 0.0772553055720798
+        },
+        "population_over_given_A_interior": {
+          "rational": "4/3901783109701",
+          "value": 1.0251723090539818e-12
+        },
+        "B_over_given_A_interior": {
+          "rational": "6336125999453076324339501/2438614443563125000000000000",
+          "value": 0.0025982483685265114
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "25320167944015250551998159/9754457774252500000000000000",
+          "value": 0.0025957535036800726
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 1.1877952381618428e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 8,
+      "M_B": 8,
+      "low_cost_probability": "1/100",
+      "delta": 0.2,
+      "excess_margin": 0.025,
+      "joint_count_states": 81,
+      "probabilities": {
+        "A_interior": {
+          "rational": "386276527860003/5000000000000000",
+          "value": 0.0772553055720006
+        },
+        "population_over_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        },
+        "B_over_given_A_interior": {
+          "rational": "128002545439594708291101/49264938253750000000000000",
+          "value": 0.002598248368449975
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "63940523822839692025767/24632469126875000000000000",
+          "value": 0.0025957821562060967
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 0.0024765310453144507
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 8,
+      "M_B": 8,
+      "low_cost_probability": "1/100",
+      "delta": 0.22,
+      "excess_margin": 0.025,
+      "joint_count_states": 81,
+      "probabilities": {
+        "A_interior": {
+          "rational": "386276527860003/5000000000000000",
+          "value": 0.0772553055720006
+        },
+        "population_over_given_A_interior": {
+          "rational": "14/39411950603",
+          "value": 3.552222050875689e-10
+        },
+        "B_over_given_A_interior": {
+          "rational": "128002545439594708291101/49264938253750000000000000",
+          "value": 0.002598248368449975
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "63940523822839692025767/24632469126875000000000000",
+          "value": 0.0025957821562060967
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 0.004542687744455237
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 8,
+      "M_B": 8,
+      "low_cost_probability": "1/10",
+      "delta": 0.01,
+      "excess_margin": 0.025,
+      "joint_count_states": 81,
+      "probabilities": {
+        "A_interior": {
+          "rational": "28476639/50000000",
+          "value": 0.56953278
+        },
+        "population_over_given_A_interior": {
+          "rational": "4/3164071",
+          "value": 1.2641941347081024e-06
+        },
+        "B_over_given_A_interior": {
+          "rational": "2685745216431/19775443750000",
+          "value": 0.13581213399729652
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 0.00016402014249799514
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 8,
+      "M_B": 8,
+      "low_cost_probability": "1/10",
+      "delta": 0.1,
+      "excess_margin": 0.025,
+      "joint_count_states": 81,
+      "probabilities": {
+        "A_interior": {
+          "rational": "28476639/50000000",
+          "value": 0.56953278
+        },
+        "population_over_given_A_interior": {
+          "rational": "130/3164071",
+          "value": 4.1086309378013326e-05
+        },
+        "B_over_given_A_interior": {
+          "rational": "2685745216431/19775443750000",
+          "value": 0.13581213399729652
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "9677529348489/79101775000000",
+          "value": 0.12234275840825316
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 1.1877952381618428e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 8,
+      "M_B": 8,
+      "low_cost_probability": "1/10",
+      "delta": 0.2,
+      "excess_margin": 0.025,
+      "joint_count_states": 81,
+      "probabilities": {
+        "A_interior": {
+          "rational": "28476603/50000000",
+          "value": 0.56953206
+        },
+        "population_over_given_A_interior": {
+          "rational": "266/351563",
+          "value": 0.0007566211461388143
+        },
+        "B_over_given_A_interior": {
+          "rational": "596829106251/4394537500000",
+          "value": 0.1358115856904168
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "272651090607/2197268750000",
+          "value": 0.1240863643134232
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 0.0024765310453144507
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 8,
+      "M_B": 8,
+      "low_cost_probability": "1/10",
+      "delta": 0.22,
+      "excess_margin": 0.025,
+      "joint_count_states": 81,
+      "probabilities": {
+        "A_interior": {
+          "rational": "28476603/50000000",
+          "value": 0.56953206
+        },
+        "population_over_given_A_interior": {
+          "rational": "266/351563",
+          "value": 0.0007566211461388143
+        },
+        "B_over_given_A_interior": {
+          "rational": "596829106251/4394537500000",
+          "value": 0.1358115856904168
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "272651090607/2197268750000",
+          "value": 0.1240863643134232
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 0.004542687744455237
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 8,
+      "M_B": 8,
+      "low_cost_probability": "2/5",
+      "delta": 0.01,
+      "excess_margin": 0.025,
+      "joint_count_states": 81,
+      "probabilities": {
+        "A_interior": {
+          "rational": "383808/390625",
+          "value": 0.98254848
+        },
+        "population_over_given_A_interior": {
+          "rational": "3053/3998",
+          "value": 0.7636318159079539
+        },
+        "B_over_given_A_interior": {
+          "rational": "303973164/780859375",
+          "value": 0.3892802900650325
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 2.6472746123279087e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 8,
+      "M_B": 8,
+      "low_cost_probability": "2/5",
+      "delta": 0.1,
+      "excess_margin": 0.025,
+      "joint_count_states": 81,
+      "probabilities": {
+        "A_interior": {
+          "rational": "383808/390625",
+          "value": 0.98254848
+        },
+        "population_over_given_A_interior": {
+          "rational": "1432/1999",
+          "value": 0.7163581790895448
+        },
+        "B_over_given_A_interior": {
+          "rational": "303973164/780859375",
+          "value": 0.3892802900650325
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "119448684/780859375",
+          "value": 0.15297080092046023
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 1.1877952381618428e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 8,
+      "M_B": 8,
+      "low_cost_probability": "2/5",
+      "delta": 0.2,
+      "excess_margin": 0.025,
+      "joint_count_states": 81,
+      "probabilities": {
+        "A_interior": {
+          "rational": "380736/390625",
+          "value": 0.97468416
+        },
+        "population_over_given_A_interior": {
+          "rational": "1321/2644",
+          "value": 0.4996217851739788
+        },
+        "B_over_given_A_interior": {
+          "rational": "99293796/258203125",
+          "value": 0.3845569103782148
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "78351084/258203125",
+          "value": 0.30344746602118006
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 0.0024765310453144507
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 8,
+      "M_B": 8,
+      "low_cost_probability": "2/5",
+      "delta": 0.22,
+      "excess_margin": 0.025,
+      "joint_count_states": 81,
+      "probabilities": {
+        "A_interior": {
+          "rational": "380736/390625",
+          "value": 0.97468416
+        },
+        "population_over_given_A_interior": {
+          "rational": "1321/2644",
+          "value": 0.4996217851739788
+        },
+        "B_over_given_A_interior": {
+          "rational": "99293796/258203125",
+          "value": 0.3845569103782148
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "78351084/258203125",
+          "value": 0.30344746602118006
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 0.004542687744455237
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 8,
+      "M_B": 8,
+      "low_cost_probability": "4/5",
+      "delta": 0.01,
+      "excess_margin": 0.025,
+      "joint_count_states": 81,
+      "probabilities": {
+        "A_interior": {
+          "rational": "325088/390625",
+          "value": 0.83222528
+        },
+        "population_over_given_A_interior": {
+          "rational": "4097/10159",
+          "value": 0.40328772516980016
+        },
+        "B_over_given_A_interior": {
+          "rational": "1120726464/3968359375",
+          "value": 0.2824155672644945
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 0.00016402014249799514
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 8,
+      "M_B": 8,
+      "low_cost_probability": "4/5",
+      "delta": 0.1,
+      "excess_margin": 0.025,
+      "joint_count_states": 81,
+      "probabilities": {
+        "A_interior": {
+          "rational": "325088/390625",
+          "value": 0.83222528
+        },
+        "population_over_given_A_interior": {
+          "rational": "4096/10159",
+          "value": 0.4031892902844768
+        },
+        "B_over_given_A_interior": {
+          "rational": "1120726464/3968359375",
+          "value": 0.2824155672644945
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "1086230464/3968359375",
+          "value": 0.27372280616596123
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 1.1877952381618428e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 8,
+      "M_B": 8,
+      "low_cost_probability": "4/5",
+      "delta": 0.2,
+      "excess_margin": 0.025,
+      "joint_count_states": 81,
+      "probabilities": {
+        "A_interior": {
+          "rational": "194016/390625",
+          "value": 0.49668096
+        },
+        "population_over_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        },
+        "B_over_given_A_interior": {
+          "rational": "108678976/789453125",
+          "value": 0.13766362125680356
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "325968832/2368359375",
+          "value": 0.13763486886359888
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 0.0024765310453144507
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 8,
+      "M_B": 8,
+      "low_cost_probability": "4/5",
+      "delta": 0.22,
+      "excess_margin": 0.025,
+      "joint_count_states": 81,
+      "probabilities": {
+        "A_interior": {
+          "rational": "194016/390625",
+          "value": 0.49668096
+        },
+        "population_over_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        },
+        "B_over_given_A_interior": {
+          "rational": "108678976/789453125",
+          "value": 0.13766362125680356
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "325968832/2368359375",
+          "value": 0.13763486886359888
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 0.004542687744455237
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 8,
+      "M_B": 8,
+      "low_cost_probability": "9/10",
+      "delta": 0.01,
+      "excess_margin": 0.025,
+      "joint_count_states": 81,
+      "probabilities": {
+        "A_interior": {
+          "rational": "28476639/50000000",
+          "value": 0.56953278
+        },
+        "population_over_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        },
+        "B_over_given_A_interior": {
+          "rational": "2685745216431/19775443750000",
+          "value": 0.13581213399729652
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 0.00016402014249799514
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 8,
+      "M_B": 8,
+      "low_cost_probability": "9/10",
+      "delta": 0.1,
+      "excess_margin": 0.025,
+      "joint_count_states": 81,
+      "probabilities": {
+        "A_interior": {
+          "rational": "28476639/50000000",
+          "value": 0.56953278
+        },
+        "population_over_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        },
+        "B_over_given_A_interior": {
+          "rational": "2685745216431/19775443750000",
+          "value": 0.13581213399729652
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "10721608047369/79101775000000",
+          "value": 0.1355419400812308
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 1.1877952381618428e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 8,
+      "M_B": 8,
+      "low_cost_probability": "9/10",
+      "delta": 0.2,
+      "excess_margin": 0.025,
+      "joint_count_states": 81,
+      "probabilities": {
+        "A_interior": {
+          "rational": "9344763/50000000",
+          "value": 0.18689526
+        },
+        "population_over_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        },
+        "B_over_given_A_interior": {
+          "rational": "405300239379/12978837500000",
+          "value": 0.031227776707967874
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "202649683383/6489418750000",
+          "value": 0.03122770947444253
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 0.0024765310453144507
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 8,
+      "M_B": 8,
+      "low_cost_probability": "9/10",
+      "delta": 0.22,
+      "excess_margin": 0.025,
+      "joint_count_states": 81,
+      "probabilities": {
+        "A_interior": {
+          "rational": "9344763/50000000",
+          "value": 0.18689526
+        },
+        "population_over_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        },
+        "B_over_given_A_interior": {
+          "rational": "405300239379/12978837500000",
+          "value": 0.031227776707967874
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "202649683383/6489418750000",
+          "value": 0.03122770947444253
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 0.004542687744455237
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 16,
+      "M_B": 16,
+      "low_cost_probability": "1/100",
+      "delta": 0.01,
+      "excess_margin": 0.025,
+      "joint_count_states": 289,
+      "probabilities": {
+        "A_interior": {
+          "rational": "7427111445256218017749279400799/50000000000000000000000000000000",
+          "value": 0.14854222890512436
+        },
+        "population_over_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        },
+        "B_over_given_A_interior": {
+          "rational": "4765692686353393744480846856366186869859533389245327340381/468883298311629925362959558131250000000000000000000000000000",
+          "value": 0.010163920752805342
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "109328921625181963719475103247/93776659662325985072591911626250000000000000000000000000000",
+          "value": 1.1658436333609777e-30
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 7.865701129596524e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 16,
+      "M_B": 16,
+      "low_cost_probability": "1/100",
+      "delta": 0.1,
+      "excess_margin": 0.025,
+      "joint_count_states": 289,
+      "probabilities": {
+        "A_interior": {
+          "rational": "7427111445256218017749279400007/50000000000000000000000000000000",
+          "value": 0.14854222890512436
+        },
+        "population_over_given_A_interior": {
+          "rational": "20/252597063063504336895870469",
+          "value": 7.917748432004487e-26
+        },
+        "B_over_given_A_interior": {
+          "rational": "8023051660527598896432402102591036068355749783663380371/789365822073451052799595215625000000000000000000000000000",
+          "value": 0.010163920752805342
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "63966277684421986242773519073215056361550610798532771283/6314926576587608422396761725000000000000000000000000000000",
+          "value": 0.010129377896739915
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 1.1877952381618428e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 16,
+      "M_B": 16,
+      "low_cost_probability": "1/100",
+      "delta": 0.2,
+      "excess_margin": 0.025,
+      "joint_count_states": 289,
+      "probabilities": {
+        "A_interior": {
+          "rational": "7427111445256218017749278811947/50000000000000000000000000000000",
+          "value": 0.14854222890512436
+        },
+        "population_over_given_A_interior": {
+          "rational": "280/7654456456469828390783953",
+          "value": 3.657999775586073e-23
+        },
+        "B_over_given_A_interior": {
+          "rational": "972491110366981684416047614388088424010088193583620053/95680705705872854884799412500000000000000000000000000000",
+          "value": 0.010163920752805342
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "486242936505814469683272655312130836866672078573216543/47840352852936427442399706250000000000000000000000000000",
+          "value": 0.010163866014963328
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 0.0007834578378119669
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 16,
+      "M_B": 16,
+      "low_cost_probability": "1/100",
+      "delta": 0.22,
+      "excess_margin": 0.025,
+      "joint_count_states": 289,
+      "probabilities": {
+        "A_interior": {
+          "rational": "7427111445256218017749007128227/50000000000000000000000000000000",
+          "value": 0.14854222890512436
+        },
+        "population_over_given_A_interior": {
+          "rational": "910/77317741984543721119027",
+          "value": 1.176961427794819e-20
+        },
+        "B_over_given_A_interior": {
+          "rational": "9823142528959410953692199157443641300493391546309537/966471774806796513987837500000000000000000000000000000",
+          "value": 0.010163920752805342
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "2455772406592652740521614126000320475813111339742339/241617943701699128496959375000000000000000000000000000",
+          "value": 0.01016386601495352
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 7.007675686866027e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 16,
+      "M_B": 16,
+      "low_cost_probability": "1/10",
+      "delta": 0.01,
+      "excess_margin": 0.025,
+      "joint_count_states": 289,
+      "probabilities": {
+        "A_interior": {
+          "rational": "4073489905574079/5000000000000000",
+          "value": 0.8146979811148158
+        },
+        "population_over_given_A_interior": {
+          "rational": "183014339640236/452609989508231",
+          "value": 0.40435329286276783
+        },
+        "B_over_given_A_interior": {
+          "rational": "79296763021175031654652354431/282881243442644375000000000000",
+          "value": 0.2803182072312011
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "485272169721567/56576248688528875000000000000",
+          "value": 8.577312582054569e-15
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 7.865701129596524e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 16,
+      "M_B": 16,
+      "low_cost_probability": "1/10",
+      "delta": 0.1,
+      "excess_margin": 0.025,
+      "joint_count_states": 289,
+      "probabilities": {
+        "A_interior": {
+          "rational": "4073489905574007/5000000000000000",
+          "value": 0.8146979811148014
+        },
+        "population_over_given_A_interior": {
+          "rational": "6778309431686/16763332944749",
+          "value": 0.4043533260376636
+        },
+        "B_over_given_A_interior": {
+          "rational": "367114643616532213725679539/1309635386308515625000000000",
+          "value": 0.28031820723119166
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "9188443545624214826174892243/41908332361872500000000000000",
+          "value": 0.21925099443908455
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 1.1877952381618428e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 16,
+      "M_B": 16,
+      "low_cost_probability": "1/10",
+      "delta": 0.2,
+      "excess_margin": 0.025,
+      "joint_count_states": 289,
+      "probabilities": {
+        "A_interior": {
+          "rational": "4073489905569147/5000000000000000",
+          "value": 0.8146979811138294
+        },
+        "population_over_given_A_interior": {
+          "rational": "2259476925058/5587777648243",
+          "value": 0.40436056466356735
+        },
+        "B_over_given_A_interior": {
+          "rational": "1957944765948049323361008963/6984722060303750000000000000",
+          "value": 0.2803182072305541
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "133250443745468697982150479/498908718593125000000000000",
+          "value": 0.26708381469304093
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 0.0007834578378119669
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 16,
+      "M_B": 16,
+      "low_cost_probability": "1/10",
+      "delta": 0.22,
+      "excess_margin": 0.025,
+      "joint_count_states": 289,
+      "probabilities": {
+        "A_interior": {
+          "rational": "4073489905365027/5000000000000000",
+          "value": 0.8146979810730054
+        },
+        "population_over_given_A_interior": {
+          "rational": "251052991642/620864183107",
+          "value": 0.4043605646337203
+        },
+        "B_over_given_A_interior": {
+          "rational": "217549418406989447776161897/776080228883750000000000000",
+          "value": 0.28031820720377665
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "25909610560633427190472467/97010028610468750000000000",
+          "value": 0.26708177424284785
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 7.007675686866027e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 16,
+      "M_B": 16,
+      "low_cost_probability": "2/5",
+      "delta": 0.01,
+      "excess_margin": 0.025,
+      "joint_count_states": 289,
+      "probabilities": {
+        "A_interior": {
+          "rational": "152544778368/152587890625",
+          "value": 0.9997174595125248
+        },
+        "population_over_given_A_interior": {
+          "rational": "265900807/397252027",
+          "value": 0.6693504096330263
+        },
+        "B_over_given_A_interior": {
+          "rational": "25966163804238507672/60615848846435546875",
+          "value": 0.4283725180525195
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "124471281844224/12123169769287109375",
+          "value": 1.0267222534453001e-05
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 2.6472746123279087e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 16,
+      "M_B": 16,
+      "low_cost_probability": "2/5",
+      "delta": 0.1,
+      "excess_margin": 0.025,
+      "joint_count_states": 289,
+      "probabilities": {
+        "A_interior": {
+          "rational": "152543205504/152587890625",
+          "value": 0.9997071515910144
+        },
+        "population_over_given_A_interior": {
+          "rational": "28217299/44138659",
+          "value": 0.6392876367177354
+        },
+        "B_over_given_A_interior": {
+          "rational": "2885059887474307032/6735024871826171875",
+          "value": 0.42836662705479156
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "379966347779108472/6735024871826171875",
+          "value": 0.05641647284311844
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 1.1877952381618428e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 16,
+      "M_B": 16,
+      "low_cost_probability": "2/5",
+      "delta": 0.2,
+      "excess_margin": 0.025,
+      "joint_count_states": 289,
+      "probabilities": {
+        "A_interior": {
+          "rational": "152525510784/152587890625",
+          "value": 0.9995911874740224
+        },
+        "population_over_given_A_interior": {
+          "rational": "47468593/88267078",
+          "value": 0.5377836683344157
+        },
+        "B_over_given_A_interior": {
+          "rational": "2884278956859092952/6734243621826171875",
+          "value": 0.428300358411587
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "1413261923249683224/6734243621826171875",
+          "value": 0.20986201311000968
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 0.0007834578378119669
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 16,
+      "M_B": 16,
+      "low_cost_probability": "2/5",
+      "delta": 0.22,
+      "excess_margin": 0.025,
+      "joint_count_states": 289,
+      "probabilities": {
+        "A_interior": {
+          "rational": "152401647744/152587890625",
+          "value": 0.9987794386550785
+        },
+        "population_over_given_A_interior": {
+          "rational": "15798971/29398466",
+          "value": 0.537408006254476
+        },
+        "B_over_given_A_interior": {
+          "rational": "959605627267982664/2242924957275390625",
+          "value": 0.427836706776704
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "468964052027271432/2242924957275390625",
+          "value": 0.20908593063093334
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 7.007675686866027e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 16,
+      "M_B": 16,
+      "low_cost_probability": "4/5",
+      "delta": 0.01,
+      "excess_margin": 0.025,
+      "joint_count_states": 289,
+      "probabilities": {
+        "A_interior": {
+          "rational": "148292923328/152587890625",
+          "value": 0.9718525023223809
+        },
+        "population_over_given_A_interior": {
+          "rational": "1358954527/2317076927",
+          "value": 0.5864952135013858
+        },
+        "B_over_given_A_interior": {
+          "rational": "139823654434118819712/353557880706787109375",
+          "value": 0.3954759943537434
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "3292083601931239424/70711576141357421875",
+          "value": 0.04655650151751861
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 7.865701129596524e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 16,
+      "M_B": 16,
+      "low_cost_probability": "4/5",
+      "delta": 0.1,
+      "excess_margin": 0.025,
+      "joint_count_states": 289,
+      "probabilities": {
+        "A_interior": {
+          "rational": "131113054144/152587890625",
+          "value": 0.8592625116381184
+        },
+        "population_over_given_A_interior": {
+          "rational": "1090519040/2048641471",
+          "value": 0.532313269762955
+        },
+        "B_over_given_A_interior": {
+          "rational": "104628261957421490048/312597880706787109375",
+          "value": 0.33470560235679103
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "92926380481550104448/312597880706787109375",
+          "value": 0.2972713067390047
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 1.1877952381618428e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 16,
+      "M_B": 16,
+      "low_cost_probability": "4/5",
+      "delta": 0.2,
+      "excess_margin": 0.025,
+      "joint_count_states": 289,
+      "probabilities": {
+        "A_interior": {
+          "rational": "98900799424/152587890625",
+          "value": 0.6481562791051264
+        },
+        "population_over_given_A_interior": {
+          "rational": "83886080/220760713",
+          "value": 0.3799864516654283
+        },
+        "B_over_given_A_interior": {
+          "rational": "929658639358436992/3996574249267578125",
+          "value": 0.23261387913131065
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "7835325187291448448/33685411529541015625",
+          "value": 0.23260292309090902
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 0.0007834578378119669
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 16,
+      "M_B": 16,
+      "low_cost_probability": "4/5",
+      "delta": 0.22,
+      "excess_margin": 0.025,
+      "joint_count_states": 289,
+      "probabilities": {
+        "A_interior": {
+          "rational": "61319835584/152587890625",
+          "value": 0.4018656744833024
+        },
+        "population_over_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        },
+        "B_over_given_A_interior": {
+          "rational": "1108393840496699264/8599875335693359375",
+          "value": 0.1288848730046545
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "18840111882734313344/146197880706787109375",
+          "value": 0.12886720239481336
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 7.007675686866027e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 16,
+      "M_B": 16,
+      "low_cost_probability": "9/10",
+      "delta": 0.01,
+      "excess_margin": 0.025,
+      "joint_count_states": 289,
+      "probabilities": {
+        "A_interior": {
+          "rational": "4073489905574079/5000000000000000",
+          "value": 0.8146979811148158
+        },
+        "population_over_given_A_interior": {
+          "rational": "183014339639688/452609989508231",
+          "value": 0.4043532928615571
+        },
+        "B_over_given_A_interior": {
+          "rational": "79296763021175031654652354431/282881243442644375000000000000",
+          "value": 0.2803182072312011
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "1564913843346486409981406127/56576248688528875000000000000",
+          "value": 0.027660261675563878
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 7.865701129596524e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 16,
+      "M_B": 16,
+      "low_cost_probability": "9/10",
+      "delta": 0.1,
+      "excess_margin": 0.025,
+      "joint_count_states": 289,
+      "probabilities": {
+        "A_interior": {
+          "rational": "2426360848816887/5000000000000000",
+          "value": 0.4852721697633774
+        },
+        "population_over_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        },
+        "B_over_given_A_interior": {
+          "rational": "2973676182743512941196078503/21062160145979921875000000000",
+          "value": 0.14118571704579364
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "94123921660327164001233098241/673989124671357500000000000000",
+          "value": 0.13965198875608378
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 1.1877952381618428e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 16,
+      "M_B": 16,
+      "low_cost_probability": "9/10",
+      "delta": 0.2,
+      "excess_margin": 0.025,
+      "joint_count_states": 289,
+      "probabilities": {
+        "A_interior": {
+          "rational": "1053753301519227/5000000000000000",
+          "value": 0.2107506603038454
+        },
+        "population_over_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        },
+        "B_over_given_A_interior": {
+          "rational": "7401326294587380572015530803/146354625211003750000000000000",
+          "value": 0.050571181361140256
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "3700663041173050969210772793/73177312605501875000000000000",
+          "value": 0.05057117991095528
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 0.0007834578378119669
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 16,
+      "M_B": 16,
+      "low_cost_probability": "9/10",
+      "delta": 0.22,
+      "excess_margin": 0.025,
+      "joint_count_states": 289,
+      "probabilities": {
+        "A_interior": {
+          "rational": "342030869587107/5000000000000000",
+          "value": 0.0684061739174214
+        },
+        "population_over_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        },
+        "B_over_given_A_interior": {
+          "rational": "639352897409781281552998113/47504287442653750000000000000",
+          "value": 0.013458846176391882
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "1507907276340863533108731/112038413779843750000000000",
+          "value": 0.013458841708558206
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 7.007675686866027e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 32,
+      "M_B": 32,
+      "low_cost_probability": "1/100",
+      "delta": 0.01,
+      "excess_margin": 0.025,
+      "joint_count_states": 1089,
+      "probabilities": {
+        "A_interior": {
+          "rational": "1375098320210731788411561040101938425490759976340709084477521599/5000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.27501966404214634
+        },
+        "population_over_given_A_interior": {
+          "rational": "16/13889882022330624125369303435373115408997575518593021055328501",
+          "value": 1.1519176314296234e-60
+        },
+        "B_over_given_A_interior": {
+          "rational": "305587884004661577128272992220527433430860323868408441723398102650990971219017455307852805179077210506340209036133018669277/8681176263956640078355814647108197130623484699120638159580313125000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.03520120715362403
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "118918589728519162095830122996915850731531291004800043071930316997986494735650469330761996079665377933197705710196578669/8681176263956640078355814647108197130623484699120638159580313125000000000000000000000000000000000000000000000000000000000000",
+          "value": 1.3698442021302693e-05
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 3.261181095118998e-07
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 32,
+      "M_B": 32,
+      "low_cost_probability": "1/100",
+      "delta": 0.1,
+      "excess_margin": 0.025,
+      "joint_count_states": 1089,
+      "probabilities": {
+        "A_interior": {
+          "rational": "1375098320210731788411561040101938425490759976340709082068747847/5000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.27501966404214634
+        },
+        "population_over_given_A_interior": {
+          "rational": "17980/14315053424079200458177637445130949747446483525792586647",
+          "value": 1.2560204609335255e-51
+        },
+        "B_over_given_A_interior": {
+          "rational": "157470987811314644830239437647842280282088471630089507224680329687114649117475915981351735249425250826424679556205223/4473454195024750143180511701603421796077026101810183327187500000000000000000000000000000000000000000000000000000000000",
+          "value": 0.03520120715362403
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "1259636453205482206401101894661760704171733893923212768261382937420599124429627261922822614978407167159949882431322769/35787633560198001145444093612827374368616208814481466617500000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.03519753411710391
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 1.1877952381618428e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 32,
+      "M_B": 32,
+      "low_cost_probability": "1/100",
+      "delta": 0.2,
+      "excess_margin": 0.025,
+      "joint_count_states": 1089,
+      "probabilities": {
+        "A_interior": {
+          "rational": "275019664042146357682312208020387685098151995267949964411135711/1000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.27501966404214634
+        },
+        "population_over_given_A_interior": {
+          "rational": "18562552/162285633258275237880234867702059310812348893262395",
+          "value": 1.1438197964485228e-43
+        },
+        "B_over_given_A_interior": {
+          "rational": "7140812742977004379609311414837138173296986549183474070843721865023501013132279612075700579638011515339484601843/202857041572844047350293584627574138515436116577993750000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.03520120715362403
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "714080966157476047563373097131815057413900036510999301478987403202594262633396744384150166382835391256646016883/20285704157284404735029358462757413851543611657799375000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.03520119196360538
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 6.969264300968336e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 32,
+      "M_B": 32,
+      "low_cost_probability": "1/100",
+      "delta": 0.22,
+      "excess_margin": 0.025,
+      "joint_count_states": 1089,
+      "probabilities": {
+        "A_interior": {
+          "rational": "1375098320210731788411561040101938425490759975913168932282683059/5000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.27501966404214634
+        },
+        "population_over_given_A_interior": {
+          "rational": "58037642/1639248820790658968487220885879386977902514072849",
+          "value": 3.540502287627494e-41
+        },
+        "B_over_given_A_interior": {
+          "rational": "72129421646232367470801125402395335083807944766429157703752036121975694569790733220696924472675427612420561831/2049061025988323710609026107349233722378142591061250000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.03520120715362403
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "18032347630239294130388210311196561067733484319421461168691554926820355425812130684062514248383520497769395461/512265256497080927652256526837308430594535647765312500000000000000000000000000000000000000000000000000000000000",
+          "value": 0.03520119196360538
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 7.007675686866027e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 32,
+      "M_B": 32,
+      "low_cost_probability": "1/10",
+      "delta": 0.01,
+      "excess_margin": 0.025,
+      "joint_count_states": 1089,
+      "probabilities": {
+        "A_interior": {
+          "rational": "48283158089853743757671075455359/50000000000000000000000000000000",
+          "value": 0.9656631617970749
+        },
+        "population_over_given_A_interior": {
+          "rational": "3144272579228382107579451142684/5364795343317082639741230606151",
+          "value": 0.5860936677007069
+        },
+        "B_over_given_A_interior": {
+          "rational": "13291537205630764359149535092963835662850570057631588919991807/33529970895731766498382691288443750000000000000000000000000000",
+          "value": 0.3964076571066372
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "896565743119055167126075945640022370254525504396201254132139/33529970895731766498382691288443750000000000000000000000000000",
+          "value": 0.026739234158809976
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 3.261181095118998e-07
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 32,
+      "M_B": 32,
+      "low_cost_probability": "1/10",
+      "delta": 0.1,
+      "excess_margin": 0.025,
+      "joint_count_states": 1089,
+      "probabilities": {
+        "A_interior": {
+          "rational": "48283158089853743757671073627207/50000000000000000000000000000000",
+          "value": 0.9656631617970749
+        },
+        "population_over_given_A_interior": {
+          "rational": "4313131110052668359452883122/7359115697279948751359712487",
+          "value": 0.5860936677007094
+        },
+        "B_over_given_A_interior": {
+          "rational": "9116280662298192290226017741430842663493938481896678973603/22997236553999839847999101521875000000000000000000000000000",
+          "value": 0.3964076571066372
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "55708360205869703228740995879890538397131208203924732597249/183977892431998718783992812175000000000000000000000000000000",
+          "value": 0.30279920847805364
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 1.1877952381618428e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 32,
+      "M_B": 32,
+      "low_cost_probability": "1/10",
+      "delta": 0.2,
+      "excess_margin": 0.025,
+      "joint_count_states": 1089,
+      "probabilities": {
+        "A_interior": {
+          "rational": "9656631617970748751533002026943/10000000000000000000000000000000",
+          "value": 0.9656631617970749
+        },
+        "population_over_given_A_interior": {
+          "rational": "1183300716309197177848154/2018961782518504458534647",
+          "value": 0.5860936678222396
+        },
+        "B_over_given_A_interior": {
+          "rational": "50020744374750026283803724938311133848363171061625545763/126185111407406528658415437500000000000000000000000000000",
+          "value": 0.3964076571066372
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "4555764722243901639367062614487775122686978415402377823/12618511140740652865841543750000000000000000000000000000",
+          "value": 0.36103821373465916
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 6.969264300968336e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 32,
+      "M_B": 32,
+      "low_cost_probability": "1/10",
+      "delta": 0.22,
+      "excess_margin": 0.025,
+      "joint_count_states": 1089,
+      "probabilities": {
+        "A_interior": {
+          "rational": "48283158089853743757424216343379/50000000000000000000000000000000",
+          "value": 0.9656631617970749
+        },
+        "population_over_given_A_interior": {
+          "rational": "657389288191359992754554/1121645434732502476958099",
+          "value": 0.5860936690284293
+        },
+        "B_over_given_A_interior": {
+          "rational": "5557860486083336253688448123399137181048025541636419741/14020567934156280961976237500000000000000000000000000000",
+          "value": 0.3964076571066372
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "1265490240791480312992699520024406762664256868592883151/3505141983539070240494059375000000000000000000000000000",
+          "value": 0.3610382251944444
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 7.007675686866027e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 32,
+      "M_B": 32,
+      "low_cost_probability": "2/5",
+      "delta": 0.01,
+      "excess_margin": 0.025,
+      "joint_count_states": 1089,
+      "probabilities": {
+        "A_interior": {
+          "rational": "23283062512362479071488/23283064365386962890625",
+          "value": 0.9999999204132044
+        },
+        "population_over_given_A_interior": {
+          "rational": "16788455783151061051/30316487646305311291",
+          "value": 0.5537731144523623
+        },
+        "B_over_given_A_interior": {
+          "rational": "317132983444995465524633958701860049063472/705860733201385272922925651073455810546875",
+          "value": 0.4492854872471224
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "1199759921249958548946169144004116224/705860733201385272922925651073455810546875",
+          "value": 1.699711947154966e-06
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 3.261181095118998e-07
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 32,
+      "M_B": 32,
+      "low_cost_probability": "2/5",
+      "delta": 0.1,
+      "excess_margin": 0.025,
+      "joint_count_states": 1089,
+      "probabilities": {
+        "A_interior": {
+          "rational": "23283062435465384603904/23283064365386962890625",
+          "value": 0.9999999171104994
+        },
+        "population_over_given_A_interior": {
+          "rational": "734047216589593889/1122832872080699489",
+          "value": 0.6537457486699204
+        },
+        "B_over_given_A_interior": {
+          "rational": "11745665967175765121906404153895922363792/26142990032227232330478727817535400390625",
+          "value": 0.44928548542827496
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "405545365307787478233601715174249831952/26142990032227232330478727817535400390625",
+          "value": 0.015512585393172693
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 1.1877952381618428e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 32,
+      "M_B": 32,
+      "low_cost_probability": "2/5",
+      "delta": 0.2,
+      "excess_margin": 0.025,
+      "joint_count_states": 1089,
+      "probabilities": {
+        "A_interior": {
+          "rational": "4656611017143526341888/4656612873077392578125",
+          "value": 0.999999601441237
+        },
+        "population_over_given_A_interior": {
+          "rational": "583635059462777/1066317680566805",
+          "value": 0.5473369429198095
+        },
+        "B_over_given_A_interior": {
+          "rational": "145008119933824001120255377094156402832/322752861477631726302206516265869140625",
+          "value": 0.44928531158467744
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "9808901169194189553460408967024191824/64550572295526345260441303253173828125",
+          "value": 0.15195684283459082
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 6.969264300968336e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 32,
+      "M_B": 32,
+      "low_cost_probability": "2/5",
+      "delta": 0.22,
+      "excess_margin": 0.025,
+      "joint_count_states": 1089,
+      "probabilities": {
+        "A_interior": {
+          "rational": "23283010752664696697088/23283064365386962890625",
+          "value": 0.9999976973511122
+        },
+        "population_over_given_A_interior": {
+          "rational": "2529076459420343/4620701150871131",
+          "value": 0.5473360810065679
+        },
+        "B_over_given_A_interior": {
+          "rational": "48335835128152615264404905429673590832/107584082308950158767402172088623046875",
+          "value": 0.44928426297624746
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "19451198534607420926173738558205729328/107584082308950158767402172088623046875",
+          "value": 0.1807999670318258
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 7.007675686866027e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 32,
+      "M_B": 32,
+      "low_cost_probability": "4/5",
+      "delta": 0.01,
+      "excess_margin": 0.025,
+      "joint_count_states": 1089,
+      "probabilities": {
+        "A_interior": {
+          "rational": "23264617621313253339008/23283064365386962890625",
+          "value": 0.9992077183748573
+        },
+        "population_over_given_A_interior": {
+          "rational": "97258048702833042143/181754825166509791711",
+          "value": 0.5351057316565472
+        },
+        "B_over_given_A_interior": {
+          "rational": "1850061559605978381134108279500376914382592/4231809293071501695341430604457855224609375",
+          "value": 0.4371798045424632
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "56241347759296338732287790735630119174144/4231809293071501695341430604457855224609375",
+          "value": 0.013290142316048378
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 3.261181095118998e-07
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 32,
+      "M_B": 32,
+      "low_cost_probability": "4/5",
+      "delta": 0.1,
+      "excess_margin": 0.025,
+      "joint_count_states": 1089,
+      "probabilities": {
+        "A_interior": {
+          "rational": "21115571936726090575744/23283064365386962890625",
+          "value": 0.9069069090457395
+        },
+        "population_over_given_A_interior": {
+          "rational": "80468629291995758592/164965405755672582623",
+          "value": 0.48779093364081716
+        },
+        "B_over_given_A_interior": {
+          "rational": "1486848885940150780719885244731319151349504/3840900160271501695341430604457855224609375",
+          "value": 0.38710948577092147
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "1055340474768394668046107674049693384396544/3840900160271501695341430604457855224609375",
+          "value": 0.2747638393948245
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 1.1877952381618428e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 32,
+      "M_B": 32,
+      "low_cost_probability": "4/5",
+      "delta": 0.2,
+      "excess_margin": 0.025,
+      "joint_count_states": 1089,
+      "probabilities": {
+        "A_interior": {
+          "rational": "595868533635070319488/931322574615478515625",
+          "value": 0.6398089661695258
+        },
+        "population_over_given_A_interior": {
+          "rational": "31883796511922847744/116380572975599671775",
+          "value": 0.27396150144928055
+        },
+        "B_over_given_A_interior": {
+          "rational": "689657217817089864397543052710971437076224/2709696371471501695341430604457855224609375",
+          "value": 0.25451457406003436
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "133162572703850247380737066433723084227328/541939274294300339068286120891571044921875",
+          "value": 0.24571493342543071
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 6.969264300968336e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 32,
+      "M_B": 32,
+      "low_cost_probability": "4/5",
+      "delta": 0.22,
+      "excess_margin": 0.025,
+      "joint_count_states": 1089,
+      "probabilities": {
+        "A_interior": {
+          "rational": "10815587387350633475968/23283064365386962890625",
+          "value": 0.46452594115701057
+        },
+        "population_over_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        },
+        "B_over_given_A_interior": {
+          "rational": "344815230401882990822383345723055490060032/1967343885071501695341430604457855224609375",
+          "value": 0.17526942443483942
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "338471244567343532638362720657873968942848/1967343885071501695341430604457855224609375",
+          "value": 0.1720447793269462
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 7.007675686866027e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 32,
+      "M_B": 32,
+      "low_cost_probability": "9/10",
+      "delta": 0.01,
+      "excess_margin": 0.025,
+      "joint_count_states": 1089,
+      "probabilities": {
+        "A_interior": {
+          "rational": "48283158089853743757671075455359/50000000000000000000000000000000",
+          "value": 0.9656631617970749
+        },
+        "population_over_given_A_interior": {
+          "rational": "3144272579228382107578777218184/5364795343317082639741230606151",
+          "value": 0.5860936677007069
+        },
+        "B_over_given_A_interior": {
+          "rational": "13291537205630764359149535092963835662850570057631588919991807/33529970895731766498382691288443750000000000000000000000000000",
+          "value": 0.3964076571066372
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "1779668173600281636390909414525857255611915679471542398536619/33529970895731766498382691288443750000000000000000000000000000",
+          "value": 0.05307693761901912
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 3.261181095118998e-07
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 32,
+      "M_B": 32,
+      "low_cost_probability": "9/10",
+      "delta": 0.1,
+      "excess_margin": 0.025,
+      "joint_count_states": 1089,
+      "probabilities": {
+        "A_interior": {
+          "rational": "19984704876798304789462080491847/50000000000000000000000000000000",
+          "value": 0.3996940975359661
+        },
+        "population_over_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        },
+        "B_over_given_A_interior": {
+          "rational": "924795498621794100363738674353485689629616374033034030203227/6939133637777189163007666837446875000000000000000000000000000",
+          "value": 0.13327247274604062
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "6217546561180494526389881799392825091157107252301434428031321/55513069102217513304061334699575000000000000000000000000000000",
+          "value": 0.11200149193214269
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 1.1877952381618428e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 32,
+      "M_B": 32,
+      "low_cost_probability": "9/10",
+      "delta": 0.2,
+      "excess_margin": 0.025,
+      "joint_count_states": 1089,
+      "probabilities": {
+        "A_interior": {
+          "rational": "943986743120852960051427601599/10000000000000000000000000000000",
+          "value": 0.09439867431208529
+        },
+        "population_over_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        },
+        "B_over_given_A_interior": {
+          "rational": "167436170185310042762158936014558361836283186700101089551283/6555463493894812222579358344437500000000000000000000000000000",
+          "value": 0.025541469392857653
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "16731998863168426154667220384110929787343715721362990810703/655546349389481222257935834443750000000000000000000000000000",
+          "value": 0.02552374653409504
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 6.969264300968336e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 32,
+      "M_B": 32,
+      "low_cost_probability": "9/10",
+      "delta": 0.22,
+      "excess_margin": 0.025,
+      "joint_count_states": 1089,
+      "probabilities": {
+        "A_interior": {
+          "rational": "1792443355923216035204135339859/50000000000000000000000000000000",
+          "value": 0.03584886711846432
+        },
+        "population_over_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        },
+        "B_over_given_A_interior": {
+          "rational": "21676152275877769947901247116809468366933583850979529828149/2489504661004466715561299083137500000000000000000000000000000",
+          "value": 0.00870701413635107
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "5417411379875816076272204706043589185938008879800259897799/622376165251116678890324770784375000000000000000000000000000",
+          "value": 0.008704400461238736
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 7.007675686866027e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 64,
+      "M_B": 64,
+      "low_cost_probability": "1/100",
+      "delta": 0.01,
+      "excess_margin": 0.025,
+      "joint_count_states": 4225,
+      "probabilities": {
+        "A_interior": {
+          "rational": "23720175623721883255281072809457986015525992924718917204018316952620483002888386492974077400257109598668571652520506812021923199/50000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.4744035124744377
+        },
+        "population_over_given_A_interior": {
+          "rational": "99824/239597733572948315709909826358161474904302958835544618222407241945661444473620065585596741416738480794632036894146533454766901",
+          "value": 4.166316538616481e-121
+        },
+        "B_over_given_A_interior": {
+          "rational": "6683602534071086353183364066791548220780173218745040031335091339303355669721447568054251645273432040244610528594576635635503247066003825799142555864206498379110493503641875523348253601699360642249269528224779661787144274879442236135874322735807488427/65108079775257694486388539771239531223995369248789298430001967920016696867831539561303462341505021955063053503844166699664918750000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.10265396487105402
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "86317932993355838180768018615199486002319657571228275457153696004886457538798476063682702975957314970399944154903216621876193320874677082554162321215080521778610660688402923808042380269734481577819117470537053872658006459022358294838498181453556689/30560935404712795371161967647724677921467214137186813548776433921640490366533171630815910894992153162580616950783996614128431250000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.0028244532390865485
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 3.261181095118998e-07
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 64,
+      "M_B": 64,
+      "low_cost_probability": "1/100",
+      "delta": 0.1,
+      "excess_margin": 0.025,
+      "joint_count_states": 4225,
+      "probabilities": {
+        "A_interior": {
+          "rational": "23720175623721883255281072809457986015525992924718917204018316952620483002888386492974077400257109598668571617190782506636756839/50000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.4744035124744377
+        },
+        "population_over_given_A_interior": {
+          "rational": "45060680064956/84830159448179589779734442336125113837085780442206797341771839009324993618958076853369100248597117330394080845287",
+          "value": 5.311870254409027e-100
+        },
+        "B_over_given_A_interior": {
+          "rational": "27212975649997935097075591074171042161380090268700118132498655684558219121577786068776622812577287532124958147022913562240793155418075150894906640484742871643318381303525194733043121929793195509345703017186621705137334779410618796886076833/265094248275561218061670132300390980740893063881896241693036996904140605059243990166778438276865991657481502641521875000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.10265396487105402
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "217346430682653598121465563643465301267851893743348175866354123549807670158098820741580995962557992309669316834481439745244493335620891791737293471465128515202871166623542680813878743756792564787652964846320104506353099621673316618460668881/2120753986204489744493361058403127845927144511055169933544295975233124840473951921334227506214927933259852021132175000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.10248545191780503
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 1.1877952381618428e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 64,
+      "M_B": 64,
+      "low_cost_probability": "1/100",
+      "delta": 0.2,
+      "excess_margin": 0.025,
+      "joint_count_states": 4225,
+      "probabilities": {
+        "A_interior": {
+          "rational": "23720175623721883255281072809457986015525992924718917204018316952620483002888386492974077400253773887839843679503926197219512411/50000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.4744035124744377
+        },
+        "population_over_given_A_interior": {
+          "rational": "8625081310907267896/2973398072780389377648259322624524893993698291031467406515495482098593988628091984041731954353268776179",
+          "value": 2.9007489410397232e-84
+        },
+        "B_over_given_A_interior": {
+          "rational": "3815388766385722847028719625326971174987627353891640071722080336290904322822440229301866755884004190362221020820635392728667782675068240650520144286430281420018639628207530875170952868964627209708011641739810725825131986122525659/37167475909754867220603241532806561174921228637893342581443693526232424857851149800521649429415859702237500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.10265396487105402
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "1907693686494372985782035484620013883056033026039270473653000358886385477716574455978402536221341981170814666229859492791411669854162935006388674780095706152353931683594306995035801014435981012926208944390740116405786117855714871/18583737954877433610301620766403280587460614318946671290721846763116212428925574900260824714707929851118750000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.10265392738136868
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 9.634620630749602e-07
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 64,
+      "M_B": 64,
+      "low_cost_probability": "1/100",
+      "delta": 0.22,
+      "excess_margin": 0.025,
+      "joint_count_states": 4225,
+      "probabilities": {
+        "A_interior": {
+          "rational": "23720175623721883255281072809457986015525992924718917204018316952620483002888386492974077398798234773711584590201650692085514483/50000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.4744035124744377
+        },
+        "population_over_given_A_interior": {
+          "rational": "26421410838343813786/30034323967478680582305649723480049434279780717489569762782782647460545339677696808502342971422347513",
+          "value": 8.797071932417407e-82
+        },
+        "B_over_given_A_interior": {
+          "rational": "1541571218741706200819684697101806535348536304602682857261446600521577504170682920930047173657385814610448816466406964622519108542740818563031171499226227170067180958678814740058853939201726433764375411385671702529431345993207/15017161983739340291152824861740024717139890358744784881391391323730272669838848404251171485711173756500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.10265396487105402
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "9634816598456429221121391336464711933315556399017281263023712071374083741658859545466447896779702522522797765454259216682900443683569112185312393714518257246928136750549261756021168491383700887503351434162910360212781060919549/93857262398370876819705155385875154482124314742154905508696195773314204186492802526569821785694835978125000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.10265392738136868
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 3.858260777755973e-06
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 64,
+      "M_B": 64,
+      "low_cost_probability": "1/10",
+      "delta": 0.01,
+      "excess_margin": 0.025,
+      "joint_count_states": 4225,
+      "probabilities": {
+        "A_interior": {
+          "rational": "4994104907711130708414239563569293740667160894203862079445451519/5000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.9988209815422261
+        },
+        "population_over_given_A_interior": {
+          "rational": "298811013928075951220910255551698794232155762832966530558247100/554900545301236745379359951507699304518573432689318008827272391",
+          "value": 0.5384947202851667
+        },
+        "B_over_given_A_interior": {
+          "rational": "152688455172338400690629312858445920747304397513417694654331637914446653837198773997399827520651471552858633876620443160923391/346812840813272965862099969692312065324108395430823755517045244375000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.44026182771746675
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "4506179605300374884180505893661084002209271529799995746697701777032878885494099723952893704683829586056660558508368434025251/346812840813272965862099969692312065324108395430823755517045244375000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.012993116387309721
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 3.261181095118998e-07
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 64,
+      "M_B": 64,
+      "low_cost_probability": "1/10",
+      "delta": 0.1,
+      "excess_margin": 0.025,
+      "joint_count_states": 4225,
+      "probabilities": {
+        "A_interior": {
+          "rational": "4994104907711130708414239563569293740667160894203841930009375399/5000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.9988209815422261
+        },
+        "population_over_given_A_interior": {
+          "rational": "187421879962890801437920832739366406862461118522415790166/348047757763788608317988231686866026845609975324520671157",
+          "value": 0.5384947202851667
+        },
+        "B_over_given_A_interior": {
+          "rational": "47885044364391155584730733000291007765460448577050038492105542286425924626293889616825065113372515518212053581814397103/108764924301183940099371322402145633389253117288912709736562500000000000000000000000000000000000000000000000000000000000",
+          "value": 0.44026182771746675
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "236153958196543606185215803710416137073849674349175436069111974719988885469195554274471408675820850118298702106045937491/870119394409471520794970579217165067114024938311301677892500000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.27140408513341485
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 1.1877952381618428e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 64,
+      "M_B": 64,
+      "low_cost_probability": "1/10",
+      "delta": 0.2,
+      "excess_margin": 0.025,
+      "joint_count_states": 4225,
+      "probabilities": {
+        "A_interior": {
+          "rational": "4994104907711130708414239563569293740667148957283198483947730011/5000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.9988209815422261
+        },
+        "population_over_given_A_interior": {
+          "rational": "1058001998130878884136506181244248405916221963768866/1964739779752344709862364204230757658021920458263459",
+          "value": 0.5384947202851667
+        },
+        "B_over_given_A_interior": {
+          "rational": "1081249908028725422044533252051482842282628301092222928120680360982666470601281225283246505231537337075510157212139/2455924724690430887327955255288447072527400572829323750000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.44026182771746675
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "421488538832214692418078524623778122020395232930656879797135124257627601491610558586043447233207917897569886498631/1227962362345215443663977627644223536263700286414661875000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.34324222936868987
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 9.634620630749602e-07
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 64,
+      "M_B": 64,
+      "low_cost_probability": "1/10",
+      "delta": 0.22,
+      "excess_margin": 0.025,
+      "joint_count_states": 4225,
+      "probabilities": {
+        "A_interior": {
+          "rational": "4994104907711130708414239563569293740666685177665054388380637043/5000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.9988209815422261
+        },
+        "population_over_given_A_interior": {
+          "rational": "117555777570097655294158328883019995242659752381178/218304419972482745540262689358973073113526444654563",
+          "value": 0.5384947202851667
+        },
+        "B_over_given_A_interior": {
+          "rational": "4805555146794335209086814453562145965699557775671206284028692920743399759766312650830957487868464485546534256813/10915220998624137277013134467948653655676322232728150000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.44026182771746675
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "23416028364201877485176150581949158346134016178163005840591658167168807375217381540165040150727136596621340578639/68220131241400857981332090424679085347977013954550937500000000000000000000000000000000000000000000000000000000000",
+          "value": 0.3432422063414524
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 3.858260777755973e-06
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 64,
+      "M_B": 64,
+      "low_cost_probability": "2/5",
+      "delta": 0.01,
+      "excess_margin": 0.025,
+      "joint_count_states": 4225,
+      "probabilities": {
+        "A_interior": {
+          "rational": "542101086242748783319906089475742124154249728/542101086242752217003726400434970855712890625",
+          "value": 0.9999999999999937
+        },
+        "population_over_given_A_interior": {
+          "rational": "4378709041308993778524944820694393576753/8207683597425338894741795201607045242161",
+          "value": 0.5334890154248328
+        },
+        "B_over_given_A_interior": {
+          "rational": "88788729430450541966821656222017560932870856038920152853097091352719816953581272768608/191323950329147145565400605189678354195352625970183435555327378096990287303924560546875",
+          "value": 0.46407535113978915
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "15947025876661433193738072238475787397172630046823832140870168098743166303168/191323950329147145565400605189678354195352625970183435555327378096990287303924560546875",
+          "value": 8.335091267573515e-11
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 3.261181095118998e-07
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 64,
+      "M_B": 64,
+      "low_cost_probability": "2/5",
+      "delta": 0.1,
+      "excess_margin": 0.025,
+      "joint_count_states": 4225,
+      "probabilities": {
+        "A_interior": {
+          "rational": "542101086242748766436239726738640801884758528/542101086242752217003726400434970855712890625",
+          "value": 0.9999999999999937
+        },
+        "population_over_given_A_interior": {
+          "rational": "13018226845259357285664632205724301095/23053785008118725029846946595388503847",
+          "value": 0.5646893488715541
+        },
+        "B_over_given_A_interior": {
+          "rational": "40598413091198233199845735262428202027795660498688215253852930166175450748447427872/87482373264356259536644523084843783354070702318328045521411695517599582672119140625",
+          "value": 0.46407535113978915
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "125924741693066202140994055932162649968948644557213208409446432716657234251844128/87482373264356259536644523084843783354070702318328045521411695517599582672119140625",
+          "value": 0.00143942987591962
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 1.1877952381618428e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 64,
+      "M_B": 64,
+      "low_cost_probability": "2/5",
+      "delta": 0.2,
+      "excess_margin": 0.025,
+      "joint_count_states": 4225,
+      "probabilities": {
+        "A_interior": {
+          "rational": "542101086241379340422019989524305868351037952/542101086242752217003726400434970855712890625",
+          "value": 0.9999999999974675
+        },
+        "population_over_given_A_interior": {
+          "rational": "112324667235436291317028762291893241/221366934233776974983897615067055609",
+          "value": 0.5074139352574427
+        },
+        "B_over_given_A_interior": {
+          "rational": "55690552936868642015681482225726850061591213720128300767561707035051713904181792/120003255506358390077133188441572405149616875608131749686435796320438385009765625",
+          "value": 0.46407535113843534
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "9517396835091467431389506323216859712459290605115244543627425622613230522049056/120003255506358390077133188441572405149616875608131749686435796320438385009765625",
+          "value": 0.0793094886878897
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 9.634620630749602e-07
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 64,
+      "M_B": 64,
+      "low_cost_probability": "2/5",
+      "delta": 0.22,
+      "excess_margin": 0.025,
+      "joint_count_states": 4225,
+      "probabilities": {
+        "A_interior": {
+          "rational": "542101086233518909196518834281800457626804736/542101086242752217003726400434970855712890625",
+          "value": 0.9999999999829675
+        },
+        "population_over_given_A_interior": {
+          "rational": "37410007391557592070895737601695059/73788978076855722845262767972964179",
+          "value": 0.5069863869451179
+        },
+        "B_over_given_A_interior": {
+          "rational": "742540705801714699380827620068017372690423940469986294205838082154154648990304/1600043406728244673533121874533465401994891674775089995819143950939178466796875",
+          "value": 0.46407535113066445
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "4648467609502055336420831872153917717739218411051194025223362241263654629837664/40001085168206116838328046863336635049872291869377249895478598773479461669921875",
+          "value": 0.11620853759229452
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 3.858260777755973e-06
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 64,
+      "M_B": 64,
+      "low_cost_probability": "4/5",
+      "delta": 0.01,
+      "excess_margin": 0.025,
+      "joint_count_states": 4225,
+      "probabilities": {
+        "A_interior": {
+          "rational": "542100745960385296065262937060363423944679168/542101086242752217003726400434970855712890625",
+          "value": 0.9999993722898265
+        },
+        "population_over_given_A_interior": {
+          "rational": "1006272910145802963060721043570111250197023/2117581038907755062754933347892044624783903",
+          "value": 0.4751992446366241
+        },
+        "B_over_given_A_interior": {
+          "rational": "523358596741550296983420079733568726526640096428159309431442007838285173957289077104128/1147942981398949765221359274631099294744790580667659352087639490491710603237152099609375",
+          "value": 0.45590992342124453
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "925854750284530880079644451170410077952562102275785878931007313061682525365315104768/1147942981398949765221359274631099294744790580667659352087639490491710603237152099609375",
+          "value": 0.0008065337436500815
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 3.261181095118998e-07
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 64,
+      "M_B": 64,
+      "low_cost_probability": "4/5",
+      "delta": 0.1,
+      "excess_margin": 0.025,
+      "joint_count_states": 4225,
+      "probabilities": {
+        "A_interior": {
+          "rational": "532224036968225099314079760041585748803723008/542101086242752217003726400434970855712890625",
+          "value": 0.9817800599829379
+        },
+        "population_over_given_A_interior": {
+          "rational": "967692015645177194501411758339336869773313/2079000144407129294195624062662444331264543",
+          "value": 0.46546029265483047
+        },
+        "B_over_given_A_interior": {
+          "rational": "502724194978334236330709754510862677743765714871983122657288901633198984888681173343744/1127028236581943510731759274631099294744790580667659352087639490491710603237152099609375",
+          "value": 0.4460617566273215
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "295378399421408725065404211092872401548288111698779037076351722253757477174043783650816/1127028236581943510731759274631099294744790580667659352087639490491710603237152099609375",
+          "value": 0.26208606832889453
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 1.1877952381618428e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 64,
+      "M_B": 64,
+      "low_cost_probability": "4/5",
+      "delta": 0.2,
+      "excess_margin": 0.025,
+      "joint_count_states": 4225,
+      "probabilities": {
+        "A_interior": {
+          "rational": "351106668796776770956360649420425961707020032/542101086242752217003726400434970855712890625",
+          "value": 0.6476774861866844
+        },
+        "population_over_given_A_interior": {
+          "rational": "260202296225457161854071482475431451426816/1371510424987409261548283786798538912918047",
+          "value": 0.18971951760982486
+        },
+        "B_over_given_A_interior": {
+          "rational": "205930976090434668850660285881284399534055769884411165709706126458938064698465975000576/743497291178933293321199274631099294744790580667659352087639490491710603237152099609375",
+          "value": 0.27697609464574957
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "145443164445068566246785094580055995362453626601146199566885025699799912094429427260928/743497291178933293321199274631099294744790580667659352087639490491710603237152099609375",
+          "value": 0.19562030174238468
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 9.634620630749602e-07
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 64,
+      "M_B": 64,
+      "low_cost_probability": "4/5",
+      "delta": 0.22,
+      "excess_margin": 0.025,
+      "joint_count_states": 4225,
+      "probabilities": {
+        "A_interior": {
+          "rational": "284494880963059737521718349906715510141755136/542101086242752217003726400434970855712890625",
+          "value": 0.5248004259406026
+        },
+        "population_over_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        },
+        "B_over_given_A_interior": {
+          "rational": "5276190191978337021536338493375280460212614818480400306051087300384878621064811154944/24097653750090183230217570985243971789791623226706374083505579619668424129486083984375",
+          "value": 0.21895036947149227
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "89306618215393692728163202137236645858978396958119972910318406780063097954838578454016/602441343752254580755439274631099294744790580667659352087639490491710603237152099609375",
+          "value": 0.14824118421082297
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 3.858260777755973e-06
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 64,
+      "M_B": 64,
+      "low_cost_probability": "9/10",
+      "delta": 0.01,
+      "excess_margin": 0.025,
+      "joint_count_states": 4225,
+      "probabilities": {
+        "A_interior": {
+          "rational": "4994104907711130708414239563569293740667160894203862079445451519/5000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.9988209815422261
+        },
+        "population_over_given_A_interior": {
+          "rational": "298811013928075951220910255551698794232155732887534709943682696/554900545301236745379359951507699304518573432689318008827272391",
+          "value": 0.5384947202851667
+        },
+        "B_over_given_A_interior": {
+          "rational": "152688455172338400690629312858445920747304397513417694654331637914446653837198773997399827520651471552858633876620443160923391/346812840813272965862099969692312065324108395430823755517045244375000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.44026182771746675
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "6962588407796944568957114654918487207702349092472642346996079506067121171871282964748576435886662003197014442441792479085411/346812840813272965862099969692312065324108395430823755517045244375000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.020075924499997573
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 3.261181095118998e-07
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 64,
+      "M_B": 64,
+      "low_cost_probability": "9/10",
+      "delta": 0.1,
+      "excess_margin": 0.025,
+      "joint_count_states": 4225,
+      "probabilities": {
+        "A_interior": {
+          "rational": "2304805782358447147426047263604004592577759298216049689967575719/5000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.46096115647168945
+        },
+        "population_over_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        },
+        "B_over_given_A_interior": {
+          "rational": "2029744263289539909934592041181538402145104845600499706448739133667892168500881279536986159430568263226269078395989252464027/11432568364873249739216504283750022780643647312579611557378847812500000000000000000000000000000000000000000000000000000000000",
+          "value": 0.1775405314457565
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "60625356110156438497893051434582570559962190361617584534550734910274218929368088664515790594981316422241724150286572278430313/640223828432901985396124239890001275716044249504458247213215477500000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.0946940014065881
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 1.1877952381618428e-05
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 64,
+      "M_B": 64,
+      "low_cost_probability": "9/10",
+      "delta": 0.2,
+      "excess_margin": 0.025,
+      "joint_count_states": 4225,
+      "probabilities": {
+        "A_interior": {
+          "rational": "118150544432630726058528936609238199962249387180861315322631771/5000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.023630108886526145
+        },
+        "population_over_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        },
+        "B_over_given_A_interior": {
+          "rational": "113284743864658154085733252903200064161460137469247240542765121435660202932624544234737074304253318720686384195754811894539/16409797837865378619240130084616416661423525997341849350365523750000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.006903481991914318
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "21524237212842464494700315707374442459042077694851128705507351584153866271390092178909936452815845500169897128608245926951/8204898918932689309620065042308208330711762998670924675182761875000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.0026233397175894012
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 9.634620630749602e-07
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 64,
+      "M_B": 64,
+      "low_cost_probability": "9/10",
+      "delta": 0.22,
+      "excess_margin": 0.025,
+      "joint_count_states": 4225,
+      "probabilities": {
+        "A_interior": {
+          "rational": "49599821968519612927330627116145610846558678589248438144262003/5000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.009919964393703922
+        },
+        "population_over_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        },
+        "B_over_given_A_interior": {
+          "rational": "753496832327093583153830857255453639725163832726331787998498023712236053999729028606801193478833725269322209200198024309/275554566491775627374059039534142282480881547718046878579233350000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.0027344741258337408
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "1654006261807644606482640174816367254451307369085955900100679126550479672374991676014783926579830175023272450983609945991/1722216040573597671087868997088389265505509673237792991120208437500000000000000000000000000000000000000000000000000000000000",
+          "value": 0.0009603941798479387
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 3.858260777755973e-06
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 128,
+      "M_B": 128,
+      "low_cost_probability": "1/100",
+      "delta": 0.01,
+      "excess_margin": 0.025,
+      "joint_count_states": 16641,
+      "probabilities": {
+        "A_interior": {
+          "rational": "3618741661503956984418892373950313031124088250589668156980522809022409289669282500485298501447621201979284532510339284761031504683554516521583716903722523617940337192847315276586789552278980258807598438115751729436559230653867498450186317276698770647360063/5000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.7237483323007914
+        },
+        "population_over_given_A_interior": {
+          "rational": "182212974894845306440985486055700286217049284730297027933135126847633163511795683534541199995779121844556760172561830477603261881651966955791239851142294258680712686826992138090311272410144220361586892206612372714101960814455090851764406011583336236112/369221677533308538355156858886880219480062060054042256604481461995960543788315733137975563865689338024618358586913507270791909466743650292988849801420520724205727700525182662645320839942758928559085648210973546519391820289140648755248068286572673262663",
+          "value": 0.4935056254339437
+        },
+        "B_over_given_A_interior": {
+          "rational": "53136168711539336714035003484464158100020879911885769593995795683278371351369172154539082123404148257524523841210383190188707511446151936199021485591737590607476725662826453428066740791568585088255487005342651679790697150460857081482297541215765913236667287637740380914742676715007514407817957130877131602788670122311204653590631146751496388799662531455264466916961853029889268036945104215877644566195262357082334680321016506740543292011723775996188100985282378568246426099801660859401846884625776083056023/230763548458317836471973036804300137175038787533776410377800913747475339867697333211234727416055836265386474116820942044244943416714781433118031125887825452628579812828239164153325524964224330349428530131858466574619887680712905472030042679107920789164375000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.23026240091440253
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "918292680865069431144054065995774036736778321520189404548727842554116259214274820466321366081937815357804649331444601383980311859261413244850766848809830244513466405200563310377396262660144730986398972454138052923933132478411929839838863250164808088482929806487160801381121874586029935206481470590751094522788005497025876171404663179171464769608788901686888146499219239134059884617965604587874538835519627051369997859093571323789260041868343992523954579979043984802316892147390536311344924034151229539767/46152709691663567294394607360860027435007757506755282075560182749495067973539466642246945483211167253077294823364188408848988683342956286623606225177565090525715962565647832830665104992844866069885706026371693314923977536142581094406008535821584157832875000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.019896831345331344
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 1.3355783909894947e-07
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 128,
+      "M_B": 128,
+      "low_cost_probability": "1/100",
+      "delta": 0.1,
+      "excess_margin": 0.025,
+      "joint_count_states": 16641,
+      "probabilities": {
+        "A_interior": {
+          "rational": "3618741661503956984418892373950313031124088250589668156980522809022409289669282500485298501447621201979284532510339284761031504683554516521583716903722523617940337192847315276586789552278980258807598438115751729436548704545945085968008180520396345899635687/5000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.7237483323007914
+        },
+        "population_over_given_A_interior": {
+          "rational": "616706063164400117487015986400380167545966828920934546209016753602926728306872557708744562550548907506513726617289083069260744890928252634015843291714519400243145328248730714196973522761171079156807221617901813249204792948866708/1249643431363371457502261017495836070102417882642740217119332278824793518695960849832091633689680165711457494961146279926039606156837963572182622348613151771941123235525005031794576191187880721426978179482906783674732620742842461",
+          "value": 0.4935056254339437
+        },
+        "B_over_given_A_interior": {
+          "rational": "89920592747700717096545065708917936430381879384257522536422553692364701665876659728464625907152520684387990035608029303830950264661345890861509623425009456562959016197600365191556006493472173030777496090117619279196075089255685588230519035800426360011061842950595520294805508594802687280564991914075065175180218535593917520318999792778553243630288482546368016290839983481729945461935233573242005938622117503898330602097676791863946535528916221623003534873330524897729590349391275307/390513572301053580469456567967448771907005588325856317849791337132747974592487765572528635528025051784830467175358212476887376924011863616307069483941609928731601011101564072435805059746212725445930681088408369898353943982138269062500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.23026240091440253
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "24768686216130063662289600503060009902177222723102883034989087662378534383691411555723181745626032478664033161242263037498215414767107939805498712760688498738327119364028411416499322443799791973747107224172559046248158816068258347597194907545655848887678471690625011076595107295411224050297538865737786268200033655367469782673713747883056704873338676265599922773296879561809018698263688379929440192058323504614604398452908074615759386644640890408773655864514702282006747543069224519/107727882014083746336401811853089316388139472641615535958563127484895992991031107744145830490489669457884266806995368959141345358348100307946777788673547566546648554786638364809877257861024200123015360300250584799545915581279522500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.22991899360735546
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 1.4045965057163379e-06
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 128,
+      "M_B": 128,
+      "low_cost_probability": "1/100",
+      "delta": 0.2,
+      "excess_margin": 0.025,
+      "joint_count_states": 16641,
+      "probabilities": {
+        "A_interior": {
+          "rational": "3618741661503956984418892373950313031124088250589668156980522809022409289669282500485298501447621201979284532510339284761031504683554516521583716903722523617940337192847315276586789552224125681571534316487952126094390296726888202033560280853544639565130587/5000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.7237483323007914
+        },
+        "population_over_given_A_interior": {
+          "rational": "22959891051641103218079793129198354573090355604083783036606644542886440675851860844689365266827354501612057848035190508387285939611868390878819133307988645986933755884297822467380907225967869812984753429864/46524071597871403844022074601953073046901386657923050708551910934266219630842283832816629423259080914783943987328450587479484944472187019473899737081391284654887125217176840628014314130547696369073725651913",
+          "value": 0.4935056254339437
+        },
+        "B_over_given_A_interior": {
+          "rational": "13390930533049291188499295972464106304978058587305547281906381271052949772180711593145455698774894395989564807244570775405270761957475836949718115519996481458117576609967834086774445206689612310721108153697439292554335458074791393317482182936927007445440539814051225988439103340956135552356417764892431557083640572831483100138504624525146485682978310068200606924502650402941302346787719826970813706033737533686797979545819012133312651980536083499272967112625249/58155089497339254805027593252441341308626733322403813385689888667832774538552854791020786779073851143479929984160563234349356180590233774342374671351739105818608906521471050785017892663184620461342157064891250000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.23026240091440253
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "6695446861957862797062339061896032630979360809784141029031157585386765465978493273930339263054327671869704218688354032346298994916123047745020422610630186326272381414805077211242194624555832856307546092692908778105165454958002584870547970273497350138860498902506063051959097257566592532279069701215973721788842034260522742895765625669966504599788430862119828554471604465513845485105903502970866509618710926582460435763079983257501661024930778424247261756928037/29077544748669627402513796626220670654313366661201906692844944333916387269276427395510393389536925571739964992080281617174678090295116887171187335675869552909304453260735525392508946331592310230671078532445625000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.23026176796664363
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 9.634620630749602e-07
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 128,
+      "M_B": 128,
+      "low_cost_probability": "1/100",
+      "delta": 0.22,
+      "excess_margin": 0.025,
+      "joint_count_states": 16641,
+      "probabilities": {
+        "A_interior": {
+          "rational": "3618741661503956984418892373950313031124088250589668156980522809022409289669282500485298501447621201979284532510339284761031504683554516521583716903722523617940337192847315276586779765099845494032736904908259169046638269503251847151350986645079140112111027/5000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.7237483323007914
+        },
+        "population_over_given_A_interior": {
+          "rational": "780868994716222943851980856688037090538052430163037208332709061758543028801546129466019292821390827521411347414726065652732236153177172087161824756248976158451643012505252083941780930666232867759080958/1582289956734734681631876835763461995269237379108358014779169164175975908269301902282645628788187631016697071296413651242372715181178349810356077171764489496136010788599015087848661303375275207116018691",
+          "value": 0.4935056254339437
+        },
+        "B_over_given_A_interior": {
+          "rational": "455427355475607631483158044160939574362413991337807274152514412510728489343968696838603397570822514572987953856564662633243912592506745466439414873312127383536291419581941777600052082184536446384749132282221401313359214782291974205072693156672174024961231430016836089704177244788304558669532170015428896147911890053690245673975242455827907378594254679138361728415353473700742224371109891966969775129327166252185921002463659740219439527350038750663913152693/1977862445918418352039846044704327494086546723885447518473961455219969885336627377853307035985234538770871339120517064052965893976472937262945096464705611870170013485748768859810826629219094008895023363750000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.23026240091440253
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "113856525898001271929094634253283459217098014061649179470222157970200049311618650957142690089384870973772982805611492767572458534168233046146565208050909259706463352390729727967344616554852338164982682575067871294071071060623780535197373394538436284001956802566205557310471677872075610497227458910286666280898655123819587812512480815081535670740988005467484871182634462623684337784987977762783261308209045099676141908687501347546063277891706261175641331367/494465611479604588009961511176081873521636680971361879618490363804992471334156844463326758996308634692717834780129266013241473494118234315736274116176402967542503371437192214952706657304773502223755840937500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.23026176796664363
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 5.982060558018532e-07
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 128,
+      "M_B": 128,
+      "low_cost_probability": "1/10",
+      "delta": 0.01,
+      "excess_margin": 0.025,
+      "joint_count_states": 16641,
+      "probabilities": {
+        "A_interior": {
+          "rational": "49999930495773811427633617530106605169348442890574595735431004197587784981963685116782029499115422945195239094167229725550281663/50000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.9999986099154762
+        },
+        "population_over_given_A_interior": {
+          "rational": "3852268209635401927305789061873852610650048301245191713608275394448656485649751058243650138966217165916073890109057486538124/8016663539485940584837841515168607530759731103186563369477473817153725345833523347247399310424149903029539697637843470506699",
+          "value": 0.48053260445085666
+        },
+        "B_over_given_A_interior": {
+          "rational": "252610013480212690869755130967648451409749216027147563679388966906044926963325367164780309714768586434778053606808326336618681256307099868418505927301366516379102610334833044065954699649530550479277575811788120346297548274382342144727683990994104396089/551145618339658415207601604167841767739731513344076231651576324929318617526054730123258702591660305833280854212601738597335556250000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.45833624558461955
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "540035954427601590644278956443441952331297543108152888008103028310318294762688604214036389125888589793609564526370766945547463165948159520435811533530632053115269787583329341580237395387776932873981531159933099316735997364252544392458002269873948111/771603865675521781290642245834978474835624118681706724312206854901046064536476622172562183628324428166593195897642434036269778750000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.0006998875698410509
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 1.3355783909894947e-07
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 128,
+      "M_B": 128,
+      "low_cost_probability": "1/10",
+      "delta": 0.1,
+      "excess_margin": 0.025,
+      "joint_count_states": 16641,
+      "probabilities": {
+        "A_interior": {
+          "rational": "49999930495773811427633617530106605169348442890574595735431004197587784981963685116782029499115422941806189901959571475011895527/50000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.9999986099154762
+        },
+        "population_over_given_A_interior": {
+          "rational": "3150782200450350939184414733256356255755962430816801697700209874951727988937828862754268633939518411094790181792246/6556854147391317564613063845507520254242745498634163933570544122251713900363698176168127181893289846935948346868421",
+          "value": 0.48053260445085666
+        },
+        "B_over_given_A_interior": {
+          "rational": "9391387227378994800894805761143576600615547601186339882181992003782258734071106161297489751287831265648760636152599599772924461178601027074475212797593501894491406621064043687621284840990435174269005648799964352489180231228024574524098716067/20490169210597867389415824517211000794508579683231762292407950382036605938636556800525397443416530771674838583963815625000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.45833624558461955
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "31501476846860342387383454837435287633079880574324436448573176405197986345298810402010766552874584261385227039483985241372190605221511009081754597204732547904002204048710075639941511279345889250266702076337234744656296258615503812642569160931/163921353684782939115326596137688006356068637465854098339263603056292847509092454404203179547332246173398708671710525000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.19217433323200203
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 1.4045965057163379e-06
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 128,
+      "M_B": 128,
+      "low_cost_probability": "1/10",
+      "delta": 0.2,
+      "excess_margin": 0.025,
+      "joint_count_states": 16641,
+      "probabilities": {
+        "A_interior": {
+          "rational": "49999930495773811427633617530106605169348442890574595735431004197587784981963685054147594224148497503822917762176031221836718427/50000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.9999986099154762
+        },
+        "population_over_given_A_interior": {
+          "rational": "33467981851774006904327268656446939774850702131574225006726022889703882495233683340161206288010211723298/69647681638627972060468693244027845984036324648357669096094799134370788037759427037053842291759294072323",
+          "value": 0.48053260445085666
+        },
+        "B_over_given_A_interior": {
+          "rational": "399025711449019873062281666570331502393068119345599580565647729539556892875136147781001727121618047336028493617099159115916465430374950381688786487917528786488453202349098134048461945282023216288635991793195008739886004486051955659/870596020482849650755858665550348074800454058104470863701184989179634850471992837963173028646991175904037500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.45833624558461955
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "126673266267608340791177970361027720935656016797894390593457998887176829666273329286898996537833774108183806622307258313546960200251762382220027467337159079110617662076350575112655240872486088932024609000325597538704004329415609367/435298010241424825377929332775174037400227029052235431850592494589817425235996418981586514323495587952018750000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.291003549952716
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 9.634620630749602e-07
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 128,
+      "M_B": 128,
+      "low_cost_probability": "1/10",
+      "delta": 0.22,
+      "excess_margin": 0.025,
+      "joint_count_states": 16641,
+      "probabilities": {
+        "A_interior": {
+          "rational": "49999930495773811427633617530106605169348442890574595735431004197587784981963592534862347390798908779162924633520412207527298867/50000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.9999986099154762
+        },
+        "population_over_given_A_interior": {
+          "rational": "413184961133012430917620600696876116322143771197069766413922483235388526125445605798233982458030207018/859847921464542864944057941284294394864645983313057643161664186844083802935299977306175416037135766443",
+          "value": 0.48053260445085666
+        },
+        "B_over_given_A_interior": {
+          "rational": "4926243351222467568670144031732487683865038510439500994637626290611813492285611565957662356875204330697683264941330597437412365723562557149305637483735571041512275459485078187207045130697853527085789415401264318263253293748356269/10748099018306785811800724266053679935808074791413220539520802335551047536691249716327192700464197080537500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.45833624558461955
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "783410169426027698675370278910282776101936690767407308040461684995418000266697978055189506804166814568686801051778879826661631953866036358583107974739406786944152608434235348886679786840358820886024490970644508530424959503903711/2687024754576696452950181066513419983952018697853305134880200583887761884172812429081798175116049270134375000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.29155301531617006
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 5.982060558018532e-07
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 128,
+      "M_B": 128,
+      "low_cost_probability": "2/5",
+      "delta": 0.01,
+      "excess_margin": 0.025,
+      "joint_count_states": 16641,
+      "probabilities": {
+        "A_interior": {
+          "rational": "293873587705571876992184134293771234876927806021435333018959666780477671972171620838982656/293873587705571876992184134305561419454666389193021880377187926569604314863681793212890625",
+          "value": 1.0
+        },
+        "population_over_given_A_interior": {
+          "rational": "16984636592926683054000785444940799060550099721536803476313196375237268537623791599721/31887325054858059569464424294028996839944423396423104711258644398923358503924872052841",
+          "value": 0.5326453869588242
+        },
+        "B_over_given_A_interior": {
+          "rational": "635309279338926444872582537401136092373176568361712014388095119056787815452003599291606703161445770698317357006803324426468498428538061177418103053779221753127285762756869568/1338691802314987076107755435028198968712628087748504536405698700382650681434242000737511212886761126460723366388331363890502487970306753906069019421920529566705226898193359375",
+          "value": 0.4745747140904965
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "42266403863983626807882854000404639158987519675832330316341561731343173745405112480394759209789297406343411990284678232779940258841506240719224009955116928/267738360462997415221551087005639793742525617549700907281139740076530136286848400147502242577352225292144673277666272778100497594061350781213803884384105913341045379638671875",
+          "value": 1.5786458014792028e-19
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 1.3355783909894947e-07
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 128,
+      "M_B": 128,
+      "low_cost_probability": "2/5",
+      "delta": 0.1,
+      "excess_margin": 0.025,
+      "joint_count_states": 16641,
+      "probabilities": {
+        "A_interior": {
+          "rational": "293873587705571876992184134293770111024166612795123258219656436421421224800658831845540864/293873587705571876992184134305561419454666389193021880377187926569604314863681793212890625",
+          "value": 1.0
+        },
+        "population_over_given_A_interior": {
+          "rational": "29538953070762913459694804257748330030667123802014036748443684487717661245572089/60001627753331149778553826848189874123590955284831985500038415196250313318859769",
+          "value": 0.4923025287280307
+        },
+        "B_over_given_A_interior": {
+          "rational": "8368125446422999192964181841084742821788168414471317747561632704833996823249108708805039084071859932144472163601272237369237850949713820602106352616881244169149423137856/17632893616045637300762056456309085946191744043200654878349854974829858385107084333279853248445881829262446000060814930036480843202062462893309202627278864383697509765625",
+          "value": 0.4745747140904965
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "250757352748071545482355631933199148651378356214950416346083301587876557891553943515978145466536412514869720844611060999406191704088883910958650861172093242815245376/17632893616045637300762056456309085946191744043200654878349854974829858385107084333279853248445881829262446000060814930036480843202062462893309202627278864383697509765625",
+          "value": 1.4220998448030479e-05
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 1.4045965057163379e-06
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 128,
+      "M_B": 128,
+      "low_cost_probability": "2/5",
+      "delta": 0.2,
+      "excess_margin": 0.025,
+      "joint_count_states": 16641,
+      "probabilities": {
+        "A_interior": {
+          "rational": "293873587705571876992122639065591595469080676638183422989775502142032511048202901976433664/293873587705571876992184134305561419454666389193021880377187926569604314863681793212890625",
+          "value": 1.0
+        },
+        "population_over_given_A_interior": {
+          "rational": "53746278183852990155831679997403871717867560240254898180346285133384650889/112903648294601187673779913598106013358190997280534337042181929802354921609",
+          "value": 0.4760366825668203
+        },
+        "B_over_given_A_interior": {
+          "rational": "15746104358570376002153563664254299858476461451329393554010189906096864051282276983841268768248622447981309559827013229862256044441973296603785144170230467717118016/33179400189382522802641058259560915502364635215400095907531751478207098031779791798675399994441305486897785455132018286200125400942084752387017942965030670166015625",
+          "value": 0.4745747140904965
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "931890577985930420180107476098665806220089957880080784341135971627226541662279399908010315298929094054924931162056057930580138446858144635201125644145073566922816/33179400189382522802641058259560915502364635215400095907531751478207098031779791798675399994441305486897785455132018286200125400942084752387017942965030670166015625",
+          "value": 0.02808642026880695
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 9.634620630749602e-07
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 128,
+      "M_B": 128,
+      "low_cost_probability": "2/5",
+      "delta": 0.22,
+      "excess_margin": 0.025,
+      "joint_count_states": 16641,
+      "probabilities": {
+        "A_interior": {
+          "rational": "293873587705571876989619834793356857012042007609445238721334823565442408640903295496274944/293873587705571876992184134305561419454666389193021880377187926569604314863681793212890625",
+          "value": 1.0
+        },
+        "population_over_given_A_interior": {
+          "rational": "17915371404884618743224197658428418795408331168414198827337003074464777603/37634549431533729224272786068159890804242777526639149908743163564309349763",
+          "value": 0.476035230273634
+        },
+        "B_over_given_A_interior": {
+          "rational": "5248701452856792000623662643650561221079220066009021850812609566315378009693564346102462677824585223330450905447895400681170104158058151779647032593480843561669312/11059800063127507600786160842086099769041218245177943218973799971902366010593263932891799998147101828965928485044006095400041800314028250795672647655010223388671875",
+          "value": 0.4745747140904965
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "566026130685384399395609514594439688535765891152647630980144934478738392123724150314884192211295134494679534296410245915151004997717521379603235899216525927518912/11059800063127507600786160842086099769041218245177943218973799971902366010593263932891799998147101828965928485044006095400041800314028250795672647655010223388671875",
+          "value": 0.05117869468296
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 5.982060558018532e-07
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 128,
+      "M_B": 128,
+      "low_cost_probability": "4/5",
+      "delta": 0.01,
+      "excess_margin": 0.025,
+      "joint_count_states": 16641,
+      "probabilities": {
+        "A_interior": {
+          "rational": "293873587701750738047352699856583576949379688233863970883221787956302214591420659934772736/293873587705571876992184134305561419454666389193021880377187926569604314863681793212890625",
+          "value": 0.9999999999869973
+        },
+        "population_over_given_A_interior": {
+          "rational": "31890833085323284343444853232011667873018379043670215170723753108592797339474656808807/63774650108886878916526193545265533192139689286862840903476950511350306985985386270567",
+          "value": 0.500055006666032
+        },
+        "B_over_given_A_interior": {
+          "rational": "3765701544251282089566318961584534810424820957694876068197213432955937205099232770151177489091291418983005661419100435431664940101774761466571392956969545406837710209361169408/8032150813785483114120574934763286784471276836547434323868771828653824221691245403619333588248632306550743670691718966741864912090953336487597624682166497223079204559326171875",
+          "value": 0.46882854064296875
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "2873653914916364705488835749079547626177999210518375065343658935047398569479084584947256394066959358211123607171741199430657899226751225445821069439891756466010648076288/749667409286645090651253660577906766550652504744427203561085370674356927357849571004471134903205681944736075931227103562574058461822311405509111637002206407487392425537109375",
+          "value": 3.833238419222231e-06
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 1.3355783909894947e-07
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 128,
+      "M_B": 128,
+      "low_cost_probability": "4/5",
+      "delta": 0.1,
+      "excess_margin": 0.025,
+      "joint_count_states": 16641,
+      "probabilities": {
+        "A_interior": {
+          "rational": "293605803364347051028526662667131694860308072019454449289167450772257876967788832617741824/293873587705571876992184134305561419454666389193021880377187926569604314863681793212890625",
+          "value": 0.9990887771054365
+        },
+        "population_over_given_A_interior": {
+          "rational": "286494481483917982882359075202456803651947410974263339673125588988977035524858403923887/573448834695990334040091138021741591524039203162996971267905177289566165952712563706527",
+          "value": 0.499599029852072
+        },
+        "B_over_given_A_interior": {
+          "rational": "78926133067335757071512960986833881526529699440253757744536825368671135095876919755239027061019450228945856691546383676818547569045313174822121286493526779447136095885147552768/168521466417690104637120409825269211719503039077896120801244208401730308655516153476006005353221278437565617084526098301579163153910020066239550118325496441684663295745849609375",
+          "value": 0.46834468477572355
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "32485794687341521852657951890648328012772892081367475623653790751586395528952156532002562366109421850053067927711850695922332926258022351592708918465246092515901795907862576128/168521466417690104637120409825269211719503039077896120801244208401730308655516153476006005353221278437565617084526098301579163153910020066239550118325496441684663295745849609375",
+          "value": 0.19276947547337156
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 1.4045965057163379e-06
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 128,
+      "M_B": 128,
+      "low_cost_probability": "4/5",
+      "delta": 0.2,
+      "excess_margin": 0.025,
+      "joint_count_states": 16641,
+      "probabilities": {
+        "A_interior": {
+          "rational": "197564620044175978510741579800610898222083598148848597267624645130218083764575578407386624/293873587705571876992184134305561419454666389193021880377187926569604314863681793212890625",
+          "value": 0.6722775652846809
+        },
+        "population_over_given_A_interior": {
+          "rational": "98914045311708856871060085228783372717915235445736284943549796719368064424832516751360/385868398523781208028792148048068160590007027634469916538329385019957194852686676576927",
+          "value": 0.25634139952928214
+        },
+        "B_over_given_A_interior": {
+          "rational": "34301692000287809396194837475958563344772107445646999313960138059643081383034491007812135764251320802744135354321902533751115938158019048976590500632326813437947578954209082368/113396530656386978625006788331933208554569058917896120801244208401730308655516153476006005353221278437565617084526098301579163153910020066239550118325496441684663295745849609375",
+          "value": 0.30249331087763565
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "19183016949126586495379836670050343401667914980939699171459416414699740602643204954976230390306027420262850189754776999117386821154350795237265437489296384590793394797231520768/113396530656386978625006788331933208554569058917896120801244208401730308655516153476006005353221278437565617084526098301579163153910020066239550118325496441684663295745849609375",
+          "value": 0.16916758244795663
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 9.634620630749602e-07
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 128,
+      "M_B": 128,
+      "low_cost_probability": "4/5",
+      "delta": 0.22,
+      "excess_margin": 0.025,
+      "joint_count_states": 16641,
+      "probabilities": {
+        "A_interior": {
+          "rational": "146920628844581043792758816163473811390510997600631619376527149209901634779061329830690304/293873587705571876992184134305561419454666389193021880377187926569604314863681793212890625",
+          "value": 0.49994499332746745
+        },
+        "population_over_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        },
+        "B_over_given_A_interior": {
+          "rational": "18517309239544910209257308823470406007173781790137689132951659308730172612912434635646121693397845150621455845801922618660622793192721669579704112609801751825504504451419388928/84328305286163595145166395266636640420213148261896120801244208401730308655516153476006005353221278437565617084526098301579163153910020066239550118325496441684663295745849609375",
+          "value": 0.2195859287899527
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "9990315445635444561007339432601178466659783832315893406784010542033332766025976022771429455833266343580914785317909119210020214882798271556513453451871653725101131700515683328/84328305286163595145166395266636640420213148261896120801244208401730308655516153476006005353221278437565617084526098301579163153910020066239550118325496441684663295745849609375",
+          "value": 0.11846930175738553
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 5.982060558018532e-07
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 128,
+      "M_B": 128,
+      "low_cost_probability": "9/10",
+      "delta": 0.01,
+      "excess_margin": 0.025,
+      "joint_count_states": 16641,
+      "probabilities": {
+        "A_interior": {
+          "rational": "49998941991223573953978400180511656466748519556524401750449730563280726947669428999904226819868104832416417322323385822265407423/50000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.9999788398244714
+        },
+        "population_over_given_A_interior": {
+          "rational": "2669512035438418260772332114368030003336047546757340748088171111207690274078137914820788971710927315685967910441763006059756872/5555437999024841550442044464501295162972057728502711305605525618142302994185492111100469646652011648046268591369265091362823047",
+          "value": 0.4805223343158548
+        },
+        "B_over_given_A_interior": {
+          "rational": "2273392057469403535299160414365584422275342244753262529799167421365295679290952137104290016443474991596809177387753310616764997755602577758483440426669127884407626004546758455373535663325601773502354963046168420664808773663731902177388792823636037124481/4960212499129322812894682557590442109796480114734563665719219301912770530522760813482562184510724685755596956579700974431092006250000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.4583255370346446
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "1951117856416586866285873101871984058476003914067643499244656453674223319083214063974496379779730663625531687423925495709165607995610316460762761895934907994429572955717380015686758773374985552626264975772926897022936407227684776237326020253044212161/992042499825864562578936511518088421959296022946912733143843860382554106104552162696512436902144937151119391315940194886218401250000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.001966768416432835
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 1.3355783909894947e-07
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 128,
+      "M_B": 128,
+      "low_cost_probability": "9/10",
+      "delta": 0.1,
+      "excess_margin": 0.025,
+      "joint_count_states": 16641,
+      "probabilities": {
+        "A_interior": {
+          "rational": "25973333672277809607027411151199386436724091635708335017656190562411514480966187766517126074469758991242706128348967778719277287/50000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.5194666734455562
+        },
+        "population_over_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        },
+        "B_over_given_A_interior": {
+          "rational": "1977126873240269672353377258660667158058634786930321544749539032882186327900189299275707217654056977657562380173167870461494333989771440185481484585562229506050763466439895068237496267182477638908271629218148814101026042037495392125985359442106536023241/9018518636207572780217851094166453623862531817954282992241732834170664750335481863374002109190888538625939627898947145388637946875000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.21922967096863286
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "4540976628044764756168348004825078432267156356349562399162928336586768643541794034178910669622572000143379053094615137003175376466075357327265890708758361763367679761784008564275101092203260237468398089902090333119700529638230075274607274835841636722313/72148149089660582241742808753331628990900254543634263937933862673365318002683854906992016873527108309007517023191577163109103575000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.0629396136330755
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 1.4045965057163379e-06
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 128,
+      "M_B": 128,
+      "low_cost_probability": "9/10",
+      "delta": 0.2,
+      "excess_margin": 0.025,
+      "joint_count_states": 16641,
+      "probabilities": {
+        "A_interior": {
+          "rational": "94952932279855098898629304857522724520239611916968125991169593490819385918557620720943549212467095644622712604112076900132187/50000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.001899058645597102
+        },
+        "population_over_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        },
+        "B_over_given_A_interior": {
+          "rational": "76692708116121073777671749855858860591899074405312741694483723107785655820751480337334399138595605872841459605939598121537153104115247981458890790935241932338476734572716443769313316131704665501533081844568399821694071988799499436616093118668528139/131879072610909859581429590079892672944777238773566841654402213181693591553552251001310485017315410617531545283488995694628037500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.0005815381212331681
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "6519118761249064613700597400594177045834161169916736711418646480640274079310391807465845063455110952421463492468835677389658109127203778541780402761769861246636369393273525705615842621538593256812779041130530353186445586466646122775140700945019607/65939536305454929790714795039946336472388619386783420827201106590846795776776125500655242508657705308765772641744497847314018750000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 9.886509864203826e-05
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 9.634620630749602e-07
+    },
+    {
+      "costs": [
+        20,
+        70
+      ],
+      "M_A": 128,
+      "M_B": 128,
+      "low_cost_probability": "9/10",
+      "delta": 0.22,
+      "excess_margin": 0.025,
+      "joint_count_states": 16641,
+      "probabilities": {
+        "A_interior": {
+          "rational": "18064142541890557038632869979041398929305280877843082265136983587853077204160800495330796802346923470929848927298154406341427/50000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.00036128285083781116
+        },
+        "population_over_given_A_interior": {
+          "rational": "0",
+          "value": 0.0
+        },
+        "B_over_given_A_interior": {
+          "rational": "2609743435469370422010500784858602741143405959242913347107167084229214556834652395015085150803597091545025137039495076633728870160891495477151717941137634849572144212263524333020668359070719083184372771772497967957982818040563685806429197301971069/25089086863736884775878986082001942957368445663670947590468032760907051672445556243514995558815171487402567954580770008807537500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 0.00010401906811688017
+        },
+        "B_over_margin_given_A_interior": {
+          "rational": "93772811479934972493667374432045567449949429826592522126518524625354710133713169963191990671469283058659015018639774326482047678232538391349869658788468799501751769645149245647586365700765778468280250871313004790758896207471327104395357924368911/6272271715934221193969746520500485739342111415917736897617008190226762918111389060878748889703792871850641988645192502201884375000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "value": 1.4950374557548647e-05
+        }
+      },
+      "min_nonstructural_threshold_gap_nat": 5.982060558018532e-07
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+Exact binary enumeration: 121 cases.
+Synthetic CPU cells: 124.
+E001 inputs verified: 23040 paths, 90 prefixes.
+numerical_results.json SHA256 61f5d418ac4811124c31d43953fd3c9fd4b523ec5bac9a0a47d080155332e28a matched
+risk_control_summary.json SHA256 ed0ec3ec5b0586ac0e3d0cdbd78183f6003b9f6b5b4c2a95d07653e13a0037dd matched
+exact_enumeration.json SHA256 6928fbb0a596fb9b34b770385e3ced006aec19d7155173b481abe86c55fc6a73 matched
