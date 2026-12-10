@@ -1,0 +1,375 @@
+{
+  "mode_timings": {
+    "uncached_prefix": {
+      "total": {
+        "calls": 12372,
+        "seconds": 902.7795141674578,
+        "input_tokens": 6506688,
+        "p50_seconds": 0.06487380899488926,
+        "p95_seconds": 0.14009822998195887,
+        "calls_per_second": 13.704342872034976,
+        "context_tokens_per_second": 7207.394383556056
+      },
+      "generated_length_max": {
+        "128": {
+          "calls": 552,
+          "seconds": 34.916762471199036,
+          "input_tokens": 244808,
+          "p50_seconds": 0.03165302239358425,
+          "p95_seconds": 0.12219660449773073,
+          "calls_per_second": 15.809025835522844,
+          "context_tokens_per_second": 7011.188399896153
+        },
+        "511": {
+          "calls": 4418,
+          "seconds": 278.27309193462133,
+          "input_tokens": 1915244,
+          "p50_seconds": 0.04733524098992348,
+          "p95_seconds": 0.1403268977999687,
+          "calls_per_second": 15.876490138823712,
+          "context_tokens_per_second": 6882.605812458416
+        },
+        "1023": {
+          "calls": 3306,
+          "seconds": 233.18001466616988,
+          "input_tokens": 1684236,
+          "p50_seconds": 0.07052922807633877,
+          "p95_seconds": 0.11508136335760355,
+          "calls_per_second": 14.177887434877324,
+          "context_tokens_per_second": 7222.900309064744
+        },
+        "1024": {
+          "calls": 4096,
+          "seconds": 356.40964509546757,
+          "input_tokens": 2662400,
+          "p50_seconds": 0.08546511642634869,
+          "p95_seconds": 0.14224101230502129,
+          "calls_per_second": 11.492393812470617,
+          "context_tokens_per_second": 7470.055978105901
+        }
+      },
+      "input_length_max": {
+        "128": {
+          "calls": 638,
+          "seconds": 16.342515759170055,
+          "input_tokens": 69548,
+          "p50_seconds": 0.023313483223319054,
+          "p95_seconds": 0.023771419934928418,
+          "calls_per_second": 39.0392770245308,
+          "context_tokens_per_second": 4255.648336210138
+        },
+        "256": {
+          "calls": 2502,
+          "seconds": 86.58975187316537,
+          "input_tokens": 489906,
+          "p50_seconds": 0.035624751821160316,
+          "p95_seconds": 0.03784126713871956,
+          "calls_per_second": 28.89487434569475,
+          "context_tokens_per_second": 5657.782698322116
+        },
+        "512": {
+          "calls": 3770,
+          "seconds": 210.1810131445527,
+          "input_tokens": 1402264,
+          "p50_seconds": 0.05112873762845993,
+          "p95_seconds": 0.0702563401311636,
+          "calls_per_second": 17.936919912966495,
+          "context_tokens_per_second": 6671.6968341740185
+        },
+        "1024": {
+          "calls": 4524,
+          "seconds": 455.91825329884887,
+          "input_tokens": 3516156,
+          "p50_seconds": 0.09564652293920517,
+          "p95_seconds": 0.12242322377860546,
+          "calls_per_second": 9.922831488465484,
+          "context_tokens_per_second": 7712.250989203546
+        },
+        "2048": {
+          "calls": 938,
+          "seconds": 133.74798009172082,
+          "input_tokens": 1028814,
+          "p50_seconds": 0.14159927889704704,
+          "p95_seconds": 0.14908809922635555,
+          "calls_per_second": 7.0131900261726905,
+          "context_tokens_per_second": 7692.183457981695
+        },
+        "4096": null
+      }
+    },
+    "kv": {
+      "total": {
+        "calls": 12372,
+        "seconds": 218.93789729103446,
+        "input_tokens": 20796,
+        "p50_seconds": 0.017482567578554153,
+        "p95_seconds": 0.01784418523311615,
+        "calls_per_second": 56.50917521855014,
+        "context_tokens_per_second": 94.9858396253612
+      },
+      "generated_length_max": {
+        "128": {
+          "calls": 552,
+          "seconds": 9.901644721627235,
+          "input_tokens": 2642,
+          "p50_seconds": 0.01752653904259205,
+          "p95_seconds": 0.01783529222011566,
+          "calls_per_second": 55.74831409516422,
+          "context_tokens_per_second": 266.82435840475335
+        },
+        "511": {
+          "calls": 4418,
+          "seconds": 78.30947168171406,
+          "input_tokens": 9822,
+          "p50_seconds": 0.017451351508498192,
+          "p95_seconds": 0.01780287567526102,
+          "calls_per_second": 56.41718562419623,
+          "context_tokens_per_second": 125.42544074261099
+        },
+        "1023": {
+          "calls": 3306,
+          "seconds": 58.61790766939521,
+          "input_tokens": 3686,
+          "p50_seconds": 0.01753700152039528,
+          "p95_seconds": 0.018017259426414967,
+          "calls_per_second": 56.399147145371145,
+          "context_tokens_per_second": 62.881807736793114
+        },
+        "1024": {
+          "calls": 4096,
+          "seconds": 72.10887321829796,
+          "input_tokens": 4646,
+          "p50_seconds": 0.017469938844442368,
+          "p95_seconds": 0.01777886599302292,
+          "calls_per_second": 56.802995487116014,
+          "context_tokens_per_second": 64.43035083816919
+        }
+      },
+      "input_length_max": {
+        "128": {
+          "calls": 12358,
+          "seconds": 217.99270528927445,
+          "input_tokens": 14024,
+          "p50_seconds": 0.01748226210474968,
+          "p95_seconds": 0.01784059386700392,
+          "calls_per_second": 56.689970352911764,
+          "context_tokens_per_second": 64.33242791950434
+        },
+        "256": {
+          "calls": 8,
+          "seconds": 0.2586967349052429,
+          "input_tokens": 1444,
+          "p50_seconds": 0.031435102224349976,
+          "p95_seconds": 0.035340669006109236,
+          "calls_per_second": 30.924240319191856,
+          "context_tokens_per_second": 5581.82537761413
+        },
+        "512": null,
+        "1024": {
+          "calls": 6,
+          "seconds": 0.686495266854763,
+          "input_tokens": 5328,
+          "p50_seconds": 0.11438462696969509,
+          "p95_seconds": 0.11463057715445757,
+          "calls_per_second": 8.740045692506396,
+          "context_tokens_per_second": 7761.160574945679
+        },
+        "2048": null,
+        "4096": null
+      }
+    },
+    "teacher_forced": {
+      "total": {
+        "calls": 32,
+        "seconds": 3.195919245481491,
+        "input_tokens": 20796,
+        "p50_seconds": 0.09264949709177017,
+        "p95_seconds": 0.17525029536336661,
+        "calls_per_second": 10.012768640898166,
+        "context_tokens_per_second": 6507.048020503696
+      },
+      "generated_length_max": {
+        "128": {
+          "calls": 6,
+          "seconds": 0.39714302867650986,
+          "input_tokens": 2642,
+          "p50_seconds": 0.038381921127438545,
+          "p95_seconds": 0.12687912490218878,
+          "calls_per_second": 15.107907143668532,
+          "context_tokens_per_second": 6652.515112262044
+        },
+        "511": {
+          "calls": 18,
+          "seconds": 1.5261785723268986,
+          "input_tokens": 9822,
+          "p50_seconds": 0.07181245274841785,
+          "p95_seconds": 0.15716225430369377,
+          "calls_per_second": 11.79416375408559,
+          "context_tokens_per_second": 6435.682021812703
+        },
+        "1023": {
+          "calls": 4,
+          "seconds": 0.5705591514706612,
+          "input_tokens": 3686,
+          "p50_seconds": 0.142710130661726,
+          "p95_seconds": 0.14651157557964326,
+          "calls_per_second": 7.01066662359141,
+          "context_tokens_per_second": 6460.329293639485
+        },
+        "1024": {
+          "calls": 4,
+          "seconds": 0.7020384930074215,
+          "input_tokens": 4646,
+          "p50_seconds": 0.17558575235307217,
+          "p95_seconds": 0.17895133532583712,
+          "calls_per_second": 5.697693274430915,
+          "context_tokens_per_second": 6617.870738251507
+        }
+      },
+      "input_length_max": {
+        "128": null,
+        "256": {
+          "calls": 6,
+          "seconds": 0.22731822729110718,
+          "input_tokens": 1122,
+          "p50_seconds": 0.038381921127438545,
+          "p95_seconds": 0.04193675611168146,
+          "calls_per_second": 26.39471577576711,
+          "context_tokens_per_second": 4935.8118500684495
+        },
+        "512": {
+          "calls": 8,
+          "seconds": 0.46938246861100197,
+          "input_tokens": 2746,
+          "p50_seconds": 0.05571013130247593,
+          "p95_seconds": 0.07182552795857192,
+          "calls_per_second": 17.043670215621013,
+          "context_tokens_per_second": 5850.239801511913
+        },
+        "1024": {
+          "calls": 10,
+          "seconds": 1.1939185224473476,
+          "input_tokens": 7798,
+          "p50_seconds": 0.1268384698778391,
+          "p95_seconds": 0.14646178036928176,
+          "calls_per_second": 8.375780936459176,
+          "context_tokens_per_second": 6531.433974250865
+        },
+        "2048": {
+          "calls": 8,
+          "seconds": 1.3053000271320343,
+          "input_tokens": 9130,
+          "p50_seconds": 0.16466466709971428,
+          "p95_seconds": 0.17894874401390554,
+          "calls_per_second": 6.128859138674315,
+          "context_tokens_per_second": 6994.560492012062
+        },
+        "4096": null
+      }
+    }
+  },
+  "round_execution_metadata": [
+    {
+      "baseline_commit": "97ac4868c6c7b87f3d8b07c3681e899e1dbf8783",
+      "execution_commit": "7c23f9805e6e0ad2ff967b6a7125c43c74fc8a39",
+      "round": 1,
+      "phase": "CHECK_FINAL_WEIGHTS",
+      "completed_routes": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5",
+        "O6",
+        "O7",
+        "O8",
+        "gsm8k.SHORT_EOS",
+        "gsm8k.MID_EOS",
+        "gsm8k.LONG_EOS",
+        "math.SHORT_EOS",
+        "math.MID_EOS",
+        "math.LONG_EOS",
+        "math.CAP_LOW_PREFIX",
+        "math.CAP_HIGH_PREFIX"
+      ],
+      "new_generation_requests": 0,
+      "training_steps": 0,
+      "persistent_parameter_updates": 0,
+      "gradient_extractions": 0,
+      "temporary_perturbations": 0,
+      "active_route": "math.CAP_HIGH_PREFIX",
+      "weights_unchanged": true,
+      "status": "COMPLETE",
+      "elapsed_seconds": 661.7657150365412,
+      "io": {
+        "rchar": 4071315740,
+        "wchar": 381980244,
+        "read_bytes": 0,
+        "write_bytes": 382226432
+      },
+      "resource": {
+        "gpu": "NVIDIA H20-3e",
+        "physical_index": 5,
+        "driver": "595.71.05",
+        "initial_free_bytes": 131248750592,
+        "minimum_checked_free_bytes": 124084420608,
+        "total_bytes": 150111977472,
+        "peak_allocated_bytes": 9182581760,
+        "peak_reserved_bytes": 25585254400,
+        "host_peak_rss_bytes": 11818389504
+      }
+    },
+    {
+      "baseline_commit": "97ac4868c6c7b87f3d8b07c3681e899e1dbf8783",
+      "execution_commit": "7c23f9805e6e0ad2ff967b6a7125c43c74fc8a39",
+      "round": 2,
+      "phase": "CHECK_FINAL_WEIGHTS",
+      "completed_routes": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5",
+        "O6",
+        "O7",
+        "O8",
+        "gsm8k.SHORT_EOS",
+        "gsm8k.MID_EOS",
+        "gsm8k.LONG_EOS",
+        "math.SHORT_EOS",
+        "math.MID_EOS",
+        "math.LONG_EOS",
+        "math.CAP_LOW_PREFIX",
+        "math.CAP_HIGH_PREFIX"
+      ],
+      "new_generation_requests": 0,
+      "training_steps": 0,
+      "persistent_parameter_updates": 0,
+      "gradient_extractions": 0,
+      "temporary_perturbations": 0,
+      "active_route": "math.CAP_HIGH_PREFIX",
+      "weights_unchanged": true,
+      "status": "COMPLETE",
+      "elapsed_seconds": 596.3297200761735,
+      "io": {
+        "rchar": 4070963548,
+        "wchar": 1921736,
+        "read_bytes": 0,
+        "write_bytes": 2031616
+      },
+      "resource": {
+        "gpu": "NVIDIA H20-3e",
+        "physical_index": 5,
+        "driver": "595.71.05",
+        "initial_free_bytes": 149768241152,
+        "minimum_checked_free_bytes": 141503365120,
+        "total_bytes": 150111977472,
+        "peak_allocated_bytes": 7014602240,
+        "peak_reserved_bytes": 8166309888,
+        "host_peak_rss_bytes": 11626082304
+      }
+    }
+  ],
+  "score": "NOT_RUN",
+  "score_measurement": null
+}

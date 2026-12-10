@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "<private-path>", line 28, in preflight
+    check(paths_digest == PATH_SHA, "PRE02 selected paths changed")
+  File "<private-path>", line 29, in check
+    raise ValueError(message)
+ValueError: PRE02 selected paths changed

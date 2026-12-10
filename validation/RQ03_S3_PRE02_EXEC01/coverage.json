@@ -1,0 +1,76 @@
+{
+  "reference_inputs": {
+    "planned_paths": 16,
+    "verified_paths": 16,
+    "eos": 14,
+    "capped_at_1024": 2,
+    "status": "PASS"
+  },
+  "forward_replays": {
+    "planned_path_route_round_units": 96,
+    "complete_units": 96,
+    "planned_pair_token_deltas": 37116,
+    "computed_pair_token_deltas": 37116,
+    "status": "PASS"
+  },
+  "causal_shape": {
+    "planned": 576,
+    "executed": 576,
+    "passed": 572,
+    "failed": 4,
+    "failures": [
+      {
+        "path": "O5",
+        "offset": 144,
+        "variant": "batch_2_equal",
+        "reason": "TV_GT_1E_5"
+      },
+      {
+        "path": "O5",
+        "offset": 144,
+        "variant": "batch_2_different",
+        "reason": "TV_GT_1E_5"
+      },
+      {
+        "path": "O5",
+        "offset": 144,
+        "variant": "batch_4_equal",
+        "reason": "TV_GT_1E_5"
+      },
+      {
+        "path": "O5",
+        "offset": 144,
+        "variant": "batch_4_different",
+        "reason": "TV_GT_1E_5"
+      }
+    ],
+    "status": "FAIL"
+  },
+  "repeatability": {
+    "planned_path_route_pairs": 48,
+    "executed": 48,
+    "canonical_sha_pairs": 6186,
+    "sha_mismatches": 0,
+    "status": "PASS"
+  },
+  "cross_device": {
+    "planned_if_multi_gpu": 9,
+    "executed": 0,
+    "status": "NOT_APPLICABLE_SINGLE_APPROVED_DEVICE"
+  },
+  "score": {
+    "planned_path_direction_units": 16,
+    "executed": 0,
+    "status": "NOT_RUN",
+    "reason": "REFERENCE_GATE_FAILED"
+  },
+  "finite_difference": {
+    "planned_path_direction_step_pairs": 144,
+    "executed": 0,
+    "status": "NOT_RUN",
+    "reason": "REFERENCE_GATE_FAILED"
+  },
+  "generation_requests": 0,
+  "training_steps": 0,
+  "persistent_parameter_updates": 0
+}

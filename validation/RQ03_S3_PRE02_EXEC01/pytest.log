@@ -1,0 +1,22 @@
+........................................................................ [ 47%]
+........................................................................ [ 94%]
+........                                                                 [100%]
+=============================== warnings summary ===============================
+tests/test_frontier.py::test_primal_dual_bisection_match
+  <private-path>:435: RuntimeWarning: Values in x were outside bounds during a minimize step, clipping to bounds
+    fx = wrapped_fun(x)
+
+tests/test_frontier.py::test_primal_dual_bisection_match
+  <private-path>:439: RuntimeWarning: Values in x were outside bounds during a minimize step, clipping to bounds
+    g = append(wrapped_grad(x), 0.0)
+
+tests/test_frontier.py::test_primal_dual_bisection_match
+  <private-path>:493: RuntimeWarning: Values in x were outside bounds during a minimize step, clipping to bounds
+    a_eq = vstack([con['jac'](x, *con['args'])
+
+tests/test_frontier.py::test_primal_dual_bisection_match
+  <private-path>:499: RuntimeWarning: Values in x were outside bounds during a minimize step, clipping to bounds
+    a_ieq = vstack([con['jac'](x, *con['args'])
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+152 passed, 4 warnings in 11.42s

@@ -1,0 +1,92 @@
+{
+  "status": "PLANNING_ONLY_REFERENCE_GATE_FAILED",
+  "time_scope": "One H20, model forward plus replay logp and logit hashes; exclude sampling certification and Score",
+  "inputs": {
+    "largest_measured_context": 1210,
+    "largest_planned_context": 1911,
+    "canonical_calls": 12372,
+    "historical_paths_in_scenario": 3072,
+    "vocab_size": 151936,
+    "cap_scenario_extrapolation": "nearest measured bin times (L/Lmax)^2 above coverage"
+  },
+  "pipeline": {
+    "canonical_generation": "Forward proxy only; new sampler RNG/exact CDF extra and unmeasured",
+    "online_audit": "Hash overhead included; per-token logp+digest and bounded full-vocab payload modeled",
+    "independent_replay": "One extra forward pass proxy at matching length profile",
+    "score": "Dedicated AD profiling after an accepted reference gate; no numeric AD hours inferred",
+    "geometry": "Report approximate FP64 2*N*d*d operations for F and matrix payload; no empirical runtime",
+    "multi_gpu": "Only after verified cross-device identity; ideal balanced wall-hour floor one-card/m",
+    "archive": "Minimal fixed-width estimate; labels, text, proof, queue time and compression excluded"
+  },
+  "candidates": {
+    "32": {
+      "paths": 768,
+      "generated_token_limit": 786432,
+      "historical_length_mean_new_tokens_per_path": 359.5162760416667,
+      "forward": {
+        "median": {
+          "historical_length_scenario_h20_hours_one_pass": 4.812794099636535,
+          "all_cap_scenario_h20_hours_one_pass": 20.4811011856084
+        },
+        "p95_step": {
+          "historical_length_scenario_h20_hours_one_pass": 6.006295997782518,
+          "all_cap_scenario_h20_hours_one_pass": 24.61952057451643
+        }
+      },
+      "same_profile_independent_replay_passes": 1,
+      "score": "NOT_MEASURED_REFERENCE_GATE_FAILED",
+      "fisher_64_fp64_multiply_add_flop_order": 6291456,
+      "score_matrix_fp64_bytes_d64": 393216,
+      "fisher_matrix_fp64_bytes_d64": 32768,
+      "raw_numeric_payload_bytes_before_metadata_certification_and_audit": 122741760,
+      "warmup_certified_sampler_io_seconds": "NOT_MEASURED",
+      "same_size_archival_path_budget": 768
+    },
+    "64": {
+      "paths": 1536,
+      "generated_token_limit": 1572864,
+      "historical_length_mean_new_tokens_per_path": 359.5162760416667,
+      "forward": {
+        "median": {
+          "historical_length_scenario_h20_hours_one_pass": 9.62558819927307,
+          "all_cap_scenario_h20_hours_one_pass": 40.9622023712168
+        },
+        "p95_step": {
+          "historical_length_scenario_h20_hours_one_pass": 12.012591995565035,
+          "all_cap_scenario_h20_hours_one_pass": 49.23904114903286
+        }
+      },
+      "same_profile_independent_replay_passes": 1,
+      "score": "NOT_MEASURED_REFERENCE_GATE_FAILED",
+      "fisher_64_fp64_multiply_add_flop_order": 12582912,
+      "score_matrix_fp64_bytes_d64": 786432,
+      "fisher_matrix_fp64_bytes_d64": 32768,
+      "raw_numeric_payload_bytes_before_metadata_certification_and_audit": 157968384,
+      "warmup_certified_sampler_io_seconds": "NOT_MEASURED",
+      "same_size_archival_path_budget": 1536
+    },
+    "128": {
+      "paths": 3072,
+      "generated_token_limit": 3145728,
+      "historical_length_mean_new_tokens_per_path": 359.5162760416667,
+      "forward": {
+        "median": {
+          "historical_length_scenario_h20_hours_one_pass": 19.25117639854614,
+          "all_cap_scenario_h20_hours_one_pass": 81.9244047424336
+        },
+        "p95_step": {
+          "historical_length_scenario_h20_hours_one_pass": 24.02518399113007,
+          "all_cap_scenario_h20_hours_one_pass": 98.47808229806571
+        }
+      },
+      "same_profile_independent_replay_passes": 1,
+      "score": "NOT_MEASURED_REFERENCE_GATE_FAILED",
+      "fisher_64_fp64_multiply_add_flop_order": 25165824,
+      "score_matrix_fp64_bytes_d64": 1572864,
+      "fisher_matrix_fp64_bytes_d64": 32768,
+      "raw_numeric_payload_bytes_before_metadata_certification_and_audit": 228421632,
+      "warmup_certified_sampler_io_seconds": "NOT_MEASURED",
+      "same_size_archival_path_budget": 3072
+    }
+  }
+}

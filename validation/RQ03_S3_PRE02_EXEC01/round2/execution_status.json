@@ -1,0 +1,50 @@
+{
+  "baseline_commit": "97ac4868c6c7b87f3d8b07c3681e899e1dbf8783",
+  "execution_commit": "7c23f9805e6e0ad2ff967b6a7125c43c74fc8a39",
+  "round": 2,
+  "phase": "CHECK_FINAL_WEIGHTS",
+  "completed_routes": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O6",
+    "O7",
+    "O8",
+    "gsm8k.SHORT_EOS",
+    "gsm8k.MID_EOS",
+    "gsm8k.LONG_EOS",
+    "math.SHORT_EOS",
+    "math.MID_EOS",
+    "math.LONG_EOS",
+    "math.CAP_LOW_PREFIX",
+    "math.CAP_HIGH_PREFIX"
+  ],
+  "new_generation_requests": 0,
+  "training_steps": 0,
+  "persistent_parameter_updates": 0,
+  "gradient_extractions": 0,
+  "temporary_perturbations": 0,
+  "active_route": "math.CAP_HIGH_PREFIX",
+  "weights_unchanged": true,
+  "status": "COMPLETE",
+  "elapsed_seconds": 596.3297200761735,
+  "io": {
+    "rchar": 4070963548,
+    "wchar": 1921736,
+    "read_bytes": 0,
+    "write_bytes": 2031616
+  },
+  "resource": {
+    "gpu": "NVIDIA H20-3e",
+    "physical_index": 5,
+    "driver": "595.71.05",
+    "initial_free_bytes": 149768241152,
+    "minimum_checked_free_bytes": 141503365120,
+    "total_bytes": 150111977472,
+    "peak_allocated_bytes": 7014602240,
+    "peak_reserved_bytes": 8166309888,
+    "host_peak_rss_bytes": 11626082304
+  }
+}

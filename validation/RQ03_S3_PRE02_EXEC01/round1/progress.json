@@ -1,0 +1,30 @@
+{
+  "baseline_commit": "97ac4868c6c7b87f3d8b07c3681e899e1dbf8783",
+  "execution_commit": "7c23f9805e6e0ad2ff967b6a7125c43c74fc8a39",
+  "round": 1,
+  "phase": "SHAPES",
+  "completed_routes": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O6",
+    "O7",
+    "O8",
+    "gsm8k.SHORT_EOS",
+    "gsm8k.MID_EOS",
+    "gsm8k.LONG_EOS",
+    "math.SHORT_EOS",
+    "math.MID_EOS",
+    "math.LONG_EOS",
+    "math.CAP_LOW_PREFIX",
+    "math.CAP_HIGH_PREFIX"
+  ],
+  "new_generation_requests": 0,
+  "training_steps": 0,
+  "persistent_parameter_updates": 0,
+  "gradient_extractions": 0,
+  "temporary_perturbations": 0,
+  "active_route": "math.CAP_HIGH_PREFIX"
+}

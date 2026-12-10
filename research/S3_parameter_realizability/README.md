@@ -8,4 +8,6 @@
 
 [S3-PRE02](PRE02/PROTOCOL.md) 完成统一 FP32 参考概率核的数学定义与后续验收设计。[独立复算](../../validation/RQ03_S3_PRE01_DIAG01/REVIEW01.md)保留原 D0 的定量复现偏差。真实模型计算及新采样为 NOT_RUN。
 
+S3-PRE02-EXEC01 的单设备三路回放和重复性通过，shape 门槛有四项 TV 超限，Score 保持 NOT_RUN。[执行证据](../../validation/RQ03_S3_PRE02_EXEC01/EXECUTION_REPORT.md)
+
 [研究路线](../../roadmap/README.md)
