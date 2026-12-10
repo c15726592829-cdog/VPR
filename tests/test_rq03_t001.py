@@ -105,3 +105,13 @@ def test_multi_constraint_cone_matches_independent_quadratic_optimizer():
     np.testing.assert_allclose(answer.x, analysis["methods"]["per_prefix_one_sided"]["direction"], atol=1e-6)
     assert analysis["methods"]["per_prefix_equal"]["V_safe"] < 1e-20
     assert analysis["pooled_mu"] != analysis["prefix_mean_mu"]
+
+
+def test_existing_replay_token_inventory_is_integer_and_balanced():
+    from research.S3_parameter_realizability.T001.candidate_replay import plan_replay
+
+    candidate = plan_replay(CONFIG)
+    assert candidate["A"] == candidate["B"] == 96
+    assert candidate["teacher_forced_tokens_including_repeat_prefill"] > candidate["continuation_tokens"]
+    assert candidate["maximum_total_sequence_tokens"] <= 1416
+    assert candidate["executed_models"] == candidate["new_generation_required_for_fixed_path_score"] == 0

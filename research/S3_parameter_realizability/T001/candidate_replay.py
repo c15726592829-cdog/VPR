@@ -27,7 +27,7 @@ def plan_replay(config):
             for row in groups[(*k, batch)][:spec["rollout_ids_per_batch"]]]
     if len(rows) != 2 * len(selected) * spec["rollout_ids_per_batch"]:
         raise ValueError("Unexpected planned continuation coverage.")
-    loaded_tokens = sum(row["prefix_tokens"] + row["generated_tokens"] for row in rows)
+    loaded_tokens = sum(int(row["prefix_tokens"]) + row["generated_tokens"] for row in rows)
     model_parameters = 1.54e9  # nominal model-card size, separate from measured resource use
     matrix_term = {
         "teacher_forced_forward_2P_times_tokens": 2 * model_parameters * loaded_tokens,
@@ -40,7 +40,7 @@ def plan_replay(config):
         "A": sum(row["batch_id"] == "A" for row in rows), "B": sum(row["batch_id"] == "B" for row in rows),
         "teacher_forced_tokens_including_repeat_prefill": loaded_tokens,
         "continuation_tokens": sum(row["generated_tokens"] for row in rows),
-        "maximum_total_sequence_tokens": max(row["prefix_tokens"] + row["generated_tokens"] for row in rows),
+        "maximum_total_sequence_tokens": max(int(row["prefix_tokens"]) + row["generated_tokens"] for row in rows),
         "frozen_model_revision": frozen["model"]["revision"], "direction_dimensions": spec["tangent_dimensions"],
         "frozen_max_new_tokens": frozen["generation"]["max_new_tokens"], "executed_models": 0,
         "candidate_nominal_parameters": int(model_parameters),
