@@ -1,6 +1,8 @@
 # VPR 项目状态
 
-更新于 2026-12-10。当前工作为 S3 的 [VPR-RQ03-T001](research/S3_parameter_realizability/T001/README.md)，候选算法仍为 CFVO。REV01 独立二审为 CONDITIONAL PASS，PRE01 的 ChatGPT 独立工程审核为 ENGINEERING PASS，CAL01 探索性主验证器获 CONDITIONAL APPROVAL。E001 探索性结果在 RQ02-T001 交接中被记录为独立审核 PASS。RQ02-T001 已获独立审核 PASS，精确枚举已归档。T002 独立科研审核 PASS，实际优化效用有限。T003 独立审核 PASS。S2 理论专项完成，实用估计器未验收，T004 未授权。S3-T001 CPU 理论与验证完成，状态为 EXECUTED_PENDING_REVIEW。S3-PRE01 真实验证待单独审批。S0 共用基础其余验收继续跟踪。
+更新于 2026-12-10。当前工作为 S3 的 [VPR-RQ03-T001](research/S3_parameter_realizability/T001/README.md)，候选算法仍为 CFVO。REV01 独立二审为 CONDITIONAL PASS，PRE01 的 ChatGPT 独立工程审核为 ENGINEERING PASS，CAL01 探索性主验证器获 CONDITIONAL APPROVAL。E001 探索性结果在 RQ02-T001 交接中被记录为独立审核 PASS。RQ02-T001 已获独立审核 PASS，精确枚举已归档。T002 独立科研审核 PASS，实际优化效用有限。T003 独立审核 PASS。S2 理论专项完成，实用估计器未验收，T004 未授权。S3-T001 已完成独立数学与数值复核，实验完整性为 PARTIAL。S3-PRE01 仍为 PROPOSED_PENDING_PI。S0 共用基础其余验收继续跟踪。
+
+本次 [历史审计及独立科学交接](RESEARCH_HANDOVER_AUDIT01.md) 确认 RQ03-T001 有限样本跨维度与共享前缀验证两项缺口，CPU 补做待批准。全部已执行的合成格可独立复算。PRE01 与 E001 人工裁决保持 PENDING。
 
 ## 数学理论与复核
 
@@ -54,6 +56,6 @@
 | RQ02-T001 | 有限样本变分估计理论与 E001 再分析 | 独立审核 PASS，人工校准 PENDING |
 | RQ02-T002 | 有限样本风险控制与收益代价 | 独立审核 PASS，实际优化效用有限 |
 | RQ02-T003 | 精确置信集优化与 S2 收尾 | 独立审核 PASS，预登记效用门槛未达到 |
-| RQ03-T001 | 参数空间变分可实现性 | CPU 完成，待独立审核 |
+| RQ03-T001 | 参数空间变分可实现性 | 数学与既有格复算通过，完整性 PARTIAL |
 
 研究顺序和阶段依赖见 [VPR 研究路线](roadmap/README.md)。

@@ -1,0 +1,99 @@
+{
+  "task": "VPR-HIST-AUDIT01",
+  "as_of": "2026-12-10 Asia/Shanghai",
+  "methods": [
+    "original prompt and checkable Codex receipts",
+    "private GitHub fixed refs and review records",
+    "authorized server byte hashes and structured counts",
+    "legacy source trace only"
+  ],
+  "inputs": {
+    "history_prompt_original_sha256": "bdc825615005b751ad16b26259657fdcc2fa7f64a79f95f2c5a56f01e6fc678f",
+    "current_audit_and_review_prompt_sha256": "06d903a9c2a615340295aa7b705d4c79c594b7ca6464885a2e0c58c4f296f02b",
+    "prior_local_audit_sha256": {
+      "HISTORICAL_EXPERIMENT_AUDIT.md": "075715372eae88d4c9d654855ba3645035a8fbcec67bcb9126dc4243542d4a62",
+      "MISSING_EXPERIMENTS_PLAN.md": "57758aa837c7bcb3744a364df2faa262b5a0f467bbf5920987f48a601c9bffa1"
+    },
+    "codex_chat_title": "初始化 VPR 私有仓库",
+    "codex_chat_thread_id": "01a24e65-844c-70b1-8a2e-0e6f4da48d4f",
+    "research_chat": "https://chatgpt.com/c/6b0cd907-1f6c-83ee-8d30-d80bfe44baab",
+    "historical_chat": "https://chatgpt.com/c/6aa07739-71d4-83ee-a291-1a731d0be351",
+    "historical_BPO_archive_shas": {
+      "commit": "c62710edcf68ea65ea784c701e42d3b6ccd824be",
+      "server_migration_manifest": "c60213ab2939f176a7854aab4ba01b0a9bc647bdff59e913f8e13c793a66cafb"
+    },
+    "github_authenticated_open_PRS": {
+      "7": "https://github.com/c15726592829-cdog/VPR/pull/7",
+      "8": "https://github.com/c15726592829-cdog/VPR/pull/8",
+      "9": "https://github.com/c15726592829-cdog/VPR/pull/9",
+      "10": "https://github.com/c15726592829-cdog/VPR/pull/10",
+      "11": "https://github.com/c15726592829-cdog/VPR/pull/11",
+      "12": "https://github.com/c15726592829-cdog/VPR/pull/12",
+      "13": "https://github.com/c15726592829-cdog/VPR/pull/13",
+      "14": "https://github.com/c15726592829-cdog/VPR/pull/14",
+      "15": "https://github.com/c15726592829-cdog/VPR/pull/15",
+      "16": "https://github.com/c15726592829-cdog/VPR/pull/16"
+    },
+    "github_evidence_anchors": {
+      "RQ03_T001": "a83e0972dbf73427d6ac24aee61f06c210f5b4ae",
+      "E001": "cca4b3d4490db06f652747087695192dc728d8bb"
+    }
+  },
+  "server_recheck": {
+    "PRE01": {
+      "verified": 716,
+      "total": 716
+    },
+    "LEN01": {
+      "verified": 18,
+      "total": 18,
+      "stopped": true
+    },
+    "LEN01_R1": {
+      "verified": 215,
+      "total": 215
+    },
+    "E001": {
+      "rollouts": 23040,
+      "references": 120,
+      "prefixes": 90,
+      "batches": 180,
+      "eos": 22117,
+      "cap": 923
+    },
+    "legacy_bpo_v2": {
+      "observed_eval_records": 44,
+      "planned_eval_records": 80,
+      "result_json_present": false
+    }
+  },
+  "execution_scope": "read-only existing project and legacy evidence; no historical reruns performed by Task A",
+  "self_excluded": true,
+  "files": [
+    {
+      "path": "validation/HISTORICAL_AUDIT/HISTORICAL_EXPERIMENT_AUDIT.md",
+      "size_bytes": 60437,
+      "sha256": "dba19839de1c767ee396c5f56baa64b71b3a584efd06561ecfee72f2645a778c"
+    },
+    {
+      "path": "validation/HISTORICAL_AUDIT/MISSING_EXPERIMENTS_PLAN.md",
+      "size_bytes": 10552,
+      "sha256": "34cc4be43984b27f5efa1924d9fce5533df967d81ffa3a9d7ee3c2cd33d4da0d"
+    },
+    {
+      "path": "validation/HISTORICAL_AUDIT/task_inventory.json",
+      "size_bytes": 197997,
+      "sha256": "a9fef0aca2bf562ba548267b1d66732dda5614a23f19c507f8ab78613cfcfe45"
+    },
+    {
+      "path": "PROJECT_STATUS.md",
+      "size_bytes": 8217,
+      "sha256": "a69d88f0762f5ad40ebf10f365c749e910dee6770a310e55dd264a58439c8c1f"
+    },
+    {
+      "path": "RESEARCH_HANDOVER_AUDIT01.md",
+      "size_bytes": 5186,
+      "sha256": "642891e75a7fa44401aff3f06949678d9cc7e36ce4b7465abbb5004587ba0642"
+    }
+  ]
+}

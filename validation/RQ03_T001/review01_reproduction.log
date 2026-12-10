@@ -1,0 +1,219 @@
+RQ03-T001-REVIEW01 actual CPU logs and read-only reconciliation
+
+Reviewed Git object: a83e0972dbf73427d6ac24aee61f06c210f5b4ae
+
+Baseline manifest: 41 Git blobs matched bytes and SHA-256
+
+git diff --name-only 47c6d3419e1f32cda5e24f71c235dcec691fcadf 1961ec7726fe127b0a2f42d08058436c0ca67773
+research/S3_parameter_realizability/T001/candidate_replay.py
+tests/test_rq03_t001.py
+
+Test setup: isolated checkout and existing CPU-capable environment. Commands: set PYTHONPATH=src, CUDA_VISIBLE_DEVICES empty on Linux / -1 on Windows, OPENBLAS_NUM_THREADS=1, OMP_NUM_THREADS=1; python -m pytest -ra; python validation/CFVO_v4.1_math_check.py
+
+E001 audit: streamed read-only JSONL, joined token arrays by question/prefix, checked each token length, terminal token IDs and upper cap; counted A/B membership, unique rollout/seed keys and verifier flags. Computed SHA-256 of existing data and seven lightweight snapshot assets. No model tensor loading/forward.
+{
+  "batch_size_distribution": {
+    "128": 180
+  },
+  "batches": 180,
+  "decode": [
+    {
+      "do_sample": true,
+      "eos_token_ids": [
+        151645,
+        151643
+      ],
+      "max_new_tokens": 1024,
+      "pad_token_id": 151643,
+      "repetition_penalty": 1.0,
+      "temperature": 1.0,
+      "top_k": 0,
+      "top_p": 1.0
+    }
+  ],
+  "errors": {},
+  "finish": {
+    "eos": 22117,
+    "length": 923
+  },
+  "generated_tokens": 8087767,
+  "historical_log_prob_rows": 0,
+  "historical_logits_rows": 0,
+  "model_metadata_hashes": {
+    "LICENSE": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+    "config.json": "98d2ff8cc47488d08a2b0b3acf4eb99ef210779b42bd48605f6b8e36acdbf670",
+    "generation_config.json": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6",
+    "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+    "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  "model_metadata_hashes_match_preflight": true,
+  "models": [
+    "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+  ],
+  "prefixes": 90,
+  "rollouts": 23040,
+  "run": "e001-g128-001",
+  "sha256": {
+    "completion.json": "54a42a83ab66fbef382c547f387d0b7283c9331d09a0c88c2222c3b9b6b5b86c",
+    "prefixes.jsonl": "9a1a23e656a2e92f99f9c016efd171907cc08868772144d7bd5f9262bb02e91b",
+    "questions.jsonl": "491ca20154180490c5f90a83b5e83398b7f4c1311f2da1e1dcaf907e2c9dea90",
+    "rollouts.jsonl": "16a19fee5c5c9b556f9b5012fa547fb0a9ea48eaff13f5a31fefc13e2cef123f"
+  },
+  "unique_keys": 23040,
+  "verifiers": {
+    "V0_correct": 13329,
+    "V1_correct": 10405
+  }
+}
+
+Historical audit raw-index recheck
+PRE01 pre01-gpu-001: verified=716 total=716 differences=0 completion=True count=288
+LEN01 len01-gpu-001: verified=18 total=18 differences=0 completion=False count=3
+LEN01_R1 len01-r1-gpu-001: verified=215 total=215 differences=0 completion=True count=72
+
+Linux CPU regression and CFVO math
+Linux CPU 3.10.21 2.2.6 1.15.3 2.13.0+cu130 8.4.2
+Baseline a83e0972dbf73427d6ac24aee61f06c210f5b4ae
+python -m pytest -ra -o console_output_style=count
+============================= test session starts ==============================
+platform linux -- Python 3.10.21, pytest-8.4.2, pluggy-1.7.0
+rootdir: <checkout>
+collected 137 items
+
+tests/test_cal01.py ....................                              [ 20/137]
+tests/test_e001_formal.py ...                                         [ 23/137]
+tests/test_frontier.py .........                                      [ 32/137]
+tests/test_len01.py ...............                                   [ 47/137]
+tests/test_len01_r1.py .........                                      [ 56/137]
+tests/test_pre01.py ..........                                        [ 66/137]
+tests/test_rev01_analysis.py .............                            [ 79/137]
+tests/test_rev01_math.py ..                                           [ 81/137]
+tests/test_rq02_t001.py ........                                      [ 89/137]
+tests/test_rq02_t002.py .....                                         [ 94/137]
+tests/test_rq02_t003.py ..........                                    [104/137]
+tests/test_rq03_t001.py ........                                      [112/137]
+tests/test_sampling.py .                                              [113/137]
+tests/test_statistics.py .....                                        [118/137]
+tests/test_verification.py ...........                                [129/137]
+tests/test_verifier_calibration.py ..                                 [131/137]
+tests/test_weighting.py ......                                        [137/137]
+
+=============================== warnings summary ===============================
+tests/test_frontier.py::test_primal_dual_bisection_match
+  <cpu-environment>/lib/python3.10/site-packages/scipy/optimize/_slsqp_py.py:435: RuntimeWarning: Values in x were outside bounds during a minimize step, clipping to bounds
+    fx = wrapped_fun(x)
+
+tests/test_frontier.py::test_primal_dual_bisection_match
+  <cpu-environment>/lib/python3.10/site-packages/scipy/optimize/_slsqp_py.py:439: RuntimeWarning: Values in x were outside bounds during a minimize step, clipping to bounds
+    g = append(wrapped_grad(x), 0.0)
+
+tests/test_frontier.py::test_primal_dual_bisection_match
+  <cpu-environment>/lib/python3.10/site-packages/scipy/optimize/_slsqp_py.py:493: RuntimeWarning: Values in x were outside bounds during a minimize step, clipping to bounds
+    a_eq = vstack([con['jac'](x, *con['args'])
+
+tests/test_frontier.py::test_primal_dual_bisection_match
+  <cpu-environment>/lib/python3.10/site-packages/scipy/optimize/_slsqp_py.py:499: RuntimeWarning: Values in x were outside bounds during a minimize step, clipping to bounds
+    a_ieq = vstack([con['jac'](x, *con['args'])
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================= 137 passed, 4 warnings in 11.13s =======================
+pytest_exit=0
+python validation/CFVO_v4.1_math_check.py
+local_normalization 5.55111512e-16
+root_H 4.44089210e-16
+leaf_measure 3.33066907e-16
+root_success_mass 4.44089210e-16
+amplitude_derivative 2.21501040e-10
+single_constraint 9.08103712e-16
+KKT 6.74460487e-15
+cost_identity 3.41060513e-13
+multi_constraint 2.01085727e-14
+multi_KKT 8.32667268e-15
+multi_cost_identity 2.04636308e-12
+finite_difference_p 2.22044605e-11
+finite_difference_cost 4.71788297e-09
+math_exit=0
+
+Windows CPU regression and CFVO math
+Windows CPU baseline a83e0972dbf73427d6ac24aee61f06c210f5b4ae
+python -m pytest -ra
+============================= test session starts =============================
+platform win32 -- Python 3.12.16, pytest-8.4.2, pluggy-1.7.0
+rootdir: <checkout>
+collected 137 items
+
+tests\test_cal01.py ....................                                 [ 14%]
+tests\test_e001_formal.py ...                                            [ 16%]
+tests\test_frontier.py .........                                         [ 23%]
+tests\test_len01.py ...............                                      [ 34%]
+tests\test_len01_r1.py .........                                         [ 40%]
+tests\test_pre01.py .........s                                           [ 48%]
+tests\test_rev01_analysis.py .............                               [ 57%]
+tests\test_rev01_math.py ..                                              [ 59%]
+tests\test_rq02_t001.py ........                                         [ 64%]
+tests\test_rq02_t002.py .....                                            [ 68%]
+tests\test_rq02_t003.py ..........                                       [ 75%]
+tests\test_rq03_t001.py ........                                         [ 81%]
+tests\test_sampling.py .                                                 [ 82%]
+tests\test_statistics.py .....                                           [ 86%]
+tests\test_verification.py ...........                                   [ 94%]
+tests\test_verifier_calibration.py ..                                    [ 95%]
+tests\test_weighting.py ......                                           [100%]
+
+============================== warnings summary ===============================
+tests/test_frontier.py::test_primal_dual_bisection_match
+  <checkout-or-runtime>\Lib\site-packages\scipy\optimize\_slsqp_py.py:435: RuntimeWarning: Values in x were outside bounds during a minimize step, clipping to bounds
+    fx = wrapped_fun(x)
+
+tests/test_frontier.py::test_primal_dual_bisection_match
+  <checkout-or-runtime>\Lib\site-packages\scipy\optimize\_slsqp_py.py:439: RuntimeWarning: Values in x were outside bounds during a minimize step, clipping to bounds
+    g = append(wrapped_grad(x), 0.0)
+
+tests/test_frontier.py::test_primal_dual_bisection_match
+  <checkout-or-runtime>\Lib\site-packages\scipy\optimize\_slsqp_py.py:493: RuntimeWarning: Values in x were outside bounds during a minimize step, clipping to bounds
+    a_eq = vstack([con['jac'](x, *con['args'])
+
+tests/test_frontier.py::test_primal_dual_bisection_match
+  <checkout-or-runtime>\Lib\site-packages\scipy\optimize\_slsqp_py.py:499: RuntimeWarning: Values in x were outside bounds during a minimize step, clipping to bounds
+    a_ieq = vstack([con['jac'](x, *con['args'])
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+SKIPPED [1] tests\test_pre01.py:248: Math-Verify signal alarm requires POSIX
+================= 136 passed, 1 skipped, 4 warnings in 13.84s =================
+pytest_exit=0
+python validation/CFVO_v4.1_math_check.py
+local_normalization 5.55111512e-16
+root_H 4.44089210e-16
+leaf_measure 3.33066907e-16
+root_success_mass 4.44089210e-16
+amplitude_derivative 2.21501040e-10
+single_constraint 9.08103712e-16
+KKT 1.16573418e-14
+cost_identity 2.84217094e-13
+multi_constraint 1.64105283e-14
+multi_KKT 8.43769499e-15
+multi_cost_identity 1.02318154e-12
+finite_difference_p 2.22044605e-11
+finite_difference_cost 4.71788297e-09
+math_exit=0
+
+Original calculation byte-for-byte replay
+python -u -m research.S3_parameter_realizability.T001.run --out <scratch>
+12 exact toys, 7 nested levels.
+20 finite-sample cells, 3200 independent A/B pairs.
+S3 CPU calculation and read-only replay inventory completed.
+exit=0
+numerical_results.json 5f33e9ee34bc0f56e4c2448fed62d364dd53db6fc8b6959e522eb3ec505247a5 matches=True
+projection_summary.json 20eef82f94107093bdf3fbb3dcaaeb506b323582d8b526c66c5b2e24d2a6d5a5 matches=True
+candidate_replay_inventory.json 2ee890dc9c66ccf98da717c05addfc429bf44c920782e92c87296d761dcd4ea5 matches=True
+
+Independent CPU recomputation
+python validation/RQ03_T001/review01_independent_recomputation.py --output validation/RQ03_T001/review01_results.json
+Audit independent numeric check PASS
+12 exact models, 7 nested levels, 20 cells, 3200 A/B pairs, 35200 direction evaluations
+Archived numerical comparisons with discrepancies: 0
+Frozen residual threshold exceptions: {}
+independent_exit=0
