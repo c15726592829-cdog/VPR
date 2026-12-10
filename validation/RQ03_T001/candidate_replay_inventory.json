@@ -1,0 +1,87 @@
+{
+  "status": "PRE01_PROPOSAL_ONLY",
+  "existing_run_id": "e001-g128-001",
+  "selected_prefixes": 12,
+  "selection": [
+    {
+      "dataset": "gsm8k",
+      "question_id_sha256": "b7abd28221342ee3da5350f83c368ff142aba41ca61a5419ef015107174304ba",
+      "prefix": "P0"
+    },
+    {
+      "dataset": "gsm8k",
+      "question_id_sha256": "e1a190831926c4aed4e4e64d8da02d05b94c7f22c11acbd2fe601187c3be939b",
+      "prefix": "P1"
+    },
+    {
+      "dataset": "gsm8k",
+      "question_id_sha256": "188da3632cf9d0a9fb4f2dfb8f8792b0ed0ba412f3200e9d64269ca836e69b60",
+      "prefix": "P2"
+    },
+    {
+      "dataset": "gsm8k",
+      "question_id_sha256": "352b677ef112ecb148b80f15e8889318a3419ebd91ed279462f6ebeaba854ebb",
+      "prefix": "P0"
+    },
+    {
+      "dataset": "gsm8k",
+      "question_id_sha256": "7695ff96bc8731813d848a9ed2caffea459708c7ba68ef71428bf38ce8265e7a",
+      "prefix": "P1"
+    },
+    {
+      "dataset": "gsm8k",
+      "question_id_sha256": "4968f04cc19adf3b988bafbc22362b9c2f2f0e099fbae0fcec67974761f2e4bc",
+      "prefix": "P2"
+    },
+    {
+      "dataset": "math",
+      "question_id_sha256": "80930255b169dc4e8faec9865b51213bc0f65f9e80c408c717c2ac5f4558a337",
+      "prefix": "P0"
+    },
+    {
+      "dataset": "math",
+      "question_id_sha256": "0a1a1677031df4c29418e009dd88f244a9bcdbd125263e174b1e397619917d97",
+      "prefix": "P1"
+    },
+    {
+      "dataset": "math",
+      "question_id_sha256": "91e471038a0e1f4bceaf518da25dacd59a20d89197f2e1fb7dafce5591373615",
+      "prefix": "P2"
+    },
+    {
+      "dataset": "math",
+      "question_id_sha256": "35c621538bec9175e5447ed86e5c6cb57cdde2b27d6118942aa12cbfc235c2bf",
+      "prefix": "P0"
+    },
+    {
+      "dataset": "math",
+      "question_id_sha256": "45fad07483851994c7498fc3f2e2165ab885de35f647c4a47884cdc981a69067",
+      "prefix": "P1"
+    },
+    {
+      "dataset": "math",
+      "question_id_sha256": "907eae7fdce62800b9fd4082a94705ce4d20bffc853ce9ec9bf20d1adb80e376",
+      "prefix": "P2"
+    }
+  ],
+  "A": 96,
+  "B": 96,
+  "teacher_forced_tokens_including_repeat_prefill": 108911,
+  "continuation_tokens": 69935,
+  "maximum_total_sequence_tokens": 1416,
+  "frozen_model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "direction_dimensions": [
+    16,
+    32,
+    64
+  ],
+  "frozen_max_new_tokens": 1024,
+  "executed_models": 0,
+  "candidate_nominal_parameters": 1540000000,
+  "candidate_dense_FLOP_terms_without_attention_or_launches": {
+    "teacher_forced_forward_2P_times_tokens": 335445880000000.0,
+    "conservative_full_forward_and_backward_6P_times_tokens": 1006337640000000.0
+  },
+  "candidate_direction_values_fp64_bytes": 98304,
+  "new_generation_required_for_fixed_path_score": 0
+}

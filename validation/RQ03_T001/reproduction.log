@@ -1,0 +1,6 @@
+12 exact toys, 7 nested levels.
+20 finite-sample cells, 3200 independent A/B pairs.
+S3 CPU calculation and read-only replay inventory completed.
+numerical_results.json SHA-256 5f33e9ee34bc0f56e4c2448fed62d364dd53db6fc8b6959e522eb3ec505247a5 matched
+projection_summary.json SHA-256 20eef82f94107093bdf3fbb3dcaaeb506b323582d8b526c66c5b2e24d2a6d5a5 matched
+candidate_replay_inventory.json SHA-256 2ee890dc9c66ccf98da717c05addfc429bf44c920782e92c87296d761dcd4ea5 matched

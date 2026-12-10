@@ -1,0 +1,221 @@
+{
+  "task": "VPR-RQ03-T001",
+  "status": "EXECUTED_PENDING_REVIEW",
+  "authorization": "CPU_ONLY",
+  "registered_design_commit": "47c6d3419e1f32cda5e24f71c235dcec691fcadf",
+  "cpu_execution_commit": "1961ec7726fe127b0a2f42d08058436c0ca67773",
+  "linux_test_commit": "1961ec7726fe127b0a2f42d08058436c0ca67773",
+  "T003_reviewed_commit": "c628693759e249ca23492fa52a2dd99a2be9d3ea",
+  "T003_review_archive_commit": "bc4aecb3f84cd273bcdc9851cdbb4baedc100bc2",
+  "e001_run_id": "e001-g128-001",
+  "e001_evidence_commit": "cca4b3d4490db06f652747087695192dc728d8bb",
+  "human_calibration": "PENDING",
+  "hash_basis": "Git blob bytes (UTF-8 and LF); manifest itself excluded.",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size_bytes": 972,
+      "sha256": "566166e287e3152057c0322aa95be3a3adb2e6dc50605846ffc637a5051e45b4"
+    },
+    {
+      "path": "PROJECT_STATUS.md",
+      "size_bytes": 7932,
+      "sha256": "968e8d09919de5dcbdc6f91570208b93872df496a80a051855e1e315bacf6008"
+    },
+    {
+      "path": "research/S3_parameter_realizability/README.md",
+      "size_bytes": 403,
+      "sha256": "437a7deb06fbad7f7c1bda6c615a4890dd9c6b30f0fbad9403ff12ac483f9dee"
+    },
+    {
+      "path": "research/S3_parameter_realizability/T001/__init__.py",
+      "size_bytes": 80,
+      "sha256": "ceb46aad2adc2e3fa55d3ab3869873e9084d332983398f04bad6001e7d7866b8"
+    },
+    {
+      "path": "research/S3_parameter_realizability/T001/candidate_replay.py",
+      "size_bytes": 2929,
+      "sha256": "a9a4481e142b042a84247cd6be6e3f76cb76868b3f6c63ee6d03e73b1583c85b"
+    },
+    {
+      "path": "research/S3_parameter_realizability/T001/design.json",
+      "size_bytes": 7484,
+      "sha256": "09946ca842249e4e9504342d66443cc8c67c59614ddf825ab469d9718d5de6bd"
+    },
+    {
+      "path": "research/S3_parameter_realizability/T001/e001_metadata_lock.json",
+      "size_bytes": 658,
+      "sha256": "914bf4cee653bfd921d786a9f5a5af4a5495668385e7a51cbd4a141e565a3d6b"
+    },
+    {
+      "path": "research/S3_parameter_realizability/T001/experiments.py",
+      "size_bytes": 14982,
+      "sha256": "97bf429cc3142fecada7250884835fcedbd446e1fc9c01777859f45acdb0d9f1"
+    },
+    {
+      "path": "research/S3_parameter_realizability/T001/GEOMETRIC_DECOMPOSITION.md",
+      "size_bytes": 3221,
+      "sha256": "1fa4f6bdfe2a509420a8dcb92cd1a55036046e8b50a64f13d3da16f7bde9181e"
+    },
+    {
+      "path": "research/S3_parameter_realizability/T001/geometry.py",
+      "size_bytes": 5527,
+      "sha256": "bb3023b62680f79eeb36db125d080f1b4379a991faf593e41e5e845a586cd338"
+    },
+    {
+      "path": "research/S3_parameter_realizability/T001/HYPOTHESES.md",
+      "size_bytes": 830,
+      "sha256": "a99611cf15a8a346155ba5f36f7b2b3689b403694f27c8d021422e14eb6bc7d4"
+    },
+    {
+      "path": "research/S3_parameter_realizability/T001/metadata_audit.py",
+      "size_bytes": 4508,
+      "sha256": "84db6fb30374bdfa0e877ce56e3ac62d8d03086a83a63e133afef5af6d27bc39"
+    },
+    {
+      "path": "research/S3_parameter_realizability/T001/models.py",
+      "size_bytes": 3511,
+      "sha256": "7d681697bbdbf079151f18eaf931603b8b500c39020ae758a9312e3cc93ad7b3"
+    },
+    {
+      "path": "research/S3_parameter_realizability/T001/PROOF_CONDITIONS.md",
+      "size_bytes": 1366,
+      "sha256": "a105a6b52e6790c32fa537d7f925ee78a94b7a6b5988336cc14b03158d9a7bc2"
+    },
+    {
+      "path": "research/S3_parameter_realizability/T001/PROTOCOL.md",
+      "size_bytes": 2976,
+      "sha256": "0438facb3abefb6d6b3847b7a5fcda806b7151281ecabf87ef7004d2d62bd2dd"
+    },
+    {
+      "path": "research/S3_parameter_realizability/T001/README.md",
+      "size_bytes": 452,
+      "sha256": "90240a10d2c9883e438a1a514dabb976b1568c4ca39868eeacf049b452919b52"
+    },
+    {
+      "path": "research/S3_parameter_realizability/T001/RELATED_WORK.md",
+      "size_bytes": 3144,
+      "sha256": "ad4d0579ddd2d22a79fdb63682513600796a78c66a0432f420c321ccdc2762b0"
+    },
+    {
+      "path": "research/S3_parameter_realizability/T001/run.py",
+      "size_bytes": 3470,
+      "sha256": "142cb3f966941d2cc8d523321606707e4c770be2d0c0bb9d508b5f056dd806b7"
+    },
+    {
+      "path": "research/S3_parameter_realizability/T001/THEORY.md",
+      "size_bytes": 4731,
+      "sha256": "1f62afe50ba05a40b90d967087f7ecb686d0853f88b6499d2c20c0cebf46e906"
+    },
+    {
+      "path": "tests/test_rq03_t001.py",
+      "size_bytes": 5294,
+      "sha256": "a6fafac2b9f0880bfba3abc1b32ad1606b0555468ce9fc4d6ead7414df436652"
+    },
+    {
+      "path": "validation/RQ03_T001/analysis.log",
+      "size_bytes": 145,
+      "sha256": "d63b6b6690e4bb4171165ec913501d19c5b8e8dcc0737375991b8cd4c73f6a05"
+    },
+    {
+      "path": "validation/RQ03_T001/archive_verification.json",
+      "size_bytes": 247,
+      "sha256": "b49452df331ae11d8d29b91e0f79583c523ccf979917f78d228ac7f410577492"
+    },
+    {
+      "path": "validation/RQ03_T001/candidate_replay_inventory.json",
+      "size_bytes": 2693,
+      "sha256": "2ee890dc9c66ccf98da717c05addfc429bf44c920782e92c87296d761dcd4ea5"
+    },
+    {
+      "path": "validation/RQ03_T001/COUNTEREXAMPLES.md",
+      "size_bytes": 1908,
+      "sha256": "d64dbd81b34710c7bea090a9e5dc18596626b8abe83068f36977ffbae236a717"
+    },
+    {
+      "path": "validation/RQ03_T001/e001_model_metadata.json",
+      "size_bytes": 855,
+      "sha256": "a6f67e27fcfd565f84e3585cd2401827a295d1e685c1480d6423dc898214d4e5"
+    },
+    {
+      "path": "validation/RQ03_T001/e001_replay_metadata.json",
+      "size_bytes": 947,
+      "sha256": "ee982f23407088943c0c0722ebdd3def52f855954643d4064c47575b90eb048b"
+    },
+    {
+      "path": "validation/RQ03_T001/environment.json",
+      "size_bytes": 308,
+      "sha256": "20b16ba0fdcbf62ddb08342d4dc971d5adac4963386f99922b1c145adb61b47e"
+    },
+    {
+      "path": "validation/RQ03_T001/FINITE_SAMPLE_PROJECTION_ANALYSIS.md",
+      "size_bytes": 3271,
+      "sha256": "defc9bb75ce18517c81f35ff957686b92a45b5839aa5d5a7d9a9a483c83c16d1"
+    },
+    {
+      "path": "validation/RQ03_T001/initial_execution_failure.log",
+      "size_bytes": 1088,
+      "sha256": "84e93efd35e6797d13ac6cfc250d5819478476ab3f0ad002226fb2372369df0a"
+    },
+    {
+      "path": "validation/RQ03_T001/LIMITATIONS.md",
+      "size_bytes": 1149,
+      "sha256": "4c1cf46b428ea50c4c594239aa6c898aefa97ae4a6c9b002d60c9f41913bfef8"
+    },
+    {
+      "path": "validation/RQ03_T001/math_check.log",
+      "size_bytes": 400,
+      "sha256": "4ad9c143839d471d7ec6653ba6e1fd68d84c47f390cb1b1e6da38823c8d283f2"
+    },
+    {
+      "path": "validation/RQ03_T001/numerical_results.json",
+      "size_bytes": 143983,
+      "sha256": "5f33e9ee34bc0f56e4c2448fed62d364dd53db6fc8b6959e522eb3ec505247a5"
+    },
+    {
+      "path": "validation/RQ03_T001/NUMERICAL_VALIDATION_REPORT.md",
+      "size_bytes": 2687,
+      "sha256": "9436cc33dc9b11b7d15ee1f4aa2c873c6ab970990f12c16944be6c941cb2f963"
+    },
+    {
+      "path": "validation/RQ03_T001/projection_summary.json",
+      "size_bytes": 27470228,
+      "sha256": "20eef82f94107093bdf3fbb3dcaaeb506b323582d8b526c66c5b2e24d2a6d5a5"
+    },
+    {
+      "path": "validation/RQ03_T001/pytest.log",
+      "size_bytes": 2962,
+      "sha256": "57fc6e11e47734c9b80ab7f2f1e47181c976c637744a7fa160b7b50b5624b49b"
+    },
+    {
+      "path": "validation/RQ03_T001/README.md",
+      "size_bytes": 2163,
+      "sha256": "befa1be2f1a6f9f8f23aaa0c3667cdbbe9eb7e9a8075f33448a668b1c57c36fc"
+    },
+    {
+      "path": "validation/RQ03_T001/reproduction.log",
+      "size_bytes": 467,
+      "sha256": "2670f1242a0e16f17c0af8ef7f89ca28d5429eccfd9d3180854472abee02ded7"
+    },
+    {
+      "path": "validation/RQ03_T001/reproduction_commands.md",
+      "size_bytes": 1775,
+      "sha256": "3a3ead6882c4e276a18a6663e7578f8e72c7a731097683d399ab9845e39bf00d"
+    },
+    {
+      "path": "validation/RQ03_T001/RESOURCE_ESTIMATES.md",
+      "size_bytes": 2339,
+      "sha256": "0c3306982ec799cda6a06c0d40d0c4c07e66c2502600cb4a2801ed6c85de6304"
+    },
+    {
+      "path": "validation/RQ03_T001/S3_PRE01_CANDIDATE_PROTOCOL.md",
+      "size_bytes": 3550,
+      "sha256": "e6428f107d742d302b8b65082d5cbb82735ffb2db6333cd83dee3bffd823aedb"
+    },
+    {
+      "path": "validation/RQ03_T001/verify_archive.py",
+      "size_bytes": 3182,
+      "sha256": "392553fe1b9fd6104cd856fd57e601ce3afcc6133fc9fd8b3441b766ebacb039"
+    }
+  ]
+}

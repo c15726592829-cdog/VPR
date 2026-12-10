@@ -1,0 +1,4839 @@
+{
+  "status": "EXECUTED",
+  "exact": {
+    "rq03_conflict": {
+      "q": [
+        0.2,
+        0.6,
+        0.2
+      ],
+      "R": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "C": [
+        1.0,
+        3.0,
+        0.0
+      ],
+      "score": [
+        [
+          1.0
+        ],
+        [
+          -1.0
+        ],
+        [
+          2.0
+        ]
+      ],
+      "E_score": [
+        5.551115123125783e-17
+      ],
+      "E_f": 5.551115123125783e-17,
+      "E_Rf": 5.551115123125783e-17,
+      "p": 0.8,
+      "mu": 2.5,
+      "V": 0.6,
+      "F": [
+        [
+          1.6
+        ]
+      ],
+      "F_eigenvalues": [
+        1.6
+      ],
+      "b": [
+        0.6000000000000001
+      ],
+      "g": [
+        -0.39999999999999997
+      ],
+      "ad_max_score_error": 0.0,
+      "ad_max_F_error": 2.220446049250313e-16,
+      "ad_max_g_error": 0.0,
+      "ad_max_b_error": 1.1102230246251565e-16,
+      "AD_backend": "2.9.1+cpu",
+      "AD_device": "cpu",
+      "directional_checks": {
+        "free": {
+          "finite_difference": {
+            "p_prime": -0.14999999995102264,
+            "mu_prime": -0.2812499999649276,
+            "KL_curvature": 0.22499998427431026
+          },
+          "analytic": {
+            "p_prime": -0.15,
+            "mu_prime": -0.28125,
+            "KL_curvature": 0.22499999999999998
+          }
+        },
+        "equal": {
+          "finite_difference": {
+            "p_prime": 0.0,
+            "mu_prime": 0.0,
+            "KL_curvature": 0.0
+          },
+          "analytic": {
+            "p_prime": 0.0,
+            "mu_prime": -0.0,
+            "KL_curvature": 0.0
+          }
+        },
+        "nondecreasing": {
+          "finite_difference": {
+            "p_prime": 0.0,
+            "mu_prime": 0.0,
+            "KL_curvature": 0.0
+          },
+          "analytic": {
+            "p_prime": 0.0,
+            "mu_prime": -0.0,
+            "KL_curvature": 0.0
+          }
+        },
+        "damped_equal": {
+          "finite_difference": {
+            "p_prime": 0.0,
+            "mu_prime": 0.0,
+            "KL_curvature": 0.0
+          },
+          "analytic": {
+            "p_prime": 0.0,
+            "mu_prime": -0.0,
+            "KL_curvature": 0.0
+          }
+        }
+      },
+      "directions": {
+        "free": {
+          "direction": [
+            0.375
+          ],
+          "whitened": [
+            0.47434164902525694
+          ],
+          "rank": 1,
+          "singular_values": [
+            1.2649110640673518
+          ],
+          "fisher_energy": 0.225,
+          "regularized_energy": 0.22500000000000003,
+          "alignment": 0.225,
+          "residual": 0.37499999999999994,
+          "L_repr": 0.37499999999999994,
+          "L_constraint": 0.0,
+          "V_safe": 0.22500000000000003,
+          "L_metric_balance": 0.0,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 2.7755575615628914e-17,
+            "actual_constraint_derivatives": [
+              -0.15
+            ],
+            "nontrivial_constraints": 0
+          },
+          "chi": 0.37500000000000006
+        },
+        "equal": {
+          "direction": [
+            0.0
+          ],
+          "whitened": [
+            0.0
+          ],
+          "rank": 1,
+          "singular_values": [
+            1.2649110640673518
+          ],
+          "fisher_energy": 0.0,
+          "regularized_energy": 0.0,
+          "alignment": 0.0,
+          "residual": 0.6000000000000001,
+          "L_repr": 0.37499999999999994,
+          "L_constraint": 0.22500000000000003,
+          "V_safe": 0.0,
+          "L_metric_balance": 0.0,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 0.0,
+            "actual_constraint_derivatives": [
+              0.0
+            ],
+            "nontrivial_constraints": 1
+          },
+          "chi": 0.0
+        },
+        "nondecreasing": {
+          "direction": [
+            0.0
+          ],
+          "whitened": [
+            0.0
+          ],
+          "rank": 1,
+          "singular_values": [
+            1.2649110640673518
+          ],
+          "fisher_energy": 0.0,
+          "regularized_energy": 0.0,
+          "alignment": 0.0,
+          "residual": 0.6000000000000001,
+          "L_repr": 0.37499999999999994,
+          "L_constraint": 0.22500000000000003,
+          "V_safe": 0.0,
+          "L_metric_balance": 0.0,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 0.0,
+            "actual_constraint_derivatives": [
+              0.0
+            ],
+            "nontrivial_constraints": 1
+          },
+          "chi": 0.0
+        },
+        "damped_equal": {
+          "direction": [
+            0.0
+          ],
+          "whitened": [
+            0.0
+          ],
+          "rank": 1,
+          "singular_values": [
+            1.2767145334803705
+          ],
+          "fisher_energy": 0.0,
+          "regularized_energy": 0.0,
+          "alignment": 0.0,
+          "residual": 0.6000000000000001,
+          "L_repr": null,
+          "L_constraint": null,
+          "V_safe": null,
+          "L_metric_balance": null,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 0.0,
+            "actual_constraint_derivatives": [
+              0.0
+            ],
+            "nontrivial_constraints": 1
+          },
+          "chi": null
+        }
+      }
+    },
+    "v41_ordinary_MLE": {
+      "q": [
+        0.2,
+        0.6,
+        0.2
+      ],
+      "R": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "C": [
+        1.0,
+        2.09861228866811,
+        0.0
+      ],
+      "score": [
+        [
+          0.8,
+          -0.6,
+          -0.2
+        ],
+        [
+          -0.2,
+          0.4,
+          -0.2
+        ],
+        [
+          -0.2,
+          -0.6,
+          0.8
+        ]
+      ],
+      "E_score": [
+        2.4147350785597155e-17,
+        7.216449660063518e-18,
+        1.4432899320127036e-17
+      ],
+      "E_f": -1.7153716064994767e-16,
+      "E_Rf": -1.7153716064994767e-16,
+      "p": 0.8,
+      "mu": 1.8239592165010823,
+      "V": 0.1810423441218874,
+      "F": [
+        [
+          0.16000000000000003,
+          -0.12000000000000001,
+          -0.040000000000000015
+        ],
+        [
+          -0.12,
+          0.24,
+          -0.12
+        ],
+        [
+          -0.040000000000000015,
+          -0.12000000000000001,
+          0.16000000000000003
+        ]
+      ],
+      "F_eigenvalues": [
+        3.7617335565698646e-17,
+        0.19999999999999998,
+        0.36000000000000004
+      ],
+      "b": [
+        0.16479184330021648,
+        -0.1647918433002165,
+        3.374846894499647e-17
+      ],
+      "g": [
+        0.04000000000000003,
+        0.12000000000000001,
+        -0.16
+      ],
+      "ad_max_score_error": 1.1102230246251565e-16,
+      "ad_max_F_error": 5.551115123125783e-17,
+      "ad_max_g_error": 9.71445146547012e-17,
+      "ad_max_b_error": 8.326672684688674e-17,
+      "AD_backend": "2.9.1+cpu",
+      "AD_device": "cpu",
+      "directional_checks": {
+        "free": {
+          "finite_difference": {
+            "p_prime": 3.3306690738754696e-11,
+            "mu_prime": -0.22630293009529012,
+            "KL_curvature": 0.1810423418948763
+          },
+          "analytic": {
+            "p_prime": -1.6459826674604044e-17,
+            "mu_prime": -0.2263029301523592,
+            "KL_curvature": 0.18104234412188736
+          }
+        },
+        "equal": {
+          "finite_difference": {
+            "p_prime": 3.3306690738754696e-11,
+            "mu_prime": -0.22630293009529012,
+            "KL_curvature": 0.1810423418948763
+          },
+          "analytic": {
+            "p_prime": -1.6459826674604044e-17,
+            "mu_prime": -0.2263029301523592,
+            "KL_curvature": 0.18104234412188736
+          }
+        },
+        "nondecreasing": {
+          "finite_difference": {
+            "p_prime": 3.3306690738754696e-11,
+            "mu_prime": -0.22630293009529012,
+            "KL_curvature": 0.1810423418948763
+          },
+          "analytic": {
+            "p_prime": -1.6459826674604044e-17,
+            "mu_prime": -0.2263029301523592,
+            "KL_curvature": 0.18104234412188736
+          }
+        },
+        "damped_equal": {
+          "finite_difference": {
+            "p_prime": 2.3869795029440866e-11,
+            "mu_prime": -0.20418309483405395,
+            "KL_curvature": 0.14738029454585613
+          },
+          "analytic": {
+            "p_prime": 1.498314202299116e-17,
+            "mu_prime": -0.20418309487430905,
+            "KL_curvature": 0.1473802790070201
+          }
+        }
+      },
+      "directions": {
+        "free": {
+          "direction": [
+            0.6408571683897306,
+            -0.4577551202783792,
+            -0.18310204811135158
+          ],
+          "whitened": [
+            -0.336379941548511,
+            -0.26055878232312135
+          ],
+          "rank": 2,
+          "singular_values": [
+            0.6000000000000001,
+            0.4472135954999579,
+            2.3948475101737886e-18
+          ],
+          "fisher_energy": 0.18104234412188733,
+          "regularized_energy": 0.1810423441218874,
+          "alignment": 0.18104234412188736,
+          "residual": 1.450831422277356e-32,
+          "L_repr": 1.450831422277356e-32,
+          "L_constraint": 0.0,
+          "V_safe": 0.1810423441218874,
+          "L_metric_balance": -2.7755575615628914e-17,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 5.551115123125783e-17,
+            "actual_constraint_derivatives": [
+              -1.6459826674604044e-17
+            ],
+            "nontrivial_constraints": 0
+          },
+          "chi": 1.0
+        },
+        "equal": {
+          "direction": [
+            0.6408571683897306,
+            -0.4577551202783792,
+            -0.18310204811135158
+          ],
+          "whitened": [
+            -0.336379941548511,
+            -0.26055878232312135
+          ],
+          "rank": 2,
+          "singular_values": [
+            0.6000000000000001,
+            0.4472135954999579,
+            2.3948475101737886e-18
+          ],
+          "fisher_energy": 0.18104234412188733,
+          "regularized_energy": 0.1810423441218874,
+          "alignment": 0.18104234412188736,
+          "residual": 1.450831422277356e-32,
+          "L_repr": 1.450831422277356e-32,
+          "L_constraint": 0.0,
+          "V_safe": 0.1810423441218874,
+          "L_metric_balance": -2.7755575615628914e-17,
+          "kkt": {
+            "whitened_stationarity": 1.793804354338674e-17,
+            "whitened_primal": 1.911030386810018e-17,
+            "whitened_complementarity": 3.4280146291333306e-34,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 5.551115123125783e-17,
+            "actual_constraint_derivatives": [
+              -1.6459826674604044e-17
+            ],
+            "nontrivial_constraints": 1
+          },
+          "chi": 1.0
+        },
+        "nondecreasing": {
+          "direction": [
+            0.6408571683897306,
+            -0.4577551202783792,
+            -0.18310204811135158
+          ],
+          "whitened": [
+            -0.336379941548511,
+            -0.26055878232312135
+          ],
+          "rank": 2,
+          "singular_values": [
+            0.6000000000000001,
+            0.4472135954999579,
+            2.3948475101737886e-18
+          ],
+          "fisher_energy": 0.18104234412188733,
+          "regularized_energy": 0.1810423441218874,
+          "alignment": 0.18104234412188736,
+          "residual": 1.450831422277356e-32,
+          "L_repr": 1.450831422277356e-32,
+          "L_constraint": 0.0,
+          "V_safe": 0.1810423441218874,
+          "L_metric_balance": -2.7755575615628914e-17,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 1.911030386810018e-17,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 5.551115123125783e-17,
+            "actual_constraint_derivatives": [
+              -1.6459826674604044e-17
+            ],
+            "nontrivial_constraints": 1
+          },
+          "chi": 1.0
+        },
+        "damped_equal": {
+          "direction": [
+            0.5782169940358474,
+            -0.4130121385970338,
+            -0.1652048554388135
+          ],
+          "whitened": [
+            -0.31589354310854456,
+            0.2521066149901216,
+            -8.954095104408457e-18
+          ],
+          "rank": 3,
+          "singular_values": [
+            0.62449979983984,
+            0.4795831523312719,
+            0.1732050807568877
+          ],
+          "fisher_energy": 0.14738027900702005,
+          "regularized_energy": 0.1633464758994473,
+          "alignment": 0.16334647589944726,
+          "residual": 0.0017296713300129474,
+          "L_repr": null,
+          "L_constraint": null,
+          "V_safe": null,
+          "L_metric_balance": null,
+          "kkt": {
+            "whitened_stationarity": 1.5636586103463754e-17,
+            "whitened_primal": 8.978375666759668e-18,
+            "whitened_complementarity": 1.0492695450649003e-19,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 5.551115123125783e-17,
+            "actual_constraint_derivatives": [
+              1.498314202299116e-17
+            ],
+            "nontrivial_constraints": 1
+          },
+          "chi": null
+        }
+      }
+    },
+    "partial_representation": {
+      "q": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "R": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "C": [
+        1.0,
+        3.0,
+        0.0,
+        0.0
+      ],
+      "score": [
+        [
+          1.0
+        ],
+        [
+          -1.0
+        ],
+        [
+          1.0
+        ],
+        [
+          -1.0
+        ]
+      ],
+      "E_score": [
+        0.0
+      ],
+      "E_f": 0.0,
+      "E_Rf": 0.0,
+      "p": 0.5,
+      "mu": 2.0,
+      "V": 0.5,
+      "F": [
+        [
+          1.0
+        ]
+      ],
+      "F_eigenvalues": [
+        1.0
+      ],
+      "b": [
+        0.5
+      ],
+      "g": [
+        0.0
+      ],
+      "ad_max_score_error": 0.0,
+      "ad_max_F_error": 0.0,
+      "ad_max_g_error": 0.0,
+      "ad_max_b_error": 0.0,
+      "AD_backend": "2.9.1+cpu",
+      "AD_device": "cpu",
+      "directional_checks": {
+        "free": {
+          "finite_difference": {
+            "p_prime": 0.0,
+            "mu_prime": -0.4999999995836113,
+            "KL_curvature": 0.24999998858593217
+          },
+          "analytic": {
+            "p_prime": 0.0,
+            "mu_prime": -0.5,
+            "KL_curvature": 0.25
+          }
+        },
+        "equal": {
+          "finite_difference": {
+            "p_prime": 0.0,
+            "mu_prime": -0.4999999995836113,
+            "KL_curvature": 0.24999998858593217
+          },
+          "analytic": {
+            "p_prime": 0.0,
+            "mu_prime": -0.5,
+            "KL_curvature": 0.25
+          }
+        },
+        "nondecreasing": {
+          "finite_difference": {
+            "p_prime": 0.0,
+            "mu_prime": -0.4999999995836113,
+            "KL_curvature": 0.24999998858593217
+          },
+          "analytic": {
+            "p_prime": 0.0,
+            "mu_prime": -0.5,
+            "KL_curvature": 0.25
+          }
+        },
+        "damped_equal": {
+          "finite_difference": {
+            "p_prime": 0.0,
+            "mu_prime": -0.485436892823099,
+            "KL_curvature": 0.2356489992098561
+          },
+          "analytic": {
+            "p_prime": 0.0,
+            "mu_prime": -0.48543689320388345,
+            "KL_curvature": 0.23564897728343853
+          }
+        }
+      },
+      "directions": {
+        "free": {
+          "direction": [
+            0.5
+          ],
+          "whitened": [
+            0.5
+          ],
+          "rank": 1,
+          "singular_values": [
+            1.0
+          ],
+          "fisher_energy": 0.25,
+          "regularized_energy": 0.25,
+          "alignment": 0.25,
+          "residual": 0.25,
+          "L_repr": 0.25,
+          "L_constraint": 0.0,
+          "V_safe": 0.25,
+          "L_metric_balance": 0.0,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 0.0,
+            "actual_constraint_derivatives": [
+              0.0
+            ],
+            "nontrivial_constraints": 0
+          },
+          "chi": 0.5
+        },
+        "equal": {
+          "direction": [
+            0.5
+          ],
+          "whitened": [
+            0.5
+          ],
+          "rank": 1,
+          "singular_values": [
+            1.0
+          ],
+          "fisher_energy": 0.25,
+          "regularized_energy": 0.25,
+          "alignment": 0.25,
+          "residual": 0.25,
+          "L_repr": 0.25,
+          "L_constraint": 0.0,
+          "V_safe": 0.25,
+          "L_metric_balance": 0.0,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 0.0,
+            "actual_constraint_derivatives": [
+              0.0
+            ],
+            "nontrivial_constraints": 0
+          },
+          "chi": 0.5
+        },
+        "nondecreasing": {
+          "direction": [
+            0.5
+          ],
+          "whitened": [
+            0.5
+          ],
+          "rank": 1,
+          "singular_values": [
+            1.0
+          ],
+          "fisher_energy": 0.25,
+          "regularized_energy": 0.25,
+          "alignment": 0.25,
+          "residual": 0.25,
+          "L_repr": 0.25,
+          "L_constraint": 0.0,
+          "V_safe": 0.25,
+          "L_metric_balance": 0.0,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 0.0,
+            "actual_constraint_derivatives": [
+              0.0
+            ],
+            "nontrivial_constraints": 0
+          },
+          "chi": 0.5
+        },
+        "damped_equal": {
+          "direction": [
+            0.48543689320388345
+          ],
+          "whitened": [
+            0.4926646390821465
+          ],
+          "rank": 1,
+          "singular_values": [
+            1.014889156509222
+          ],
+          "fisher_energy": 0.23564897728343856,
+          "regularized_energy": 0.2427184466019417,
+          "alignment": 0.24271844660194172,
+          "residual": 0.25021208407955514,
+          "L_repr": null,
+          "L_constraint": null,
+          "V_safe": null,
+          "L_metric_balance": null,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 2.7755575615628914e-17,
+            "actual_constraint_derivatives": [
+              0.0
+            ],
+            "nontrivial_constraints": 0
+          },
+          "chi": null
+        }
+      }
+    },
+    "synergy": {
+      "q": [
+        0.2,
+        0.6,
+        0.2
+      ],
+      "R": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "C": [
+        1.0,
+        3.0,
+        0.0
+      ],
+      "score": [
+        [
+          2.0
+        ],
+        [
+          0.0
+        ],
+        [
+          -2.0
+        ]
+      ],
+      "E_score": [
+        0.0
+      ],
+      "E_f": 5.551115123125783e-17,
+      "E_Rf": 5.551115123125783e-17,
+      "p": 0.8,
+      "mu": 2.5,
+      "V": 0.6,
+      "F": [
+        [
+          1.6
+        ]
+      ],
+      "F_eigenvalues": [
+        1.6
+      ],
+      "b": [
+        0.6000000000000001
+      ],
+      "g": [
+        0.4
+      ],
+      "ad_max_score_error": 0.0,
+      "ad_max_F_error": 2.220446049250313e-16,
+      "ad_max_g_error": 5.551115123125783e-17,
+      "ad_max_b_error": 1.1102230246251565e-16,
+      "AD_backend": "2.9.1+cpu",
+      "AD_device": "cpu",
+      "directional_checks": {
+        "free": {
+          "finite_difference": {
+            "p_prime": 0.14999999997211688,
+            "mu_prime": -0.28124999996714806,
+            "KL_curvature": 0.22500001325893068
+          },
+          "analytic": {
+            "p_prime": 0.15000000000000002,
+            "mu_prime": -0.28125000000000006,
+            "KL_curvature": 0.2250000000000001
+          }
+        },
+        "equal": {
+          "finite_difference": {
+            "p_prime": 0.0,
+            "mu_prime": 0.0,
+            "KL_curvature": 0.0
+          },
+          "analytic": {
+            "p_prime": 0.0,
+            "mu_prime": -0.0,
+            "KL_curvature": 0.0
+          }
+        },
+        "nondecreasing": {
+          "finite_difference": {
+            "p_prime": 0.14999999997211688,
+            "mu_prime": -0.28124999996714806,
+            "KL_curvature": 0.22500001325893068
+          },
+          "analytic": {
+            "p_prime": 0.15000000000000002,
+            "mu_prime": -0.28125000000000006,
+            "KL_curvature": 0.2250000000000001
+          }
+        },
+        "damped_equal": {
+          "finite_difference": {
+            "p_prime": 0.0,
+            "mu_prime": 0.0,
+            "KL_curvature": 0.0
+          },
+          "analytic": {
+            "p_prime": 0.0,
+            "mu_prime": -0.0,
+            "KL_curvature": 0.0
+          }
+        }
+      },
+      "directions": {
+        "free": {
+          "direction": [
+            0.37500000000000006
+          ],
+          "whitened": [
+            0.474341649025257
+          ],
+          "rank": 1,
+          "singular_values": [
+            1.2649110640673518
+          ],
+          "fisher_energy": 0.2250000000000001,
+          "regularized_energy": 0.2250000000000001,
+          "alignment": 0.22500000000000003,
+          "residual": 0.37499999999999994,
+          "L_repr": 0.37499999999999994,
+          "L_constraint": 0.0,
+          "V_safe": 0.2250000000000001,
+          "L_metric_balance": -5.551115123125783e-17,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 5.551115123125783e-17,
+            "actual_constraint_derivatives": [
+              0.15000000000000002
+            ],
+            "nontrivial_constraints": 0
+          },
+          "chi": 0.37500000000000017
+        },
+        "equal": {
+          "direction": [
+            0.0
+          ],
+          "whitened": [
+            0.0
+          ],
+          "rank": 1,
+          "singular_values": [
+            1.2649110640673518
+          ],
+          "fisher_energy": 0.0,
+          "regularized_energy": 0.0,
+          "alignment": 0.0,
+          "residual": 0.6000000000000001,
+          "L_repr": 0.37499999999999994,
+          "L_constraint": 0.2250000000000001,
+          "V_safe": 0.0,
+          "L_metric_balance": -5.551115123125783e-17,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 0.0,
+            "actual_constraint_derivatives": [
+              0.0
+            ],
+            "nontrivial_constraints": 1
+          },
+          "chi": 0.0
+        },
+        "nondecreasing": {
+          "direction": [
+            0.37500000000000006
+          ],
+          "whitened": [
+            0.474341649025257
+          ],
+          "rank": 1,
+          "singular_values": [
+            1.2649110640673518
+          ],
+          "fisher_energy": 0.2250000000000001,
+          "regularized_energy": 0.2250000000000001,
+          "alignment": 0.22500000000000003,
+          "residual": 0.37499999999999994,
+          "L_repr": 0.37499999999999994,
+          "L_constraint": 0.0,
+          "V_safe": 0.2250000000000001,
+          "L_metric_balance": -5.551115123125783e-17,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 5.551115123125783e-17,
+            "actual_constraint_derivatives": [
+              0.15000000000000002
+            ],
+            "nontrivial_constraints": 1
+          },
+          "chi": 0.37500000000000017
+        },
+        "damped_equal": {
+          "direction": [
+            0.0
+          ],
+          "whitened": [
+            0.0
+          ],
+          "rank": 1,
+          "singular_values": [
+            1.2767145334803707
+          ],
+          "fisher_energy": 0.0,
+          "regularized_energy": 0.0,
+          "alignment": 0.0,
+          "residual": 0.6000000000000001,
+          "L_repr": null,
+          "L_constraint": null,
+          "V_safe": null,
+          "L_metric_balance": null,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 0.0,
+            "actual_constraint_derivatives": [
+              0.0
+            ],
+            "nontrivial_constraints": 1
+          },
+          "chi": null
+        }
+      }
+    },
+    "no_representation": {
+      "q": [
+        0.2,
+        0.6,
+        0.2
+      ],
+      "R": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "C": [
+        1.0,
+        3.0,
+        0.0
+      ],
+      "score": [
+        [
+          1.0
+        ],
+        [
+          1.0
+        ],
+        [
+          -4.0
+        ]
+      ],
+      "E_score": [
+        0.0
+      ],
+      "E_f": 5.551115123125783e-17,
+      "E_Rf": 5.551115123125783e-17,
+      "p": 0.8,
+      "mu": 2.5,
+      "V": 0.6,
+      "F": [
+        [
+          4.0
+        ]
+      ],
+      "F_eigenvalues": [
+        4.0
+      ],
+      "b": [
+        5.551115123125783e-17
+      ],
+      "g": [
+        0.8
+      ],
+      "ad_max_score_error": 0.0,
+      "ad_max_F_error": 4.440892098500626e-16,
+      "ad_max_g_error": 1.1102230246251565e-16,
+      "ad_max_b_error": 1.3100631690576844e-16,
+      "AD_backend": "2.9.1+cpu",
+      "AD_device": "cpu",
+      "directional_checks": {
+        "free": {
+          "finite_difference": {
+            "p_prime": 0.0,
+            "mu_prime": 0.0,
+            "KL_curvature": 0.0
+          },
+          "analytic": {
+            "p_prime": -2.6142748922029522e-17,
+            "mu_prime": 2.2675220140805986e-33,
+            "KL_curvature": 4.271520757501724e-33
+          }
+        },
+        "equal": {
+          "finite_difference": {
+            "p_prime": 0.0,
+            "mu_prime": 0.0,
+            "KL_curvature": 0.0
+          },
+          "analytic": {
+            "p_prime": 0.0,
+            "mu_prime": -0.0,
+            "KL_curvature": 0.0
+          }
+        },
+        "nondecreasing": {
+          "finite_difference": {
+            "p_prime": 0.0,
+            "mu_prime": 0.0,
+            "KL_curvature": 0.0
+          },
+          "analytic": {
+            "p_prime": -2.6142748922029522e-17,
+            "mu_prime": 2.2675220140805986e-33,
+            "KL_curvature": 4.271520757501724e-33
+          }
+        },
+        "damped_equal": {
+          "finite_difference": {
+            "p_prime": 0.0,
+            "mu_prime": 0.0,
+            "KL_curvature": 0.0
+          },
+          "analytic": {
+            "p_prime": 0.0,
+            "mu_prime": -0.0,
+            "KL_curvature": 0.0
+          }
+        }
+      },
+      "directions": {
+        "free": {
+          "direction": [
+            -3.26784361525369e-17
+          ],
+          "whitened": [
+            -6.535687230507379e-17
+          ],
+          "rank": 1,
+          "singular_values": [
+            1.9999999999999996
+          ],
+          "fisher_energy": 4.271520757501723e-33,
+          "regularized_energy": 4.271520757501721e-33,
+          "alignment": 7.906451666375939e-34,
+          "residual": 0.6000000000000001,
+          "L_repr": 0.6000000000000001,
+          "L_constraint": 0.0,
+          "V_safe": 4.271520757501721e-33,
+          "L_metric_balance": -1.1102230246251565e-16,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 3.480875590864127e-33,
+            "actual_constraint_derivatives": [
+              -2.6142748922029522e-17
+            ],
+            "nontrivial_constraints": 0
+          },
+          "chi": 7.119201262502869e-33
+        },
+        "equal": {
+          "direction": [
+            0.0
+          ],
+          "whitened": [
+            0.0
+          ],
+          "rank": 1,
+          "singular_values": [
+            1.9999999999999996
+          ],
+          "fisher_energy": 0.0,
+          "regularized_energy": 0.0,
+          "alignment": 0.0,
+          "residual": 0.6000000000000001,
+          "L_repr": 0.6000000000000001,
+          "L_constraint": 4.271520757501721e-33,
+          "V_safe": 0.0,
+          "L_metric_balance": -1.1102230246251565e-16,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 0.0,
+            "actual_constraint_derivatives": [
+              0.0
+            ],
+            "nontrivial_constraints": 1
+          },
+          "chi": 0.0
+        },
+        "nondecreasing": {
+          "direction": [
+            -3.26784361525369e-17
+          ],
+          "whitened": [
+            -6.535687230507379e-17
+          ],
+          "rank": 1,
+          "singular_values": [
+            1.9999999999999996
+          ],
+          "fisher_energy": 4.271520757501723e-33,
+          "regularized_energy": 4.271520757501721e-33,
+          "alignment": 7.906451666375939e-34,
+          "residual": 0.6000000000000001,
+          "L_repr": 0.6000000000000001,
+          "L_constraint": 0.0,
+          "V_safe": 4.271520757501721e-33,
+          "L_metric_balance": -1.1102230246251565e-16,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 6.535687230507379e-17,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 3.480875590864127e-33,
+            "actual_constraint_derivatives": [
+              -2.6142748922029522e-17
+            ],
+            "nontrivial_constraints": 1
+          },
+          "chi": 7.119201262502869e-33
+        },
+        "damped_equal": {
+          "direction": [
+            0.0
+          ],
+          "whitened": [
+            0.0
+          ],
+          "rank": 1,
+          "singular_values": [
+            2.0074859899884734
+          ],
+          "fisher_energy": 0.0,
+          "regularized_energy": 0.0,
+          "alignment": 0.0,
+          "residual": 0.6000000000000001,
+          "L_repr": null,
+          "L_constraint": null,
+          "V_safe": null,
+          "L_metric_balance": null,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 0.0,
+            "actual_constraint_derivatives": [
+              0.0
+            ],
+            "nontrivial_constraints": 1
+          },
+          "chi": null
+        }
+      }
+    },
+    "negative_finite_curvature": {
+      "q": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "R": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "C": [
+        1.0,
+        3.0,
+        0.0,
+        0.0
+      ],
+      "score": [
+        [
+          1.0
+        ],
+        [
+          -1.0
+        ],
+        [
+          2.0
+        ],
+        [
+          -2.0
+        ]
+      ],
+      "E_score": [
+        0.0
+      ],
+      "E_f": 0.0,
+      "E_Rf": 0.0,
+      "p": 0.5,
+      "mu": 2.0,
+      "V": 0.5,
+      "F": [
+        [
+          2.5
+        ]
+      ],
+      "F_eigenvalues": [
+        2.5
+      ],
+      "b": [
+        0.5
+      ],
+      "g": [
+        0.0
+      ],
+      "ad_max_score_error": 0.0,
+      "ad_max_F_error": 0.0,
+      "ad_max_g_error": 0.0,
+      "ad_max_b_error": 0.0,
+      "AD_backend": "2.9.1+cpu",
+      "AD_device": "cpu",
+      "directional_checks": {
+        "free": {
+          "finite_difference": {
+            "p_prime": 0.0,
+            "mu_prime": -0.19999999997355467,
+            "KL_curvature": 0.09999999995905347
+          },
+          "analytic": {
+            "p_prime": 0.0,
+            "mu_prime": -0.2,
+            "KL_curvature": 0.10000000000000002
+          }
+        },
+        "equal": {
+          "finite_difference": {
+            "p_prime": 0.0,
+            "mu_prime": -0.19999999997355467,
+            "KL_curvature": 0.09999999995905347
+          },
+          "analytic": {
+            "p_prime": 0.0,
+            "mu_prime": -0.2,
+            "KL_curvature": 0.10000000000000002
+          }
+        },
+        "nondecreasing": {
+          "finite_difference": {
+            "p_prime": 0.0,
+            "mu_prime": -0.19999999997355467,
+            "KL_curvature": 0.09999999995905347
+          },
+          "analytic": {
+            "p_prime": 0.0,
+            "mu_prime": -0.2,
+            "KL_curvature": 0.10000000000000002
+          }
+        },
+        "damped_equal": {
+          "finite_difference": {
+            "p_prime": 0.0,
+            "mu_prime": -0.19762845847148824,
+            "KL_curvature": 0.09764253008381522
+          },
+          "analytic": {
+            "p_prime": 0.0,
+            "mu_prime": -0.19762845849802377,
+            "KL_curvature": 0.09764251902076276
+          }
+        }
+      },
+      "directions": {
+        "free": {
+          "direction": [
+            0.2
+          ],
+          "whitened": [
+            0.31622776601683794
+          ],
+          "rank": 1,
+          "singular_values": [
+            1.5811388300841898
+          ],
+          "fisher_energy": 0.10000000000000002,
+          "regularized_energy": 0.1,
+          "alignment": 0.1,
+          "residual": 0.4,
+          "L_repr": 0.4,
+          "L_constraint": 0.0,
+          "V_safe": 0.1,
+          "L_metric_balance": -2.7755575615628914e-17,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 0.0,
+            "actual_constraint_derivatives": [
+              0.0
+            ],
+            "nontrivial_constraints": 0
+          },
+          "chi": 0.2
+        },
+        "equal": {
+          "direction": [
+            0.2
+          ],
+          "whitened": [
+            0.31622776601683794
+          ],
+          "rank": 1,
+          "singular_values": [
+            1.5811388300841898
+          ],
+          "fisher_energy": 0.10000000000000002,
+          "regularized_energy": 0.1,
+          "alignment": 0.1,
+          "residual": 0.4,
+          "L_repr": 0.4,
+          "L_constraint": 0.0,
+          "V_safe": 0.1,
+          "L_metric_balance": -2.7755575615628914e-17,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 0.0,
+            "actual_constraint_derivatives": [
+              0.0
+            ],
+            "nontrivial_constraints": 0
+          },
+          "chi": 0.2
+        },
+        "nondecreasing": {
+          "direction": [
+            0.2
+          ],
+          "whitened": [
+            0.31622776601683794
+          ],
+          "rank": 1,
+          "singular_values": [
+            1.5811388300841898
+          ],
+          "fisher_energy": 0.10000000000000002,
+          "regularized_energy": 0.1,
+          "alignment": 0.1,
+          "residual": 0.4,
+          "L_repr": 0.4,
+          "L_constraint": 0.0,
+          "V_safe": 0.1,
+          "L_metric_balance": -2.7755575615628914e-17,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 0.0,
+            "actual_constraint_derivatives": [
+              0.0
+            ],
+            "nontrivial_constraints": 0
+          },
+          "chi": 0.2
+        },
+        "damped_equal": {
+          "direction": [
+            0.19762845849802377
+          ],
+          "whitened": [
+            0.31434730673096584
+          ],
+          "rank": 1,
+          "singular_values": [
+            1.5905973720586866
+          ],
+          "fisher_energy": 0.09764251902076276,
+          "regularized_energy": 0.09881422924901193,
+          "alignment": 0.09881422924901188,
+          "residual": 0.400014060522739,
+          "L_repr": null,
+          "L_constraint": null,
+          "V_safe": null,
+          "L_metric_balance": null,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 4.163336342344337e-17,
+            "actual_constraint_derivatives": [
+              0.0
+            ],
+            "nontrivial_constraints": 0
+          },
+          "chi": null
+        }
+      }
+    },
+    "repeated_score": {
+      "q": [
+        0.2,
+        0.6,
+        0.2
+      ],
+      "R": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "C": [
+        1.0,
+        3.0,
+        0.0
+      ],
+      "score": [
+        [
+          1.0,
+          1.0,
+          2.0
+        ],
+        [
+          -1.0,
+          -1.0,
+          0.0
+        ],
+        [
+          2.0,
+          2.0,
+          -2.0
+        ]
+      ],
+      "E_score": [
+        5.551115123125783e-17,
+        5.551115123125783e-17,
+        0.0
+      ],
+      "E_f": 5.551115123125783e-17,
+      "E_Rf": 5.551115123125783e-17,
+      "p": 0.8,
+      "mu": 2.5,
+      "V": 0.6,
+      "F": [
+        [
+          1.6,
+          1.6,
+          -0.4
+        ],
+        [
+          1.6,
+          1.6,
+          -0.4
+        ],
+        [
+          -0.4,
+          -0.4,
+          1.6
+        ]
+      ],
+      "F_eigenvalues": [
+        2.220446049250313e-16,
+        1.4202041028867292,
+        3.379795897113272
+      ],
+      "b": [
+        0.6000000000000001,
+        0.6000000000000001,
+        0.6000000000000001
+      ],
+      "g": [
+        -0.39999999999999997,
+        -0.39999999999999997,
+        0.4
+      ],
+      "ad_max_score_error": 0.0,
+      "ad_max_F_error": 2.220446049250313e-16,
+      "ad_max_g_error": 5.551115123125783e-17,
+      "ad_max_b_error": 1.1102230246251565e-16,
+      "AD_backend": "2.9.1+cpu",
+      "AD_device": "cpu",
+      "directional_checks": {
+        "free": {
+          "finite_difference": {
+            "p_prime": 2.0039525594484076e-10,
+            "mu_prime": -0.7499999993743067,
+            "KL_curvature": 0.6000000043665393
+          },
+          "analytic": {
+            "p_prime": 0.0,
+            "mu_prime": -0.7500000000000001,
+            "KL_curvature": 0.6
+          }
+        },
+        "equal": {
+          "finite_difference": {
+            "p_prime": 2.0039525594484076e-10,
+            "mu_prime": -0.7499999993743067,
+            "KL_curvature": 0.6000000043665393
+          },
+          "analytic": {
+            "p_prime": 0.0,
+            "mu_prime": -0.7500000000000001,
+            "KL_curvature": 0.6
+          }
+        },
+        "nondecreasing": {
+          "finite_difference": {
+            "p_prime": 2.0039525594484076e-10,
+            "mu_prime": -0.7499999993743067,
+            "KL_curvature": 0.6000000043665393
+          },
+          "analytic": {
+            "p_prime": 0.0,
+            "mu_prime": -0.7500000000000001,
+            "KL_curvature": 0.6
+          }
+        },
+        "damped_equal": {
+          "finite_difference": {
+            "p_prime": 1.887379141862766e-10,
+            "mu_prime": -0.7361963184249198,
+            "KL_curvature": 0.5781173303178119
+          },
+          "analytic": {
+            "p_prime": -5.7554506491304165e-18,
+            "mu_prime": -0.7361963190184048,
+            "KL_curvature": 0.5781173548119986
+          }
+        }
+      },
+      "directions": {
+        "free": {
+          "direction": [
+            0.25,
+            0.25000000000000006,
+            0.5
+          ],
+          "whitened": [
+            -0.3410106586182632,
+            -0.6954938753926871
+          ],
+          "rank": 2,
+          "singular_values": [
+            1.8384221215796093,
+            1.1917231653730365,
+            6.15568178644203e-17
+          ],
+          "fisher_energy": 0.6000000000000001,
+          "regularized_energy": 0.6000000000000003,
+          "alignment": 0.6000000000000001,
+          "residual": 6.162975822039156e-33,
+          "L_repr": 6.162975822039156e-33,
+          "L_constraint": 0.0,
+          "V_safe": 0.6000000000000003,
+          "L_metric_balance": -3.3306690738754696e-16,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 2.220446049250313e-16,
+            "actual_constraint_derivatives": [
+              0.0
+            ],
+            "nontrivial_constraints": 0
+          },
+          "chi": 1.0000000000000007
+        },
+        "equal": {
+          "direction": [
+            0.25,
+            0.25000000000000006,
+            0.5
+          ],
+          "whitened": [
+            -0.3410106586182632,
+            -0.6954938753926871
+          ],
+          "rank": 2,
+          "singular_values": [
+            1.8384221215796093,
+            1.1917231653730365,
+            6.15568178644203e-17
+          ],
+          "fisher_energy": 0.6000000000000001,
+          "regularized_energy": 0.6000000000000003,
+          "alignment": 0.6000000000000001,
+          "residual": 6.162975822039156e-33,
+          "L_repr": 6.162975822039156e-33,
+          "L_constraint": 0.0,
+          "V_safe": 0.6000000000000003,
+          "L_metric_balance": -3.3306690738754696e-16,
+          "kkt": {
+            "whitened_stationarity": 2.6886320610012534e-17,
+            "whitened_primal": 2.8624830621245296e-17,
+            "whitened_complementarity": 7.696163734901052e-34,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 2.220446049250313e-16,
+            "actual_constraint_derivatives": [
+              0.0
+            ],
+            "nontrivial_constraints": 1
+          },
+          "chi": 1.0000000000000007
+        },
+        "nondecreasing": {
+          "direction": [
+            0.25,
+            0.25000000000000006,
+            0.5
+          ],
+          "whitened": [
+            -0.3410106586182632,
+            -0.6954938753926871
+          ],
+          "rank": 2,
+          "singular_values": [
+            1.8384221215796093,
+            1.1917231653730365,
+            6.15568178644203e-17
+          ],
+          "fisher_energy": 0.6000000000000001,
+          "regularized_energy": 0.6000000000000003,
+          "alignment": 0.6000000000000001,
+          "residual": 6.162975822039156e-33,
+          "L_repr": 6.162975822039156e-33,
+          "L_constraint": 0.0,
+          "V_safe": 0.6000000000000003,
+          "L_metric_balance": -3.3306690738754696e-16,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 2.220446049250313e-16,
+            "actual_constraint_derivatives": [
+              0.0
+            ],
+            "nontrivial_constraints": 1
+          },
+          "chi": 1.0000000000000007
+        },
+        "damped_equal": {
+          "direction": [
+            0.24539877300613486,
+            0.245398773006135,
+            0.49079754601226977
+          ],
+          "whitened": [
+            -0.33621670408635573,
+            0.6898662066720124,
+            -2.9794583649407095e-19
+          ],
+          "rank": 3,
+          "singular_values": [
+            1.8465632664799954,
+            1.204244204007945,
+            0.1732050807568877
+          ],
+          "fisher_energy": 0.5781173548119987,
+          "regularized_energy": 0.5889570552147237,
+          "alignment": 0.5889570552147237,
+          "residual": 0.00020324438255110038,
+          "L_repr": null,
+          "L_constraint": null,
+          "V_safe": null,
+          "L_metric_balance": null,
+          "kkt": {
+            "whitened_stationarity": 3.29854145209835e-17,
+            "whitened_primal": 5.876845300579963e-17,
+            "whitened_complementarity": 2.151213811616143e-19,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 0.0,
+            "actual_constraint_derivatives": [
+              -5.7554506491304165e-18
+            ],
+            "nontrivial_constraints": 1
+          },
+          "chi": null
+        }
+      }
+    },
+    "near_singular": {
+      "q": [
+        0.2,
+        0.6,
+        0.2
+      ],
+      "R": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "C": [
+        1.0,
+        3.0,
+        0.0
+      ],
+      "score": [
+        [
+          1.0,
+          2e-06
+        ],
+        [
+          -1.0,
+          2.220446049250313e-23
+        ],
+        [
+          2.0,
+          -2e-06
+        ]
+      ],
+      "E_score": [
+        5.551115123125783e-17,
+        -2.220446049250313e-23
+      ],
+      "E_f": 5.551115123125783e-17,
+      "E_Rf": 5.551115123125783e-17,
+      "p": 0.8,
+      "mu": 2.5,
+      "V": 0.6,
+      "F": [
+        [
+          1.6,
+          -4.0000000000000003e-07
+        ],
+        [
+          -4e-07,
+          1.5999999999999998e-12
+        ]
+      ],
+      "F_eigenvalues": [
+        1.4999999999999064e-12,
+        1.6000000000001
+      ],
+      "b": [
+        0.6000000000000001,
+        6.000000000000001e-07
+      ],
+      "g": [
+        -0.39999999999999997,
+        4e-07
+      ],
+      "ad_max_score_error": 2.220446049250313e-23,
+      "ad_max_F_error": 2.220446049250313e-16,
+      "ad_max_g_error": 0.0,
+      "ad_max_b_error": 1.1102230246251565e-16,
+      "AD_backend": "2.9.1+cpu",
+      "AD_device": "cpu",
+      "directional_checks": {
+        "free": {
+          "finite_difference": {
+            "p_prime": 2.0039525594484076e-10,
+            "mu_prime": -0.7499999993743067,
+            "KL_curvature": 0.6000000043665393
+          },
+          "analytic": {
+            "p_prime": 1.7468498349215707e-17,
+            "mu_prime": -0.7500000000000003,
+            "KL_curvature": 0.6000000000000005
+          }
+        },
+        "equal": {
+          "finite_difference": {
+            "p_prime": 2.0039525594484076e-10,
+            "mu_prime": -0.7499999993743067,
+            "KL_curvature": 0.6000000043665393
+          },
+          "analytic": {
+            "p_prime": 1.7468498349215707e-17,
+            "mu_prime": -0.7500000000000003,
+            "KL_curvature": 0.6000000000000005
+          }
+        },
+        "nondecreasing": {
+          "finite_difference": {
+            "p_prime": 2.0039525594484076e-10,
+            "mu_prime": -0.7499999993743067,
+            "KL_curvature": 0.6000000043665393
+          },
+          "analytic": {
+            "p_prime": 1.7468498349215707e-17,
+            "mu_prime": -0.7500000000000003,
+            "KL_curvature": 0.6000000000000005
+          }
+        },
+        "damped_equal": {
+          "finite_difference": {
+            "p_prime": -5.551115123125783e-13,
+            "mu_prime": -5.773159728050814e-11,
+            "KL_curvature": -4.440892098496784e-09
+          },
+          "analytic": {
+            "p_prime": 2.315925809121804e-17,
+            "mu_prime": -5.999995657160177e-11,
+            "KL_curvature": 3.83999444117039e-21
+          }
+        }
+      },
+      "directions": {
+        "free": {
+          "direction": [
+            0.5000000000000002,
+            500000.00000000023
+          ],
+          "whitened": [
+            -0.4743416490251087,
+            -0.6123724356959096
+          ],
+          "rank": 2,
+          "singular_values": [
+            1.264911064067391,
+            1.2247448713915509e-06
+          ],
+          "fisher_energy": 0.6000000000000006,
+          "regularized_energy": 0.6000000000000003,
+          "alignment": 0.6000000000000003,
+          "residual": 1.3921647738993476e-31,
+          "L_repr": 1.3921647738993476e-31,
+          "L_constraint": 0.0,
+          "V_safe": 0.6000000000000003,
+          "L_metric_balance": -3.3306690738754696e-16,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 0.0,
+            "actual_constraint_derivatives": [
+              1.7468498349215707e-17
+            ],
+            "nontrivial_constraints": 0
+          },
+          "chi": 1.0000000000000007
+        },
+        "equal": {
+          "direction": [
+            0.5000000000000002,
+            500000.00000000023
+          ],
+          "whitened": [
+            -0.4743416490251087,
+            -0.6123724356959096
+          ],
+          "rank": 2,
+          "singular_values": [
+            1.264911064067391,
+            1.2247448713915509e-06
+          ],
+          "fisher_energy": 0.6000000000000006,
+          "regularized_energy": 0.6000000000000003,
+          "alignment": 0.6000000000000003,
+          "residual": 1.3921647738993476e-31,
+          "L_repr": 1.3921647738993476e-31,
+          "L_constraint": 0.0,
+          "V_safe": 0.6000000000000003,
+          "L_metric_balance": -3.3306690738754696e-16,
+          "kkt": {
+            "whitened_stationarity": 2.060233750901702e-17,
+            "whitened_primal": 3.490881372224081e-17,
+            "whitened_complementarity": 7.192031623450098e-34,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 0.0,
+            "actual_constraint_derivatives": [
+              1.7468498349215707e-17
+            ],
+            "nontrivial_constraints": 1
+          },
+          "chi": 1.0000000000000007
+        },
+        "nondecreasing": {
+          "direction": [
+            0.5000000000000002,
+            500000.00000000023
+          ],
+          "whitened": [
+            -0.4743416490251087,
+            -0.6123724356959096
+          ],
+          "rank": 2,
+          "singular_values": [
+            1.264911064067391,
+            1.2247448713915509e-06
+          ],
+          "fisher_energy": 0.6000000000000006,
+          "regularized_energy": 0.6000000000000003,
+          "alignment": 0.6000000000000003,
+          "residual": 1.3921647738993476e-31,
+          "L_repr": 1.3921647738993476e-31,
+          "L_constraint": 0.0,
+          "V_safe": 0.6000000000000003,
+          "L_metric_balance": -3.3306690738754696e-16,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 0.0,
+            "actual_constraint_derivatives": [
+              1.7468498349215707e-17
+            ],
+            "nontrivial_constraints": 1
+          },
+          "chi": 1.0000000000000007
+        },
+        "damped_equal": {
+          "direction": [
+            3.99999420986619e-11,
+            3.999999999680712e-05
+          ],
+          "whitened": [
+            -3.830136208193835e-11,
+            -6.928203229897206e-06
+          ],
+          "rank": 2,
+          "singular_values": [
+            1.2767145334804095,
+            0.17320508076121785
+          ],
+          "fisher_energy": 3.83999444117039e-21,
+          "regularized_energy": 4.7999999996225067e-11,
+          "alignment": 4.799996525728141e-11,
+          "residual": 0.599999999904,
+          "L_repr": null,
+          "L_constraint": null,
+          "V_safe": null,
+          "L_metric_balance": null,
+          "kkt": {
+            "whitened_stationarity": 4.235164736271502e-22,
+            "whitened_primal": 7.391940346011062e-17,
+            "whitened_complementarity": 3.473888712789338e-17,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 3.473894365418953e-17,
+            "actual_constraint_derivatives": [
+              2.315925809121804e-17
+            ],
+            "nontrivial_constraints": 1
+          },
+          "chi": null
+        }
+      }
+    },
+    "constant_success_cost": {
+      "q": [
+        0.2,
+        0.6,
+        0.2
+      ],
+      "R": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "C": [
+        4.0,
+        4.0,
+        0.0
+      ],
+      "score": [
+        [
+          1.0,
+          -1.4
+        ],
+        [
+          -1.0,
+          0.6000000000000001
+        ],
+        [
+          2.0,
+          -0.3999999999999999
+        ]
+      ],
+      "E_score": [
+        5.551115123125783e-17,
+        8.43769498715119e-17
+      ],
+      "E_f": 0.0,
+      "E_Rf": 0.0,
+      "p": 0.8,
+      "mu": 4.0,
+      "V": 0.0,
+      "F": [
+        [
+          1.6,
+          -0.7999999999999999
+        ],
+        [
+          -0.8,
+          0.64
+        ]
+      ],
+      "F_eigenvalues": [
+        0.18704769682475192,
+        2.052952303175248
+      ],
+      "b": [
+        0.0,
+        0.0
+      ],
+      "g": [
+        -0.39999999999999997,
+        0.08000000000000007
+      ],
+      "ad_max_score_error": 2.220446049250313e-16,
+      "ad_max_F_error": 4.440892098500626e-16,
+      "ad_max_g_error": 1.942890293094024e-16,
+      "ad_max_b_error": 0.0,
+      "AD_backend": "2.9.1+cpu",
+      "AD_device": "cpu",
+      "directional_checks": {
+        "free": {
+          "finite_difference": {
+            "p_prime": 0.0,
+            "mu_prime": 0.0,
+            "KL_curvature": 0.0
+          },
+          "analytic": {
+            "p_prime": 0.0,
+            "mu_prime": -0.0,
+            "KL_curvature": 0.0
+          }
+        },
+        "equal": {
+          "finite_difference": {
+            "p_prime": 0.0,
+            "mu_prime": 0.0,
+            "KL_curvature": 0.0
+          },
+          "analytic": {
+            "p_prime": 0.0,
+            "mu_prime": -0.0,
+            "KL_curvature": 0.0
+          }
+        },
+        "nondecreasing": {
+          "finite_difference": {
+            "p_prime": 0.0,
+            "mu_prime": 0.0,
+            "KL_curvature": 0.0
+          },
+          "analytic": {
+            "p_prime": 0.0,
+            "mu_prime": -0.0,
+            "KL_curvature": 0.0
+          }
+        },
+        "damped_equal": {
+          "finite_difference": {
+            "p_prime": 0.0,
+            "mu_prime": 0.0,
+            "KL_curvature": 0.0
+          },
+          "analytic": {
+            "p_prime": 0.0,
+            "mu_prime": -0.0,
+            "KL_curvature": 0.0
+          }
+        }
+      },
+      "directions": {
+        "free": {
+          "direction": [
+            0.0,
+            0.0
+          ],
+          "whitened": [
+            0.0,
+            0.0
+          ],
+          "rank": 2,
+          "singular_values": [
+            1.4328127243904727,
+            0.43249011182309344
+          ],
+          "fisher_energy": 0.0,
+          "regularized_energy": 0.0,
+          "alignment": 0.0,
+          "residual": 0.0,
+          "L_repr": 0.0,
+          "L_constraint": 0.0,
+          "V_safe": 0.0,
+          "L_metric_balance": 0.0,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 0.0,
+            "actual_constraint_derivatives": [
+              0.0
+            ],
+            "nontrivial_constraints": 0
+          },
+          "chi": null
+        },
+        "equal": {
+          "direction": [
+            0.0,
+            0.0
+          ],
+          "whitened": [
+            0.0,
+            0.0
+          ],
+          "rank": 2,
+          "singular_values": [
+            1.4328127243904727,
+            0.43249011182309344
+          ],
+          "fisher_energy": 0.0,
+          "regularized_energy": 0.0,
+          "alignment": 0.0,
+          "residual": 0.0,
+          "L_repr": 0.0,
+          "L_constraint": 0.0,
+          "V_safe": 0.0,
+          "L_metric_balance": 0.0,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 0.0,
+            "actual_constraint_derivatives": [
+              0.0
+            ],
+            "nontrivial_constraints": 1
+          },
+          "chi": null
+        },
+        "nondecreasing": {
+          "direction": [
+            0.0,
+            0.0
+          ],
+          "whitened": [
+            0.0,
+            0.0
+          ],
+          "rank": 2,
+          "singular_values": [
+            1.4328127243904727,
+            0.43249011182309344
+          ],
+          "fisher_energy": 0.0,
+          "regularized_energy": 0.0,
+          "alignment": 0.0,
+          "residual": 0.0,
+          "L_repr": 0.0,
+          "L_constraint": 0.0,
+          "V_safe": 0.0,
+          "L_metric_balance": 0.0,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 0.0,
+            "actual_constraint_derivatives": [
+              0.0
+            ],
+            "nontrivial_constraints": 1
+          },
+          "chi": null
+        },
+        "damped_equal": {
+          "direction": [
+            0.0,
+            0.0
+          ],
+          "whitened": [
+            0.0,
+            0.0
+          ],
+          "rank": 2,
+          "singular_values": [
+            1.4432436742197237,
+            0.4658837803838548
+          ],
+          "fisher_energy": 0.0,
+          "regularized_energy": 0.0,
+          "alignment": 0.0,
+          "residual": 0.0,
+          "L_repr": null,
+          "L_constraint": null,
+          "V_safe": null,
+          "L_metric_balance": null,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 0.0,
+            "actual_constraint_derivatives": [
+              0.0
+            ],
+            "nontrivial_constraints": 1
+          },
+          "chi": null
+        }
+      }
+    },
+    "all_success": {
+      "q": [
+        0.2,
+        0.6,
+        0.2
+      ],
+      "R": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "C": [
+        1.0,
+        3.0,
+        5.0
+      ],
+      "score": [
+        [
+          1.0,
+          -1.4
+        ],
+        [
+          -1.0,
+          0.6000000000000001
+        ],
+        [
+          2.0,
+          -0.3999999999999999
+        ]
+      ],
+      "E_score": [
+        5.551115123125783e-17,
+        8.43769498715119e-17
+      ],
+      "E_f": 0.0,
+      "E_Rf": 0.0,
+      "p": 1.0,
+      "mu": 3.0,
+      "V": 1.6,
+      "F": [
+        [
+          1.6,
+          -0.7999999999999999
+        ],
+        [
+          -0.8,
+          0.64
+        ]
+      ],
+      "F_eigenvalues": [
+        0.18704769682475192,
+        2.052952303175248
+      ],
+      "b": [
+        -0.4,
+        -0.39999999999999997
+      ],
+      "g": [
+        5.551115123125783e-17,
+        8.43769498715119e-17
+      ],
+      "ad_max_score_error": 2.220446049250313e-16,
+      "ad_max_F_error": 4.440892098500626e-16,
+      "ad_max_g_error": 1.9317880628477724e-16,
+      "ad_max_b_error": 1.6653345369377348e-16,
+      "AD_backend": "2.9.1+cpu",
+      "AD_device": "cpu",
+      "directional_checks": {
+        "free": {
+          "finite_difference": {
+            "p_prime": 0.0,
+            "mu_prime": -1.5999999978677515,
+            "KL_curvature": 1.6000000145629882
+          },
+          "analytic": {
+            "p_prime": -2.9420910152566657e-16,
+            "mu_prime": -1.6000000000000005,
+            "KL_curvature": 1.600000000000001
+          }
+        },
+        "equal": {
+          "finite_difference": {
+            "p_prime": 0.0,
+            "mu_prime": -1.5999999978677515,
+            "KL_curvature": 1.6000000145629882
+          },
+          "analytic": {
+            "p_prime": -2.9420910152566657e-16,
+            "mu_prime": -1.6000000000000005,
+            "KL_curvature": 1.600000000000001
+          }
+        },
+        "nondecreasing": {
+          "finite_difference": {
+            "p_prime": 0.0,
+            "mu_prime": -1.5999999978677515,
+            "KL_curvature": 1.6000000145629882
+          },
+          "analytic": {
+            "p_prime": -2.9420910152566657e-16,
+            "mu_prime": -1.6000000000000005,
+            "KL_curvature": 1.600000000000001
+          }
+        },
+        "damped_equal": {
+          "finite_difference": {
+            "p_prime": 0.0,
+            "mu_prime": -1.380225612428454,
+            "KL_curvature": 1.1908082942707154
+          },
+          "analytic": {
+            "p_prime": -2.5360529130521834e-16,
+            "mu_prime": -1.3802256138022566,
+            "KL_curvature": 1.1908083004814085
+          }
+        }
+      },
+      "directions": {
+        "free": {
+          "direction": [
+            -1.5000000000000004,
+            -2.500000000000001
+          ],
+          "whitened": [
+            0.10538742023818294,
+            -1.2605131858316838
+          ],
+          "rank": 2,
+          "singular_values": [
+            1.4328127243904727,
+            0.43249011182309344
+          ],
+          "fisher_energy": 1.600000000000001,
+          "regularized_energy": 1.6000000000000005,
+          "alignment": 1.6000000000000003,
+          "residual": 2.6401399408372596e-31,
+          "L_repr": 2.6401399408372596e-31,
+          "L_constraint": 0.0,
+          "V_safe": 1.6000000000000005,
+          "L_metric_balance": -6.661338147750939e-16,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 2.220446049250313e-16,
+            "actual_constraint_derivatives": [
+              -2.9420910152566657e-16
+            ],
+            "nontrivial_constraints": 0
+          },
+          "chi": 1.0000000000000002
+        },
+        "equal": {
+          "direction": [
+            -1.5000000000000004,
+            -2.500000000000001
+          ],
+          "whitened": [
+            0.10538742023818294,
+            -1.2605131858316838
+          ],
+          "rank": 2,
+          "singular_values": [
+            1.4328127243904727,
+            0.43249011182309344
+          ],
+          "fisher_energy": 1.600000000000001,
+          "regularized_energy": 1.6000000000000005,
+          "alignment": 1.6000000000000003,
+          "residual": 2.6401399408372596e-31,
+          "L_repr": 2.6401399408372596e-31,
+          "L_constraint": 0.0,
+          "V_safe": 1.6000000000000005,
+          "L_metric_balance": -6.661338147750939e-16,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 2.220446049250313e-16,
+            "actual_constraint_derivatives": [
+              -2.9420910152566657e-16
+            ],
+            "nontrivial_constraints": 0
+          },
+          "chi": 1.0000000000000002
+        },
+        "nondecreasing": {
+          "direction": [
+            -1.5000000000000004,
+            -2.500000000000001
+          ],
+          "whitened": [
+            0.10538742023818294,
+            -1.2605131858316838
+          ],
+          "rank": 2,
+          "singular_values": [
+            1.4328127243904727,
+            0.43249011182309344
+          ],
+          "fisher_energy": 1.600000000000001,
+          "regularized_energy": 1.6000000000000005,
+          "alignment": 1.6000000000000003,
+          "residual": 2.6401399408372596e-31,
+          "L_repr": 2.6401399408372596e-31,
+          "L_constraint": 0.0,
+          "V_safe": 1.6000000000000005,
+          "L_metric_balance": -6.661338147750939e-16,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 2.220446049250313e-16,
+            "actual_constraint_derivatives": [
+              -2.9420910152566657e-16
+            ],
+            "nontrivial_constraints": 0
+          },
+          "chi": 1.0000000000000002
+        },
+        "damped_equal": {
+          "direction": [
+            -1.3005972130059722,
+            -2.1499668214996692
+          ],
+          "whitened": [
+            0.10462573950971327,
+            -1.1701619838442463
+          ],
+          "rank": 2,
+          "singular_values": [
+            1.4432436742197237,
+            0.4658837803838548
+          ],
+          "fisher_energy": 1.1908083004814083,
+          "regularized_energy": 1.3802256138022566,
+          "alignment": 1.3802256138022564,
+          "residual": 0.030357072876895073,
+          "L_repr": null,
+          "L_constraint": null,
+          "V_safe": null,
+          "L_metric_balance": null,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 2.220446049250313e-16,
+            "actual_constraint_derivatives": [
+              -2.5360529130521834e-16
+            ],
+            "nontrivial_constraints": 0
+          },
+          "chi": null
+        }
+      }
+    },
+    "no_success": {
+      "q": [
+        0.2,
+        0.6,
+        0.2
+      ],
+      "R": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "C": [
+        1.0,
+        3.0,
+        5.0
+      ],
+      "score": [
+        [
+          1.0,
+          -1.4
+        ],
+        [
+          -1.0,
+          0.6000000000000001
+        ],
+        [
+          2.0,
+          -0.3999999999999999
+        ]
+      ],
+      "E_score": [
+        5.551115123125783e-17,
+        8.43769498715119e-17
+      ],
+      "E_f": 0.0,
+      "E_Rf": 0.0,
+      "p": 0.0,
+      "mu": null,
+      "V": 0.0,
+      "F": [
+        [
+          1.6,
+          -0.7999999999999999
+        ],
+        [
+          -0.8,
+          0.64
+        ]
+      ],
+      "F_eigenvalues": [
+        0.18704769682475192,
+        2.052952303175248
+      ],
+      "b": [
+        0.0,
+        0.0
+      ],
+      "g": [
+        0.0,
+        0.0
+      ],
+      "ad_max_score_error": 2.220446049250313e-16,
+      "ad_max_F_error": 4.440892098500626e-16,
+      "ad_max_g_error": 0.0,
+      "ad_max_b_error": null,
+      "AD_backend": "2.9.1+cpu",
+      "AD_device": "cpu",
+      "directional_checks": {
+        "free": {
+          "finite_difference": {
+            "p_prime": 0.0,
+            "mu_prime": null,
+            "KL_curvature": 0.0
+          },
+          "analytic": {
+            "p_prime": 0.0,
+            "mu_prime": null,
+            "KL_curvature": 0.0
+          }
+        },
+        "equal": {
+          "finite_difference": {
+            "p_prime": 0.0,
+            "mu_prime": null,
+            "KL_curvature": 0.0
+          },
+          "analytic": {
+            "p_prime": 0.0,
+            "mu_prime": null,
+            "KL_curvature": 0.0
+          }
+        },
+        "nondecreasing": {
+          "finite_difference": {
+            "p_prime": 0.0,
+            "mu_prime": null,
+            "KL_curvature": 0.0
+          },
+          "analytic": {
+            "p_prime": 0.0,
+            "mu_prime": null,
+            "KL_curvature": 0.0
+          }
+        },
+        "damped_equal": {
+          "finite_difference": {
+            "p_prime": 0.0,
+            "mu_prime": null,
+            "KL_curvature": 0.0
+          },
+          "analytic": {
+            "p_prime": 0.0,
+            "mu_prime": null,
+            "KL_curvature": 0.0
+          }
+        }
+      },
+      "directions": {
+        "free": {
+          "direction": [
+            0.0,
+            0.0
+          ],
+          "whitened": [
+            0.0,
+            0.0
+          ],
+          "rank": 2,
+          "singular_values": [
+            1.4328127243904727,
+            0.43249011182309344
+          ],
+          "fisher_energy": 0.0,
+          "regularized_energy": 0.0,
+          "alignment": 0.0,
+          "residual": 0.0,
+          "L_repr": 0.0,
+          "L_constraint": 0.0,
+          "V_safe": 0.0,
+          "L_metric_balance": 0.0,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 0.0,
+            "actual_constraint_derivatives": [
+              0.0
+            ],
+            "nontrivial_constraints": 0
+          },
+          "chi": null
+        },
+        "equal": {
+          "direction": [
+            0.0,
+            0.0
+          ],
+          "whitened": [
+            0.0,
+            0.0
+          ],
+          "rank": 2,
+          "singular_values": [
+            1.4328127243904727,
+            0.43249011182309344
+          ],
+          "fisher_energy": 0.0,
+          "regularized_energy": 0.0,
+          "alignment": 0.0,
+          "residual": 0.0,
+          "L_repr": 0.0,
+          "L_constraint": 0.0,
+          "V_safe": 0.0,
+          "L_metric_balance": 0.0,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 0.0,
+            "actual_constraint_derivatives": [
+              0.0
+            ],
+            "nontrivial_constraints": 0
+          },
+          "chi": null
+        },
+        "nondecreasing": {
+          "direction": [
+            0.0,
+            0.0
+          ],
+          "whitened": [
+            0.0,
+            0.0
+          ],
+          "rank": 2,
+          "singular_values": [
+            1.4328127243904727,
+            0.43249011182309344
+          ],
+          "fisher_energy": 0.0,
+          "regularized_energy": 0.0,
+          "alignment": 0.0,
+          "residual": 0.0,
+          "L_repr": 0.0,
+          "L_constraint": 0.0,
+          "V_safe": 0.0,
+          "L_metric_balance": 0.0,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 0.0,
+            "actual_constraint_derivatives": [
+              0.0
+            ],
+            "nontrivial_constraints": 0
+          },
+          "chi": null
+        },
+        "damped_equal": {
+          "direction": [
+            0.0,
+            0.0
+          ],
+          "whitened": [
+            0.0,
+            0.0
+          ],
+          "rank": 2,
+          "singular_values": [
+            1.4432436742197237,
+            0.4658837803838548
+          ],
+          "fisher_energy": 0.0,
+          "regularized_energy": 0.0,
+          "alignment": 0.0,
+          "residual": 0.0,
+          "L_repr": null,
+          "L_constraint": null,
+          "V_safe": null,
+          "L_metric_balance": null,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 0.0,
+            "actual_constraint_derivatives": [
+              0.0
+            ],
+            "nontrivial_constraints": 0
+          },
+          "chi": null
+        }
+      }
+    },
+    "rare_success": {
+      "q": [
+        0.015,
+        0.035,
+        0.45,
+        0.2,
+        0.3
+      ],
+      "R": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "C": [
+        1.0,
+        5.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "score": [
+        [
+          1.805,
+          0.735,
+          0.215
+        ],
+        [
+          -1.195,
+          -0.265,
+          1.215
+        ],
+        [
+          -0.195,
+          0.735,
+          -0.785
+        ],
+        [
+          0.8049999999999999,
+          -1.2650000000000001,
+          1.215
+        ],
+        [
+          -0.195,
+          -0.265,
+          0.215
+        ]
+      ],
+      "E_score": [
+        -1.7263968032921184e-17,
+        -5.5344617777564053e-17,
+        -5.162537064506978e-18
+      ],
+      "E_f": -1.454392162258955e-17,
+      "E_Rf": -1.454392162258955e-17,
+      "p": 0.05,
+      "mu": 3.8,
+      "V": 0.168,
+      "F": [
+        [
+          0.256975,
+          -0.22167500000000004,
+          0.20692500000000003
+        ],
+        [
+          -0.221675,
+          0.5947750000000002,
+          -0.593025
+        ],
+        [
+          0.206925,
+          -0.593025,
+          0.6387750000000001
+        ]
+      ],
+      "F_eigenvalues": [
+        0.02171342065945176,
+        0.17052434149795323,
+        1.2982872378425951
+      ],
+      "b": [
+        0.126,
+        0.041999999999999996,
+        -0.042000000000000016
+      ],
+      "g": [
+        -0.01475000000000001,
+        0.0017499999999999974,
+        0.045750000000000006
+      ],
+      "ad_max_score_error": 1.1102230246251565e-16,
+      "ad_max_F_error": 1.1102230246251565e-16,
+      "ad_max_g_error": 3.469446951953614e-18,
+      "ad_max_b_error": 2.7755575615628914e-17,
+      "AD_backend": "2.9.1+cpu",
+      "AD_device": "cpu",
+      "directional_checks": {
+        "free": {
+          "finite_difference": {
+            "p_prime": 1.585884201737997e-10,
+            "mu_prime": -2.4164006466120824,
+            "KL_curvature": 0.12082002599673064
+          },
+          "analytic": {
+            "p_prime": -1.3147662224086654e-17,
+            "mu_prime": -2.416400655277322,
+            "KL_curvature": 0.1208200327638661
+          }
+        },
+        "equal": {
+          "finite_difference": {
+            "p_prime": 1.585884201737997e-10,
+            "mu_prime": -2.4164006466120824,
+            "KL_curvature": 0.12082002599673064
+          },
+          "analytic": {
+            "p_prime": 2.090148788893622e-18,
+            "mu_prime": -2.4164006552773225,
+            "KL_curvature": 0.12082003276386613
+          }
+        },
+        "nondecreasing": {
+          "finite_difference": {
+            "p_prime": 1.585884201737997e-10,
+            "mu_prime": -2.4164006466120824,
+            "KL_curvature": 0.12082002599673064
+          },
+          "analytic": {
+            "p_prime": -1.3147662224086654e-17,
+            "mu_prime": -2.416400655277322,
+            "KL_curvature": 0.1208200327638661
+          }
+        },
+        "damped_equal": {
+          "finite_difference": {
+            "p_prime": 7.521760991835436e-11,
+            "mu_prime": -1.8831691433818243,
+            "KL_curvature": 0.0734139891479426
+          },
+          "analytic": {
+            "p_prime": 8.2466597727687835e-19,
+            "mu_prime": -1.8831691474820433,
+            "KL_curvature": 0.0734139921604569
+          }
+        }
+      },
+      "directions": {
+        "free": {
+          "direction": [
+            0.8322021998595833,
+            0.6244792885560495,
+            0.24441844137608226
+          ],
+          "whitened": [
+            0.019164893748179864,
+            -0.33107950988963153,
+            -0.10411098761767834
+          ],
+          "rank": 3,
+          "singular_values": [
+            1.1394240816494077,
+            0.41294593047753014,
+            0.14735474427194953
+          ],
+          "fisher_energy": 0.1208200327638661,
+          "regularized_energy": 0.12082003276386602,
+          "alignment": 0.1208200327638661,
+          "residual": 0.047179967236133866,
+          "L_repr": 0.047179967236133866,
+          "L_constraint": 0.0,
+          "V_safe": 0.12082003276386602,
+          "L_metric_balance": 9.71445146547012e-17,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 8.326672684688674e-17,
+            "actual_constraint_derivatives": [
+              -1.3147662224086654e-17
+            ],
+            "nontrivial_constraints": 0
+          },
+          "chi": 0.7191668616896787
+        },
+        "equal": {
+          "direction": [
+            0.8322021998595834,
+            0.6244792885560498,
+            0.2444184413760826
+          ],
+          "whitened": [
+            0.019164893748179857,
+            -0.33107950988963153,
+            -0.10411098761767841
+          ],
+          "rank": 3,
+          "singular_values": [
+            1.1394240816494077,
+            0.41294593047753014,
+            0.14735474427194953
+          ],
+          "fisher_energy": 0.12082003276386612,
+          "regularized_energy": 0.12082003276386603,
+          "alignment": 0.12082003276386613,
+          "residual": 0.047179967236133866,
+          "L_repr": 0.047179967236133866,
+          "L_constraint": 4.8629731095777705e-33,
+          "V_safe": 0.12082003276386603,
+          "L_metric_balance": 8.326672684688674e-17,
+          "kkt": {
+            "whitened_stationarity": 2.078091737037313e-17,
+            "whitened_primal": 2.320224194150632e-17,
+            "whitened_complementarity": 1.6356794438771312e-33,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 9.71445146547012e-17,
+            "actual_constraint_derivatives": [
+              2.090148788893622e-18
+            ],
+            "nontrivial_constraints": 1
+          },
+          "chi": 0.7191668616896787
+        },
+        "nondecreasing": {
+          "direction": [
+            0.8322021998595833,
+            0.6244792885560495,
+            0.24441844137608226
+          ],
+          "whitened": [
+            0.019164893748179864,
+            -0.33107950988963153,
+            -0.10411098761767834
+          ],
+          "rank": 3,
+          "singular_values": [
+            1.1394240816494077,
+            0.41294593047753014,
+            0.14735474427194953
+          ],
+          "fisher_energy": 0.1208200327638661,
+          "regularized_energy": 0.12082003276386602,
+          "alignment": 0.1208200327638661,
+          "residual": 0.047179967236133866,
+          "L_repr": 0.047179967236133866,
+          "L_constraint": 0.0,
+          "V_safe": 0.12082003276386602,
+          "L_metric_balance": 9.71445146547012e-17,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 4.274103622044871e-17,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 8.326672684688674e-17,
+            "actual_constraint_derivatives": [
+              -1.3147662224086654e-17
+            ],
+            "nontrivial_constraints": 1
+          },
+          "chi": 0.7191668616896787
+        },
+        "damped_equal": {
+          "direction": [
+            0.650762015345966,
+            0.48099190772440104,
+            0.19140992104558038
+          ],
+          "whitened": [
+            0.009281442843092473,
+            -0.28032564600272514,
+            -0.12445820336967525
+          ],
+          "rank": 3,
+          "singular_values": [
+            1.1525134436710902,
+            0.44779944338727484,
+            0.22740585009944578
+          ],
+          "fisher_energy": 0.0734139921604569,
+          "regularized_energy": 0.09415845737410221,
+          "alignment": 0.09415845737410218,
+          "residual": 0.05309707741225252,
+          "L_repr": null,
+          "L_constraint": null,
+          "V_safe": null,
+          "L_metric_balance": null,
+          "kkt": {
+            "whitened_stationarity": 2.7755575615628914e-17,
+            "whitened_primal": 1.6879884936400908e-17,
+            "whitened_complementarity": 1.0630639518878087e-18,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 2.7755575615628914e-17,
+            "actual_constraint_derivatives": [
+              8.2466597727687835e-19
+            ],
+            "nontrivial_constraints": 1
+          },
+          "chi": null
+        }
+      }
+    },
+    "v41_MLE_reproduction": {
+      "target": [
+        0.40000000000000013,
+        0.3999999999999999,
+        0.2
+      ],
+      "target_p": 0.8,
+      "initial_MLE": [
+        0.20000000000000012,
+        -0.2000000000000001,
+        1.4432899320127036e-17
+      ],
+      "p_derivative": -0.016000000000000007,
+      "finite_difference": {
+        "p_prime": -0.01599999999712942,
+        "mu_prime": -0.08239592164560605,
+        "KL_curvature": 0.0256000133209562
+      }
+    },
+    "finite_step_counterexample": {
+      "g_dot_v": 0.0,
+      "steps": [
+        {
+          "h": 0.001,
+          "p_change": -1.4999999464748726e-08,
+          "mu_change": -0.00019999999733322227,
+          "observed_second_order_p_coefficient": -0.014999999464748726
+        },
+        {
+          "h": 0.01,
+          "p_change": -1.499995000098231e-06,
+          "mu_change": -0.0019999973333375554,
+          "observed_second_order_p_coefficient": -0.01499995000098231
+        },
+        {
+          "h": 0.1,
+          "p_change": -0.00014995001789341877,
+          "mu_change": -0.01999733375993107,
+          "observed_second_order_p_coefficient": -0.014995001789341874
+        },
+        {
+          "h": 1,
+          "p_change": -0.01451727194600344,
+          "mu_change": -0.197375320224904,
+          "observed_second_order_p_coefficient": -0.01451727194600344
+        }
+      ],
+      "p_second_derivative": -0.030000000000000006
+    }
+  },
+  "nested": [
+    {
+      "dimension": 1,
+      "p": 0.62,
+      "successful_cost_variance": 129.42273673257026,
+      "F_eigenvalues": [
+        1.0000000000000002
+      ],
+      "methods": {
+        "free": {
+          "direction": [
+            1.388801627268514
+          ],
+          "whitened": [
+            1.3888016272685142
+          ],
+          "rank": 1,
+          "singular_values": [
+            1.0000000000000002
+          ],
+          "fisher_energy": 1.928769959903673,
+          "regularized_energy": 1.928769959903673,
+          "alignment": 1.9287699599036725,
+          "residual": 78.31332681428988,
+          "L_repr": 78.31332681428988,
+          "L_constraint": 0.0,
+          "V_safe": 1.928769959903673,
+          "L_metric_balance": 2.6645352591003757e-15,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 4.440892098500626e-16,
+            "actual_constraint_derivatives": [
+              0.3133772910076896
+            ],
+            "nontrivial_constraints": 0
+          },
+          "chi": 0.02403688384827924
+        },
+        "equal": {
+          "direction": [
+            0.0
+          ],
+          "whitened": [
+            0.0
+          ],
+          "rank": 1,
+          "singular_values": [
+            1.0000000000000002
+          ],
+          "fisher_energy": 0.0,
+          "regularized_energy": 0.0,
+          "alignment": 0.0,
+          "residual": 80.24209677419354,
+          "L_repr": 78.31332681428988,
+          "L_constraint": 1.928769959903673,
+          "V_safe": 0.0,
+          "L_metric_balance": 2.6645352591003757e-15,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 0.0,
+            "actual_constraint_derivatives": [
+              0.0
+            ],
+            "nontrivial_constraints": 1
+          },
+          "chi": 0.0
+        },
+        "nondecreasing": {
+          "direction": [
+            1.388801627268514
+          ],
+          "whitened": [
+            1.3888016272685142
+          ],
+          "rank": 1,
+          "singular_values": [
+            1.0000000000000002
+          ],
+          "fisher_energy": 1.928769959903673,
+          "regularized_energy": 1.928769959903673,
+          "alignment": 1.9287699599036725,
+          "residual": 78.31332681428988,
+          "L_repr": 78.31332681428988,
+          "L_constraint": 0.0,
+          "V_safe": 1.928769959903673,
+          "L_metric_balance": 2.6645352591003757e-15,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 4.440892098500626e-16,
+            "actual_constraint_derivatives": [
+              0.3133772910076896
+            ],
+            "nontrivial_constraints": 1
+          },
+          "chi": 0.02403688384827924
+        }
+      },
+      "redundant_constraint_direction_error": 0.0,
+      "same_full_KL": [
+        {
+          "budget_full": 1e-06,
+          "linear_ideal": 0.020432638085605182,
+          "linear_param": 0.0,
+          "linear_gain_ratio": 0.0,
+          "ideal_t": 0.00015784081174912727,
+          "parameter_metric_step": 0.0,
+          "realized_ideal_KL_full": 9.999999999301475e-07,
+          "realized_ideal_KL_conditional": 1.6129032256579062e-06,
+          "realized_parameter_KL_full": 0.0,
+          "realized_ideal_gain": 0.020434864767729266,
+          "realized_parameter_gain": 0.0,
+          "realized_gain_ratio": 0.0,
+          "realized_parameter_success_change": 0.0
+        },
+        {
+          "budget_full": 1e-05,
+          "linear_ideal": 0.06461367495641486,
+          "linear_param": 0.0,
+          "linear_gain_ratio": 0.0,
+          "ideal_t": 0.000498903692206956,
+          "parameter_metric_step": 0.0,
+          "realized_ideal_KL_full": 1.0000000000350007e-05,
+          "realized_ideal_KL_conditional": 1.6129032258779775e-05,
+          "realized_parameter_KL_full": 0.0,
+          "realized_ideal_gain": 0.06463585235114522,
+          "realized_parameter_gain": 0.0,
+          "realized_gain_ratio": 0.0,
+          "realized_parameter_success_change": 0.0
+        },
+        {
+          "budget_full": 0.0001,
+          "linear_ideal": 0.20432638085605181,
+          "linear_param": 0.0,
+          "linear_gain_ratio": 0.0,
+          "ideal_t": 0.001575407457377249,
+          "parameter_metric_step": 0.0,
+          "realized_ideal_KL_full": 0.00010000000000004233,
+          "realized_ideal_KL_conditional": 0.00016129032258044382,
+          "realized_parameter_KL_full": 0.0,
+          "realized_ideal_gain": 0.20454532658440527,
+          "realized_parameter_gain": 0.0,
+          "realized_gain_ratio": 0.0,
+          "realized_parameter_success_change": 0.0
+        },
+        {
+          "budget_full": 0.001,
+          "linear_ideal": 0.6461367495641487,
+          "linear_param": 0.0,
+          "linear_gain_ratio": 0.0,
+          "ideal_t": 0.00496120780320364,
+          "parameter_metric_step": 0.0,
+          "realized_ideal_KL_full": 0.000999999999977741,
+          "realized_ideal_KL_conditional": 0.0016129032257705227,
+          "realized_parameter_KL_full": 0.0,
+          "realized_ideal_gain": 0.6482367471566626,
+          "realized_parameter_gain": 0.0,
+          "realized_gain_ratio": 0.0,
+          "realized_parameter_success_change": 0.0
+        },
+        {
+          "budget_full": 0.01,
+          "linear_ideal": 2.0432638085605186,
+          "linear_param": 0.0,
+          "linear_gain_ratio": 0.0,
+          "ideal_t": 0.015542793356268576,
+          "parameter_metric_step": 0.0,
+          "realized_ideal_KL_full": 0.010000000000048043,
+          "realized_ideal_KL_conditional": 0.01612903225814214,
+          "realized_parameter_KL_full": 0.0,
+          "realized_ideal_gain": 2.0614285082172685,
+          "realized_parameter_gain": 0.0,
+          "realized_gain_ratio": 0.0,
+          "realized_parameter_success_change": 0.0
+        }
+      ]
+    },
+    {
+      "dimension": 2,
+      "p": 0.62,
+      "successful_cost_variance": 129.42273673257026,
+      "F_eigenvalues": [
+        0.9999999999999993,
+        1.0000000000000002
+      ],
+      "methods": {
+        "free": {
+          "direction": [
+            1.3888016272685137,
+            -4.605902840529974
+          ],
+          "whitened": [
+            -1.388801627268514,
+            -4.605902840529973
+          ],
+          "rank": 2,
+          "singular_values": [
+            1.0000000000000002,
+            0.9999999999999998
+          ],
+          "fisher_energy": 23.14311093630574,
+          "regularized_energy": 23.143110936305746,
+          "alignment": 23.14311093630574,
+          "residual": 57.09898583788782,
+          "L_repr": 57.09898583788782,
+          "L_constraint": 0.0,
+          "V_safe": 23.143110936305746,
+          "L_metric_balance": -7.105427357601002e-15,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 7.105427357601002e-15,
+            "actual_constraint_derivatives": [
+              -0.7865956565473001
+            ],
+            "nontrivial_constraints": 0
+          },
+          "chi": 0.2884160791739024
+        },
+        "equal": {
+          "direction": [
+            3.0330056691372014,
+            -2.865716969934194
+          ],
+          "whitened": [
+            -3.0330056691372023,
+            -2.8657169699341933
+          ],
+          "rank": 2,
+          "singular_values": [
+            1.0000000000000002,
+            0.9999999999999998
+          ],
+          "fisher_energy": 17.411457140787217,
+          "regularized_energy": 17.411457140787224,
+          "alignment": 17.41145714078722,
+          "residual": 62.83063963340633,
+          "L_repr": 57.09898583788782,
+          "L_constraint": 5.731653795518524,
+          "V_safe": 17.411457140787224,
+          "L_metric_balance": -1.0658141036401503e-14,
+          "kkt": {
+            "whitened_stationarity": 2.220446049250313e-16,
+            "whitened_primal": 3.3958249099978144e-16,
+            "whitened_complementarity": 8.12990114501385e-16,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 3.552713678800501e-15,
+            "actual_constraint_derivatives": [
+              -1.6233147083375865e-16
+            ],
+            "nontrivial_constraints": 1
+          },
+          "chi": 0.21698656740967512
+        },
+        "nondecreasing": {
+          "direction": [
+            3.0330056691372014,
+            -2.865716969934194
+          ],
+          "whitened": [
+            -3.0330056691372023,
+            -2.8657169699341933
+          ],
+          "rank": 2,
+          "singular_values": [
+            1.0000000000000002,
+            0.9999999999999998
+          ],
+          "fisher_energy": 17.411457140787217,
+          "regularized_energy": 17.411457140787224,
+          "alignment": 17.41145714078722,
+          "residual": 62.83063963340633,
+          "L_repr": 57.09898583788782,
+          "L_constraint": 5.731653795518524,
+          "V_safe": 17.411457140787224,
+          "L_metric_balance": -1.0658141036401503e-14,
+          "kkt": {
+            "whitened_stationarity": 2.220446049250313e-16,
+            "whitened_primal": 3.3958249099978144e-16,
+            "whitened_complementarity": 8.12990114501385e-16,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 3.552713678800501e-15,
+            "actual_constraint_derivatives": [
+              -1.6233147083375865e-16
+            ],
+            "nontrivial_constraints": 1
+          },
+          "chi": 0.21698656740967512
+        }
+      },
+      "redundant_constraint_direction_error": 9.930136612989092e-16,
+      "same_full_KL": [
+        {
+          "budget_full": 1e-06,
+          "linear_ideal": 0.020432638085605182,
+          "linear_param": 0.009517894079280772,
+          "linear_gain_ratio": 0.4658181699007404,
+          "ideal_t": 0.00015784081174912727,
+          "parameter_metric_step": 0.0014134938892459415,
+          "realized_ideal_KL_full": 9.999999999301475e-07,
+          "realized_ideal_KL_conditional": 1.6129032256579062e-06,
+          "realized_parameter_KL_full": 9.999999997169391e-07,
+          "realized_ideal_gain": 0.020434864767729266,
+          "realized_parameter_gain": 0.009518087950127097,
+          "realized_gain_ratio": 0.46577689934890387,
+          "realized_parameter_success_change": 3.565183313014586e-07
+        },
+        {
+          "budget_full": 1e-05,
+          "linear_ideal": 0.06461367495641486,
+          "linear_param": 0.030098223818758475,
+          "linear_gain_ratio": 0.4658181699007404,
+          "ideal_t": 0.000498903692206956,
+          "parameter_metric_step": 0.004464960168633637,
+          "realized_ideal_KL_full": 1.0000000000350007e-05,
+          "realized_ideal_KL_conditional": 1.6129032258779775e-05,
+          "realized_parameter_KL_full": 9.99999999981853e-06,
+          "realized_ideal_gain": 0.06463585235114522,
+          "realized_parameter_gain": 0.03010006548720412,
+          "realized_gain_ratio": 0.46568683466383975,
+          "realized_parameter_success_change": 3.561530622198106e-06
+        },
+        {
+          "budget_full": 0.0001,
+          "linear_ideal": 0.20432638085605181,
+          "linear_param": 0.09517894079280774,
+          "linear_gain_ratio": 0.4658181699007404,
+          "ideal_t": 0.001575407457377249,
+          "parameter_metric_step": 0.01407103473687514,
+          "realized_ideal_KL_full": 0.00010000000000004233,
+          "realized_ideal_KL_conditional": 0.00016129032258044382,
+          "realized_parameter_KL_full": 9.999999999961429e-05,
+          "realized_ideal_gain": 0.20454532658440527,
+          "realized_parameter_gain": 0.09519429304362248,
+          "realized_gain_ratio": 0.46539461269158217,
+          "realized_parameter_success_change": 3.550046609912538e-05
+        },
+        {
+          "budget_full": 0.001,
+          "linear_ideal": 0.6461367495641487,
+          "linear_param": 0.30098223818758474,
+          "linear_gain_ratio": 0.4658181699007404,
+          "ideal_t": 0.00496120780320364,
+          "parameter_metric_step": 0.044030610107698695,
+          "realized_ideal_KL_full": 0.000999999999977741,
+          "realized_ideal_KL_conditional": 0.0016129032257705227,
+          "realized_parameter_KL_full": 0.0009999999999924809,
+          "realized_ideal_gain": 0.6482367471566626,
+          "realized_parameter_gain": 0.30103934688396095,
+          "realized_gain_ratio": 0.4643972255574818,
+          "realized_parameter_success_change": 0.00035143860982522757
+        },
+        {
+          "budget_full": 0.01,
+          "linear_ideal": 2.0432638085605186,
+          "linear_param": 0.9517894079280773,
+          "linear_gain_ratio": 0.4658181699007404,
+          "ideal_t": 0.015542793356268576,
+          "parameter_metric_step": 0.13510800409339663,
+          "realized_ideal_KL_full": 0.010000000000048043,
+          "realized_ideal_KL_conditional": 0.01612903225814214,
+          "realized_parameter_KL_full": 0.009999999999999343,
+          "realized_ideal_gain": 2.0614285082172685,
+          "realized_parameter_gain": 0.9493758486418677,
+          "realized_gain_ratio": 0.46054269884085947,
+          "realized_parameter_success_change": 0.0034077673283331444
+        }
+      ]
+    },
+    {
+      "dimension": 3,
+      "p": 0.62,
+      "successful_cost_variance": 129.42273673257026,
+      "F_eigenvalues": [
+        0.9999999999999994,
+        1.0,
+        1.0000000000000002
+      ],
+      "methods": {
+        "free": {
+          "direction": [
+            1.3888016272685137,
+            -4.605902840529975,
+            -1.7008799128757803
+          ],
+          "whitened": [
+            -1.388801627268514,
+            -0.5330003668397254,
+            4.880906069919305
+          ],
+          "rank": 3,
+          "singular_values": [
+            1.0000000000000002,
+            1.0,
+            0.9999999999999999
+          ],
+          "fisher_energy": 26.036103414330075,
+          "regularized_energy": 26.036103414330075,
+          "alignment": 26.03610341433007,
+          "residual": 54.20599335986349,
+          "L_repr": 54.20599335986349,
+          "L_constraint": 0.0,
+          "V_safe": 26.036103414330075,
+          "L_metric_balance": -1.0658141036401503e-14,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 3.552713678800501e-15,
+            "actual_constraint_derivatives": [
+              -0.6375198373120388
+            ],
+            "nontrivial_constraints": 0
+          },
+          "chi": 0.3244693803004345
+        },
+        "equal": {
+          "direction": [
+            2.632866394110398,
+            -3.289214720177344,
+            -2.1841047382094576
+          ],
+          "whitened": [
+            -2.6328663941103985,
+            -1.32114108326887,
+            3.720730199974123
+          ],
+          "rank": 3,
+          "singular_values": [
+            1.0000000000000002,
+            1.0,
+            0.9999999999999999
+          ],
+          "fisher_energy": 22.521232432136216,
+          "regularized_energy": 22.521232432136213,
+          "alignment": 22.521232432136216,
+          "residual": 57.72086434205735,
+          "L_repr": 54.20599335986349,
+          "L_constraint": 3.514870982193858,
+          "V_safe": 22.521232432136213,
+          "L_metric_balance": -7.105427357601002e-15,
+          "kkt": {
+            "whitened_stationarity": 3.8459253727671276e-16,
+            "whitened_primal": 4.869708389170639e-16,
+            "whitened_complementarity": 9.129724018031434e-16,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 3.552713678800501e-15,
+            "actual_constraint_derivatives": [
+              -1.4478807023297063e-16
+            ],
+            "nontrivial_constraints": 1
+          },
+          "chi": 0.2806660510817958
+        },
+        "nondecreasing": {
+          "direction": [
+            2.632866394110398,
+            -3.289214720177344,
+            -2.1841047382094576
+          ],
+          "whitened": [
+            -2.6328663941103985,
+            -1.32114108326887,
+            3.720730199974123
+          ],
+          "rank": 3,
+          "singular_values": [
+            1.0000000000000002,
+            1.0,
+            0.9999999999999999
+          ],
+          "fisher_energy": 22.521232432136216,
+          "regularized_energy": 22.521232432136213,
+          "alignment": 22.521232432136216,
+          "residual": 57.72086434205735,
+          "L_repr": 54.20599335986349,
+          "L_constraint": 3.514870982193858,
+          "V_safe": 22.521232432136213,
+          "L_metric_balance": -7.105427357601002e-15,
+          "kkt": {
+            "whitened_stationarity": 3.8459253727671276e-16,
+            "whitened_primal": 4.869708389170639e-16,
+            "whitened_complementarity": 9.129724018031434e-16,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 3.552713678800501e-15,
+            "actual_constraint_derivatives": [
+              -1.4478807023297063e-16
+            ],
+            "nontrivial_constraints": 1
+          },
+          "chi": 0.2806660510817958
+        }
+      },
+      "redundant_constraint_direction_error": 8.881784197001252e-16,
+      "same_full_KL": [
+        {
+          "budget_full": 1e-06,
+          "linear_ideal": 0.020432638085605182,
+          "linear_param": 0.010824787629434252,
+          "linear_gain_ratio": 0.5297792475001223,
+          "ideal_t": 0.00015784081174912727,
+          "parameter_metric_step": 0.001413516490471735,
+          "realized_ideal_KL_full": 9.999999999301475e-07,
+          "realized_ideal_KL_conditional": 1.6129032256579062e-06,
+          "realized_parameter_KL_full": 9.999999997823707e-07,
+          "realized_ideal_gain": 0.020434864767729266,
+          "realized_parameter_gain": 0.01082668553326016,
+          "realized_gain_ratio": 0.5298143959512598,
+          "realized_parameter_success_change": 1.702838924311223e-07
+        },
+        {
+          "budget_full": 1e-05,
+          "linear_ideal": 0.06461367495641486,
+          "linear_param": 0.03423098409662697,
+          "linear_gain_ratio": 0.5297792475001223,
+          "ideal_t": 0.000498903692206956,
+          "parameter_metric_step": 0.004465183924810643,
+          "realized_ideal_KL_full": 1.0000000000350007e-05,
+          "realized_ideal_KL_conditional": 1.6129032258779775e-05,
+          "realized_parameter_KL_full": 1.0000000000046213e-05,
+          "realized_ideal_gain": 0.06463585235114522,
+          "realized_parameter_gain": 0.03424992128833182,
+          "realized_gain_ratio": 0.529890456186194,
+          "realized_parameter_success_change": 1.7022333623772923e-06
+        },
+        {
+          "budget_full": 0.0001,
+          "linear_ideal": 0.20432638085605181,
+          "linear_param": 0.10824787629434253,
+          "linear_gain_ratio": 0.5297792475001223,
+          "ideal_t": 0.001575407457377249,
+          "parameter_metric_step": 0.014073201587909685,
+          "realized_ideal_KL_full": 0.00010000000000004233,
+          "realized_ideal_KL_conditional": 0.00016129032258044382,
+          "realized_parameter_KL_full": 9.999999999976087e-05,
+          "realized_ideal_gain": 0.20454532658440527,
+          "realized_parameter_gain": 0.1084359171966689,
+          "realized_gain_ratio": 0.5301314823828205,
+          "realized_parameter_success_change": 1.7003370111012828e-05
+        },
+        {
+          "budget_full": 0.001,
+          "linear_ideal": 0.6461367495641487,
+          "linear_param": 0.3423098409662697,
+          "linear_gain_ratio": 0.5297792475001223,
+          "ideal_t": 0.00496120780320364,
+          "parameter_metric_step": 0.044050102640886164,
+          "realized_ideal_KL_full": 0.000999999999977741,
+          "realized_ideal_KL_conditional": 0.0016129032257705227,
+          "realized_parameter_KL_full": 0.0009999999999976868,
+          "realized_ideal_gain": 0.6482367471566626,
+          "realized_parameter_gain": 0.344147421454597,
+          "realized_gain_ratio": 0.5308977359955578,
+          "realized_parameter_success_change": 0.00016945209102969816
+        },
+        {
+          "budget_full": 0.01,
+          "linear_ideal": 2.0432638085605186,
+          "linear_param": 1.0824787629434254,
+          "linear_gain_ratio": 0.5297792475001223,
+          "ideal_t": 0.015542793356268576,
+          "parameter_metric_step": 0.1352394060698644,
+          "realized_ideal_KL_full": 0.010000000000048043,
+          "realized_ideal_KL_conditional": 0.01612903225814214,
+          "realized_parameter_KL_full": 0.009999999999998906,
+          "realized_ideal_gain": 2.0614285082172685,
+          "realized_parameter_gain": 1.0994328548876986,
+          "realized_gain_ratio": 0.5333354275955426,
+          "realized_parameter_success_change": 0.0016777815307272848
+        }
+      ]
+    },
+    {
+      "dimension": 4,
+      "p": 0.62,
+      "successful_cost_variance": 129.42273673257026,
+      "F_eigenvalues": [
+        0.9999999999999986,
+        0.9999999999999998,
+        0.9999999999999999,
+        1.0000000000000002
+      ],
+      "methods": {
+        "free": {
+          "direction": [
+            1.3888016272685137,
+            -4.605902840529974,
+            -1.7008799128757814,
+            1.3064295926961986
+          ],
+          "whitened": [
+            -1.388801627268514,
+            -0.9475277656945494,
+            4.054928590907173,
+            -2.9109855703833745
+          ],
+          "rank": 4,
+          "singular_values": [
+            1.0000000000000002,
+            1.0,
+            0.9999999999999999,
+            0.9999999999999997
+          ],
+          "fisher_energy": 27.742861695002425,
+          "regularized_energy": 27.742861695002432,
+          "alignment": 27.742861695002425,
+          "residual": 52.49923507919113,
+          "L_repr": 52.49923507919113,
+          "L_constraint": 0.0,
+          "V_safe": 27.742861695002432,
+          "L_metric_balance": -7.105427357601002e-15,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 7.105427357601002e-15,
+            "actual_constraint_derivatives": [
+              -0.47567626951567243
+            ],
+            "nontrivial_constraints": 0
+          },
+          "chi": 0.34573949099401824
+        },
+        "equal": {
+          "direction": [
+            2.208280346629832,
+            -3.7385863442964853,
+            -2.01918525483421,
+            1.7563335459418505
+          ],
+          "whitened": [
+            -2.2082803466298326,
+            -1.5892155651301438,
+            3.7228508219907845,
+            -2.180279825263569
+          ],
+          "rank": 4,
+          "singular_values": [
+            1.0000000000000002,
+            1.0,
+            0.9999999999999999,
+            0.9999999999999997
+          ],
+          "fisher_energy": 26.015346561012294,
+          "regularized_energy": 26.015346561012297,
+          "alignment": 26.015346561012286,
+          "residual": 54.226750213181276,
+          "L_repr": 52.49923507919113,
+          "L_constraint": 1.7275151339901387,
+          "V_safe": 26.015346561012297,
+          "L_metric_balance": -1.0658141036401503e-14,
+          "kkt": {
+            "whitened_stationarity": 4.2998752849492583e-16,
+            "whitened_primal": 1.8727589890224168e-16,
+            "whitened_complementarity": 2.461460215465194e-16,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 1.0658141036401503e-14,
+            "actual_constraint_derivatives": [
+              4.5379943445243626e-17
+            ],
+            "nontrivial_constraints": 1
+          },
+          "chi": 0.3242107024473845
+        },
+        "nondecreasing": {
+          "direction": [
+            2.208280346629832,
+            -3.7385863442964853,
+            -2.01918525483421,
+            1.7563335459418505
+          ],
+          "whitened": [
+            -2.2082803466298326,
+            -1.5892155651301438,
+            3.7228508219907845,
+            -2.180279825263569
+          ],
+          "rank": 4,
+          "singular_values": [
+            1.0000000000000002,
+            1.0,
+            0.9999999999999999,
+            0.9999999999999997
+          ],
+          "fisher_energy": 26.015346561012294,
+          "regularized_energy": 26.015346561012297,
+          "alignment": 26.015346561012286,
+          "residual": 54.226750213181276,
+          "L_repr": 52.49923507919113,
+          "L_constraint": 1.7275151339901387,
+          "V_safe": 26.015346561012297,
+          "L_metric_balance": -1.0658141036401503e-14,
+          "kkt": {
+            "whitened_stationarity": 4.2998752849492583e-16,
+            "whitened_primal": 1.8727589890224168e-16,
+            "whitened_complementarity": 2.461460215465194e-16,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 1.0658141036401503e-14,
+            "actual_constraint_derivatives": [
+              4.5379943445243626e-17
+            ],
+            "nontrivial_constraints": 1
+          },
+          "chi": 0.3242107024473845
+        }
+      },
+      "redundant_constraint_direction_error": 4.965068306494546e-16,
+      "same_full_KL": [
+        {
+          "budget_full": 1e-06,
+          "linear_ideal": 0.020432638085605182,
+          "linear_param": 0.011634242616258532,
+          "linear_gain_ratio": 0.5693950319834065,
+          "ideal_t": 0.00015784081174912727,
+          "parameter_metric_step": 0.0014135833284090024,
+          "realized_ideal_KL_full": 9.999999999301475e-07,
+          "realized_ideal_KL_conditional": 1.6129032256579062e-06,
+          "realized_parameter_KL_full": 9.999999996497186e-07,
+          "realized_ideal_gain": 0.020434864767729266,
+          "realized_parameter_gain": 0.011635273316382921,
+          "realized_gain_ratio": 0.5693834262489147,
+          "realized_parameter_success_change": 4.7776360090345804e-08
+        },
+        {
+          "budget_full": 1e-05,
+          "linear_ideal": 0.06461367495641486,
+          "linear_param": 0.036790705518373275,
+          "linear_gain_ratio": 0.5693950319834065,
+          "ideal_t": 0.000498903692206956,
+          "parameter_metric_step": 0.004465850515024837,
+          "realized_ideal_KL_full": 1.0000000000350007e-05,
+          "realized_ideal_KL_conditional": 1.6129032258779775e-05,
+          "realized_parameter_KL_full": 1.0000000000256765e-05,
+          "realized_ideal_gain": 0.06463585235114522,
+          "realized_parameter_gain": 0.036801005297871114,
+          "realized_gain_ratio": 0.5693590160758369,
+          "realized_parameter_success_change": 4.793234085198605e-07
+        },
+        {
+          "budget_full": 0.0001,
+          "linear_ideal": 0.20432638085605181,
+          "linear_param": 0.11634242616258532,
+          "linear_gain_ratio": 0.5693950319834065,
+          "ideal_t": 0.001575407457377249,
+          "parameter_metric_step": 0.014079811703433793,
+          "realized_ideal_KL_full": 0.00010000000000004233,
+          "realized_ideal_KL_conditional": 0.00016129032258044382,
+          "realized_parameter_KL_full": 0.0001000000000002171,
+          "realized_ideal_gain": 0.20454532658440527,
+          "realized_parameter_gain": 0.116445184364526,
+          "realized_gain_ratio": 0.5692879241436744,
+          "realized_parameter_success_change": 4.8423285182730424e-06
+        },
+        {
+          "budget_full": 0.001,
+          "linear_ideal": 0.6461367495641487,
+          "linear_param": 0.3679070551837327,
+          "linear_gain_ratio": 0.5693950319834065,
+          "ideal_t": 0.00496120780320364,
+          "parameter_metric_step": 0.044114515983322854,
+          "realized_ideal_KL_full": 0.000999999999977741,
+          "realized_ideal_KL_conditional": 0.0016129032257705227,
+          "realized_parameter_KL_full": 0.001000000000006664,
+          "realized_ideal_gain": 0.6482367471566626,
+          "realized_parameter_gain": 0.3689259647157641,
+          "realized_gain_ratio": 0.5691222633304432,
+          "realized_parameter_success_change": 4.9953432681992815e-05
+        },
+        {
+          "budget_full": 0.01,
+          "linear_ideal": 2.0432638085605186,
+          "linear_param": 1.163424261625853,
+          "linear_gain_ratio": 0.5693950319834065,
+          "ideal_t": 0.015542793356268576,
+          "parameter_metric_step": 0.13583700044826977,
+          "realized_ideal_KL_full": 0.010000000000048043,
+          "realized_ideal_KL_conditional": 0.01612903225814214,
+          "realized_parameter_KL_full": 0.009999999999999558,
+          "realized_ideal_gain": 2.0614285082172685,
+          "realized_parameter_gain": 1.1732335001484913,
+          "realized_gain_ratio": 0.5691361575100696,
+          "realized_parameter_success_change": 0.0005459033551734604
+        }
+      ]
+    },
+    {
+      "dimension": 5,
+      "p": 0.62,
+      "successful_cost_variance": 129.42273673257026,
+      "F_eigenvalues": [
+        0.9999999999999991,
+        0.9999999999999996,
+        1.0,
+        1.0000000000000002,
+        1.0000000000000004
+      ],
+      "methods": {
+        "free": {
+          "direction": [
+            1.3888016272685137,
+            -4.605902840529974,
+            -1.7008799128757817,
+            1.3064295926961988,
+            1.5703415080805017
+          ],
+          "whitened": [
+            -1.388801627268514,
+            0.8609497071686545,
+            -0.9475277656945494,
+            4.873574253576168,
+            -1.6997926099800813
+          ],
+          "rank": 5,
+          "singular_values": [
+            1.0000000000000002,
+            1.0,
+            1.0,
+            0.9999999999999998,
+            0.9999999999999997
+          ],
+          "fisher_energy": 30.208834147002968,
+          "regularized_energy": 30.208834147002968,
+          "alignment": 30.208834147002968,
+          "residual": 50.033262627190574,
+          "L_repr": 50.033262627190574,
+          "L_constraint": 0.0,
+          "V_safe": 30.208834147002968,
+          "L_metric_balance": 1.4210854715202004e-14,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 0.0,
+            "actual_constraint_derivatives": [
+              -0.001114159704443617
+            ],
+            "nontrivial_constraints": 0
+          },
+          "chi": 0.3764711462116023
+        },
+        "equal": {
+          "direction": [
+            1.3899325278531403,
+            -4.604705922648554,
+            -1.7013191819974876,
+            1.307050471105522,
+            1.5718561015261887
+          ],
+          "whitened": [
+            -1.3899325278531405,
+            0.86266683051865,
+            -0.94841331048099,
+            4.872880877531594,
+            -1.699489987155514
+          ],
+          "rank": 5,
+          "singular_values": [
+            1.0000000000000002,
+            1.0,
+            1.0,
+            0.9999999999999998,
+            0.9999999999999997
+          ],
+          "fisher_energy": 30.208828563013757,
+          "regularized_energy": 30.208828563013757,
+          "alignment": 30.208828563013757,
+          "residual": 50.03326821117981,
+          "L_repr": 50.033262627190574,
+          "L_constraint": 5.583989213337637e-06,
+          "V_safe": 30.208828563013757,
+          "L_metric_balance": 1.0658141036401503e-14,
+          "kkt": {
+            "whitened_stationarity": 2.575537949788427e-16,
+            "whitened_primal": 8.896361852438687e-17,
+            "whitened_complementarity": 2.102251758931082e-19,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 0.0,
+            "actual_constraint_derivatives": [
+              1.9334002467652896e-16
+            ],
+            "nontrivial_constraints": 1
+          },
+          "chi": 0.3764710766223289
+        },
+        "nondecreasing": {
+          "direction": [
+            1.3899325278531403,
+            -4.604705922648554,
+            -1.7013191819974876,
+            1.307050471105522,
+            1.5718561015261887
+          ],
+          "whitened": [
+            -1.3899325278531405,
+            0.86266683051865,
+            -0.94841331048099,
+            4.872880877531594,
+            -1.699489987155514
+          ],
+          "rank": 5,
+          "singular_values": [
+            1.0000000000000002,
+            1.0,
+            1.0,
+            0.9999999999999998,
+            0.9999999999999997
+          ],
+          "fisher_energy": 30.208828563013757,
+          "regularized_energy": 30.208828563013757,
+          "alignment": 30.208828563013757,
+          "residual": 50.03326821117981,
+          "L_repr": 50.033262627190574,
+          "L_constraint": 5.583989213337637e-06,
+          "V_safe": 30.208828563013757,
+          "L_metric_balance": 1.0658141036401503e-14,
+          "kkt": {
+            "whitened_stationarity": 2.575537949788427e-16,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 2.102251758931082e-19,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 0.0,
+            "actual_constraint_derivatives": [
+              1.9334002467652896e-16
+            ],
+            "nontrivial_constraints": 1
+          },
+          "chi": 0.3764710766223289
+        }
+      },
+      "redundant_constraint_direction_error": 0.0,
+      "same_full_KL": [
+        {
+          "budget_full": 1e-06,
+          "linear_ideal": 0.020432638085605182,
+          "linear_param": 0.012536902565075243,
+          "linear_gain_ratio": 0.6135723890645087,
+          "ideal_t": 0.00015784081174912727,
+          "parameter_metric_step": 0.0014137160547097612,
+          "realized_ideal_KL_full": 9.999999999301475e-07,
+          "realized_ideal_KL_conditional": 1.6129032256579062e-06,
+          "realized_parameter_KL_full": 1.0000000001250328e-06,
+          "realized_ideal_gain": 0.020434864767729266,
+          "realized_parameter_gain": 0.012535790756224685,
+          "realized_gain_ratio": 0.6134511237882623,
+          "realized_parameter_success_change": 1.6550772852230722e-07
+        },
+        {
+          "budget_full": 1e-05,
+          "linear_ideal": 0.06461367495641486,
+          "linear_param": 0.03964516690924509,
+          "linear_gain_ratio": 0.6135723890645087,
+          "ideal_t": 0.000498903692206956,
+          "parameter_metric_step": 0.0044671673883777884,
+          "realized_ideal_KL_full": 1.0000000000350007e-05,
+          "realized_ideal_KL_conditional": 1.6129032258779775e-05,
+          "realized_parameter_KL_full": 9.99999999990776e-06,
+          "realized_ideal_gain": 0.06463585235114522,
+          "realized_parameter_gain": 0.03963405869058079,
+          "realized_gain_ratio": 0.6131900059933,
+          "realized_parameter_success_change": 1.654269671247377e-06
+        },
+        {
+          "budget_full": 0.0001,
+          "linear_ideal": 0.20432638085605181,
+          "linear_param": 0.12536902565075242,
+          "linear_gain_ratio": 0.6135723890645087,
+          "ideal_t": 0.001575407457377249,
+          "parameter_metric_step": 0.01409265648815555,
+          "realized_ideal_KL_full": 0.00010000000000004233,
+          "realized_ideal_KL_conditional": 0.00016129032258044382,
+          "realized_parameter_KL_full": 9.999999999997034e-05,
+          "realized_ideal_gain": 0.20454532658440527,
+          "realized_parameter_gain": 0.12525825102650856,
+          "realized_gain_ratio": 0.6123740547786163,
+          "realized_parameter_success_change": 1.6517304914365205e-05
+        },
+        {
+          "budget_full": 0.001,
+          "linear_ideal": 0.6461367495641487,
+          "linear_param": 0.39645166909245094,
+          "linear_gain_ratio": 0.6135723890645087,
+          "ideal_t": 0.00496120780320364,
+          "parameter_metric_step": 0.0442331626074946,
+          "realized_ideal_KL_full": 0.000999999999977741,
+          "realized_ideal_KL_conditional": 0.0016129032257705227,
+          "realized_parameter_KL_full": 0.0010000000000033957,
+          "realized_ideal_gain": 0.6482367471566626,
+          "realized_parameter_gain": 0.395353162568135,
+          "realized_gain_ratio": 0.609890081520769,
+          "realized_parameter_success_change": 0.00016438485911707268
+        },
+        {
+          "budget_full": 0.01,
+          "linear_ideal": 2.0432638085605186,
+          "linear_param": 1.2536902565075243,
+          "linear_gain_ratio": 0.6135723890645087,
+          "ideal_t": 0.015542793356268576,
+          "parameter_metric_step": 0.13675304693603502,
+          "realized_ideal_KL_full": 0.010000000000048043,
+          "realized_ideal_KL_conditional": 0.01612903225814214,
+          "realized_parameter_KL_full": 0.009999999999999624,
+          "realized_ideal_gain": 2.0614285082172685,
+          "realized_parameter_gain": 1.2429385018161838,
+          "realized_gain_ratio": 0.6029500886698622,
+          "realized_parameter_success_change": 0.0016204050982936424
+        }
+      ]
+    },
+    {
+      "dimension": 6,
+      "p": 0.62,
+      "successful_cost_variance": 129.42273673257026,
+      "F_eigenvalues": [
+        0.9999999999999989,
+        0.9999999999999993,
+        0.9999999999999999,
+        1.0000000000000002,
+        1.0000000000000002,
+        1.0000000000000007
+      ],
+      "methods": {
+        "free": {
+          "direction": [
+            1.3888016272685137,
+            -4.6059028405299705,
+            -1.7008799128757834,
+            1.3064295926961975,
+            1.5703415080805014,
+            -0.3551781291598303
+          ],
+          "whitened": [
+            0.30426683299335533,
+            -1.388801627268514,
+            -1.7300279430067032,
+            3.678539232415628,
+            -0.93950025622821,
+            -3.3024731770924523
+          ],
+          "rank": 6,
+          "singular_values": [
+            1.0000000000000002,
+            1.0000000000000002,
+            1.0,
+            0.9999999999999997,
+            0.9999999999999997,
+            0.9999999999999994
+          ],
+          "fisher_energy": 30.33498565043642,
+          "regularized_energy": 30.33498565043643,
+          "alignment": 30.33498565043643,
+          "residual": 49.90711112375711,
+          "L_repr": 49.90711112375711,
+          "L_constraint": 0.0,
+          "V_safe": 30.33498565043643,
+          "L_metric_balance": 1.4210854715202004e-14,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 0.0,
+            "actual_constraint_derivatives": [
+              -0.04201222976774459
+            ],
+            "nontrivial_constraints": 0
+          },
+          "chi": 0.3780432823908009
+        },
+        "equal": {
+          "direction": [
+            1.4290448681894565,
+            -4.563310365718867,
+            -1.7165113603560056,
+            1.328523629739478,
+            1.6242385081887876,
+            -0.3346418271453379
+          ],
+          "whitened": [
+            0.32047078153514685,
+            -1.4290448681894568,
+            -1.7496720579218674,
+            3.707259161448687,
+            -0.9489515777124038,
+            -3.236817919464235
+          ],
+          "rank": 6,
+          "singular_values": [
+            1.0000000000000002,
+            1.0000000000000002,
+            1.0,
+            0.9999999999999997,
+            0.9999999999999997,
+            0.9999999999999994
+          ],
+          "fisher_energy": 30.32749289814176,
+          "regularized_energy": 30.32749289814177,
+          "alignment": 30.32749289814177,
+          "residual": 49.914603876051785,
+          "L_repr": 49.90711112375711,
+          "L_constraint": 0.00749275229465539,
+          "V_safe": 30.32749289814177,
+          "L_metric_balance": 1.7763568394002505e-14,
+          "kkt": {
+            "whitened_stationarity": 2.1123775561916427e-16,
+            "whitened_primal": 1.8069885785713308e-16,
+            "whitened_complementarity": 1.564141702649997e-17,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 0.0,
+            "actual_constraint_derivatives": [
+              -7.468730800299458e-17
+            ],
+            "nontrivial_constraints": 1
+          },
+          "chi": 0.37794990556497166
+        },
+        "nondecreasing": {
+          "direction": [
+            1.4290448681894565,
+            -4.563310365718867,
+            -1.7165113603560056,
+            1.328523629739478,
+            1.6242385081887876,
+            -0.3346418271453379
+          ],
+          "whitened": [
+            0.32047078153514685,
+            -1.4290448681894568,
+            -1.7496720579218674,
+            3.707259161448687,
+            -0.9489515777124038,
+            -3.236817919464235
+          ],
+          "rank": 6,
+          "singular_values": [
+            1.0000000000000002,
+            1.0000000000000002,
+            1.0,
+            0.9999999999999997,
+            0.9999999999999997,
+            0.9999999999999994
+          ],
+          "fisher_energy": 30.32749289814176,
+          "regularized_energy": 30.32749289814177,
+          "alignment": 30.32749289814177,
+          "residual": 49.914603876051785,
+          "L_repr": 49.90711112375711,
+          "L_constraint": 0.00749275229465539,
+          "V_safe": 30.32749289814177,
+          "L_metric_balance": 1.7763568394002505e-14,
+          "kkt": {
+            "whitened_stationarity": 2.1123775561916427e-16,
+            "whitened_primal": 1.8069885785713308e-16,
+            "whitened_complementarity": 1.564141702649997e-17,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 0.0,
+            "actual_constraint_derivatives": [
+              -7.468730800299458e-17
+            ],
+            "nontrivial_constraints": 1
+          },
+          "chi": 0.37794990556497166
+        }
+      },
+      "redundant_constraint_direction_error": 0.0,
+      "same_full_KL": [
+        {
+          "budget_full": 1e-06,
+          "linear_ideal": 0.020432638085605182,
+          "linear_param": 0.012561501749910973,
+          "linear_gain_ratio": 0.6147763053054106,
+          "ideal_t": 0.00015784081174912727,
+          "parameter_metric_step": 0.001413590582380165,
+          "realized_ideal_KL_full": 9.999999999301475e-07,
+          "realized_ideal_KL_conditional": 1.6129032256579062e-06,
+          "realized_parameter_KL_full": 9.999999999420195e-07,
+          "realized_ideal_gain": 0.020434864767729266,
+          "realized_parameter_gain": 0.012560771960313133,
+          "realized_gain_ratio": 0.6146736033286162,
+          "realized_parameter_success_change": 1.925332607788377e-07
+        },
+        {
+          "budget_full": 1e-05,
+          "linear_ideal": 0.06461367495641486,
+          "linear_param": 0.03972295636190948,
+          "linear_gain_ratio": 0.6147763053054106,
+          "ideal_t": 0.000498903692206956,
+          "parameter_metric_step": 0.004465914297552464,
+          "realized_ideal_KL_full": 1.0000000000350007e-05,
+          "realized_ideal_KL_conditional": 1.6129032258779775e-05,
+          "realized_parameter_KL_full": 1.0000000000151598e-05,
+          "realized_ideal_gain": 0.06463585235114522,
+          "realized_parameter_gain": 0.03971566385966696,
+          "realized_gain_ratio": 0.6144525432093769,
+          "realized_parameter_success_change": 1.924358572602536e-06
+        },
+        {
+          "budget_full": 0.0001,
+          "linear_ideal": 0.20432638085605181,
+          "linear_param": 0.12561501749910972,
+          "linear_gain_ratio": 0.6147763053054106,
+          "ideal_t": 0.001575407457377249,
+          "parameter_metric_step": 0.014080177518608123,
+          "realized_ideal_KL_full": 0.00010000000000004233,
+          "realized_ideal_KL_conditional": 0.00016129032258044382,
+          "realized_parameter_KL_full": 9.999999999946076e-05,
+          "realized_ideal_gain": 0.20454532658440527,
+          "realized_parameter_gain": 0.12554225317732914,
+          "realized_gain_ratio": 0.613762510606784,
+          "realized_parameter_success_change": 1.9212806578239316e-05
+        },
+        {
+          "budget_full": 0.001,
+          "linear_ideal": 0.6461367495641487,
+          "linear_param": 0.3972295636190947,
+          "linear_gain_ratio": 0.6147763053054106,
+          "ideal_t": 0.00496120780320364,
+          "parameter_metric_step": 0.04411004065464295,
+          "realized_ideal_KL_full": 0.000999999999977741,
+          "realized_ideal_KL_conditional": 0.0016129032257705227,
+          "realized_parameter_KL_full": 0.0009999999999998899,
+          "realized_ideal_gain": 0.6482367471566626,
+          "realized_parameter_gain": 0.3965059781246829,
+          "realized_gain_ratio": 0.6116684681389365,
+          "realized_parameter_success_change": 0.000191157572384415
+        },
+        {
+          "budget_full": 0.01,
+          "linear_ideal": 2.0432638085605186,
+          "linear_param": 1.2561501749910975,
+          "linear_gain_ratio": 0.6147763053054106,
+          "ideal_t": 0.015542793356268576,
+          "parameter_metric_step": 0.13557594981486956,
+          "realized_ideal_KL_full": 0.010000000000048043,
+          "realized_ideal_KL_conditional": 0.01612903225814214,
+          "realized_parameter_KL_full": 0.009999999999997393,
+          "realized_ideal_gain": 2.0614285082172685,
+          "realized_parameter_gain": 1.248934650300484,
+          "realized_gain_ratio": 0.6058588232975236,
+          "realized_parameter_success_change": 0.0018813247717628379
+        }
+      ]
+    },
+    {
+      "dimension": 7,
+      "p": 0.62,
+      "successful_cost_variance": 129.42273673257026,
+      "F_eigenvalues": [
+        0.9999999999999984,
+        0.9999999999999992,
+        0.9999999999999996,
+        1.0,
+        1.0,
+        1.0000000000000002,
+        1.0000000000000007
+      ],
+      "methods": {
+        "free": {
+          "direction": [
+            1.3888016272685137,
+            -4.605902840529973,
+            -1.7008799128757823,
+            1.3064295926961949,
+            1.5703415080804983,
+            -0.3551781291598277,
+            -7.064496523019679
+          ],
+          "whitened": [
+            4.334171385074044,
+            -3.2062556928033876,
+            -1.388801627268514,
+            0.04307386735138552,
+            5.96263202340889,
+            -2.8473678754291227,
+            2.363444483969432
+          ],
+          "rank": 7,
+          "singular_values": [
+            1.0000000000000002,
+            1.0000000000000002,
+            1.0000000000000002,
+            1.0,
+            0.9999999999999999,
+            0.9999999999999998,
+            0.9999999999999996
+          ],
+          "fisher_energy": 80.24209677419356,
+          "regularized_energy": 80.24209677419356,
+          "alignment": 80.24209677419356,
+          "residual": 1.7907296622912516e-29,
+          "L_repr": 1.7907296622912516e-29,
+          "L_constraint": 0.0,
+          "V_safe": 80.24209677419356,
+          "L_metric_balance": 0.0,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 0.0,
+            "actual_constraint_derivatives": [
+              7.268375040470377e-16
+            ],
+            "nontrivial_constraints": 0
+          },
+          "chi": 1.0
+        },
+        "equal": {
+          "direction": [
+            1.3888016272685129,
+            -4.605902840529974,
+            -1.7008799128757817,
+            1.3064295926961944,
+            1.5703415080804972,
+            -0.35517812915982794,
+            -7.064496523019679
+          ],
+          "whitened": [
+            4.334171385074043,
+            -3.2062556928033885,
+            -1.388801627268513,
+            0.04307386735138591,
+            5.96263202340889,
+            -2.847367875429123,
+            2.363444483969432
+          ],
+          "rank": 7,
+          "singular_values": [
+            1.0000000000000002,
+            1.0000000000000002,
+            1.0000000000000002,
+            1.0,
+            0.9999999999999999,
+            0.9999999999999998,
+            0.9999999999999996
+          ],
+          "fisher_energy": 80.24209677419357,
+          "regularized_energy": 80.24209677419354,
+          "alignment": 80.24209677419356,
+          "residual": 2.696070810548804e-29,
+          "L_repr": 1.7907296622912516e-29,
+          "L_constraint": 2.7147908496082473e-30,
+          "V_safe": 80.24209677419354,
+          "L_metric_balance": 1.4210854715202004e-14,
+          "kkt": {
+            "whitened_stationarity": 2.0682127373455587e-16,
+            "whitened_primal": 8.722580469438701e-16,
+            "whitened_complementarity": 1.4931744636610274e-30,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 1.4210854715202004e-14,
+            "actual_constraint_derivatives": [
+              -1.335853400374586e-16
+            ],
+            "nontrivial_constraints": 1
+          },
+          "chi": 0.9999999999999998
+        },
+        "nondecreasing": {
+          "direction": [
+            1.3888016272685137,
+            -4.605902840529973,
+            -1.7008799128757823,
+            1.3064295926961949,
+            1.5703415080804983,
+            -0.3551781291598277,
+            -7.064496523019679
+          ],
+          "whitened": [
+            4.334171385074044,
+            -3.2062556928033876,
+            -1.388801627268514,
+            0.04307386735138552,
+            5.96263202340889,
+            -2.8473678754291227,
+            2.363444483969432
+          ],
+          "rank": 7,
+          "singular_values": [
+            1.0000000000000002,
+            1.0000000000000002,
+            1.0000000000000002,
+            1.0,
+            0.9999999999999999,
+            0.9999999999999998,
+            0.9999999999999996
+          ],
+          "fisher_energy": 80.24209677419356,
+          "regularized_energy": 80.24209677419356,
+          "alignment": 80.24209677419356,
+          "residual": 1.7907296622912516e-29,
+          "L_repr": 1.7907296622912516e-29,
+          "L_constraint": 0.0,
+          "V_safe": 80.24209677419356,
+          "L_metric_balance": 0.0,
+          "kkt": {
+            "whitened_stationarity": 0.0,
+            "whitened_primal": 0.0,
+            "whitened_complementarity": 0.0,
+            "whitened_dual_sign": 0.0,
+            "objective_identity": 0.0,
+            "actual_constraint_derivatives": [
+              7.268375040470377e-16
+            ],
+            "nontrivial_constraints": 1
+          },
+          "chi": 1.0
+        }
+      },
+      "redundant_constraint_direction_error": 3.1401849173675503e-16,
+      "same_full_KL": [
+        {
+          "budget_full": 1e-06,
+          "linear_ideal": 0.020432638085605182,
+          "linear_param": 0.020432638085605182,
+          "linear_gain_ratio": 1.0,
+          "ideal_t": 0.00015784081174912727,
+          "parameter_metric_step": 0.0014139050332284927,
+          "realized_ideal_KL_full": 9.999999999301475e-07,
+          "realized_ideal_KL_conditional": 1.6129032256579062e-06,
+          "realized_parameter_KL_full": 1.0000000000227654e-06,
+          "realized_ideal_gain": 0.020434864767729266,
+          "realized_parameter_gain": 0.020434855375892624,
+          "realized_gain_ratio": 0.9999995404013313,
+          "realized_parameter_success_change": 3.79916926918078e-07
+        },
+        {
+          "budget_full": 1e-05,
+          "linear_ideal": 0.06461367495641486,
+          "linear_param": 0.06461367495641487,
+          "linear_gain_ratio": 1.0,
+          "ideal_t": 0.000498903692206956,
+          "parameter_metric_step": 0.0044690566424527055,
+          "realized_ideal_KL_full": 1.0000000000350007e-05,
+          "realized_ideal_KL_conditional": 1.6129032258779775e-05,
+          "realized_parameter_KL_full": 9.999999999351782e-06,
+          "realized_ideal_gain": 0.06463585235114522,
+          "realized_parameter_gain": 0.06463555540603139,
+          "realized_gain_ratio": 0.9999954058761039,
+          "realized_parameter_success_change": 3.7973663925550127e-06
+        },
+        {
+          "budget_full": 0.0001,
+          "linear_ideal": 0.20432638085605181,
+          "linear_param": 0.20432638085605187,
+          "linear_gain_ratio": 1.0,
+          "ideal_t": 0.001575407457377249,
+          "parameter_metric_step": 0.014111532086662059,
+          "realized_ideal_KL_full": 0.00010000000000004233,
+          "realized_ideal_KL_conditional": 0.00016129032258044382,
+          "realized_parameter_KL_full": 9.99999999999506e-05,
+          "realized_ideal_gain": 0.20454532658440527,
+          "realized_parameter_gain": 0.20453594224716198,
+          "realized_gain_ratio": 0.9999541209892203,
+          "realized_parameter_success_change": 3.791606547676185e-05
+        },
+        {
+          "budget_full": 0.001,
+          "linear_ideal": 0.6461367495641487,
+          "linear_param": 0.6461367495641488,
+          "linear_gain_ratio": 1.0,
+          "ideal_t": 0.00496120780320364,
+          "parameter_metric_step": 0.044421370809615696,
+          "realized_ideal_KL_full": 0.000999999999977741,
+          "realized_ideal_KL_conditional": 0.0016129032257705227,
+          "realized_parameter_KL_full": 0.0009999999999955374,
+          "realized_ideal_gain": 0.6482367471566626,
+          "realized_parameter_gain": 0.6479408070346899,
+          "realized_gain_ratio": 0.9995434690747312,
+          "realized_parameter_success_change": 0.0003772829331200045
+        },
+        {
+          "budget_full": 0.01,
+          "linear_ideal": 2.0432638085605186,
+          "linear_param": 2.0432638085605186,
+          "linear_gain_ratio": 1.0,
+          "ideal_t": 0.015542793356268576,
+          "parameter_metric_step": 0.13861747229776328,
+          "realized_ideal_KL_full": 0.010000000000048043,
+          "realized_ideal_KL_conditional": 0.01612903225814214,
+          "realized_parameter_KL_full": 0.010000000000000064,
+          "realized_ideal_gain": 2.0614285082172685,
+          "realized_parameter_gain": 2.05222344355154,
+          "realized_gain_ratio": 0.9955346185283481,
+          "realized_parameter_success_change": 0.003708522491957411
+        }
+      ]
+    }
+  ],
+  "multi_prefix": {
+    "p": 0.72,
+    "pooled_mu": 3.3333333333333335,
+    "prefix_mean_mu": 3.5,
+    "conditional_prefix_mean_of_pooled_ideal_f": [
+      0.6666666666666669,
+      -0.9999999999999998
+    ],
+    "p_per_prefix": [
+      0.8,
+      0.6
+    ],
+    "mu_per_prefix": [
+      2.5,
+      5.0
+    ],
+    "methods": {
+      "pooled_equal": {
+        "direction": [
+          0.26666666666666655,
+          0.08888888888888884
+        ],
+        "whitened": [
+          -0.14442734941575047,
+          -0.2539174552370789
+        ],
+        "rank": 2,
+        "singular_values": [
+          1.1489125293076057,
+          1.0099504938362078
+        ],
+        "fisher_energy": 0.08533333333333323,
+        "regularized_energy": 0.08533333333333326,
+        "alignment": 0.08533333333333329,
+        "residual": 3.4346666666666663,
+        "L_repr": 3.431016042780748,
+        "L_constraint": 0.0036506238859179917,
+        "V_safe": 0.08533333333333326,
+        "L_metric_balance": 4.163336342344337e-16,
+        "kkt": {
+          "whitened_stationarity": 0.0,
+          "whitened_primal": 7.220863013324067e-18,
+          "whitened_complementarity": 4.362873808038834e-19,
+          "whitened_dual_sign": 0.0,
+          "objective_identity": 2.7755575615628914e-17,
+          "actual_constraint_derivatives": [
+            -6.735353016059282e-18
+          ],
+          "nontrivial_constraints": 1
+        },
+        "chi": 0.02424242424242423,
+        "per_prefix_correctness_derivatives": [
+          -0.07111111111111108,
+          0.1066666666666666
+        ],
+        "pooled_correctness_derivative": -6.735353016059282e-18,
+        "pooled_cost_improvement_derivative": 0.11851851851851848
+      },
+      "pooled_one_sided": {
+        "direction": [
+          0.26666666666666655,
+          0.08888888888888884
+        ],
+        "whitened": [
+          -0.14442734941575047,
+          -0.2539174552370789
+        ],
+        "rank": 2,
+        "singular_values": [
+          1.1489125293076057,
+          1.0099504938362078
+        ],
+        "fisher_energy": 0.08533333333333323,
+        "regularized_energy": 0.08533333333333326,
+        "alignment": 0.08533333333333329,
+        "residual": 3.4346666666666663,
+        "L_repr": 3.431016042780748,
+        "L_constraint": 0.0036506238859179917,
+        "V_safe": 0.08533333333333326,
+        "L_metric_balance": 4.163336342344337e-16,
+        "kkt": {
+          "whitened_stationarity": 0.0,
+          "whitened_primal": 7.220863013324067e-18,
+          "whitened_complementarity": 4.362873808038834e-19,
+          "whitened_dual_sign": 0.0,
+          "objective_identity": 2.7755575615628914e-17,
+          "actual_constraint_derivatives": [
+            -6.735353016059282e-18
+          ],
+          "nontrivial_constraints": 1
+        },
+        "chi": 0.02424242424242423,
+        "per_prefix_correctness_derivatives": [
+          -0.07111111111111108,
+          0.1066666666666666
+        ],
+        "pooled_correctness_derivative": -6.735353016059282e-18,
+        "pooled_cost_improvement_derivative": 0.11851851851851848
+      },
+      "per_prefix_equal": {
+        "direction": [
+          0.0,
+          0.0
+        ],
+        "whitened": [
+          0.0,
+          0.0
+        ],
+        "rank": 2,
+        "singular_values": [
+          1.1489125293076057,
+          1.0099504938362078
+        ],
+        "fisher_energy": 0.0,
+        "regularized_energy": 0.0,
+        "alignment": 0.0,
+        "residual": 3.5199999999999996,
+        "L_repr": 3.431016042780748,
+        "L_constraint": 0.08898395721925124,
+        "V_safe": 0.0,
+        "L_metric_balance": 4.3021142204224816e-16,
+        "kkt": {
+          "whitened_stationarity": 2.7755575615628914e-17,
+          "whitened_primal": 0.0,
+          "whitened_complementarity": 0.0,
+          "whitened_dual_sign": 0.0,
+          "objective_identity": 0.0,
+          "actual_constraint_derivatives": [
+            0.0,
+            0.0
+          ],
+          "nontrivial_constraints": 2
+        },
+        "chi": 0.0,
+        "per_prefix_correctness_derivatives": [
+          0.0,
+          0.0
+        ],
+        "pooled_correctness_derivative": 0.0,
+        "pooled_cost_improvement_derivative": 0.0
+      },
+      "per_prefix_one_sided": {
+        "direction": [
+          0.15686274509803919,
+          0.15686274509803919
+        ],
+        "whitened": [
+          -1.3877787807814457e-16,
+          -0.22404481344448152
+        ],
+        "rank": 2,
+        "singular_values": [
+          1.1489125293076057,
+          1.0099504938362078
+        ],
+        "fisher_energy": 0.05019607843137253,
+        "regularized_energy": 0.050196078431372526,
+        "alignment": 0.05019607843137253,
+        "residual": 3.469803921568627,
+        "L_repr": 3.431016042780748,
+        "L_constraint": 0.03878787878787872,
+        "V_safe": 0.050196078431372526,
+        "L_metric_balance": 4.3021142204224816e-16,
+        "kkt": {
+          "whitened_stationarity": 6.2184927608476615e-18,
+          "whitened_primal": 5.405579732642842e-18,
+          "whitened_complementarity": 1.0646093902378714e-18,
+          "whitened_dual_sign": 0.0,
+          "objective_identity": 6.938893903907228e-18,
+          "actual_constraint_derivatives": [
+            6.2586101878378916e-18,
+            0.09411764705882351
+          ],
+          "nontrivial_constraints": 2
+        },
+        "chi": 0.014260249554367199,
+        "per_prefix_correctness_derivatives": [
+          6.2586101878378916e-18,
+          0.09411764705882351
+        ],
+        "pooled_correctness_derivative": 0.0376470588235294,
+        "pooled_cost_improvement_derivative": 0.06971677559912855
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "exact_probability_models": 12,
+  "max_independent_energy_residual": 4.440892098500629e-16,
+  "nested_dimensions": 7,
+  "paired_samples": 3200,
+  "per_direction_evaluations": 35200,
+  "frozen_replay_metadata_rows": 23040
+}

@@ -1,6 +1,6 @@
 # VPR 项目状态
 
-更新于 2026-12-10。当前工作为 S2 收尾的 [VPR-RQ02-T003](research/S2_finite_sampling/T003/README.md)，候选算法仍为 CFVO。REV01 独立二审为 CONDITIONAL PASS，PRE01 的 ChatGPT 独立工程审核为 ENGINEERING PASS，CAL01 探索性主验证器获 CONDITIONAL APPROVAL。E001 探索性结果在 RQ02-T001 交接中被记录为独立审核 PASS。RQ02-T001 已获独立审核 PASS，精确枚举已归档。T002 独立科研审核 PASS，实际优化效用有限。T003 独立审核 PASS。S2 理论专项完成，实用估计器未验收，T004 未授权。S3 已获 CPU_ONLY 机制研究授权。S0 共用基础其余验收继续跟踪。
+更新于 2026-12-10。当前工作为 S3 的 [VPR-RQ03-T001](research/S3_parameter_realizability/T001/README.md)，候选算法仍为 CFVO。REV01 独立二审为 CONDITIONAL PASS，PRE01 的 ChatGPT 独立工程审核为 ENGINEERING PASS，CAL01 探索性主验证器获 CONDITIONAL APPROVAL。E001 探索性结果在 RQ02-T001 交接中被记录为独立审核 PASS。RQ02-T001 已获独立审核 PASS，精确枚举已归档。T002 独立科研审核 PASS，实际优化效用有限。T003 独立审核 PASS。S2 理论专项完成，实用估计器未验收，T004 未授权。S3-T001 CPU 理论与验证完成，状态为 EXECUTED_PENDING_REVIEW。S3-PRE01 真实验证待单独审批。S0 共用基础其余验收继续跟踪。
 
 ## 数学理论与复核
 
@@ -27,6 +27,7 @@
 - RQ02-T001 完成影响函数、内点根及独立 A/B 漂移推导；CPU 验证 154 个合成配置，并从 23,040 条既有审计记录复算 E001。新增 H1.2 探索性分析和 192 条 E001 盲审候选。两批人工标注仍为 PENDING。[RQ02 证据](validation/RQ02_T001/README.md) · [REVIEW01](validation/RQ02_T001/REVIEW01.md)
 - RQ02-T002 完成已知支持安全界、DKW 置信集证明、稀有尾部收益下界、124 个合成单元和 E001 CPU 对照。已在授权环境生成 192 条私有盲审材料，真实人工标注继续 PENDING。[T002 证据](validation/RQ02_T002/README.md) · [REVIEW01](validation/RQ02_T002/REVIEW01.md)
 - RQ02-T003 完成精确 DKW 对偶、有向数值证书、顺序统计量置信带对照和 S2 总结。实验未达到预登记收益门槛，人工校准继续 PENDING。[T003 证据](validation/RQ02_T003/README.md) · [S2 收尾](validation/RQ02_T003/S2_FINAL_SUMMARY.md) · [REVIEW01](validation/RQ02_T003/REVIEW01.md)
+- RQ03-T001 归档 score 空间几何分解、三个反例、3,200 对独立 A/B 和 E001 既有 token 元数据检查。真正的模型 score 回放与 H3.1–H3.3 实证仍待审批验证。[S3-T001 证据](validation/RQ03_T001/README.md)
 - 历史 EL-GRPO 实验作为历史资料，不计入 VPR 的正式实验和阶段验收。
 - 当前无正式论文计划。
 
@@ -53,5 +54,6 @@
 | RQ02-T001 | 有限样本变分估计理论与 E001 再分析 | 独立审核 PASS，人工校准 PENDING |
 | RQ02-T002 | 有限样本风险控制与收益代价 | 独立审核 PASS，实际优化效用有限 |
 | RQ02-T003 | 精确置信集优化与 S2 收尾 | 独立审核 PASS，预登记效用门槛未达到 |
+| RQ03-T001 | 参数空间变分可实现性 | CPU 完成，待独立审核 |
 
 研究顺序和阶段依赖见 [VPR 研究路线](roadmap/README.md)。
