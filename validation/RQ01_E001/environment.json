@@ -19,24 +19,6 @@
   "torch_cuda": "13.0",
   "config_sha256": "5cf457d4b19e07c31826a0f02d009ef0793182f0eae6899f102c86bfb838ea3c",
   "protocol_sha256": "f0116b4fd43352458348c337040835ecec435de63f62f95df92073dd4263467c",
-  "authorization": {
-    "task": "VPR-E001",
-    "server": "model196",
-    "mode": "authorized_shared",
-    "freeze_commit": "a46821850058700f9bc136b5f71173c0e354567b",
-    "config_sha256": "5cf457d4b19e07c31826a0f02d009ef0793182f0eae6899f102c86bfb838ea3c",
-    "protocol_sha256": "f0116b4fd43352458348c337040835ecec435de63f62f95df92073dd4263467c",
-    "run_id": "e001-g128-001",
-    "rollouts_per_batch": 128,
-    "max_new_tokens": 1024,
-    "valid_from": "2026-12-07T09:22:38.839482+00:00",
-    "valid_until": "2026-12-12T09:22:38.839482+00:00",
-    "device_index": 6,
-    "device_model": "NVIDIA H20-3e",
-    "preload_used_mib": 4,
-    "preload_free_mib": 143155,
-    "total_mib": 143771
-  },
   "preflight": {
     "status": "PASS",
     "model": {
@@ -299,8 +281,16 @@
       "reference_new_token_cap": 7800,
       "max_total_new_tokens": 23600760
     },
-    "new_GPU_requests": 0,
-    "config_sha256": "5cf457d4b19e07c31826a0f02d009ef0793182f0eae6899f102c86bfb838ea3c",
-    "protocol_sha256": "f0116b4fd43352458348c337040835ecec435de63f62f95df92073dd4263467c"
+    "new_GPU_requests": 0
+  },
+  "authorization": {
+    "task": "VPR-E001",
+    "mode": "authorized_shared",
+    "valid_from": "2026-12-07T09:22:38.839482+00:00",
+    "valid_until": "2026-12-12T09:22:38.839482+00:00",
+    "device_index": 6,
+    "preload_used_mib": 4,
+    "preload_free_mib": 143155,
+    "total_mib": 143771
   }
 }

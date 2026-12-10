@@ -1,14 +1,15 @@
 {
-  "status": "RUNNING",
-  "capture_scope": "early immutable checkpoint, not the final request count",
-  "sampling_snapshot": {
-    "reference_request": 120,
-    "reference_result": 120,
-    "rollout_request": 23,
-    "rollout_result": 22
-  },
-  "batch_checkpoints": 0,
-  "approved_budget": {
+  "finished_utc": "2026-12-08T16:23:55.344186+00:00",
+  "rollout_count": 23040,
+  "generation_tokens": 8087767,
+  "rollout_prefill_tokens": 3963648,
+  "prefix_reference_count": 120,
+  "prefix_reference_generated_tokens": 7800,
+  "prefix_reference_prefill_tokens": 15524,
+  "rollout_generation_seconds": 111255.85849604756,
+  "prefix_generation_seconds": 117.06611490249634,
+  "this_invocation_seconds": 111675.93885099888,
+  "budget": {
     "rollout_requests": 23040,
     "reference_requests": 120,
     "max_total_requests": 23160,
@@ -16,5 +17,55 @@
     "reference_new_token_cap": 7800,
     "max_total_new_tokens": 23600760
   },
-  "analysis": "PENDING"
+  "request_ledger": {
+    "stages": {
+      "minimal": {
+        "requests": 0,
+        "completed": 0,
+        "reserved_new_tokens": 0,
+        "prefill_tokens": 0,
+        "generated_tokens": 0,
+        "seconds": 0,
+        "tokens_per_second": null,
+        "latency_seconds_p50_p95": null
+      },
+      "reference": {
+        "requests": 120,
+        "completed": 120,
+        "reserved_new_tokens": 7800,
+        "prefill_tokens": 15524,
+        "generated_tokens": 7800,
+        "seconds": 117.06611490249634,
+        "tokens_per_second": 66.62901563357231,
+        "latency_seconds_p50_p95": [
+          0.8967993352562189,
+          1.0643204173073169
+        ]
+      },
+      "rollout": {
+        "requests": 23040,
+        "completed": 23040,
+        "reserved_new_tokens": 23592960,
+        "prefill_tokens": 3963648,
+        "generated_tokens": 8087767,
+        "seconds": 111255.85849604756,
+        "tokens_per_second": 72.69520103777118,
+        "latency_seconds_p50_p95": [
+          4.05324593000114,
+          12.995114658772943
+        ]
+      }
+    },
+    "automatic_retries": 0
+  },
+  "invocations": [
+    {
+      "allocation_file_sha256": "facd286ba938e53279a3b63357131c58966312c278be9215f5e3ea289ba7196f",
+      "model_load_seconds": 1.0958581380546093,
+      "peak_allocated_bytes": 3208643072,
+      "peak_reserved_bytes": 3458203648,
+      "sampling_phase_seconds": 111645.13637384027,
+      "anomaly": null
+    }
+  ]
 }
