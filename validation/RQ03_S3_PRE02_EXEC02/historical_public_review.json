@@ -1,0 +1,22 @@
+{
+  "token_pairs": 37116,
+  "path_pairs": 96,
+  "same_gpu_pairs": 48,
+  "canonical_sha_pairs": 6186,
+  "replay_p99_nat": [
+    1.0115197137672283e-05,
+    2.5098302736026314e-05,
+    2.70632437693763e-05,
+    1.0115197137672283e-05,
+    2.5098302736026314e-05,
+    2.70632437693763e-05
+  ],
+  "weight_match": true,
+  "old_execution": "STOPPED_REFERENCE_KERNEL_GATE_FAILED",
+  "old_score": "NOT_RUN",
+  "old_gpu_wall_seconds": [
+    661.7657150365412,
+    596.3297200761735
+  ],
+  "archived_files_verified": 98
+}
