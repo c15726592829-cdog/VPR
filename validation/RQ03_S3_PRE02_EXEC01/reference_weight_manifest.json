@@ -1,0 +1,123 @@
+{
+  "rounds": [
+    {
+      "bf16_source": {
+        "sha256": "add3127c57b007e531c3c7560a5f2b7e75824c3d68b7cb28175bc2d3a056cc71",
+        "target_sha256": "979abf783c0014e1fcf664bf62e8b362c981224902a0dd36591e4503d0f9553a",
+        "elements": 1543714304,
+        "parameter_tensors": 338,
+        "elements_by_dtype": {
+          "bfloat16": 1543714304
+        },
+        "format": "sorted unique named parameters; name|dtype|shape|sha256(little-endian tensor bytes)"
+      },
+      "promoted_fp32": {
+        "sha256": "e2dd42357c1f4268672440cf096787ead8c2316b55ebeea06f2975f38290a4f5",
+        "target_sha256": "d5a3b3c2b026de13214b34cfd6512064a54231315afd0a13e7ed84543e01a0d1",
+        "elements": 1543714304,
+        "parameter_tensors": 338,
+        "elements_by_dtype": {
+          "float32": 1543714304
+        },
+        "format": "sorted unique named parameters; name|dtype|shape|sha256(little-endian tensor bytes)"
+      },
+      "device_fp32_before": {
+        "sha256": "e2dd42357c1f4268672440cf096787ead8c2316b55ebeea06f2975f38290a4f5",
+        "target_sha256": "d5a3b3c2b026de13214b34cfd6512064a54231315afd0a13e7ed84543e01a0d1",
+        "elements": 1543714304,
+        "parameter_tensors": 338,
+        "elements_by_dtype": {
+          "float32": 1543714304
+        },
+        "format": "sorted unique named parameters; name|dtype|shape|sha256(little-endian tensor bytes)"
+      },
+      "compute_dtype": "float32",
+      "attention": "eager",
+      "eos": [
+        151645,
+        151643
+      ],
+      "autocast": false,
+      "controls": {
+        "torch": "2.13.0+cu130",
+        "cuda": "13.0",
+        "transformers": "4.57.6",
+        "deterministic": true,
+        "matmul_tf32": false,
+        "cudnn_tf32": false,
+        "cublas_workspace": ":4096:8",
+        "seed": 20261210
+      },
+      "device_fp32_after": {
+        "sha256": "e2dd42357c1f4268672440cf096787ead8c2316b55ebeea06f2975f38290a4f5",
+        "target_sha256": "d5a3b3c2b026de13214b34cfd6512064a54231315afd0a13e7ed84543e01a0d1",
+        "elements": 1543714304,
+        "parameter_tensors": 338,
+        "elements_by_dtype": {
+          "float32": 1543714304
+        },
+        "format": "sorted unique named parameters; name|dtype|shape|sha256(little-endian tensor bytes)"
+      }
+    },
+    {
+      "bf16_source": {
+        "sha256": "add3127c57b007e531c3c7560a5f2b7e75824c3d68b7cb28175bc2d3a056cc71",
+        "target_sha256": "979abf783c0014e1fcf664bf62e8b362c981224902a0dd36591e4503d0f9553a",
+        "elements": 1543714304,
+        "parameter_tensors": 338,
+        "elements_by_dtype": {
+          "bfloat16": 1543714304
+        },
+        "format": "sorted unique named parameters; name|dtype|shape|sha256(little-endian tensor bytes)"
+      },
+      "promoted_fp32": {
+        "sha256": "e2dd42357c1f4268672440cf096787ead8c2316b55ebeea06f2975f38290a4f5",
+        "target_sha256": "d5a3b3c2b026de13214b34cfd6512064a54231315afd0a13e7ed84543e01a0d1",
+        "elements": 1543714304,
+        "parameter_tensors": 338,
+        "elements_by_dtype": {
+          "float32": 1543714304
+        },
+        "format": "sorted unique named parameters; name|dtype|shape|sha256(little-endian tensor bytes)"
+      },
+      "device_fp32_before": {
+        "sha256": "e2dd42357c1f4268672440cf096787ead8c2316b55ebeea06f2975f38290a4f5",
+        "target_sha256": "d5a3b3c2b026de13214b34cfd6512064a54231315afd0a13e7ed84543e01a0d1",
+        "elements": 1543714304,
+        "parameter_tensors": 338,
+        "elements_by_dtype": {
+          "float32": 1543714304
+        },
+        "format": "sorted unique named parameters; name|dtype|shape|sha256(little-endian tensor bytes)"
+      },
+      "compute_dtype": "float32",
+      "attention": "eager",
+      "eos": [
+        151645,
+        151643
+      ],
+      "autocast": false,
+      "controls": {
+        "torch": "2.13.0+cu130",
+        "cuda": "13.0",
+        "transformers": "4.57.6",
+        "deterministic": true,
+        "matmul_tf32": false,
+        "cudnn_tf32": false,
+        "cublas_workspace": ":4096:8",
+        "seed": 20261210
+      },
+      "device_fp32_after": {
+        "sha256": "e2dd42357c1f4268672440cf096787ead8c2316b55ebeea06f2975f38290a4f5",
+        "target_sha256": "d5a3b3c2b026de13214b34cfd6512064a54231315afd0a13e7ed84543e01a0d1",
+        "elements": 1543714304,
+        "parameter_tensors": 338,
+        "elements_by_dtype": {
+          "float32": 1543714304
+        },
+        "format": "sorted unique named parameters; name|dtype|shape|sha256(little-endian tensor bytes)"
+      }
+    }
+  ],
+  "unchanged": true
+}

@@ -1,0 +1,103 @@
+{
+  "location": "Authorized EXEC01 server result store",
+  "raw_git_upload": false,
+  "layout": "Per route, 3 anchors and 36 variants; unmodified FP32 logits; vocab size 151936",
+  "files": [
+    {
+      "path_id": "gsm8k.LONG_EOS",
+      "restricted_basename": "gsm8k.LONG_EOS.npz",
+      "size_bytes": 23712402,
+      "sha256": "98ea64a7574407ad7cf9b0e2cc790921ec293a0db447d284f657fbac30336e5f"
+    },
+    {
+      "path_id": "gsm8k.MID_EOS",
+      "restricted_basename": "gsm8k.MID_EOS.npz",
+      "size_bytes": 23712402,
+      "sha256": "c4949139991e14f210f5ce7e8eb47cb2fb9592ba2c39dccd7e7e11f117367562"
+    },
+    {
+      "path_id": "gsm8k.SHORT_EOS",
+      "restricted_basename": "gsm8k.SHORT_EOS.npz",
+      "size_bytes": 23712376,
+      "sha256": "02a264078325a04cbbebc447fabb450b9c3acaded0aab08695bbc7fbc16c78a1"
+    },
+    {
+      "path_id": "math.CAP_HIGH_PREFIX",
+      "restricted_basename": "math.CAP_HIGH_PREFIX.npz",
+      "size_bytes": 23712428,
+      "sha256": "b93985d03c7af51b757497f852317402cef1ca5a4e3deaa7ac0c69fa09608b26"
+    },
+    {
+      "path_id": "math.CAP_LOW_PREFIX",
+      "restricted_basename": "math.CAP_LOW_PREFIX.npz",
+      "size_bytes": 23712428,
+      "sha256": "b565e8a9df61cb48a2ad565b75fe5cb6193c5954dd065aa9a1cd3de705d58184"
+    },
+    {
+      "path_id": "math.LONG_EOS",
+      "restricted_basename": "math.LONG_EOS.npz",
+      "size_bytes": 23712402,
+      "sha256": "e869a178d3aca349dc72efe92f4f2901274565e661ca8aa62768a3499aca90ee"
+    },
+    {
+      "path_id": "math.MID_EOS",
+      "restricted_basename": "math.MID_EOS.npz",
+      "size_bytes": 23712402,
+      "sha256": "b5aca04258122c4617b4e7d2041be7287eec0280ea8f66623e1381a0e594e0a5"
+    },
+    {
+      "path_id": "math.SHORT_EOS",
+      "restricted_basename": "math.SHORT_EOS.npz",
+      "size_bytes": 23712350,
+      "sha256": "511bc01d45cb8fb9806b76ee44d4b408f2f7c24ca1912a14184130fdc406002a"
+    },
+    {
+      "path_id": "O1",
+      "restricted_basename": "O1.npz",
+      "size_bytes": 23712402,
+      "sha256": "ed52ab49456ac399a650b127ba52f9b6eec0aa1cbef3efda898eb6a34094aa94"
+    },
+    {
+      "path_id": "O2",
+      "restricted_basename": "O2.npz",
+      "size_bytes": 23712402,
+      "sha256": "33f7ed54f4e4ac5d2695e40deb141406c70e04baeb0622b3801f6f3a01e24cba"
+    },
+    {
+      "path_id": "O3",
+      "restricted_basename": "O3.npz",
+      "size_bytes": 23712376,
+      "sha256": "e5ecaa3bd99816b527d5ca641ba972663dcb9e5729452c6f6f10b1ff04b414f1"
+    },
+    {
+      "path_id": "O4",
+      "restricted_basename": "O4.npz",
+      "size_bytes": 23712376,
+      "sha256": "6b2f43fa26425ed3a1c80589b0b645573c922f31d26e058066f9eab2caf6a1d1"
+    },
+    {
+      "path_id": "O5",
+      "restricted_basename": "O5.npz",
+      "size_bytes": 23712376,
+      "sha256": "282013887d45badfae039618814346abfe4b30b8d6df96ee4ace968cf6db12c8"
+    },
+    {
+      "path_id": "O6",
+      "restricted_basename": "O6.npz",
+      "size_bytes": 23712376,
+      "sha256": "b60aa4a4a6964c0994fce31305514ae3b75ea59623f46f826e424422ba8fffa7"
+    },
+    {
+      "path_id": "O7",
+      "restricted_basename": "O7.npz",
+      "size_bytes": 23712376,
+      "sha256": "f1210672989e083a74c8dd63a17539e1fda7f331af0fc797febad0409e99333d"
+    },
+    {
+      "path_id": "O8",
+      "restricted_basename": "O8.npz",
+      "size_bytes": 23712376,
+      "sha256": "0d7d6b405c75fb0ad120438cf02f2431842d84831e65ba8bd756fd5b6fa38fb7"
+    }
+  ]
+}
