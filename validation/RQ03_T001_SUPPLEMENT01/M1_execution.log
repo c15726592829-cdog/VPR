@@ -1,0 +1,7 @@
+python -u -m research.S3_parameter_realizability.T001_SUPPLEMENT01.run M1 --output <fresh-output>
+M1: G=8, starting registered cell
+M1: G=32, starting registered cell
+M1: G=128, starting registered cell
+M1: G=512, starting registered cell
+M1 complete: 640 mother pairs, 4480 case pairs, 49280 directions
+exit=0

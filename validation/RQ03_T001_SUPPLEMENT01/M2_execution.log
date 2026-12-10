@@ -1,0 +1,8 @@
+python -u -m research.S3_parameter_realizability.T001_SUPPLEMENT01.run M2 --output <fresh-output>
+PASS deterministic M2 independent exact gate
+M2: G=8, starting registered cell
+M2: G=32, starting registered cell
+M2: G=128, starting registered cell
+M2: G=512, starting registered cell
+M2 complete: 640 mother pairs, 640 case pairs, 2560 directions
+exit=0

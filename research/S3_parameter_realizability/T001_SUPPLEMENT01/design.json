@@ -1,0 +1,121 @@
+{
+  "study": "VPR-RQ03-T001-SUPPLEMENT01",
+  "baseline": "6f1da4e7e7792c7785cae815fbd04a987ad5a5c3",
+  "legacy_inputs": {
+    "research/S3_parameter_realizability/T001/design.json": "09946ca842249e4e9504342d66443cc8c67c59614ddf825ab469d9718d5de6bd",
+    "validation/RQ03_T001/projection_summary.json": "20eef82f94107093bdf3fbb3dcaaeb506b323582d8b526c66c5b2e24d2a6d5a5",
+    "validation/RQ03_T001/numerical_results.json": "5f33e9ee34bc0f56e4c2448fed62d364dd53db6fc8b6959e522eb3ec505247a5"
+  },
+  "authorization": {
+    "M1": "PI_APPROVED_CPU_ONLY",
+    "M2": "PI_APPROVED_CPU_ONLY",
+    "S3_PRE01": "PROPOSED_PENDING_PI"
+  },
+  "G": [
+    8,
+    32,
+    128,
+    512
+  ],
+  "pairs_per_G": 160,
+  "quadratic_full_KL_budget": 0.001,
+  "precision": "FP64",
+  "thresholds": {
+    "score_rcond": 1e-10,
+    "constraint_tolerance": 1e-10,
+    "KKT_abs": 1e-8,
+    "energy_identity_abs": 1e-9,
+    "positive_effect_abs": 1e-9,
+    "KL_excess_abs": 1e-10,
+    "independent_abs": 2e-8,
+    "independent_rel": 2e-8
+  },
+  "M1": {
+    "legacy_cell": "nested_5",
+    "legacy_root_seed": 2026121032,
+    "legacy_qr_seed": 2026121031,
+    "dimensions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "fallback_seed": 2026121101,
+    "damping": 0.03,
+    "tilt_u": 0.06,
+    "methods": [
+      "score_b",
+      "raw_free",
+      "raw_equal",
+      "raw_one_sided",
+      "center_free",
+      "center_equal",
+      "center_one_sided",
+      "damped_equal",
+      "damped_one_sided",
+      "finite_MLE_raw",
+      "finite_MLE_advantage"
+    ],
+    "expected_mother_pairs": 640,
+    "expected_dim_pairs": 4480,
+    "expected_directions": 49280
+  },
+  "M2": {
+    "root_seed": 2026121102,
+    "prefix_weights": [
+      0.6,
+      0.4
+    ],
+    "methods": [
+      "free",
+      "pooled_equal",
+      "per_prefix_equal",
+      "per_prefix_one_sided"
+    ],
+    "expected_pairs": 640,
+    "expected_directions": 2560
+  },
+  "bootstrap": {
+    "replicates": 2000,
+    "alpha": 0.05,
+    "seed": 2026121103,
+    "common_pair_rows": true,
+    "M1_metrics": [
+      "pop_gain",
+      "pop_correct",
+      "pop_negative",
+      "A_rank_raw",
+      "pop_scaled_KL_error",
+      "pop_scaled_over",
+      "pop_scaled_gain",
+      "B_gain_error",
+      "B_correct_error"
+    ],
+    "M2_metrics": [
+      "pop_gain",
+      "pop_prefix_mean_gain",
+      "pop_correct",
+      "pop_p0_correct",
+      "pop_p1_correct",
+      "pop_any_local_negative",
+      "pop_compensation",
+      "pop_constraint_violation",
+      "A_no_descent",
+      "B_gain_error",
+      "pop_scaled_KL_error"
+    ]
+  },
+  "resources": {
+    "max_wall_seconds_each": 1800,
+    "max_peak_rss_bytes_each": 8589934592,
+    "max_output_bytes_each": 100000000,
+    "threads": 1,
+    "GPU": 0,
+    "LLM": 0,
+    "model_training": 0,
+    "BPO_readonly_max_seconds": 1200
+  }
+}

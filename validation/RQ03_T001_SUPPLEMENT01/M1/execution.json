@@ -1,0 +1,32 @@
+{
+  "status": "COMPLETE",
+  "experiment": "M1",
+  "start_utc": "2026-12-10T05:13:05Z",
+  "protocol_commit": "c00ca0c669ca0f9a7db6d960c11e8258327d2d6d",
+  "python": "3.12.16",
+  "numpy": "2.2.6",
+  "platform": "Windows",
+  "limits": {
+    "max_wall_seconds_each": 1800,
+    "max_peak_rss_bytes_each": 8589934592,
+    "max_output_bytes_each": 100000000,
+    "threads": 1,
+    "GPU": 0,
+    "LLM": 0,
+    "model_training": 0,
+    "BPO_readonly_max_seconds": 1200
+  },
+  "resources": {
+    "elapsed_seconds": 22.65600000000086,
+    "peak_rss_bytes": 819789824,
+    "file_bytes": 31058921
+  },
+  "counts": {
+    "pairs": 640,
+    "cases": 4480,
+    "directions": 49280
+  },
+  "GPU_requests": 0,
+  "LLM_requests": 0,
+  "training": 0
+}
