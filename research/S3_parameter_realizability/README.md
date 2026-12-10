@@ -6,4 +6,6 @@
 
 [S3-PRE01-DIAG01](PRE01_DIAG01/PROTOCOL.md) 完成获批的原路径四格精度和后端诊断，报告 ROOT_CAUSE_PARTIALLY_IDENTIFIED。后续 score 保持 NOT_RUN。[诊断证据](../../validation/RQ03_S3_PRE01_DIAG01/EXECUTION_REPORT.md)
 
+[S3-PRE02](PRE02/PROTOCOL.md) 完成统一 FP32 参考概率核的数学定义与后续验收设计。[独立复算](../../validation/RQ03_S3_PRE01_DIAG01/REVIEW01.md)保留原 D0 的定量复现偏差。真实模型计算及新采样为 NOT_RUN。
+
 [研究路线](../../roadmap/README.md)

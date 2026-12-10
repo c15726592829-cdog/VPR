@@ -1,0 +1,225 @@
+{
+  "rule": "PRE02_METADATA_ONLY_V1",
+  "source_commit": "198cec090c4c0abf400c40c6f5c04fad223b9307",
+  "audit_csv_sha256": "b8c0d03868f8144857e1a4a87d24beaed4a0c330fd23608cc03404ce8f73e15b",
+  "original_sentinel_commit": "76035519a114bbb0b76852787a8ba96bfd1c5153",
+  "complete_e001_paths": 23040,
+  "source_cap_counts": {
+    "gsm8k": 0,
+    "math": 923
+  },
+  "pool_counts": {
+    "gsm8k.SHORT_EOS": 1174,
+    "gsm8k.MID_EOS": 4435,
+    "gsm8k.LONG_EOS": 4,
+    "math.SHORT_EOS": 268,
+    "math.MID_EOS": 5530,
+    "math.LONG_EOS": 738,
+    "math.CAP_LOW_PREFIX": 923,
+    "math.CAP_HIGH_PREFIX": 893
+  },
+  "by_finish_reason": {
+    "eos": 14,
+    "length": 2
+  },
+  "selected_paths": [
+    {
+      "path_id": "O1",
+      "selection": "ORIGINAL_SENTINEL",
+      "dataset": "gsm8k",
+      "question_sha256": "b7abd28221342ee3da5350f83c368ff142aba41ca61a5419ef015107174304ba",
+      "prefix": "P0",
+      "batch": "A",
+      "rollout": 0,
+      "prefix_tokens": 110,
+      "generated_tokens": 310,
+      "finish_reason": "eos"
+    },
+    {
+      "path_id": "O2",
+      "selection": "ORIGINAL_SENTINEL",
+      "dataset": "gsm8k",
+      "question_sha256": "b7abd28221342ee3da5350f83c368ff142aba41ca61a5419ef015107174304ba",
+      "prefix": "P0",
+      "batch": "A",
+      "rollout": 1,
+      "prefix_tokens": 110,
+      "generated_tokens": 429,
+      "finish_reason": "eos"
+    },
+    {
+      "path_id": "O3",
+      "selection": "ORIGINAL_SENTINEL",
+      "dataset": "gsm8k",
+      "question_sha256": "e1a190831926c4aed4e4e64d8da02d05b94c7f22c11acbd2fe601187c3be939b",
+      "prefix": "P1",
+      "batch": "A",
+      "rollout": 0,
+      "prefix_tokens": 166,
+      "generated_tokens": 183,
+      "finish_reason": "eos"
+    },
+    {
+      "path_id": "O4",
+      "selection": "ORIGINAL_SENTINEL",
+      "dataset": "gsm8k",
+      "question_sha256": "e1a190831926c4aed4e4e64d8da02d05b94c7f22c11acbd2fe601187c3be939b",
+      "prefix": "P1",
+      "batch": "A",
+      "rollout": 1,
+      "prefix_tokens": 166,
+      "generated_tokens": 174,
+      "finish_reason": "eos"
+    },
+    {
+      "path_id": "O5",
+      "selection": "ORIGINAL_SENTINEL",
+      "dataset": "math",
+      "question_sha256": "80930255b169dc4e8faec9865b51213bc0f65f9e80c408c717c2ac5f4558a337",
+      "prefix": "P0",
+      "batch": "A",
+      "rollout": 0,
+      "prefix_tokens": 90,
+      "generated_tokens": 145,
+      "finish_reason": "eos"
+    },
+    {
+      "path_id": "O6",
+      "selection": "ORIGINAL_SENTINEL",
+      "dataset": "math",
+      "question_sha256": "80930255b169dc4e8faec9865b51213bc0f65f9e80c408c717c2ac5f4558a337",
+      "prefix": "P0",
+      "batch": "A",
+      "rollout": 1,
+      "prefix_tokens": 90,
+      "generated_tokens": 178,
+      "finish_reason": "eos"
+    },
+    {
+      "path_id": "O7",
+      "selection": "ORIGINAL_SENTINEL",
+      "dataset": "math",
+      "question_sha256": "0a1a1677031df4c29418e009dd88f244a9bcdbd125263e174b1e397619917d97",
+      "prefix": "P1",
+      "batch": "A",
+      "rollout": 0,
+      "prefix_tokens": 888,
+      "generated_tokens": 107,
+      "finish_reason": "eos"
+    },
+    {
+      "path_id": "O8",
+      "selection": "ORIGINAL_SENTINEL",
+      "dataset": "math",
+      "question_sha256": "0a1a1677031df4c29418e009dd88f244a9bcdbd125263e174b1e397619917d97",
+      "prefix": "P1",
+      "batch": "A",
+      "rollout": 1,
+      "prefix_tokens": 888,
+      "generated_tokens": 177,
+      "finish_reason": "eos"
+    },
+    {
+      "path_id": "gsm8k.SHORT_EOS",
+      "selection": "SHORT_EOS",
+      "dataset": "gsm8k",
+      "question_sha256": "47c6fc6e0e8b60a1b41748cc6a3bdcc0746d0429dd50b2046af13d72cd37f15c",
+      "prefix": "P0",
+      "batch": "B",
+      "rollout": 65,
+      "prefix_tokens": 87,
+      "generated_tokens": 112,
+      "finish_reason": "eos"
+    },
+    {
+      "path_id": "gsm8k.MID_EOS",
+      "selection": "MID_EOS",
+      "dataset": "gsm8k",
+      "question_sha256": "ce35d4d0401c31cb21faf4dc4023b9dc90fe3304c8c42b4a8c7db06cba504cfe",
+      "prefix": "P2",
+      "batch": "A",
+      "rollout": 35,
+      "prefix_tokens": 203,
+      "generated_tokens": 322,
+      "finish_reason": "eos"
+    },
+    {
+      "path_id": "gsm8k.LONG_EOS",
+      "selection": "LONG_EOS",
+      "dataset": "gsm8k",
+      "question_sha256": "4968f04cc19adf3b988bafbc22362b9c2f2f0e099fbae0fcec67974761f2e4bc",
+      "prefix": "P0",
+      "batch": "B",
+      "rollout": 38,
+      "prefix_tokens": 102,
+      "generated_tokens": 855,
+      "finish_reason": "eos"
+    },
+    {
+      "path_id": "math.SHORT_EOS",
+      "selection": "SHORT_EOS",
+      "dataset": "math",
+      "question_sha256": "45fad07483851994c7498fc3f2e2165ab885de35f647c4a47884cdc981a69067",
+      "prefix": "P0",
+      "batch": "B",
+      "rollout": 20,
+      "prefix_tokens": 73,
+      "generated_tokens": 57,
+      "finish_reason": "eos"
+    },
+    {
+      "path_id": "math.MID_EOS",
+      "selection": "MID_EOS",
+      "dataset": "math",
+      "question_sha256": "0a1a1677031df4c29418e009dd88f244a9bcdbd125263e174b1e397619917d97",
+      "prefix": "P2",
+      "batch": "A",
+      "rollout": 66,
+      "prefix_tokens": 888,
+      "generated_tokens": 291,
+      "finish_reason": "eos"
+    },
+    {
+      "path_id": "math.LONG_EOS",
+      "selection": "LONG_EOS",
+      "dataset": "math",
+      "question_sha256": "f0b2420a50d3a9c229c92ccead1b8a14c97bc81aa443a74dcefd049aed69afe6",
+      "prefix": "P0",
+      "batch": "B",
+      "rollout": 44,
+      "prefix_tokens": 90,
+      "generated_tokens": 798,
+      "finish_reason": "eos"
+    },
+    {
+      "path_id": "math.CAP_LOW_PREFIX",
+      "selection": "CAP_LOW_PREFIX",
+      "dataset": "math",
+      "question_sha256": "f0b2420a50d3a9c229c92ccead1b8a14c97bc81aa443a74dcefd049aed69afe6",
+      "prefix": "P0",
+      "batch": "B",
+      "rollout": 10,
+      "prefix_tokens": 90,
+      "generated_tokens": 1024,
+      "finish_reason": "length"
+    },
+    {
+      "path_id": "math.CAP_HIGH_PREFIX",
+      "selection": "CAP_HIGH_PREFIX",
+      "dataset": "math",
+      "question_sha256": "76a0d9cbd8e3b0e228d2e413aae91bfdc98d56b268558ef6f570e06dc5e1a341",
+      "prefix": "P1",
+      "batch": "A",
+      "rollout": 16,
+      "prefix_tokens": 187,
+      "generated_tokens": 1024,
+      "finish_reason": "length"
+    }
+  ],
+  "calls_per_method_per_repeat": {
+    "uncached_prefix": 6186,
+    "kv": 6186,
+    "teacher_forced": 16
+  },
+  "context_tokens_through_uncached_prefix_per_repeat": 3253344
+}
