@@ -1,0 +1,13 @@
+{
+  "permission": "CPU_ONLY",
+  "platform": "Windows",
+  "python": "3.12.16",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "timings": {
+    "synthetic_seconds": 3.1134595000003173,
+    "e001_seconds": 8.376195400000142,
+    "h1_2_and_calibration_seconds": 14.988234099999772,
+    "total_wall_seconds": 26.47793730000012
+  }
+}
