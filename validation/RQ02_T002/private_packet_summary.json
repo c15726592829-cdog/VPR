@@ -1,0 +1,15 @@
+{
+  "private_packet_sha256": "80e29e643aea17253af7a1c25448622971c44c98e8ea9af8c3d0a2800f59e559",
+  "bytes": 295142,
+  "directory_mode": "0700",
+  "file_mode": "0600",
+  "status": "PRIVATE_BLIND_PACKET_PREPARED",
+  "records": 192,
+  "human_labels": "PENDING",
+  "raw_source_hashes_match": true,
+  "reviewer_fields": [
+    "review_id",
+    "question",
+    "assistant_response"
+  ]
+}

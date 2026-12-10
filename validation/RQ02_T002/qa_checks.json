@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "between_empirical_support_dkw_trials": 2048,
+  "tested_positive_t_per_trial": 80,
+  "rng_seed": 2026121014,
+  "largest_true_minus_bound_nat": {
+    "dkw_moments": -0.003243006424664019,
+    "dkw_clipped_joint": -4.887384262738936e-05,
+    "sharp_support": -0.0003113831561978031
+  },
+  "synthetic_total_all_denominators": 63488,
+  "E001_prefix_rows_verified": 720,
+  "review01_reproduced": true
+}
