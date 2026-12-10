@@ -1,6 +1,6 @@
 # VPR-E001 · Reasoning Compression Frontier Pilot
 
-下述参数记载 REV01 基线草案。CAL01 提出 G128、G64/G32 备选与 512/1024 候选。生成长度和主验证器等待审批，正式采样为 NOT_RUN。[E001 v2 候选](E001_PROTOCOL_CANDIDATE_v2.md) · [统计分析计划](E001_STATISTICAL_ANALYSIS_PLAN.md)
+本页下述参数用于追溯 REV01 基线。正式探索性 pilot 已批准冻结 G128、1024 token、V0 主判、CAL01-V1.0 辅助判及 model196 一张共享 H20 的 120 小时上限。[正式批准协议](../../validation/RQ01_E001/APPROVED_PROTOCOL.md) · [冻结 YAML](../../experiments/E001/formal.yaml) · [统计分析计划](E001_STATISTICAL_ANALYSIS_PLAN.md)
 
 | 字段 | 候选设置 |
 | --- | --- |

@@ -9,3 +9,5 @@
 /validation/RQ01_CAL01/** text eol=lf
 /validation/RQ01_LEN01/** text eol=lf
 /validation/RQ01_LEN01_R1/** text eol=lf
+/validation/RQ01_E001/** text eol=lf
+/experiments/E001/formal.yaml text eol=lf

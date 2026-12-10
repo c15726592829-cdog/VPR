@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "gpu_exit_code": 0,
+  "cpu_export_exit_code": 0,
+  "audit_columns": [
+    "run_id",
+    "dataset",
+    "dataset_revision",
+    "question_id",
+    "prefix_id",
+    "batch_id",
+    "rollout_id",
+    "seed",
+    "prefix_tokens",
+    "generated_tokens",
+    "finish_reason",
+    "elapsed_seconds",
+    "V0_correct",
+    "V0_verification_status",
+    "V1_correct",
+    "V1_verification_status"
+  ],
+  "unique_rollout_seeds": 23040,
+  "complete_ab_batches": 180,
+  "verification_counts": {
+    "V0_correct": 13329,
+    "V1_correct": 10405
+  },
+  "server_raw_index_cross_check": {
+    "indexed_files": 46513,
+    "signed_files": 46513,
+    "indexed_bytes": 461577199,
+    "completion_sha256": "54a42a83ab66fbef382c547f387d0b7283c9331d09a0c88c2222c3b9b6b5b86c",
+    "rollouts": 23040,
+    "references": 120,
+    "finished_utc": "2026-12-09T00:23:55.344186+08:00"
+  },
+  "transferred_server_sha256": {
+    "rollout_audit.csv": "b8c0d03868f8144857e1a4a87d24beaed4a0c330fd23608cc03404ce8f73e15b",
+    "prefix_summary.json": "a00694dc1a1dc1da1ef949ba9aa206ff97ec050d418a12bc1ee3e8c0c179e886",
+    "frontier_summary.json": "63d8e37e670a099ec398346a6caa01a5248f013f68aae2df25f9d109c087b662",
+    "coverage_summary.json": "4fd6b29227d8fc4609cd02013030afc6b7ffb6e0597dc795ff10d29bed437092",
+    "nested_sampling_summary.json": "df90b7a05994ff753ea2a54d17d742c0472c8ec279bb2b4a4a57026af95910bf",
+    "kl_drift_summary.json": "1c8583d1b54e4d98a4941d794fcee4a3caface945834ed0ed0b9a31f3804c754",
+    "verifier_sensitivity.json": "c52c2348fce014fbeac0232d821fb9f56be38ab0bb9a3b3bda8f50476c12e7b4",
+    "performance.json": "f6bf0d773510d5c343050a4d8dc6518e183aa42f7a5cebbfecc6b397fc5500e1",
+    "environment.json": "5dcceefed01d10f1ba5a0d201910cbe965b1570db6a324a5efce63da0706f529",
+    "raw_data_index.json": "41fa02d4e0302928e81d8e450897e6991a76c417bec8a378946a3b653c435f3d",
+    "scientific_results.json": "74fd9ac658002aa97c8499a0c60b6934ac229e8038d257541423b65ef704b07b",
+    "generation.log": "cf13bd203f5381f87836cc18539eca005a833b87fd2f4881dcfd04f5009d1f60",
+    "final_export.log": "a8f80825628de715074a92dbdfb87d4e901f6cf430dfac7f452eb059ab6631f1"
+  },
+  "privacy_checks": "Text-free CSV schema, metadata-only raw index, no raw-output keys or private-path patterns in exported JSON and sanitized logs"
+}
