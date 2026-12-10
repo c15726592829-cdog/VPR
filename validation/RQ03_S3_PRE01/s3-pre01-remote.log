@@ -1,0 +1,12 @@
+Selected physical H20: 5
+5, NVIDIA H20-3e, 143771, 17666, 125493, 48
+`torch_dtype` is deprecated! Use `dtype` instead!
+Replay sentinel 1/8: T=310, max=0.196154, path=0.476841
+Replay sentinel 2/8: T=429, max=0.199033, path=0.423302
+Replay sentinel 3/8: T=183, max=0.184493, path=0.102016
+Replay sentinel 4/8: T=174, max=0.162907, path=0.179804
+Replay sentinel 5/8: T=145, max=0.114154, path=0.238848
+Replay sentinel 6/8: T=178, max=0.123712, path=0.564384
+Replay sentinel 7/8: T=107, max=0.223159, path=0.343367
+Replay sentinel 8/8: T=177, max=0.199475, path=0.257385
+Final status: STOPPED_REPLAY_GATE_FAILED

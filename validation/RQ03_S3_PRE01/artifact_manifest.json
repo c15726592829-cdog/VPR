@@ -1,0 +1,122 @@
+{
+  "base_commit": "c0957828c1c5069e4b87318d880c9c9e1c568fe6",
+  "execution_commit": "3a8390359f50e3e3708e3284f6fe523847ce754f",
+  "source_run": "e001-g128-001",
+  "status": "STOPPED_REPLAY_GATE_FAILED",
+  "score_status": "NOT_RUN",
+  "checksum_scope": "Git blob bytes for files changed from base, excluding this manifest.",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size_bytes": 1456,
+      "sha256": "8a6606a582308674aec95139ca7b5af6f057a040eb328f1513f31acc5bc36ddf"
+    },
+    {
+      "path": "PROJECT_STATUS.md",
+      "size_bytes": 8747,
+      "sha256": "089db415b2103e77bf16ffa6bebea5a940ba0a58a3d3debaed7b2adbd40973b2"
+    },
+    {
+      "path": "research/S3_parameter_realizability/PRE01/PROTOCOL.md",
+      "size_bytes": 1996,
+      "sha256": "9e628146582c54505d385700fd421df8e01beefbb69d0e60260b4e20879ee7da"
+    },
+    {
+      "path": "research/S3_parameter_realizability/PRE01/__init__.py",
+      "size_bytes": 65,
+      "sha256": "d79c37886fee6c41c251e5d66959d07ed1835e9e819d3840ee931965bc445023"
+    },
+    {
+      "path": "research/S3_parameter_realizability/PRE01/inputs.py",
+      "size_bytes": 6278,
+      "sha256": "dabbd0b20e907e76a21c42962f056dac88800afe1664633590e2cc7a91e88978"
+    },
+    {
+      "path": "research/S3_parameter_realizability/PRE01/run.py",
+      "size_bytes": 11958,
+      "sha256": "68f873fd7c60063b3860713fc6cfc9e82a62f92c0162d1e7f4a5f6b9f029e542"
+    },
+    {
+      "path": "research/S3_parameter_realizability/PRE01/verify_evidence.py",
+      "size_bytes": 3728,
+      "sha256": "033a5e62f42f22f2641657299f49233ca3d51756e0aacd0e6b6eed2b61ce607e"
+    },
+    {
+      "path": "research/S3_parameter_realizability/README.md",
+      "size_bytes": 598,
+      "sha256": "1f65db520ad3fd8dafee4d4351aec5fa530d784155d8dae295b5389dcaed50eb"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE01/EXECUTION_REPORT.md",
+      "size_bytes": 3561,
+      "sha256": "ab05ab7336e3af8774bd4f62a2f5fa1c01b98224f1ac8335fda1504bbd9b8f07"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE01/execution.json",
+      "size_bytes": 428,
+      "sha256": "50cfefa9af561e5d20fa71fef3e0b07f436291487a07d8b8f26745a45dffde0b",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE01/gpu_inventory.csv",
+      "size_bytes": 349,
+      "sha256": "266ce905b06201bef08b8f6ce2c81d4e4f4c27120ebb9cf1d5187ec56705b667",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE01/independent_verification.json",
+      "size_bytes": 306,
+      "sha256": "288f051922417e5e511d30b16030850acf92cac8744b7c4bff4124a5a2b1e1ae"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE01/inputs.json",
+      "size_bytes": 1788,
+      "sha256": "6696fac3a3bd1028756e307a049a1e87369b111770dcfbdc3ccd19b8283cb2fb",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE01/kernel.json",
+      "size_bytes": 127,
+      "sha256": "38fc8c02c3db67d54bc0736339bba0dd67ac863b78b63ee14416a2ce649a8922",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE01/remote_sha256.txt",
+      "size_bytes": 566,
+      "sha256": "31783e51454a68eaf1411806027999429c71c39e604243623683ef54c4b847db"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE01/replay_gate.json",
+      "size_bytes": 53688,
+      "sha256": "5145044c4fab74739463db28cbe6cd8eae5efa0dab62f3fda69d062980da91df",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE01/reproduction_commands.md",
+      "size_bytes": 2105,
+      "sha256": "8498a760612a68fe4b79e4d9aae05bfa5aba708638488211f13179b4af277e52"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE01/runtime.json",
+      "size_bytes": 326,
+      "sha256": "385a220b6cea2f618d2f4c183e2155914a64701b093e1d23abc9af5ad9d227a6",
+      "server_sha256_verified": true
+    },
+    {
+      "path": "validation/RQ03_S3_PRE01/s3-pre01-cpu-smoke.log",
+      "size_bytes": 99,
+      "sha256": "c60d2f402482fedb436915933d86050062e42356097938d77bdda8703a30317f"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE01/s3-pre01-remote.log",
+      "size_bytes": 608,
+      "sha256": "78bbf79f0d23c799549aaab73f15cdd051cd40a7a32c8110fd4dc531690c1b46"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE01/wrapper_exit.txt",
+      "size_bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "server_sha256_verified": true
+    }
+  ]
+}

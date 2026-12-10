@@ -33,3 +33,5 @@
 /validation/RQ03_T001_SUPPLEMENT01/*.npy -text
 /tests/test_rq03_supplement01.py text eol=lf
 /RESEARCH_HANDOVER_SUPPLEMENT01.md text eol=lf
+/research/S3_parameter_realizability/PRE01/** text eol=lf
+/validation/RQ03_S3_PRE01/** text eol=lf

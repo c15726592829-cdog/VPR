@@ -1,0 +1,12 @@
+{
+  "status": "VERIFIED",
+  "sentinels": 8,
+  "tokens": 1703,
+  "replay_gate": "FAIL",
+  "paths_over_token_threshold": 8,
+  "paths_over_path_threshold": 2,
+  "p99_token_abs_nat": 0.11412754297256472,
+  "max_token_abs_nat": 0.2231593132019043,
+  "token_errors_over_0_02": 162,
+  "score_status": "NOT_RUN"
+}

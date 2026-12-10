@@ -1,0 +1,6 @@
+{
+  "attention_implementation": "sdpa",
+  "dtype": "torch.bfloat16",
+  "cache": "DynamicCache",
+  "matmul_allow_tf32": false
+}
