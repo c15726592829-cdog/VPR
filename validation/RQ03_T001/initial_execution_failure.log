@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "<checkout>\research\S3_parameter_realizability\T001\run.py", line 70, in <module>
+    main()
+  File "<checkout>\research\S3_parameter_realizability\T001\run.py", line 56, in main
+    write_json(args.out, "candidate_replay_inventory.json", plan_replay(config))
+                                                            ^^^^^^^^^^^^^^^^^^^
+  File "<checkout>\research\S3_parameter_realizability\T001\candidate_replay.py", line 30, in plan_replay
+    loaded_tokens = sum(row["prefix_tokens"] + row["generated_tokens"] for row in rows)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<checkout>\research\S3_parameter_realizability\T001\candidate_replay.py", line 30, in <genexpr>
+    loaded_tokens = sum(row["prefix_tokens"] + row["generated_tokens"] for row in rows)
+                        ~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~
+TypeError: can only concatenate str (not "int") to str
