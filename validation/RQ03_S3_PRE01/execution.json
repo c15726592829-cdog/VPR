@@ -1,0 +1,14 @@
+{
+  "execution_commit": "3a8390359f50e3e3708e3284f6fe523847ce754f",
+  "generated_requests": 0,
+  "training_steps": 0,
+  "finite_difference": "NOT_AUTHORIZED_NOT_RUN",
+  "replay_gate": "FAIL",
+  "ad_gate": "NOT_RUN",
+  "scores": 0,
+  "score_status": "NOT_RUN",
+  "status": "STOPPED_REPLAY_GATE_FAILED",
+  "elapsed_seconds": 54.34602654725313,
+  "peak_cuda_allocated_bytes": 3773723648,
+  "peak_cuda_reserved_bytes": 4401922048
+}

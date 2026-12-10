@@ -1,10 +1,10 @@
 # VPR 项目状态
 
-更新于 2026-12-10。当前工作为 S3 的 [VPR-RQ03-T001](research/S3_parameter_realizability/T001/README.md)，候选算法仍为 CFVO。REV01 独立二审为 CONDITIONAL PASS，PRE01 的 ChatGPT 独立工程审核为 ENGINEERING PASS，CAL01 探索性主验证器获 CONDITIONAL APPROVAL。E001 探索性结果在 RQ02-T001 交接中被记录为独立审核 PASS。RQ02-T001 已获独立审核 PASS，精确枚举已归档。T002 独立科研审核 PASS，实际优化效用有限。T003 独立审核 PASS。S2 理论专项完成，实用估计器未验收，T004 未授权。S3-T001 已完成独立数学与数值复核，实验完整性为 PARTIAL。S3-PRE01 仍为 PROPOSED_PENDING_PI。S0 共用基础其余验收继续跟踪。
+更新于 2026-12-10。当前工作为 S3 的 [VPR-RQ03-T001](research/S3_parameter_realizability/T001/README.md)，候选算法仍为 CFVO。REV01 独立二审为 CONDITIONAL PASS，PRE01 的 ChatGPT 独立工程审核为 ENGINEERING PASS，CAL01 探索性主验证器获 CONDITIONAL APPROVAL。E001 探索性结果在 RQ02-T001 交接中被记录为独立审核 PASS。RQ02-T001 已获独立审核 PASS，精确枚举已归档。T002 独立科研审核 PASS，实际优化效用有限。T003 独立审核 PASS。S2 理论专项完成，实用估计器未验收，T004 未授权。S3-T001 已完成独立数学与数值复核，实验完整性为 PARTIAL。S3-PRE01 经批准执行共享 H20 回放，状态为 STOPPED_REPLAY_GATE_FAILED，score 为 NOT_RUN。S0 共用基础其余验收继续跟踪。
 
 本次 [历史审计及独立科学交接](RESEARCH_HANDOVER_AUDIT01.md) 确认 RQ03-T001 有限样本跨维度与共享前缀验证两项缺口，CPU 补做待批准。全部已执行的合成格可独立复算。PRE01 与 E001 人工裁决保持 PENDING。
 
-RQ03-T001-SUPPLEMENT01 已完成获批的 M1/M2 CPU 补做，原有限样本覆盖缺口已填补，独立复算和 143 项 Linux CPU 回归通过。S3-PRE01 候选协议 v2 与方向库已准备，仍为 PROPOSED_PENDING_PI。历史 BPO v2 仍为 PARTIAL，人工裁决状态为 PENDING。[补做任务交接](RESEARCH_HANDOVER_SUPPLEMENT01.md)
+RQ03-T001-SUPPLEMENT01 已完成获批的 M1/M2 CPU 补做，原有限样本覆盖缺口已填补，独立复算和 143 项 Linux CPU 回归通过。S3-PRE01 依候选协议 v2 完成 8 条哨兵回放，三项一致性门槛均失败，已按协议停止，等待独立审核。[回放执行报告](validation/RQ03_S3_PRE01/EXECUTION_REPORT.md)历史 BPO v2 仍为 PARTIAL，人工裁决状态为 PENDING。[补做任务交接](RESEARCH_HANDOVER_SUPPLEMENT01.md)
 
 ## 数学理论与复核
 

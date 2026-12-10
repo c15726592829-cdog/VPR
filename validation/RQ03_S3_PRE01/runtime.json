@@ -1,0 +1,13 @@
+{
+  "device": "NVIDIA H20-3e",
+  "visible_gpu_count": 1,
+  "physical_gpu_index": "5",
+  "cuda_visible_devices": "5",
+  "initial_free_bytes": 131248750592,
+  "total_bytes": 150111977472,
+  "allocator_limit_bytes": 25769803776,
+  "transformers": "4.57.6",
+  "torch": "2.13.0+cu130",
+  "torch_cuda": "13.0",
+  "numpy": "2.2.6"
+}
