@@ -1,0 +1,66 @@
+{
+  "task": "VPR-RQ03-T001-REVIEW01",
+  "as_of": "2026-12-10 Asia/Shanghai",
+  "authorization": "CPU_ONLY_REVIEW",
+  "baseline": {
+    "preregistered": "47c6d3419e1f32cda5e24f71c235dcec691fcadf",
+    "executed": "1961ec7726fe127b0a2f42d08058436c0ca67773",
+    "reviewed": "a83e0972dbf73427d6ac24aee61f06c210f5b4ae",
+    "predecessor": "bc4aecb3f84cd273bcdc9851cdbb4baedc100bc2",
+    "manifest_entries_verified_against_reviewed_git_objects": 41,
+    "archive_files_sha256": {
+      "validation/RQ03_T001/artifact_manifest.json": "325abcb498a3342b7b3e95c16a71e2833ff0d8103cb14adb79fceb72735f11bd",
+      "validation/RQ03_T001/numerical_results.json": "5f33e9ee34bc0f56e4c2448fed62d364dd53db6fc8b6959e522eb3ec505247a5",
+      "validation/RQ03_T001/projection_summary.json": "20eef82f94107093bdf3fbb3dcaaeb506b323582d8b526c66c5b2e24d2a6d5a5",
+      "validation/RQ03_T001/candidate_replay_inventory.json": "2ee890dc9c66ccf98da717c05addfc429bf44c920782e92c87296d761dcd4ea5",
+      "validation/RQ03_T001/initial_execution_failure.log": "84e93efd35e6797d13ac6cfc250d5819478476ab3f0ad002226fb2372369df0a",
+      "validation/RQ03_T001/e001_replay_metadata.json": "ee982f23407088943c0c0722ebdd3def52f855954643d4064c47575b90eb048b",
+      "validation/RQ03_T001/e001_model_metadata.json": "a6f67e27fcfd565f84e3585cd2401827a295d1e685c1480d6423dc898214d4e5"
+    }
+  },
+  "evidence_status": {
+    "mathematical": "PASS_WITH_CONDITIONS",
+    "independent_numerical": "PASS",
+    "engineering": "PASS",
+    "experimental_completeness": "PARTIAL",
+    "S3_PRE01": "PROPOSED_PENDING_PI",
+    "human_adjudication": "PENDING"
+  },
+  "read_only_E001_sha256": {
+    "rollouts": "16a19fee5c5c9b556f9b5012fa547fb0a9ea48eaff13f5a31fefc13e2cef123f",
+    "prefixes": "9a1a23e656a2e92f99f9c016efd171907cc08868772144d7bd5f9262bb02e91b"
+  },
+  "self_excluded": true,
+  "files": [
+    {
+      "path": "validation/RQ03_T001/REVIEW01.md",
+      "size_bytes": 19194,
+      "sha256": "24308c957af759aa7dbeffed7fa61da9984ca85a0e8a9a34a2e6b409e923fd28"
+    },
+    {
+      "path": "validation/RQ03_T001/review01_results.json",
+      "size_bytes": 1650985,
+      "sha256": "5c3c874aec0c3c49589ec7131e1372f9a14e0040878646bc3c4f9e90d67c02a1"
+    },
+    {
+      "path": "validation/RQ03_T001/review01_independent_recomputation.py",
+      "size_bytes": 31714,
+      "sha256": "e0de23d30987a19e7bda2a982ae21e8129a62fa1efe0711a76e15fcea83ed207"
+    },
+    {
+      "path": "validation/RQ03_T001/review01_reproduction.log",
+      "size_bytes": 11124,
+      "sha256": "efa3844321ea29c77e0bc0ba9aa4e0e297825082ac849a50d9656165c10a907c"
+    },
+    {
+      "path": "PROJECT_STATUS.md",
+      "size_bytes": 8217,
+      "sha256": "a69d88f0762f5ad40ebf10f365c749e910dee6770a310e55dd264a58439c8c1f"
+    },
+    {
+      "path": "RESEARCH_HANDOVER_AUDIT01.md",
+      "size_bytes": 5186,
+      "sha256": "642891e75a7fa44401aff3f06949678d9cc7e36ce4b7465abbb5004587ba0642"
+    }
+  ]
+}

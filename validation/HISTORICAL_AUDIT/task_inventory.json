@@ -1,0 +1,3674 @@
+{
+  "audit_id": "VPR-HIST-AUDIT01",
+  "snapshot": "2026-12-10 Asia/Shanghai",
+  "prompt_history_original_sha256": "bdc825615005b751ad16b26259657fdcc2fa7f64a79f95f2c5a56f01e6fc678f",
+  "mapping_scope_note": "protocol and implementation are procurable entry points; case-specific artifacts in execution and review evidence. Raw data aliases are logical paths.",
+  "counts": {
+    "VPR_mapped_atoms": 97,
+    "historical_legacy_atoms": 17,
+    "roadmap_candidates": 8,
+    "all": 122,
+    "per_status": {
+      "BLOCKED": 3,
+      "MISSING": 1,
+      "NOT_AUTHORIZED": 6,
+      "PARTIAL": 10,
+      "SUPERSEDED": 4,
+      "UNKNOWN": 4,
+      "VERIFIED_COMPLETE": 94
+    }
+  },
+  "human_adjudication": {
+    "PRE01": {
+      "items": 56,
+      "status": "PENDING"
+    },
+    "E001": {
+      "items": 192,
+      "status": "PENDING"
+    }
+  },
+  "items": [
+    {
+      "id": "VPR-001",
+      "history_task_id": "RQ01-S1-T01",
+      "subunit": "基础数学与边界",
+      "original_requirement": "初始 §§5、13。成功条件指数倾斜、零预算与饱和、条件和完整 KL、局部收益、数值一致性",
+      "source": {
+        "prompt_location": "初始 RQ01§",
+        "archive_version": "c8366150de416894770a2b8528c3de0b4ce892a3",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/c8366150de416894770a2b8528c3de0b4ce892a3/research/S1_path_frontier"
+      },
+      "scientific_question": "探索条件 KL 下的参考成功路径压缩",
+      "receipt_evidence": "R0",
+      "frozen_or_candidate_protocol": "experiments/E001/config.yaml",
+      "code_paths": [
+        "experiments/E001/run_smoke_test.py",
+        "src/vpr/frontier.py"
+      ],
+      "execution_commit": null,
+      "raw_data_references": [],
+      "execution_and_statistics": "`THEORY_REVIEW.md`、`VALIDATION.md`、CFVO 和单元用例。边际收益与曲率由 REV01 另验。[Seed][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/c8366150de416894770a2b8528c3de0b4ce892a3/research/S1_path_frontier"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": "保留原稿与后续证明。"
+    },
+    {
+      "id": "VPR-002",
+      "history_task_id": "RQ01-S1-T01",
+      "subunit": "准备工程及候选参数",
+      "original_requirement": "初始 §§6、12–16。草案、模块化入口、合成 CPU、数据/模型可用性与资源量",
+      "source": {
+        "prompt_location": "初始 RQ01§",
+        "archive_version": "c8366150de416894770a2b8528c3de0b4ce892a3",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/c8366150de416894770a2b8528c3de0b4ce892a3/research/S1_path_frontier"
+      },
+      "scientific_question": "探索条件 KL 下的参考成功路径压缩",
+      "receipt_evidence": "R0",
+      "frozen_or_candidate_protocol": "experiments/E001/config.yaml",
+      "code_paths": [
+        "experiments/E001/run_smoke_test.py",
+        "src/vpr/frontier.py"
+      ],
+      "execution_commit": null,
+      "raw_data_references": [],
+      "execution_and_statistics": "`c836615` 有程序、验证与协议记录，试运行由 PRE01 执行。[Seed][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/c8366150de416894770a2b8528c3de0b4ce892a3/research/S1_path_frontier"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "早期 G32、512 是准备草案中的候选。",
+      "remediation": "正式口径使用 E001 冻结版本。"
+    },
+    {
+      "id": "VPR-003",
+      "history_task_id": "RQ01-S1-T01",
+      "subunit": "早期候选 5,760 条续写",
+      "original_requirement": "初始 §§6、15。设计 G32、512，当前任务仅准备",
+      "source": {
+        "prompt_location": "初始 RQ01§",
+        "archive_version": "c8366150de416894770a2b8528c3de0b4ce892a3",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/c8366150de416894770a2b8528c3de0b4ce892a3/research/S1_path_frontier"
+      },
+      "scientific_question": "探索条件 KL 下的参考成功路径压缩",
+      "receipt_evidence": "R0",
+      "frozen_or_candidate_protocol": "experiments/E001/config.yaml",
+      "code_paths": [
+        "experiments/E001/run_smoke_test.py",
+        "src/vpr/frontier.py"
+      ],
+      "execution_commit": null,
+      "raw_data_references": [],
+      "execution_and_statistics": "有采样入口，原配置未按生产运行执行。后续 G128、1024 正式审批。[Seed][] · [Frozen][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/c8366150de416894770a2b8528c3de0b4ce892a3/research/S1_path_frontier",
+        "https://github.com/c15726592829-cdog/VPR/blob/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001/APPROVED_PROTOCOL.md"
+      ],
+      "current_status": "SUPERSEDED",
+      "remaining": "旧候选执行未获授权。",
+      "remediation": "不补跑旧 G32。"
+    },
+    {
+      "id": "VPR-004",
+      "history_task_id": "RQ01-S1-T01",
+      "subunit": "对照与探索性统计",
+      "original_requirement": "初始 §§7–10。Reference、Sample-Min、Mean-Length、Difficulty、Variance、局部式、精确经验前沿",
+      "source": {
+        "prompt_location": "初始 RQ01§",
+        "archive_version": "c8366150de416894770a2b8528c3de0b4ce892a3",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/c8366150de416894770a2b8528c3de0b4ce892a3/research/S1_path_frontier"
+      },
+      "scientific_question": "探索条件 KL 下的参考成功路径压缩",
+      "receipt_evidence": "R0、R7",
+      "frozen_or_candidate_protocol": "experiments/E001/config.yaml",
+      "code_paths": [
+        "experiments/E001/run_smoke_test.py",
+        "src/vpr/frontier.py"
+      ],
+      "execution_commit": null,
+      "raw_data_references": [],
+      "execution_and_statistics": "E001 结果保留上述对照、A/B 分离与按题折分。[E001science][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/blob/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001/scientific_results.json"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "首轮准备制品不包含真实效果量。",
+      "remediation": "以 E001 结果验收。"
+    },
+    {
+      "id": "VPR-005",
+      "history_task_id": "REV01-A01",
+      "subunit": "计划、构造、采样、可估计、质量、阈值漏斗",
+      "original_requirement": "§§4.1–4.2。固定分母和排除原因，可估计与质量子群分开",
+      "source": {
+        "prompt_location": "附件01（39–631行）",
+        "archive_version": "7088ac121f457bd662bbf8710ffaa9d536814bda",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/7088ac121f457bd662bbf8710ffaa9d536814bda/validation/RQ01_REV01"
+      },
+      "scientific_question": "可估计与质量选择、双估计、H1.1–H1.3",
+      "receipt_evidence": "R1",
+      "frozen_or_candidate_protocol": "research/S1_path_frontier/PROTOCOL.md",
+      "code_paths": [
+        "experiments/E001/coverage.py",
+        "experiments/E001/estimate_frontier.py",
+        "experiments/E001/analyze_results.py"
+      ],
+      "execution_commit": "e897e9de230f4def7b4bb94ef3b2c879ab23a8d3",
+      "raw_data_references": [
+        "validation/RQ01_REV01/synthetic_sample.json"
+      ],
+      "execution_and_statistics": "`coverage.py`、合成制品、E001 全 90 槽的覆盖率与真实复算。[D7][] · [E001coverage][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/7088ac121f457bd662bbf8710ffaa9d536814bda/validation/RQ01_REV01",
+        "https://github.com/c15726592829-cdog/VPR/blob/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001/coverage_summary.json"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-006",
+      "history_task_id": "REV01-A01",
+      "subunit": "分层和选择诊断",
+      "original_requirement": "按数据集、前缀、A 成功率区间、成功数与 ESS，比较筛选前后分布",
+      "source": {
+        "prompt_location": "附件01（39–631行）",
+        "archive_version": "7088ac121f457bd662bbf8710ffaa9d536814bda",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/7088ac121f457bd662bbf8710ffaa9d536814bda/validation/RQ01_REV01"
+      },
+      "scientific_question": "可估计与质量选择、双估计、H1.1–H1.3",
+      "receipt_evidence": "R1",
+      "frozen_or_candidate_protocol": "research/S1_path_frontier/PROTOCOL.md",
+      "code_paths": [
+        "experiments/E001/coverage.py",
+        "experiments/E001/estimate_frontier.py",
+        "experiments/E001/analyze_results.py"
+      ],
+      "execution_commit": "e897e9de230f4def7b4bb94ef3b2c879ab23a8d3",
+      "raw_data_references": [
+        "validation/RQ01_REV01/synthetic_sample.json"
+      ],
+      "execution_and_statistics": "合成统计和实际 `strata`、`selection_distributions`、三种达标分母。[D7][] · [E001coverage][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/7088ac121f457bd662bbf8710ffaa9d536814bda/validation/RQ01_REV01",
+        "https://github.com/c15726592829-cdog/VPR/blob/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001/coverage_summary.json"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "小层有限，推断限于对应群体。",
+      "remediation": null
+    },
+    {
+      "id": "VPR-007",
+      "history_task_id": "REV01-A01",
+      "subunit": "理论双批可用率",
+      "original_requirement": "§4.3。G32、m8 的二项尾平方及测试",
+      "source": {
+        "prompt_location": "附件01（39–631行）",
+        "archive_version": "7088ac121f457bd662bbf8710ffaa9d536814bda",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/7088ac121f457bd662bbf8710ffaa9d536814bda/validation/RQ01_REV01"
+      },
+      "scientific_question": "可估计与质量选择、双估计、H1.1–H1.3",
+      "receipt_evidence": "R1",
+      "frozen_or_candidate_protocol": "research/S1_path_frontier/PROTOCOL.md",
+      "code_paths": [
+        "experiments/E001/coverage.py",
+        "experiments/E001/estimate_frontier.py",
+        "experiments/E001/analyze_results.py"
+      ],
+      "execution_commit": "e897e9de230f4def7b4bb94ef3b2c879ab23a8d3",
+      "raw_data_references": [
+        "validation/RQ01_REV01/synthetic_sample.json"
+      ],
+      "execution_and_statistics": "`numerical_results.json`、`synthetic_test_summary.json`。概率只度量样本成功数门槛。[D7][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/7088ac121f457bd662bbf8710ffaa9d536814bda/validation/RQ01_REV01"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-008",
+      "history_task_id": "REV01-A02",
+      "subunit": "A 固定参数独立 B",
+      "original_requirement": "§5。记录实际 A/B KL、漂移、ESS、收益差及区间",
+      "source": {
+        "prompt_location": "附件01（39–631行）",
+        "archive_version": "7088ac121f457bd662bbf8710ffaa9d536814bda",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/7088ac121f457bd662bbf8710ffaa9d536814bda/validation/RQ01_REV01"
+      },
+      "scientific_question": "可估计与质量选择、双估计、H1.1–H1.3",
+      "receipt_evidence": "R1",
+      "frozen_or_candidate_protocol": "research/S1_path_frontier/PROTOCOL.md",
+      "code_paths": [
+        "experiments/E001/coverage.py",
+        "experiments/E001/estimate_frontier.py",
+        "experiments/E001/analyze_results.py"
+      ],
+      "execution_commit": "e897e9de230f4def7b4bb94ef3b2c879ab23a8d3",
+      "raw_data_references": [
+        "validation/RQ01_REV01/synthetic_sample.json"
+      ],
+      "execution_and_statistics": "合成端到端测试，真实 PRE01 和 E001 的 A/B 输出分开。[D7][] · [E001science][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/7088ac121f457bd662bbf8710ffaa9d536814bda/validation/RQ01_REV01",
+        "https://github.com/c15726592829-cdog/VPR/blob/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001/scientific_results.json"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-009",
+      "history_task_id": "REV01-A02",
+      "subunit": "A、B 同预算各自求根",
+      "original_requirement": "§5。区分估计目标和结果字段，独立检验不回填 A",
+      "source": {
+        "prompt_location": "附件01（39–631行）",
+        "archive_version": "7088ac121f457bd662bbf8710ffaa9d536814bda",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/7088ac121f457bd662bbf8710ffaa9d536814bda/validation/RQ01_REV01"
+      },
+      "scientific_question": "可估计与质量选择、双估计、H1.1–H1.3",
+      "receipt_evidence": "R1",
+      "frozen_or_candidate_protocol": "research/S1_path_frontier/PROTOCOL.md",
+      "code_paths": [
+        "experiments/E001/coverage.py",
+        "experiments/E001/estimate_frontier.py",
+        "experiments/E001/analyze_results.py"
+      ],
+      "execution_commit": "e897e9de230f4def7b4bb94ef3b2c879ab23a8d3",
+      "raw_data_references": [
+        "validation/RQ01_REV01/synthetic_sample.json"
+      ],
+      "execution_and_statistics": "单测、双前沿结构化记录与实际故障状态。[D7][] · [D12][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/7088ac121f457bd662bbf8710ffaa9d536814bda/validation/RQ01_REV01",
+        "https://github.com/c15726592829-cdog/VPR/tree/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-010",
+      "history_task_id": "REV01-A03",
+      "subunit": "盲审设计与规范",
+      "original_requirement": "§6。分层、匿名记录、权重、标注与自动结果隔离",
+      "source": {
+        "prompt_location": "附件01（39–631行）",
+        "archive_version": "7088ac121f457bd662bbf8710ffaa9d536814bda",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/7088ac121f457bd662bbf8710ffaa9d536814bda/validation/RQ01_REV01"
+      },
+      "scientific_question": "可估计与质量选择、双估计、H1.1–H1.3",
+      "receipt_evidence": "R1",
+      "frozen_or_candidate_protocol": "research/S1_path_frontier/PROTOCOL.md",
+      "code_paths": [
+        "experiments/E001/coverage.py",
+        "experiments/E001/estimate_frontier.py",
+        "experiments/E001/analyze_results.py"
+      ],
+      "execution_commit": "e897e9de230f4def7b4bb94ef3b2c879ab23a8d3",
+      "raw_data_references": [
+        "validation/RQ01_REV01/synthetic_sample.json"
+      ],
+      "execution_and_statistics": "协议、抽样单测，PRE01/CAL01 已产真实队列。[D7][] · [D9base][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/7088ac121f457bd662bbf8710ffaa9d536814bda/validation/RQ01_REV01",
+        "https://github.com/c15726592829-cdog/VPR/tree/24ffa2708f45472efcecd90df25e06803077f0e5/validation/RQ01_CAL01"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "原阶段请求是准备。实际人工状态另见 CAL01-A2。",
+      "remediation": null
+    },
+    {
+      "id": "VPR-011",
+      "history_task_id": "REV01-A04",
+      "subunit": "H1.1 的预先判据",
+      "original_requirement": "§7.1。实际量级、低成本尾部、独立复现、质量覆盖及集中度",
+      "source": {
+        "prompt_location": "附件01（39–631行）",
+        "archive_version": "7088ac121f457bd662bbf8710ffaa9d536814bda",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/7088ac121f457bd662bbf8710ffaa9d536814bda/validation/RQ01_REV01"
+      },
+      "scientific_question": "可估计与质量选择、双估计、H1.1–H1.3",
+      "receipt_evidence": "R1",
+      "frozen_or_candidate_protocol": "research/S1_path_frontier/PROTOCOL.md",
+      "code_paths": [
+        "experiments/E001/coverage.py",
+        "experiments/E001/estimate_frontier.py",
+        "experiments/E001/analyze_results.py"
+      ],
+      "execution_commit": "e897e9de230f4def7b4bb94ef3b2c879ab23a8d3",
+      "raw_data_references": [
+        "validation/RQ01_REV01/synthetic_sample.json"
+      ],
+      "execution_and_statistics": "`HYPOTHESES.md`、`ACCEPTANCE.md`、合成验收和 E001 实际主结果。[D7][] · [E001science][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/7088ac121f457bd662bbf8710ffaa9d536814bda/validation/RQ01_REV01",
+        "https://github.com/c15726592829-cdog/VPR/blob/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001/scientific_results.json"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "门槛结果见 E001-H1.1。",
+      "remediation": null
+    },
+    {
+      "id": "VPR-012",
+      "history_task_id": "REV01-A04",
+      "subunit": "H1.2 的预先判据",
+      "original_requirement": "§7.2。两种 B 目标，按题交叉验证，绝对/相对误差",
+      "source": {
+        "prompt_location": "附件01（39–631行）",
+        "archive_version": "7088ac121f457bd662bbf8710ffaa9d536814bda",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/7088ac121f457bd662bbf8710ffaa9d536814bda/validation/RQ01_REV01"
+      },
+      "scientific_question": "可估计与质量选择、双估计、H1.1–H1.3",
+      "receipt_evidence": "R1",
+      "frozen_or_candidate_protocol": "research/S1_path_frontier/PROTOCOL.md",
+      "code_paths": [
+        "experiments/E001/coverage.py",
+        "experiments/E001/estimate_frontier.py",
+        "experiments/E001/analyze_results.py"
+      ],
+      "execution_commit": "e897e9de230f4def7b4bb94ef3b2c879ab23a8d3",
+      "raw_data_references": [
+        "validation/RQ01_REV01/synthetic_sample.json"
+      ],
+      "execution_and_statistics": "分析代码、合成回归和 E001 实际预测。[D7][] · [E001science][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/7088ac121f457bd662bbf8710ffaa9d536814bda/validation/RQ01_REV01",
+        "https://github.com/c15726592829-cdog/VPR/blob/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001/scientific_results.json"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-013",
+      "history_task_id": "REV01-A04",
+      "subunit": "H1.3 的预先判据",
+      "original_requirement": "§7.3。等长 P1/P2，A 定方向，B 同预算主分析；固定参数与绝对收益补充",
+      "source": {
+        "prompt_location": "附件01（39–631行）",
+        "archive_version": "7088ac121f457bd662bbf8710ffaa9d536814bda",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/7088ac121f457bd662bbf8710ffaa9d536814bda/validation/RQ01_REV01"
+      },
+      "scientific_question": "可估计与质量选择、双估计、H1.1–H1.3",
+      "receipt_evidence": "R1",
+      "frozen_or_candidate_protocol": "research/S1_path_frontier/PROTOCOL.md",
+      "code_paths": [
+        "experiments/E001/coverage.py",
+        "experiments/E001/estimate_frontier.py",
+        "experiments/E001/analyze_results.py"
+      ],
+      "execution_commit": "e897e9de230f4def7b4bb94ef3b2c879ab23a8d3",
+      "raw_data_references": [
+        "validation/RQ01_REV01/synthetic_sample.json"
+      ],
+      "execution_and_statistics": "预登记协议、相对配对、零差与缺失测试；正式结果有配对分母。[D7][] · [E001science][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/7088ac121f457bd662bbf8710ffaa9d536814bda/validation/RQ01_REV01",
+        "https://github.com/c15726592829-cdog/VPR/blob/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001/scientific_results.json"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-014",
+      "history_task_id": "REV01",
+      "subunit": "KL 前沿微分核验",
+      "original_requirement": "§8。一阶、二阶、有限差分、适用与退化边界",
+      "source": {
+        "prompt_location": "附件01（39–631行）",
+        "archive_version": "7088ac121f457bd662bbf8710ffaa9d536814bda",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/7088ac121f457bd662bbf8710ffaa9d536814bda/validation/RQ01_REV01"
+      },
+      "scientific_question": "可估计与质量选择、双估计、H1.1–H1.3",
+      "receipt_evidence": "R1",
+      "frozen_or_candidate_protocol": "research/S1_path_frontier/PROTOCOL.md",
+      "code_paths": [
+        "experiments/E001/coverage.py",
+        "experiments/E001/estimate_frontier.py",
+        "experiments/E001/analyze_results.py"
+      ],
+      "execution_commit": "e897e9de230f4def7b4bb94ef3b2c879ab23a8d3",
+      "raw_data_references": [
+        "validation/RQ01_REV01/synthetic_sample.json"
+      ],
+      "execution_and_statistics": "`numerical_results.json` 保留残差和阈值，独立数学及 CFVO 日志可查。[D7][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/7088ac121f457bd662bbf8710ffaa9d536814bda/validation/RQ01_REV01"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-015",
+      "history_task_id": "REV01",
+      "subunit": "服务器只读与部署方案",
+      "original_requirement": "§9。GPU/CUDA、依赖、模型数据和存储，形成复现部署方案",
+      "source": {
+        "prompt_location": "附件01（39–631行）",
+        "archive_version": "7088ac121f457bd662bbf8710ffaa9d536814bda",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/7088ac121f457bd662bbf8710ffaa9d536814bda/validation/RQ01_REV01"
+      },
+      "scientific_question": "可估计与质量选择、双估计、H1.1–H1.3",
+      "receipt_evidence": "R1",
+      "frozen_or_candidate_protocol": "research/S1_path_frontier/PROTOCOL.md",
+      "code_paths": [
+        "experiments/E001/coverage.py",
+        "experiments/E001/estimate_frontier.py",
+        "experiments/E001/analyze_results.py"
+      ],
+      "execution_commit": "e897e9de230f4def7b4bb94ef3b2c879ab23a8d3",
+      "raw_data_references": [
+        "validation/RQ01_REV01/synthetic_sample.json"
+      ],
+      "execution_and_statistics": "只读探针、`SERVER_READINESS.md`、环境记录；当时缺服务器专用依赖和固定资产，后由 PRE01 部署。[D7][] · [D8][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/7088ac121f457bd662bbf8710ffaa9d536814bda/validation/RQ01_REV01",
+        "https://github.com/c15726592829-cdog/VPR/tree/11faecca1183c37ca0add04eabf2821517b4209d/validation/RQ01_PRE01"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-016",
+      "history_task_id": "REV01",
+      "subunit": "CPU 验收及状态记录",
+      "original_requirement": "§§10–13。基线、全套、新增合成边界和原 CFVO，保留正式 NOT_RUN",
+      "source": {
+        "prompt_location": "附件01（39–631行）",
+        "archive_version": "7088ac121f457bd662bbf8710ffaa9d536814bda",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/7088ac121f457bd662bbf8710ffaa9d536814bda/validation/RQ01_REV01"
+      },
+      "scientific_question": "可估计与质量选择、双估计、H1.1–H1.3",
+      "receipt_evidence": "R1",
+      "frozen_or_candidate_protocol": "research/S1_path_frontier/PROTOCOL.md",
+      "code_paths": [
+        "experiments/E001/coverage.py",
+        "experiments/E001/estimate_frontier.py",
+        "experiments/E001/analyze_results.py"
+      ],
+      "execution_commit": "e897e9de230f4def7b4bb94ef3b2c879ab23a8d3",
+      "raw_data_references": [
+        "validation/RQ01_REV01/synthetic_sample.json"
+      ],
+      "execution_and_statistics": "基线 32；最终 49 通过、4 警告；CFVO 通过。独立二审 CONDITIONAL PASS。[D7][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/7088ac121f457bd662bbf8710ffaa9d536814bda/validation/RQ01_REV01"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-017",
+      "history_task_id": "REV01 补充",
+      "subunit": "日志、验算、样本",
+      "original_requirement": "要求 1–3。数学阈值与残差、失败/警告、完整出口、合成结果与小样",
+      "source": {
+        "prompt_location": "附件02（632–684行）",
+        "archive_version": "7088ac121f457bd662bbf8710ffaa9d536814bda",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/7088ac121f457bd662bbf8710ffaa9d536814bda/validation/RQ01_REV01"
+      },
+      "scientific_question": "证据可追溯性",
+      "receipt_evidence": "R2",
+      "frozen_or_candidate_protocol": "research/S1_path_frontier/PROTOCOL.md",
+      "code_paths": [],
+      "execution_commit": null,
+      "raw_data_references": [
+        "validation/RQ01_REV01/artifact_manifest.json"
+      ],
+      "execution_and_statistics": "`baseline_pytest.log`、`pytest.log`、`math_check.log`、`numerical_results.json`、`synthetic_sample.json`。[D7][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/7088ac121f457bd662bbf8710ffaa9d536814bda/validation/RQ01_REV01"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-018",
+      "history_task_id": "REV01 补充",
+      "subunit": "环境、命令、校验及来源",
+      "original_requirement": "要求 4–6。脱敏软件版本、命令、SHA 和实际被测版本",
+      "source": {
+        "prompt_location": "附件02（632–684行）",
+        "archive_version": "7088ac121f457bd662bbf8710ffaa9d536814bda",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/7088ac121f457bd662bbf8710ffaa9d536814bda/validation/RQ01_REV01"
+      },
+      "scientific_question": "证据可追溯性",
+      "receipt_evidence": "R2",
+      "frozen_or_candidate_protocol": "research/S1_path_frontier/PROTOCOL.md",
+      "code_paths": [],
+      "execution_commit": null,
+      "raw_data_references": [
+        "validation/RQ01_REV01/artifact_manifest.json"
+      ],
+      "execution_and_statistics": "`environment.json`、`reproduction_commands.md`、`artifact_manifest.json` 已核对。[D7][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/7088ac121f457bd662bbf8710ffaa9d536814bda/validation/RQ01_REV01"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-019",
+      "history_task_id": "REV01 补充",
+      "subunit": "审核回应、链接、状态",
+      "original_requirement": "要求 7–10。限制、逐项回应、PR 入口、项目状态、报告未上传材料",
+      "source": {
+        "prompt_location": "附件02（632–684行）",
+        "archive_version": "7088ac121f457bd662bbf8710ffaa9d536814bda",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/7088ac121f457bd662bbf8710ffaa9d536814bda/validation/RQ01_REV01"
+      },
+      "scientific_question": "证据可追溯性",
+      "receipt_evidence": "R2",
+      "frozen_or_candidate_protocol": "research/S1_path_frontier/PROTOCOL.md",
+      "code_paths": [],
+      "execution_commit": null,
+      "raw_data_references": [
+        "validation/RQ01_REV01/artifact_manifest.json"
+      ],
+      "execution_and_statistics": "`LIMITATIONS.md`、`REVIEW_RESPONSE.md`、PR 入口和状态记录可查。[PR7][] · [D7][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/pull/7",
+        "https://github.com/c15726592829-cdog/VPR/tree/7088ac121f457bd662bbf8710ffaa9d536814bda/validation/RQ01_REV01"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "正式实验和人工结果当时尚未产生。",
+      "remediation": null
+    },
+    {
+      "id": "VPR-020",
+      "history_task_id": "PRE01",
+      "subunit": "独立环境与共享资源",
+      "original_requirement": "§§4–6。获准单卡、隔离环境和数据缓存、可回溯依赖",
+      "source": {
+        "prompt_location": "附件03（685–1449行）",
+        "archive_version": "11faecca1183c37ca0add04eabf2821517b4209d",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/11faecca1183c37ca0add04eabf2821517b4209d/validation/RQ01_PRE01"
+      },
+      "scientific_question": "真实模型工程可运行及 A/B 前沿测量",
+      "receipt_evidence": "R3",
+      "frozen_or_candidate_protocol": "research/S1_path_frontier/PRE01_PROTOCOL.md",
+      "code_paths": [
+        "experiments/PRE01/run.py",
+        "experiments/PRE01/budget.py",
+        "experiments/PRE01/reporting.py"
+      ],
+      "execution_commit": "9070c1e7eb49f60ecb831ae59ca796b60ac1f5e9",
+      "raw_data_references": [
+        "授权存储/PRE01/pre01-gpu-001（见运行索引）"
+      ],
+      "execution_and_statistics": "部署和锁档、CUDA 探针、8 GiB allocator、共享 H20 实测。[D8][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/11faecca1183c37ca0add04eabf2821517b4209d/validation/RQ01_PRE01"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-021",
+      "history_task_id": "PRE01",
+      "subunit": "固定资产",
+      "original_requirement": "§7。固定 Qwen 权重、tokenizer、两数据集、分片哈希及独立题集",
+      "source": {
+        "prompt_location": "附件03（685–1449行）",
+        "archive_version": "11faecca1183c37ca0add04eabf2821517b4209d",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/11faecca1183c37ca0add04eabf2821517b4209d/validation/RQ01_PRE01"
+      },
+      "scientific_question": "真实模型工程可运行及 A/B 前沿测量",
+      "receipt_evidence": "R3",
+      "frozen_or_candidate_protocol": "research/S1_path_frontier/PRE01_PROTOCOL.md",
+      "code_paths": [
+        "experiments/PRE01/run.py",
+        "experiments/PRE01/budget.py",
+        "experiments/PRE01/reporting.py"
+      ],
+      "execution_commit": "9070c1e7eb49f60ecb831ae59ca796b60ac1f5e9",
+      "raw_data_references": [
+        "授权存储/PRE01/pre01-gpu-001（见运行索引）"
+      ],
+      "execution_and_statistics": "固定模型已加载；八分片通过 SHA-256，原清单 6 道开发题。后由 CAL01 与正式入口核对 E001 不重叠。[D8][] · [D9base][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/11faecca1183c37ca0add04eabf2821517b4209d/validation/RQ01_PRE01",
+        "https://github.com/c15726592829-cdog/VPR/tree/24ffa2708f45472efcecd90df25e06803077f0e5/validation/RQ01_CAL01"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-022",
+      "history_task_id": "PRE01",
+      "subunit": "独立入口及最小检查",
+      "original_requirement": "§§8、9.3。先验证加载、CUDA、一条真实续写及产物/验证器",
+      "source": {
+        "prompt_location": "附件03（685–1449行）",
+        "archive_version": "11faecca1183c37ca0add04eabf2821517b4209d",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/11faecca1183c37ca0add04eabf2821517b4209d/validation/RQ01_PRE01"
+      },
+      "scientific_question": "真实模型工程可运行及 A/B 前沿测量",
+      "receipt_evidence": "R3",
+      "frozen_or_candidate_protocol": "research/S1_path_frontier/PRE01_PROTOCOL.md",
+      "code_paths": [
+        "experiments/PRE01/run.py",
+        "experiments/PRE01/budget.py",
+        "experiments/PRE01/reporting.py"
+      ],
+      "execution_commit": "9070c1e7eb49f60ecb831ae59ca796b60ac1f5e9",
+      "raw_data_references": [
+        "授权存储/PRE01/pre01-gpu-001（见运行索引）"
+      ],
+      "execution_and_statistics": "最小检查另 1 条，有单独计数与验证原件，随后执行完整计划。[D8][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/11faecca1183c37ca0add04eabf2821517b4209d/validation/RQ01_PRE01"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-023",
+      "history_task_id": "PRE01",
+      "subunit": "参考路径与前缀",
+      "original_requirement": "§9.2。P0/P1/P2、P1/P2 等长 64，构造不按正确或收益选择",
+      "source": {
+        "prompt_location": "附件03（685–1449行）",
+        "archive_version": "11faecca1183c37ca0add04eabf2821517b4209d",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/11faecca1183c37ca0add04eabf2821517b4209d/validation/RQ01_PRE01"
+      },
+      "scientific_question": "真实模型工程可运行及 A/B 前沿测量",
+      "receipt_evidence": "R3",
+      "frozen_or_candidate_protocol": "research/S1_path_frontier/PRE01_PROTOCOL.md",
+      "code_paths": [
+        "experiments/PRE01/run.py",
+        "experiments/PRE01/budget.py",
+        "experiments/PRE01/reporting.py"
+      ],
+      "execution_commit": "9070c1e7eb49f60ecb831ae59ca796b60ac1f5e9",
+      "raw_data_references": [
+        "授权存储/PRE01/pre01-gpu-001（见运行索引）"
+      ],
+      "execution_and_statistics": "6 题各 4 条参考、24 条共 1,560 token，18/18 构造。原始构造制品、前缀和账本均在索引中。[D8][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/11faecca1183c37ca0add04eabf2821517b4209d/validation/RQ01_PRE01"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-024",
+      "history_task_id": "PRE01",
+      "subunit": "真实续写及账本",
+      "original_requirement": "§§9、15。G8、512、独立 A/B、保留分母、异常停止、有限重试",
+      "source": {
+        "prompt_location": "附件03（685–1449行）",
+        "archive_version": "11faecca1183c37ca0add04eabf2821517b4209d",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/11faecca1183c37ca0add04eabf2821517b4209d/validation/RQ01_PRE01"
+      },
+      "scientific_question": "真实模型工程可运行及 A/B 前沿测量",
+      "receipt_evidence": "R3",
+      "frozen_or_candidate_protocol": "research/S1_path_frontier/PRE01_PROTOCOL.md",
+      "code_paths": [
+        "experiments/PRE01/run.py",
+        "experiments/PRE01/budget.py",
+        "experiments/PRE01/reporting.py"
+      ],
+      "execution_commit": "9070c1e7eb49f60ecb831ae59ca796b60ac1f5e9",
+      "raw_data_references": [
+        "授权存储/PRE01/pre01-gpu-001（见运行索引）"
+      ],
+      "execution_and_statistics": "288/288、36×8，288 个续写 seed，86,450 新 token、39 触顶，自动重试 0，服务器全部 313 条请求有效配对。[D8][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/11faecca1183c37ca0add04eabf2821517b4209d/validation/RQ01_PRE01"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "实际未触发异常停止或恢复。",
+      "remediation": null
+    },
+    {
+      "id": "VPR-025",
+      "history_task_id": "PRE01",
+      "subunit": "非根前缀上下文",
+      "original_requirement": "§10.1。真实 token 分界、联合解码，正确成本及盲审隔离",
+      "source": {
+        "prompt_location": "附件03（685–1449行）",
+        "archive_version": "11faecca1183c37ca0add04eabf2821517b4209d",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/11faecca1183c37ca0add04eabf2821517b4209d/validation/RQ01_PRE01"
+      },
+      "scientific_question": "真实模型工程可运行及 A/B 前沿测量",
+      "receipt_evidence": "R3",
+      "frozen_or_candidate_protocol": "research/S1_path_frontier/PRE01_PROTOCOL.md",
+      "code_paths": [
+        "experiments/PRE01/run.py",
+        "experiments/PRE01/budget.py",
+        "experiments/PRE01/reporting.py"
+      ],
+      "execution_commit": "9070c1e7eb49f60ecb831ae59ca796b60ac1f5e9",
+      "raw_data_references": [
+        "授权存储/PRE01/pre01-gpu-001（见运行索引）"
+      ],
+      "execution_and_statistics": "288 条记录含上下文诊断，56 条盲审与 56 条受限链接分开，测试覆盖跨边界答案。[D8][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/11faecca1183c37ca0add04eabf2821517b4209d/validation/RQ01_PRE01"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-026",
+      "history_task_id": "PRE01",
+      "subunit": "完整答案与后缀对照",
+      "original_requirement": "§10.2。保留主验证器，额外比较完整答复、后缀及跨界解析",
+      "source": {
+        "prompt_location": "附件03（685–1449行）",
+        "archive_version": "11faecca1183c37ca0add04eabf2821517b4209d",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/11faecca1183c37ca0add04eabf2821517b4209d/validation/RQ01_PRE01"
+      },
+      "scientific_question": "真实模型工程可运行及 A/B 前沿测量",
+      "receipt_evidence": "R3",
+      "frozen_or_candidate_protocol": "research/S1_path_frontier/PRE01_PROTOCOL.md",
+      "code_paths": [
+        "experiments/PRE01/run.py",
+        "experiments/PRE01/budget.py",
+        "experiments/PRE01/reporting.py"
+      ],
+      "execution_commit": "9070c1e7eb49f60ecb831ae59ca796b60ac1f5e9",
+      "raw_data_references": [
+        "授权存储/PRE01/pre01-gpu-001（见运行索引）"
+      ],
+      "execution_and_statistics": "`calibration_sampling_summary.json` 记录 288 条中完整回答与后缀 V0 主判的二值分歧为 0。跨界另有回归。[D8][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/11faecca1183c37ca0add04eabf2821517b4209d/validation/RQ01_PRE01"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "一致性仅涉及该开发样本与自动验证。",
+      "remediation": null
+    },
+    {
+      "id": "VPR-027",
+      "history_task_id": "PRE01",
+      "subunit": "人工样本抽取",
+      "original_requirement": "§10.3。真实分层样本、入样概率、匿名 ID 与盲审材料",
+      "source": {
+        "prompt_location": "附件03（685–1449行）",
+        "archive_version": "11faecca1183c37ca0add04eabf2821517b4209d",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/11faecca1183c37ca0add04eabf2821517b4209d/validation/RQ01_PRE01"
+      },
+      "scientific_question": "真实模型工程可运行及 A/B 前沿测量",
+      "receipt_evidence": "R3",
+      "frozen_or_candidate_protocol": "research/S1_path_frontier/PRE01_PROTOCOL.md",
+      "code_paths": [
+        "experiments/PRE01/run.py",
+        "experiments/PRE01/budget.py",
+        "experiments/PRE01/reporting.py"
+      ],
+      "execution_commit": "9070c1e7eb49f60ecb831ae59ca796b60ac1f5e9",
+      "raw_data_references": [
+        "授权存储/PRE01/pre01-gpu-001（见运行索引）"
+      ],
+      "execution_and_statistics": "56 条真实盲审在服务器，CAL01 从框架 288 条独立重抽一致。[D8][] · [D9base][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/11faecca1183c37ca0add04eabf2821517b4209d/validation/RQ01_PRE01",
+        "https://github.com/c15726592829-cdog/VPR/tree/24ffa2708f45472efcecd90df25e06803077f0e5/validation/RQ01_CAL01"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "人工判断 PENDING。",
+      "remediation": "人工指标见 CAL01-A2。"
+    },
+    {
+      "id": "VPR-028",
+      "history_task_id": "PRE01",
+      "subunit": "A 固定参数评价",
+      "original_requirement": "§11 A。四预算、B 固定 A 参数、实际 KL、收益、ESS 与失效原因",
+      "source": {
+        "prompt_location": "附件03（685–1449行）",
+        "archive_version": "11faecca1183c37ca0add04eabf2821517b4209d",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/11faecca1183c37ca0add04eabf2821517b4209d/validation/RQ01_PRE01"
+      },
+      "scientific_question": "真实模型工程可运行及 A/B 前沿测量",
+      "receipt_evidence": "R3",
+      "frozen_or_candidate_protocol": "research/S1_path_frontier/PRE01_PROTOCOL.md",
+      "code_paths": [
+        "experiments/PRE01/run.py",
+        "experiments/PRE01/budget.py",
+        "experiments/PRE01/reporting.py"
+      ],
+      "execution_commit": "9070c1e7eb49f60ecb831ae59ca796b60ac1f5e9",
+      "raw_data_references": [
+        "授权存储/PRE01/pre01-gpu-001（见运行索引）"
+      ],
+      "execution_and_statistics": "实测 `frontier_summary.json`、`coverage_summary.json`，主预算 15/18 可估计。[D8][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/11faecca1183c37ca0add04eabf2821517b4209d/validation/RQ01_PRE01"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-029",
+      "history_task_id": "PRE01",
+      "subunit": "B 各自同预算及统计限制",
+      "original_requirement": "§§11 B、12。独立根，试运行至少 2 成功，正式质量门槛只作诊断",
+      "source": {
+        "prompt_location": "附件03（685–1449行）",
+        "archive_version": "11faecca1183c37ca0add04eabf2821517b4209d",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/11faecca1183c37ca0add04eabf2821517b4209d/validation/RQ01_PRE01"
+      },
+      "scientific_question": "真实模型工程可运行及 A/B 前沿测量",
+      "receipt_evidence": "R3",
+      "frozen_or_candidate_protocol": "research/S1_path_frontier/PRE01_PROTOCOL.md",
+      "code_paths": [
+        "experiments/PRE01/run.py",
+        "experiments/PRE01/budget.py",
+        "experiments/PRE01/reporting.py"
+      ],
+      "execution_commit": "9070c1e7eb49f60ecb831ae59ca796b60ac1f5e9",
+      "raw_data_references": [
+        "授权存储/PRE01/pre01-gpu-001（见运行索引）"
+      ],
+      "execution_and_statistics": "主预算同预算也为 15/18 可估计，正式候选质量门槛诊断固定参数 0、同预算 1；保留不可估计。[D8][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/11faecca1183c37ca0add04eabf2821517b4209d/validation/RQ01_PRE01"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "六题范围仅支持工程描述。",
+      "remediation": null
+    },
+    {
+      "id": "VPR-030",
+      "history_task_id": "PRE01",
+      "subunit": "计算与存储观测",
+      "original_requirement": "§13。耗时、显存、prefill/生成、吞吐、延迟、验证、分析、端到端、磁盘",
+      "source": {
+        "prompt_location": "附件03（685–1449行）",
+        "archive_version": "11faecca1183c37ca0add04eabf2821517b4209d",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/11faecca1183c37ca0add04eabf2821517b4209d/validation/RQ01_PRE01"
+      },
+      "scientific_question": "真实模型工程可运行及 A/B 前沿测量",
+      "receipt_evidence": "R3",
+      "frozen_or_candidate_protocol": "research/S1_path_frontier/PRE01_PROTOCOL.md",
+      "code_paths": [
+        "experiments/PRE01/run.py",
+        "experiments/PRE01/budget.py",
+        "experiments/PRE01/reporting.py"
+      ],
+      "execution_commit": "9070c1e7eb49f60ecb831ae59ca796b60ac1f5e9",
+      "raw_data_references": [
+        "授权存储/PRE01/pre01-gpu-001（见运行索引）"
+      ],
+      "execution_and_statistics": "69.33 token/s、续写 1,246.99 秒、端到端 1,290.09 秒，allocated/reserved 2.928/3.127 GiB，磁盘 8,546,753 bytes；保留额外资源外推。[PREperf][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/blob/11faecca1183c37ca0add04eabf2821517b4209d/validation/RQ01_PRE01/RESOURCE_REPORT.md"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-031",
+      "history_task_id": "PRE01",
+      "subunit": "测试、归档及移交",
+      "original_requirement": "§§14–20。回归、异常、完整证据和小样",
+      "source": {
+        "prompt_location": "附件03（685–1449行）",
+        "archive_version": "11faecca1183c37ca0add04eabf2821517b4209d",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/11faecca1183c37ca0add04eabf2821517b4209d/validation/RQ01_PRE01"
+      },
+      "scientific_question": "真实模型工程可运行及 A/B 前沿测量",
+      "receipt_evidence": "R3",
+      "frozen_or_candidate_protocol": "research/S1_path_frontier/PRE01_PROTOCOL.md",
+      "code_paths": [
+        "experiments/PRE01/run.py",
+        "experiments/PRE01/budget.py",
+        "experiments/PRE01/reporting.py"
+      ],
+      "execution_commit": "9070c1e7eb49f60ecb831ae59ca796b60ac1f5e9",
+      "raw_data_references": [
+        "授权存储/PRE01/pre01-gpu-001（见运行索引）"
+      ],
+      "execution_and_statistics": "Linux 59 通过、4 警告；Windows 58 通过、1 POSIX 用例跳过、4 警告，CFVO 通过；索引 716 件全部核对；8 条脱敏真样本含答案、完整上下文、成本与类别，小样的 token IDs 可用服务器原件核对。[D8][] · [PR8][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/11faecca1183c37ca0add04eabf2821517b4209d/validation/RQ01_PRE01",
+        "https://github.com/c15726592829-cdog/VPR/pull/8"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-032",
+      "history_task_id": "CAL01",
+      "subunit": "独立复算 PRE01",
+      "original_requirement": "§5。原数据、原标签、计数、成本和四档前沿",
+      "source": {
+        "prompt_location": "附件04（1450–2224行）",
+        "archive_version": "24ffa2708f45472efcecd90df25e06803077f0e5",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/24ffa2708f45472efcecd90df25e06803077f0e5/validation/RQ01_CAL01"
+      },
+      "scientific_question": "判分测量、截断和 KL 漂移的稳健性",
+      "receipt_evidence": "R4",
+      "frozen_or_candidate_protocol": "research/S1_path_frontier/CAL01_PROTOCOL.md",
+      "code_paths": [
+        "experiments/CAL01/replay.py",
+        "experiments/CAL01/annotations.py",
+        "experiments/CAL01/frontier.py"
+      ],
+      "execution_commit": "df1a2b69afbfd2886bf003adbe55cda4e8cd6e16",
+      "raw_data_references": [
+        "授权存储/PRE01/pre01-gpu-001（CAL01 只读）",
+        "validation/RQ01_CAL01/pre01_rollouts_audit.csv"
+      ],
+      "execution_and_statistics": "288 条，156 正确、60 错误、69 缺答、3 不可解析、39 触顶、15/18 可估计，逐路径复算表与日志归档。[D9base][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/24ffa2708f45472efcecd90df25e06803077f0e5/validation/RQ01_CAL01"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-033",
+      "history_task_id": "CAL01-A1",
+      "subunit": "真实盲审材料及导入",
+      "original_requirement": "§§6.1–6.2。56 条分层、完整上下文、权重、标签规范、双盲与裁决工具",
+      "source": {
+        "prompt_location": "附件04（1450–2224行）",
+        "archive_version": "24ffa2708f45472efcecd90df25e06803077f0e5",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/24ffa2708f45472efcecd90df25e06803077f0e5/validation/RQ01_CAL01"
+      },
+      "scientific_question": "判分测量、截断和 KL 漂移的稳健性",
+      "receipt_evidence": "R4",
+      "frozen_or_candidate_protocol": "research/S1_path_frontier/CAL01_PROTOCOL.md",
+      "code_paths": [
+        "experiments/CAL01/replay.py",
+        "experiments/CAL01/annotations.py",
+        "experiments/CAL01/frontier.py"
+      ],
+      "execution_commit": "df1a2b69afbfd2886bf003adbe55cda4e8cd6e16",
+      "raw_data_references": [
+        "授权存储/PRE01/pre01-gpu-001（CAL01 只读）",
+        "validation/RQ01_CAL01/pre01_rollouts_audit.csv"
+      ],
+      "execution_and_statistics": "17 层、56 唯一 ID、权重和 288，私有 HTML 与模板和归档哈希一致；标签导入工具及回归。[D9cal][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/blob/24ffa2708f45472efcecd90df25e06803077f0e5/validation/RQ01_CAL01/CALIBRATION_REPORT.md"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-034",
+      "history_task_id": "CAL01-A2",
+      "subunit": "测量误差与人工一致性",
+      "original_requirement": "§6.3。在有效人工标签后测加权混淆、FPR/FNR、评审一致和误差分层",
+      "source": {
+        "prompt_location": "附件04（1450–2224行）",
+        "archive_version": "24ffa2708f45472efcecd90df25e06803077f0e5",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/24ffa2708f45472efcecd90df25e06803077f0e5/validation/RQ01_CAL01"
+      },
+      "scientific_question": "判分测量、截断和 KL 漂移的稳健性",
+      "receipt_evidence": "R4、探索性审批暂缓",
+      "frozen_or_candidate_protocol": "research/S1_path_frontier/CAL01_PROTOCOL.md",
+      "code_paths": [
+        "experiments/CAL01/replay.py",
+        "experiments/CAL01/annotations.py",
+        "experiments/CAL01/frontier.py"
+      ],
+      "execution_commit": "df1a2b69afbfd2886bf003adbe55cda4e8cd6e16",
+      "raw_data_references": [
+        "授权存储/PRE01/pre01-gpu-001（CAL01 只读）",
+        "validation/RQ01_CAL01/pre01_rollouts_audit.csv"
+      ],
+      "execution_and_statistics": "双独立标注与裁决仍 PENDING，指标为空。V0 探索审批另有明确记录。[D9cal][] · [D9approval][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/blob/24ffa2708f45472efcecd90df25e06803077f0e5/validation/RQ01_CAL01/CALIBRATION_REPORT.md",
+        "https://github.com/c15726592829-cdog/VPR/blob/e011b877bf1a45cdf30d1b2cf8bb7eef45606824/validation/RQ01_CAL01/APPROVAL_DECISION.md"
+      ],
+      "current_status": "BLOCKED",
+      "remaining": "尚无真实人工判断与误差结果。",
+      "remediation": "人工评审获批并齐备后执行。"
+    },
+    {
+      "id": "VPR-035",
+      "history_task_id": "CAL01-B",
+      "subunit": "双验证器对照",
+      "original_requirement": "§7。版本、正确率、均值/方差、低成本质量、同预算前沿及差值",
+      "source": {
+        "prompt_location": "附件04（1450–2224行）",
+        "archive_version": "24ffa2708f45472efcecd90df25e06803077f0e5",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/24ffa2708f45472efcecd90df25e06803077f0e5/validation/RQ01_CAL01"
+      },
+      "scientific_question": "判分测量、截断和 KL 漂移的稳健性",
+      "receipt_evidence": "R4",
+      "frozen_or_candidate_protocol": "research/S1_path_frontier/CAL01_PROTOCOL.md",
+      "code_paths": [
+        "experiments/CAL01/replay.py",
+        "experiments/CAL01/annotations.py",
+        "experiments/CAL01/frontier.py"
+      ],
+      "execution_commit": "df1a2b69afbfd2886bf003adbe55cda4e8cd6e16",
+      "raw_data_references": [
+        "授权存储/PRE01/pre01-gpu-001（CAL01 只读）",
+        "validation/RQ01_CAL01/pre01_rollouts_audit.csv"
+      ],
+      "execution_and_statistics": "V0 156/288、V1 143/288；使用两者共同短成本阈值和共同可估计前缀，保存判决转换与差值。[D9base][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/24ffa2708f45472efcecd90df25e06803077f0e5/validation/RQ01_CAL01"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "人工比较见 CAL01-A2。",
+      "remediation": null
+    },
+    {
+      "id": "VPR-036",
+      "history_task_id": "CAL01-C",
+      "subunit": "截断诊断",
+      "original_requirement": "§8。根/非根、数据集、逐题和前缀、终答状态、长度候选及预算",
+      "source": {
+        "prompt_location": "附件04（1450–2224行）",
+        "archive_version": "24ffa2708f45472efcecd90df25e06803077f0e5",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/24ffa2708f45472efcecd90df25e06803077f0e5/validation/RQ01_CAL01"
+      },
+      "scientific_question": "判分测量、截断和 KL 漂移的稳健性",
+      "receipt_evidence": "R4",
+      "frozen_or_candidate_protocol": "research/S1_path_frontier/CAL01_PROTOCOL.md",
+      "code_paths": [
+        "experiments/CAL01/replay.py",
+        "experiments/CAL01/annotations.py",
+        "experiments/CAL01/frontier.py"
+      ],
+      "execution_commit": "df1a2b69afbfd2886bf003adbe55cda4e8cd6e16",
+      "raw_data_references": [
+        "授权存储/PRE01/pre01-gpu-001（CAL01 只读）",
+        "validation/RQ01_CAL01/pre01_rollouts_audit.csv"
+      ],
+      "execution_and_statistics": "39/288 触顶，统计及制品归档；方案随后在 R1 上获 1024 截面证据。[D9base][] · [D11][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/24ffa2708f45472efcecd90df25e06803077f0e5/validation/RQ01_CAL01",
+        "https://github.com/c15726592829-cdog/VPR/tree/c63531fb11908df5d14fe6e1f00bbd7691240871/validation/RQ01_LEN01_R1"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "2048 真机数据属未授权候选。",
+      "remediation": null
+    },
+    {
+      "id": "VPR-037",
+      "history_task_id": "CAL01-D1",
+      "subunit": "KL 局部数学",
+      "original_requirement": "§9.1。Taylor 余项、方差比、零方差及饱和等条件",
+      "source": {
+        "prompt_location": "附件04（1450–2224行）",
+        "archive_version": "24ffa2708f45472efcecd90df25e06803077f0e5",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/24ffa2708f45472efcecd90df25e06803077f0e5/validation/RQ01_CAL01"
+      },
+      "scientific_question": "判分测量、截断和 KL 漂移的稳健性",
+      "receipt_evidence": "R4",
+      "frozen_or_candidate_protocol": "research/S1_path_frontier/CAL01_PROTOCOL.md",
+      "code_paths": [
+        "experiments/CAL01/replay.py",
+        "experiments/CAL01/annotations.py",
+        "experiments/CAL01/frontier.py"
+      ],
+      "execution_commit": "df1a2b69afbfd2886bf003adbe55cda4e8cd6e16",
+      "raw_data_references": [
+        "授权存储/PRE01/pre01-gpu-001（CAL01 只读）",
+        "validation/RQ01_CAL01/pre01_rollouts_audit.csv"
+      ],
+      "execution_and_statistics": "`KL_DRIFT_ANALYSIS.md`、数学残差；RQ02-T001 后续扩大到内点影响函数分析。[D9base][] · [D13][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/24ffa2708f45472efcecd90df25e06803077f0e5/validation/RQ01_CAL01",
+        "https://github.com/c15726592829-cdog/VPR/tree/70d526d980082df85b182fed367b25510dd9c290/validation/RQ02_T001"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-038",
+      "history_task_id": "CAL01-D2",
+      "subunit": "真实漂移逐前缀和重点案例",
+      "original_requirement": "§9.2。成本向量、参数、权重、ESS、实际/饱和 KL、其余前缀诊断",
+      "source": {
+        "prompt_location": "附件04（1450–2224行）",
+        "archive_version": "24ffa2708f45472efcecd90df25e06803077f0e5",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/24ffa2708f45472efcecd90df25e06803077f0e5/validation/RQ01_CAL01"
+      },
+      "scientific_question": "判分测量、截断和 KL 漂移的稳健性",
+      "receipt_evidence": "R4",
+      "frozen_or_candidate_protocol": "research/S1_path_frontier/CAL01_PROTOCOL.md",
+      "code_paths": [
+        "experiments/CAL01/replay.py",
+        "experiments/CAL01/annotations.py",
+        "experiments/CAL01/frontier.py"
+      ],
+      "execution_commit": "df1a2b69afbfd2886bf003adbe55cda4e8cd6e16",
+      "raw_data_references": [
+        "授权存储/PRE01/pre01-gpu-001（CAL01 只读）",
+        "validation/RQ01_CAL01/pre01_rollouts_audit.csv"
+      ],
+      "execution_and_statistics": "重点样例 B 固定 KL 约 0.6931，结构化数据保留全前缀和退化状态。[D9base][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/24ffa2708f45472efcecd90df25e06803077f0e5/validation/RQ01_CAL01"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-039",
+      "history_task_id": "CAL01",
+      "subunit": "数据、候选协议与资源",
+      "original_requirement": "§§10–14。30 题及嵌套四档 G 的统计和样本规则，G64/G128 规划",
+      "source": {
+        "prompt_location": "附件04（1450–2224行）",
+        "archive_version": "24ffa2708f45472efcecd90df25e06803077f0e5",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/24ffa2708f45472efcecd90df25e06803077f0e5/validation/RQ01_CAL01"
+      },
+      "scientific_question": "判分测量、截断和 KL 漂移的稳健性",
+      "receipt_evidence": "R4",
+      "frozen_or_candidate_protocol": "research/S1_path_frontier/CAL01_PROTOCOL.md",
+      "code_paths": [
+        "experiments/CAL01/replay.py",
+        "experiments/CAL01/annotations.py",
+        "experiments/CAL01/frontier.py"
+      ],
+      "execution_commit": "df1a2b69afbfd2886bf003adbe55cda4e8cd6e16",
+      "raw_data_references": [
+        "授权存储/PRE01/pre01-gpu-001（CAL01 只读）",
+        "validation/RQ01_CAL01/pre01_rollouts_audit.csv"
+      ],
+      "execution_and_statistics": "`sampling_design.json`、候选 v2、独立 QA 和多种成本情景；真机只有 PRE01 G8 输入，后续正式 E001 已跑四档嵌套分析。[D9base][] · [D12][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/24ffa2708f45472efcecd90df25e06803077f0e5/validation/RQ01_CAL01",
+        "https://github.com/c15726592829-cdog/VPR/tree/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "阶段候选由后续正式冻结更新。",
+      "remediation": null
+    },
+    {
+      "id": "VPR-040",
+      "history_task_id": "CAL01",
+      "subunit": "测试、归档、探索性审批",
+      "original_requirement": "§§15–20 及后续审批。回归、复现、版本与审批隔离",
+      "source": {
+        "prompt_location": "附件04（1450–2224行）",
+        "archive_version": "24ffa2708f45472efcecd90df25e06803077f0e5",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/24ffa2708f45472efcecd90df25e06803077f0e5/validation/RQ01_CAL01"
+      },
+      "scientific_question": "判分测量、截断和 KL 漂移的稳健性",
+      "receipt_evidence": "R4",
+      "frozen_or_candidate_protocol": "research/S1_path_frontier/CAL01_PROTOCOL.md",
+      "code_paths": [
+        "experiments/CAL01/replay.py",
+        "experiments/CAL01/annotations.py",
+        "experiments/CAL01/frontier.py"
+      ],
+      "execution_commit": "df1a2b69afbfd2886bf003adbe55cda4e8cd6e16",
+      "raw_data_references": [
+        "授权存储/PRE01/pre01-gpu-001（CAL01 只读）",
+        "validation/RQ01_CAL01/pre01_rollouts_audit.csv"
+      ],
+      "execution_and_statistics": "Linux 79 通过、4 警告、CFVO 通过。V0 条件批准为主，V1 辅助，人工 PENDING。既有历史记录及审批另分版本核验。[D9base][] · [D9approval][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/24ffa2708f45472efcecd90df25e06803077f0e5/validation/RQ01_CAL01",
+        "https://github.com/c15726592829-cdog/VPR/blob/e011b877bf1a45cdf30d1b2cf8bb7eef45606824/validation/RQ01_CAL01/APPROVAL_DECISION.md"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-041",
+      "history_task_id": "LEN01",
+      "subunit": "原始独立双预算执行",
+      "original_requirement": "§§5–7、16。6 题、18 前缀、4 seed，每路径独立生成 512/1024，逐 token 耦合检查",
+      "source": {
+        "prompt_location": "附件05（2225–2775行）",
+        "archive_version": "1de10e5e4a8512b139efe6ab0ddd1045458a7091",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/1de10e5e4a8512b139efe6ab0ddd1045458a7091/validation/RQ01_LEN01"
+      },
+      "scientific_question": "同种子双生成的轨迹及长度诊断",
+      "receipt_evidence": "R5",
+      "frozen_or_candidate_protocol": "validation/RQ01_LEN01/LEN01_PROTOCOL.md",
+      "code_paths": [
+        "experiments/LEN01/run.py",
+        "experiments/LEN01/analyze.py"
+      ],
+      "execution_commit": "92093431502816db390f37d201ad033fb431bfe9",
+      "raw_data_references": [
+        "授权存储/LEN01/len01-gpu-001（见运行索引）"
+      ],
+      "execution_and_statistics": "3/72 对获双输出，2 对匹配，第三对第 186 token 分叉后停止。6 个请求，144 计划行保留 138 缺失。[LENpair][] · [D10][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/blob/1de10e5e4a8512b139efe6ab0ddd1045458a7091/validation/RQ01_LEN01/PAIRING_CHECK.md",
+        "https://github.com/c15726592829-cdog/VPR/tree/1de10e5e4a8512b139efe6ab0ddd1045458a7091/validation/RQ01_LEN01"
+      ],
+      "current_status": "PARTIAL",
+      "remaining": "69 对依预登记未启动，分叉根因未知。",
+      "remediation": "批准的长度问题由 R1 接续。保留旧实验。"
+    },
+    {
+      "id": "VPR-042",
+      "history_task_id": "LEN01",
+      "subunit": "原始统计与长度决策",
+      "original_requirement": "§§8–11。双判、翻转、截断、成本、分层和前沿",
+      "source": {
+        "prompt_location": "附件05（2225–2775行）",
+        "archive_version": "1de10e5e4a8512b139efe6ab0ddd1045458a7091",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/1de10e5e4a8512b139efe6ab0ddd1045458a7091/validation/RQ01_LEN01"
+      },
+      "scientific_question": "同种子双生成的轨迹及长度诊断",
+      "receipt_evidence": "R5",
+      "frozen_or_candidate_protocol": "validation/RQ01_LEN01/LEN01_PROTOCOL.md",
+      "code_paths": [
+        "experiments/LEN01/run.py",
+        "experiments/LEN01/analyze.py"
+      ],
+      "execution_commit": "92093431502816db390f37d201ad033fb431bfe9",
+      "raw_data_references": [
+        "授权存储/LEN01/len01-gpu-001（见运行索引）"
+      ],
+      "execution_and_statistics": "只有一个 GSM8K 根前缀和 1/18 共同可估计；原报告未据此选定 cap。[D10][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/1de10e5e4a8512b139efe6ab0ddd1045458a7091/validation/RQ01_LEN01"
+      ],
+      "current_status": "SUPERSEDED",
+      "remaining": "原设计无法完成完整对照。",
+      "remediation": "采用 R1 单轨迹截面与适用条件。"
+    },
+    {
+      "id": "VPR-043",
+      "history_task_id": "LEN01",
+      "subunit": "双验证器与跨 G 集成",
+      "original_requirement": "§§12–13。保留完整上下文，两判并存，跨 G 同题配对",
+      "source": {
+        "prompt_location": "附件05（2225–2775行）",
+        "archive_version": "1de10e5e4a8512b139efe6ab0ddd1045458a7091",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/1de10e5e4a8512b139efe6ab0ddd1045458a7091/validation/RQ01_LEN01"
+      },
+      "scientific_question": "同种子双生成的轨迹及长度诊断",
+      "receipt_evidence": "R5",
+      "frozen_or_candidate_protocol": "validation/RQ01_LEN01/LEN01_PROTOCOL.md",
+      "code_paths": [
+        "experiments/LEN01/run.py",
+        "experiments/LEN01/analyze.py"
+      ],
+      "execution_commit": "92093431502816db390f37d201ad033fb431bfe9",
+      "raw_data_references": [
+        "授权存储/LEN01/len01-gpu-001（见运行索引）"
+      ],
+      "execution_and_statistics": "PRE01 288 和 LEN01 6 条 CPU 回放一致，四 G 合成测试及共同支持。真实跨 G 随 E001 完成。[LENint][] · [D10][] · [D12][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/blob/1de10e5e4a8512b139efe6ab0ddd1045458a7091/validation/RQ01_LEN01/VERIFIER_INTEGRATION_REPORT.md",
+        "https://github.com/c15726592829-cdog/VPR/tree/1de10e5e4a8512b139efe6ab0ddd1045458a7091/validation/RQ01_LEN01",
+        "https://github.com/c15726592829-cdog/VPR/tree/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-044",
+      "history_task_id": "LEN01",
+      "subunit": "回归、资源及失败归档",
+      "original_requirement": "§§14–19。G64/G128 估算、完整日志、原失败证据",
+      "source": {
+        "prompt_location": "附件05（2225–2775行）",
+        "archive_version": "1de10e5e4a8512b139efe6ab0ddd1045458a7091",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/1de10e5e4a8512b139efe6ab0ddd1045458a7091/validation/RQ01_LEN01"
+      },
+      "scientific_question": "同种子双生成的轨迹及长度诊断",
+      "receipt_evidence": "R5",
+      "frozen_or_candidate_protocol": "validation/RQ01_LEN01/LEN01_PROTOCOL.md",
+      "code_paths": [
+        "experiments/LEN01/run.py",
+        "experiments/LEN01/analyze.py"
+      ],
+      "execution_commit": "92093431502816db390f37d201ad033fb431bfe9",
+      "raw_data_references": [
+        "授权存储/LEN01/len01-gpu-001（见运行索引）"
+      ],
+      "execution_and_statistics": "Linux 94 通过、4 警告，CFVO 通过；原始服务器索引 18/18 件匹配，归档状态 EXECUTED_INCOMPLETE。[D10][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/1de10e5e4a8512b139efe6ab0ddd1045458a7091/validation/RQ01_LEN01"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "吞吐代表性与长度判断等 R1。",
+      "remediation": null
+    },
+    {
+      "id": "VPR-045",
+      "history_task_id": "LEN01-R1",
+      "subunit": "单轨迹与截面规则",
+      "original_requirement": "§§2–3、5。一次 T1024，按 token ID 截断，保留 EOS，双判和父 ID",
+      "source": {
+        "prompt_location": "附件06（2776–3004行）",
+        "archive_version": "c63531fb11908df5d14fe6e1f00bbd7691240871",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/c63531fb11908df5d14fe6e1f00bbd7691240871/validation/RQ01_LEN01_R1"
+      },
+      "scientific_question": "单轨迹截面的终答恢复及成本",
+      "receipt_evidence": "R6",
+      "frozen_or_candidate_protocol": "validation/RQ01_LEN01_R1/PROTOCOL.md",
+      "code_paths": [
+        "experiments/LEN01_R1/design.py",
+        "experiments/LEN01_R1/run.py",
+        "experiments/E001/nested_pairs.py"
+      ],
+      "execution_commit": "490b78dbafc8fd440ec52aa1ad1b9c146cdf3e2b",
+      "raw_data_references": [
+        "授权存储/LEN01_R1/len01-r1-gpu-001（见运行索引）"
+      ],
+      "execution_and_statistics": "72/72 父轨迹、144/144 截面，所有两侧同父；边界 EOS、无强制 EOS、处理器与上下文检查。[D11][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/c63531fb11908df5d14fe6e1f00bbd7691240871/validation/RQ01_LEN01_R1"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "独立 T512 理论等价以 512 前的转移核不随 cap 改变为条件。",
+      "remediation": "不用该结果关闭 GPU 分叉原因。"
+    },
+    {
+      "id": "VPR-046",
+      "history_task_id": "LEN01-R1",
+      "subunit": "全量历史复用与新预算",
+      "original_requirement": "§4。三条旧 T1024 按同一规则复用或都不用；不复用旧 T512",
+      "source": {
+        "prompt_location": "附件06（2776–3004行）",
+        "archive_version": "c63531fb11908df5d14fe6e1f00bbd7691240871",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/c63531fb11908df5d14fe6e1f00bbd7691240871/validation/RQ01_LEN01_R1"
+      },
+      "scientific_question": "单轨迹截面的终答恢复及成本",
+      "receipt_evidence": "R6",
+      "frozen_or_candidate_protocol": "validation/RQ01_LEN01_R1/PROTOCOL.md",
+      "code_paths": [
+        "experiments/LEN01_R1/design.py",
+        "experiments/LEN01_R1/run.py",
+        "experiments/E001/nested_pairs.py"
+      ],
+      "execution_commit": "490b78dbafc8fd440ec52aa1ad1b9c146cdf3e2b",
+      "raw_data_references": [
+        "授权存储/LEN01_R1/len01-r1-gpu-001（见运行索引）"
+      ],
+      "execution_and_statistics": "3 条全部合规，69 新请求，22,952 新 token。215 份索引一致；独立旧 T512 仍留原档。[D11][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/c63531fb11908df5d14fe6e1f00bbd7691240871/validation/RQ01_LEN01_R1"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-047",
+      "history_task_id": "LEN01-R1",
+      "subunit": "双判、翻转、触顶和聚类",
+      "original_requirement": "§6。分层与实际分母，题级配对，恢复与反向变化",
+      "source": {
+        "prompt_location": "附件06（2776–3004行）",
+        "archive_version": "c63531fb11908df5d14fe6e1f00bbd7691240871",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/c63531fb11908df5d14fe6e1f00bbd7691240871/validation/RQ01_LEN01_R1"
+      },
+      "scientific_question": "单轨迹截面的终答恢复及成本",
+      "receipt_evidence": "R6",
+      "frozen_or_candidate_protocol": "validation/RQ01_LEN01_R1/PROTOCOL.md",
+      "code_paths": [
+        "experiments/LEN01_R1/design.py",
+        "experiments/LEN01_R1/run.py",
+        "experiments/E001/nested_pairs.py"
+      ],
+      "execution_commit": "490b78dbafc8fd440ec52aa1ad1b9c146cdf3e2b",
+      "raw_data_references": [
+        "授权存储/LEN01_R1/len01-r1-gpu-001（见运行索引）"
+      ],
+      "execution_and_statistics": "512 触顶 14/72，1024 触顶 0/72；V0 34→42、V1 30→38（各 /72），两版均 8 恢复、0 反向。重采样按题，恢复来自两道 MATH。[LENRreport][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/blob/c63531fb11908df5d14fe6e1f00bbd7691240871/validation/RQ01_LEN01_R1/REPORT.md"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "六题开发诊断条件。",
+      "remediation": null
+    },
+    {
+      "id": "VPR-048",
+      "history_task_id": "LEN01-R1",
+      "subunit": "成本、前沿、资源和正式长度建议",
+      "original_requirement": "§§6、10。描述性比较，以截断恢复和资源选建议长度",
+      "source": {
+        "prompt_location": "附件06（2776–3004行）",
+        "archive_version": "c63531fb11908df5d14fe6e1f00bbd7691240871",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/c63531fb11908df5d14fe6e1f00bbd7691240871/validation/RQ01_LEN01_R1"
+      },
+      "scientific_question": "单轨迹截面的终答恢复及成本",
+      "receipt_evidence": "R6",
+      "frozen_or_candidate_protocol": "validation/RQ01_LEN01_R1/PROTOCOL.md",
+      "code_paths": [
+        "experiments/LEN01_R1/design.py",
+        "experiments/LEN01_R1/run.py",
+        "experiments/E001/nested_pairs.py"
+      ],
+      "execution_commit": "490b78dbafc8fd440ec52aa1ad1b9c146cdf3e2b",
+      "raw_data_references": [
+        "授权存储/LEN01_R1/len01-r1-gpu-001（见运行索引）"
+      ],
+      "execution_and_statistics": "平均 +31.17 token（+10.45%），V0 前沿共同 11/18，65.51 token/s。G64/G128 资源外推；建议 1024，后获批准。[LENRreport][] · [Frozen][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/blob/c63531fb11908df5d14fe6e1f00bbd7691240871/validation/RQ01_LEN01_R1/REPORT.md",
+        "https://github.com/c15726592829-cdog/VPR/blob/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001/APPROVED_PROTOCOL.md"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-049",
+      "history_task_id": "LEN01-R1",
+      "subunit": "额外跨 G KL 与测试归档",
+      "original_requirement": "§§7–10。符号/绝对/超额/分位数与共同 Bootstrap，CPU 回归和 CFVO",
+      "source": {
+        "prompt_location": "附件06（2776–3004行）",
+        "archive_version": "c63531fb11908df5d14fe6e1f00bbd7691240871",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/c63531fb11908df5d14fe6e1f00bbd7691240871/validation/RQ01_LEN01_R1"
+      },
+      "scientific_question": "单轨迹截面的终答恢复及成本",
+      "receipt_evidence": "R6",
+      "frozen_or_candidate_protocol": "validation/RQ01_LEN01_R1/PROTOCOL.md",
+      "code_paths": [
+        "experiments/LEN01_R1/design.py",
+        "experiments/LEN01_R1/run.py",
+        "experiments/E001/nested_pairs.py"
+      ],
+      "execution_commit": "490b78dbafc8fd440ec52aa1ad1b9c146cdf3e2b",
+      "raw_data_references": [
+        "授权存储/LEN01_R1/len01-r1-gpu-001（见运行索引）"
+      ],
+      "execution_and_statistics": "统计只新增 CPU 核验，四档六对；Linux 103 通过、4 警告，CFVO 通过；完整制品、日志、索引和清单。[D11][] · [E001nested][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/c63531fb11908df5d14fe6e1f00bbd7691240871/validation/RQ01_LEN01_R1",
+        "https://github.com/c15726592829-cdog/VPR/blob/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001/nested_sampling_summary.json"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-050",
+      "history_task_id": "E001-FREEZE",
+      "subunit": "审批与冻结",
+      "original_requirement": "§§1–3。授权才 approved，固定模型、G、cap、预算、GPU 窗口、恢复、实际 Commit/SHA",
+      "source": {
+        "prompt_location": "附件07（3005–3203行）",
+        "archive_version": "cca4b3d4490db06f652747087695192dc728d8bb",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001"
+      },
+      "scientific_question": "H1.1 压缩量级，H1.2 可预测性，H1.3 前缀依赖",
+      "receipt_evidence": "R7",
+      "frozen_or_candidate_protocol": "validation/RQ01_E001/APPROVED_PROTOCOL.md",
+      "code_paths": [
+        "experiments/E001/formal.py",
+        "experiments/E001/run.py",
+        "experiments/E001/analyze_results.py",
+        "experiments/E001/nested_pairs.py"
+      ],
+      "execution_commit": "a46821850058700f9bc136b5f71173c0e354567b",
+      "raw_data_references": [
+        "授权存储/E001/e001-g128-001（见运行索引）；去文本统计 validation/RQ01_E001/rollout_audit.csv"
+      ],
+      "execution_and_statistics": "G128、1024、冻结 BF16 Qwen 固定 revision，V0 主与 V1 辅，单共享 H20 限 120 小时，正式配置绑定执行提交。旧候选保留。[Frozen][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/blob/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001/APPROVED_PROTOCOL.md"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "G64 备选未启用。",
+      "remediation": null
+    },
+    {
+      "id": "VPR-051",
+      "history_task_id": "E001-FREEZE",
+      "subunit": "执行前检查",
+      "original_requirement": "§4。锁定资产、30 题清单、与开发题隔离、独立随机流、账本、原始 token 与双判",
+      "source": {
+        "prompt_location": "附件07（3005–3203行）",
+        "archive_version": "cca4b3d4490db06f652747087695192dc728d8bb",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001"
+      },
+      "scientific_question": "H1.1 压缩量级，H1.2 可预测性，H1.3 前缀依赖",
+      "receipt_evidence": "R7",
+      "frozen_or_candidate_protocol": "validation/RQ01_E001/APPROVED_PROTOCOL.md",
+      "code_paths": [
+        "experiments/E001/formal.py",
+        "experiments/E001/run.py",
+        "experiments/E001/analyze_results.py",
+        "experiments/E001/nested_pairs.py"
+      ],
+      "execution_commit": "a46821850058700f9bc136b5f71173c0e354567b",
+      "raw_data_references": [
+        "授权存储/E001/e001-g128-001（见运行索引）；去文本统计 validation/RQ01_E001/rollout_audit.csv"
+      ],
+      "execution_and_statistics": "预检退出 0，原始 15+15、与开发题 ID 无交，23,040 个不同续写种子，180 批完整；恢复通过代码及回归覆盖，实际未触发。[D12][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-052",
+      "history_task_id": "E001",
+      "subunit": "参考和续写",
+      "original_requirement": "§5。90 计划槽，23,160 请求、23,600,760 新 token 上限，无训练",
+      "source": {
+        "prompt_location": "附件07（3005–3203行）",
+        "archive_version": "cca4b3d4490db06f652747087695192dc728d8bb",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001"
+      },
+      "scientific_question": "H1.1 压缩量级，H1.2 可预测性，H1.3 前缀依赖",
+      "receipt_evidence": "R7",
+      "frozen_or_candidate_protocol": "validation/RQ01_E001/APPROVED_PROTOCOL.md",
+      "code_paths": [
+        "experiments/E001/formal.py",
+        "experiments/E001/run.py",
+        "experiments/E001/analyze_results.py",
+        "experiments/E001/nested_pairs.py"
+      ],
+      "execution_commit": "a46821850058700f9bc136b5f71173c0e354567b",
+      "raw_data_references": [
+        "授权存储/E001/e001-g128-001（见运行索引）；去文本统计 validation/RQ01_E001/rollout_audit.csv"
+      ],
+      "execution_and_statistics": "90/90，23,040 续写+120 参考，8,087,767+7,800 新 token，续写生成 30.904 小时，调用约 31.02 小时，重试 0。[E001exec][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/blob/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001/EXECUTION_REPORT.md"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-053",
+      "history_task_id": "E001",
+      "subunit": "两套 A/B 估计目标",
+      "original_requirement": "§6。A 拟合、B 固定验证，另 A/B 分别同预算。四档 KL 和两验证器",
+      "source": {
+        "prompt_location": "附件07（3005–3203行）",
+        "archive_version": "cca4b3d4490db06f652747087695192dc728d8bb",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001"
+      },
+      "scientific_question": "H1.1 压缩量级，H1.2 可预测性，H1.3 前缀依赖",
+      "receipt_evidence": "R7",
+      "frozen_or_candidate_protocol": "validation/RQ01_E001/APPROVED_PROTOCOL.md",
+      "code_paths": [
+        "experiments/E001/formal.py",
+        "experiments/E001/run.py",
+        "experiments/E001/analyze_results.py",
+        "experiments/E001/nested_pairs.py"
+      ],
+      "execution_commit": "a46821850058700f9bc136b5f71173c0e354567b",
+      "raw_data_references": [
+        "授权存储/E001/e001-g128-001（见运行索引）；去文本统计 validation/RQ01_E001/rollout_audit.csv"
+      ],
+      "execution_and_statistics": "固定参数与同预算的 KL、ESS、收益、区间和排除原因全有，V0 主预算均 85/90 可估计。[E001science][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/blob/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001/scientific_results.json"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "权重收益适用于路径分布。",
+      "remediation": null
+    },
+    {
+      "id": "VPR-054",
+      "history_task_id": "E001-H1.1",
+      "subunit": "增益大小、尾部与覆盖",
+      "original_requirement": "§6、REV-A04。质量/10% 候选门槛、低成本尾部及独立批重复",
+      "source": {
+        "prompt_location": "附件07（3005–3203行）",
+        "archive_version": "cca4b3d4490db06f652747087695192dc728d8bb",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001"
+      },
+      "scientific_question": "主预算下经验压缩是否达有意义量级并有尾部与覆盖",
+      "receipt_evidence": "R7",
+      "frozen_or_candidate_protocol": "validation/RQ01_E001/APPROVED_PROTOCOL.md",
+      "code_paths": [
+        "experiments/E001/formal.py",
+        "experiments/E001/run.py",
+        "experiments/E001/analyze_results.py",
+        "experiments/E001/nested_pairs.py"
+      ],
+      "execution_commit": "a46821850058700f9bc136b5f71173c0e354567b",
+      "raw_data_references": [
+        "授权存储/E001/e001-g128-001（见运行索引）；去文本统计 validation/RQ01_E001/rollout_audit.csv"
+      ],
+      "execution_and_statistics": "V0 同预算 8.14%（题级 95% 区间 7.19%–9.24%），质量 80/90，联合达质量/收益/尾部 18/90；固定参数 8.61%、53/90、10/90。[E001science][] · [E001coverage][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/blob/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001/scientific_results.json",
+        "https://github.com/c15726592829-cdog/VPR/blob/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001/coverage_summary.json"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "部分探索性支持。主预算平均收益低于 10%。",
+      "remediation": "保留主预算和原阈值。"
+    },
+    {
+      "id": "VPR-055",
+      "history_task_id": "E001-H1.2",
+      "subunit": "独立预测与稳健性",
+      "original_requirement": "§6、REV-A04。A 特征预测留题 B 的绝对/相对收益，两类估计、各对照",
+      "source": {
+        "prompt_location": "附件07（3005–3203行）",
+        "archive_version": "cca4b3d4490db06f652747087695192dc728d8bb",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001"
+      },
+      "scientific_question": "A 的方差及基线能否提高留题独立 B 的收益预测",
+      "receipt_evidence": "R7、R8",
+      "frozen_or_candidate_protocol": "validation/RQ01_E001/APPROVED_PROTOCOL.md",
+      "code_paths": [
+        "experiments/E001/formal.py",
+        "experiments/E001/run.py",
+        "experiments/E001/analyze_results.py",
+        "experiments/E001/nested_pairs.py"
+      ],
+      "execution_commit": "a46821850058700f9bc136b5f71173c0e354567b",
+      "raw_data_references": [
+        "授权存储/E001/e001-g128-001（见运行索引）；去文本统计 validation/RQ01_E001/rollout_audit.csv"
+      ],
+      "execution_and_statistics": "题级 CV 全有，V0 可估计同预算相对误差加方差后 MSE 降约 35.44%；控制数据集/前缀与复拟合区间已由 RQ02-T001 补做。[E001science][] · [T001h][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/blob/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001/scientific_results.json",
+        "https://github.com/c15726592829-cdog/VPR/blob/70d526d980082df85b182fed367b25510dd9c290/validation/RQ02_T001/H1_2_SENSITIVITY.md"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "较强探索性支持。独立确认性题库仍待后续阶段。",
+      "remediation": null
+    },
+    {
+      "id": "VPR-056",
+      "history_task_id": "E001-H1.3",
+      "subunit": "同题等长前缀的独立复现",
+      "original_requirement": "§6、REV-A04。A 定方向，B 同预算相对收益主分析，固定参数与绝对收益补充",
+      "source": {
+        "prompt_location": "附件07（3005–3203行）",
+        "archive_version": "cca4b3d4490db06f652747087695192dc728d8bb",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001"
+      },
+      "scientific_question": "同题不同等长前缀的收益差能否在独立 B 复现",
+      "receipt_evidence": "R7",
+      "frozen_or_candidate_protocol": "validation/RQ01_E001/APPROVED_PROTOCOL.md",
+      "code_paths": [
+        "experiments/E001/formal.py",
+        "experiments/E001/run.py",
+        "experiments/E001/analyze_results.py",
+        "experiments/E001/nested_pairs.py"
+      ],
+      "execution_commit": "a46821850058700f9bc136b5f71173c0e354567b",
+      "raw_data_references": [
+        "授权存储/E001/e001-g128-001（见运行索引）；去文本统计 validation/RQ01_E001/rollout_audit.csv"
+      ],
+      "execution_and_statistics": "V0 同预算质量群体 24/30 有效，方向 14/24；有向效应 +1.38 个百分点，归档 95% 区间约 +0.34–+2.52，独立 Bootstrap 约 +0.37–+2.57。分母、缺失与补充指标有记录。[E001science][] · [科研对话][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/blob/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001/scientific_results.json",
+        "https://chatgpt.com/c/6b0cd907-1f6c-83ee-8d30-d80bfe44baab"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "初步探索性支持。方向复现区间包含 50%，不支持因果解释。",
+      "remediation": null
+    },
+    {
+      "id": "VPR-057",
+      "history_task_id": "E001",
+      "subunit": "V0/V1 敏感性与共同支持",
+      "original_requirement": "§6。V0 主、V1 辅；共同可估计及质量群体",
+      "source": {
+        "prompt_location": "附件07（3005–3203行）",
+        "archive_version": "cca4b3d4490db06f652747087695192dc728d8bb",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001"
+      },
+      "scientific_question": "H1.1 压缩量级，H1.2 可预测性，H1.3 前缀依赖",
+      "receipt_evidence": "R7",
+      "frozen_or_candidate_protocol": "validation/RQ01_E001/APPROVED_PROTOCOL.md",
+      "code_paths": [
+        "experiments/E001/formal.py",
+        "experiments/E001/run.py",
+        "experiments/E001/analyze_results.py",
+        "experiments/E001/nested_pairs.py"
+      ],
+      "execution_commit": "a46821850058700f9bc136b5f71173c0e354567b",
+      "raw_data_references": [
+        "授权存储/E001/e001-g128-001（见运行索引）；去文本统计 validation/RQ01_E001/rollout_audit.csv"
+      ],
+      "execution_and_statistics": "13,329/23,040 与 10,405/23,040 自动正确。逐行原标签、共同支持与题级重采样分别归档。[E001verifier][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/blob/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001/verifier_sensitivity.json"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "真实数学正确性校准 PENDING。",
+      "remediation": null
+    },
+    {
+      "id": "VPR-058",
+      "history_task_id": "E001",
+      "subunit": "嵌套 G 与 KL 漂移",
+      "original_requirement": "§6。G16/32/64/128、u、方差、ESS、覆盖、收益、正负/绝对/超额/分位数、题级配对",
+      "source": {
+        "prompt_location": "附件07（3005–3203行）",
+        "archive_version": "cca4b3d4490db06f652747087695192dc728d8bb",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001"
+      },
+      "scientific_question": "H1.1 压缩量级，H1.2 可预测性，H1.3 前缀依赖",
+      "receipt_evidence": "R7",
+      "frozen_or_candidate_protocol": "validation/RQ01_E001/APPROVED_PROTOCOL.md",
+      "code_paths": [
+        "experiments/E001/formal.py",
+        "experiments/E001/run.py",
+        "experiments/E001/analyze_results.py",
+        "experiments/E001/nested_pairs.py"
+      ],
+      "execution_commit": "a46821850058700f9bc136b5f71173c0e354567b",
+      "raw_data_references": [
+        "授权存储/E001/e001-g128-001（见运行索引）；去文本统计 validation/RQ01_E001/rollout_audit.csv"
+      ],
+      "execution_and_statistics": "四档六对、两验证器、四预算；主条件 V0 四 G 共同可估计 73 前缀。[E001nested][] · [D13][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/blob/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001/nested_sampling_summary.json",
+        "https://github.com/c15726592829-cdog/VPR/tree/70d526d980082df85b182fed367b25510dd9c290/validation/RQ02_T001"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "G128 为有限经验参考，层级共享路径。",
+      "remediation": null
+    },
+    {
+      "id": "VPR-059",
+      "history_task_id": "E001",
+      "subunit": "完整证据及回归",
+      "original_requirement": "§§7–8。配置、日志、逐路径审计、环境、计算、源、索引、哈希和复现",
+      "source": {
+        "prompt_location": "附件07（3005–3203行）",
+        "archive_version": "cca4b3d4490db06f652747087695192dc728d8bb",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001"
+      },
+      "scientific_question": "H1.1 压缩量级，H1.2 可预测性，H1.3 前缀依赖",
+      "receipt_evidence": "R7",
+      "frozen_or_candidate_protocol": "validation/RQ01_E001/APPROVED_PROTOCOL.md",
+      "code_paths": [
+        "experiments/E001/formal.py",
+        "experiments/E001/run.py",
+        "experiments/E001/analyze_results.py",
+        "experiments/E001/nested_pairs.py"
+      ],
+      "execution_commit": "a46821850058700f9bc136b5f71173c0e354567b",
+      "raw_data_references": [
+        "授权存储/E001/e001-g128-001（见运行索引）；去文本统计 validation/RQ01_E001/rollout_audit.csv"
+      ],
+      "execution_and_statistics": "Linux 106 通过、4 警告、CFVO 通过；GPU/CPU 导出均退出 0；41 项归档清单核验，46,513 原文件有元数据索引。[D12][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "执行报告的 PENDING_REVIEW 是归档时点，独立科研对话随后通过。",
+      "remediation": "如需让 GitHub 单独承载审批，追加独立审核记录并保留旧报告。"
+    },
+    {
+      "id": "VPR-060",
+      "history_task_id": "RQ02-T001",
+      "subunit": "输入和主数值独立复核",
+      "original_requirement": "§3。覆盖、收益、KL 和四档共同支持",
+      "source": {
+        "prompt_location": "附件08（3204–3544行）",
+        "archive_version": "70d526d980082df85b182fed367b25510dd9c290",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/70d526d980082df85b182fed367b25510dd9c290/validation/RQ02_T001"
+      },
+      "scientific_question": "内点有限样本、独立漂移与 H1.2 预测",
+      "receipt_evidence": "R8",
+      "frozen_or_candidate_protocol": "research/S2_finite_sampling/PROTOCOL.md",
+      "code_paths": [
+        "research/S2_finite_sampling/synthetic.py",
+        "research/S2_finite_sampling/finite_tilt.py",
+        "research/S2_finite_sampling/e001.py",
+        "research/S2_finite_sampling/h1_2.py",
+        "research/S2_finite_sampling/calibration.py"
+      ],
+      "execution_commit": "36db8fb58d5ce6cfaed291b23ccd4f0e95ad2500",
+      "raw_data_references": [
+        "授权存储/E001/e001-g128-001（见运行索引）；去文本统计 validation/RQ01_E001/rollout_audit.csv"
+      ],
+      "execution_and_statistics": "23,040 路径、90 槽、85 双批，主预算 V0 的 36/85 超 0.1、30/85 绝对漂移超 0.025、17/85 超 0.125；共同 73 前缀平均绝对漂移依次 0.078718、0.037567、0.032049、0.021838。[T001e][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/blob/70d526d980082df85b182fed367b25510dd9c290/validation/RQ02_T001/E001_FINITE_SAMPLE_ANALYSIS.md"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-061",
+      "history_task_id": "RQ02-T001-A",
+      "subunit": "固定 u 的影响函数",
+      "original_requirement": "§4。污染路径、中心化、渐近方差、适用假设及有限差分",
+      "source": {
+        "prompt_location": "附件08（3204–3544行）",
+        "archive_version": "70d526d980082df85b182fed367b25510dd9c290",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/70d526d980082df85b182fed367b25510dd9c290/validation/RQ02_T001"
+      },
+      "scientific_question": "内点有限样本、独立漂移与 H1.2 预测",
+      "receipt_evidence": "R8",
+      "frozen_or_candidate_protocol": "research/S2_finite_sampling/PROTOCOL.md",
+      "code_paths": [
+        "research/S2_finite_sampling/synthetic.py",
+        "research/S2_finite_sampling/finite_tilt.py",
+        "research/S2_finite_sampling/e001.py",
+        "research/S2_finite_sampling/h1_2.py",
+        "research/S2_finite_sampling/calibration.py"
+      ],
+      "execution_commit": "36db8fb58d5ce6cfaed291b23ccd4f0e95ad2500",
+      "raw_data_references": [
+        "授权存储/E001/e001-g128-001（见运行索引）；去文本统计 validation/RQ01_E001/rollout_audit.csv"
+      ],
+      "execution_and_statistics": "证明及合成计算，污染有限差分最大绝对差 2.92e-9。[D13][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/70d526d980082df85b182fed367b25510dd9c290/validation/RQ02_T001"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-062",
+      "history_task_id": "RQ02-T001-B",
+      "subunit": "内点参数渐近式",
+      "original_requirement": "§5。导数、线性化、方差、内部解与零成功/零方差/饱和/边界",
+      "source": {
+        "prompt_location": "附件08（3204–3544行）",
+        "archive_version": "70d526d980082df85b182fed367b25510dd9c290",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/70d526d980082df85b182fed367b25510dd9c290/validation/RQ02_T001"
+      },
+      "scientific_question": "内点有限样本、独立漂移与 H1.2 预测",
+      "receipt_evidence": "R8",
+      "frozen_or_candidate_protocol": "research/S2_finite_sampling/PROTOCOL.md",
+      "code_paths": [
+        "research/S2_finite_sampling/synthetic.py",
+        "research/S2_finite_sampling/finite_tilt.py",
+        "research/S2_finite_sampling/e001.py",
+        "research/S2_finite_sampling/h1_2.py",
+        "research/S2_finite_sampling/calibration.py"
+      ],
+      "execution_commit": "36db8fb58d5ce6cfaed291b23ccd4f0e95ad2500",
+      "raw_data_references": [
+        "授权存储/E001/e001-g128-001（见运行索引）；去文本统计 validation/RQ01_E001/rollout_audit.csv"
+      ],
+      "execution_and_statistics": "理论及成立条件，经验求根严重偏离渐近方差的近饱和案例如实保留。[D13][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/70d526d980082df85b182fed367b25510dd9c290/validation/RQ02_T001"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-063",
+      "history_task_id": "RQ02-T001-C",
+      "subunit": "A/B 漂移与随机成功数",
+      "original_requirement": "§6。总体 KL、独立 B 偏差与两经验分布差异、条件样本数",
+      "source": {
+        "prompt_location": "附件08（3204–3544行）",
+        "archive_version": "70d526d980082df85b182fed367b25510dd9c290",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/70d526d980082df85b182fed367b25510dd9c290/validation/RQ02_T001"
+      },
+      "scientific_question": "内点有限样本、独立漂移与 H1.2 预测",
+      "receipt_evidence": "R8",
+      "frozen_or_candidate_protocol": "research/S2_finite_sampling/PROTOCOL.md",
+      "code_paths": [
+        "research/S2_finite_sampling/synthetic.py",
+        "research/S2_finite_sampling/finite_tilt.py",
+        "research/S2_finite_sampling/e001.py",
+        "research/S2_finite_sampling/h1_2.py",
+        "research/S2_finite_sampling/calibration.py"
+      ],
+      "execution_commit": "36db8fb58d5ce6cfaed291b23ccd4f0e95ad2500",
+      "raw_data_references": [
+        "授权存储/E001/e001-g128-001（见运行索引）；去文本统计 validation/RQ01_E001/rollout_audit.csv"
+      ],
+      "execution_and_statistics": "条件 M 的推导，独立 A/B 的两项方差；独立精确二点枚举另归档。[T001r][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/blob/70d526d980082df85b182fed367b25510dd9c290/validation/RQ02_T001/REVIEW01.md"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-064",
+      "history_task_id": "RQ02-T001",
+      "subunit": "合成 CPU",
+      "original_requirement": "§7。六种分布、固定/随机 M、p/G/预算变化，方差/偏差/覆盖与超额",
+      "source": {
+        "prompt_location": "附件08（3204–3544行）",
+        "archive_version": "70d526d980082df85b182fed367b25510dd9c290",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/70d526d980082df85b182fed367b25510dd9c290/validation/RQ02_T001"
+      },
+      "scientific_question": "内点有限样本、独立漂移与 H1.2 预测",
+      "receipt_evidence": "R8",
+      "frozen_or_candidate_protocol": "research/S2_finite_sampling/PROTOCOL.md",
+      "code_paths": [
+        "research/S2_finite_sampling/synthetic.py",
+        "research/S2_finite_sampling/finite_tilt.py",
+        "research/S2_finite_sampling/e001.py",
+        "research/S2_finite_sampling/h1_2.py",
+        "research/S2_finite_sampling/calibration.py"
+      ],
+      "execution_commit": "36db8fb58d5ce6cfaed291b23ccd4f0e95ad2500",
+      "raw_data_references": [
+        "https://github.com/c15726592829-cdog/VPR/tree/70d526d980082df85b182fed367b25510dd9c290/validation/RQ02_T001"
+      ],
+      "execution_and_statistics": "154 单元、每格 4,000 对、616,000 对；稀有尾、退化、近饱和及异常保留。[D13][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/70d526d980082df85b182fed367b25510dd9c290/validation/RQ02_T001"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-065",
+      "history_task_id": "RQ02-T001",
+      "subunit": "E001 四预测器",
+      "original_requirement": "§8。G16/32/64/128、计划分母、成功数基线/方差比/影响函数/经验律重抽",
+      "source": {
+        "prompt_location": "附件08（3204–3544行）",
+        "archive_version": "70d526d980082df85b182fed367b25510dd9c290",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/70d526d980082df85b182fed367b25510dd9c290/validation/RQ02_T001"
+      },
+      "scientific_question": "内点有限样本、独立漂移与 H1.2 预测",
+      "receipt_evidence": "R8",
+      "frozen_or_candidate_protocol": "research/S2_finite_sampling/PROTOCOL.md",
+      "code_paths": [
+        "research/S2_finite_sampling/synthetic.py",
+        "research/S2_finite_sampling/finite_tilt.py",
+        "research/S2_finite_sampling/e001.py",
+        "research/S2_finite_sampling/h1_2.py",
+        "research/S2_finite_sampling/calibration.py"
+      ],
+      "execution_commit": "36db8fb58d5ce6cfaed291b23ccd4f0e95ad2500",
+      "raw_data_references": [
+        "授权存储/E001/e001-g128-001（见运行索引）；去文本统计 validation/RQ01_E001/rollout_audit.csv"
+      ],
+      "execution_and_statistics": "两验证器、全计划/共同支持，重抽以 A128 的有限经验律为参考，当前 B 成本未用于选参；报告支持外极端漂移。[T001e][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/blob/70d526d980082df85b182fed367b25510dd9c290/validation/RQ02_T001/E001_FINITE_SAMPLE_ANALYSIS.md"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "无有限样本安全结论。",
+      "remediation": null
+    },
+    {
+      "id": "VPR-066",
+      "history_task_id": "RQ02-T001",
+      "subunit": "H1.2 稳健性补充",
+      "original_requirement": "§9。数据集、前缀控制、题级 CV、绝对/相对、可估计和共同质量、重拟合",
+      "source": {
+        "prompt_location": "附件08（3204–3544行）",
+        "archive_version": "70d526d980082df85b182fed367b25510dd9c290",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/70d526d980082df85b182fed367b25510dd9c290/validation/RQ02_T001"
+      },
+      "scientific_question": "内点有限样本、独立漂移与 H1.2 预测",
+      "receipt_evidence": "R8",
+      "frozen_or_candidate_protocol": "research/S2_finite_sampling/PROTOCOL.md",
+      "code_paths": [
+        "research/S2_finite_sampling/synthetic.py",
+        "research/S2_finite_sampling/finite_tilt.py",
+        "research/S2_finite_sampling/e001.py",
+        "research/S2_finite_sampling/h1_2.py",
+        "research/S2_finite_sampling/calibration.py"
+      ],
+      "execution_commit": "36db8fb58d5ce6cfaed291b23ccd4f0e95ad2500",
+      "raw_data_references": [
+        "授权存储/E001/e001-g128-001（见运行索引）；去文本统计 validation/RQ01_E001/rollout_audit.csv"
+      ],
+      "execution_and_statistics": "题级五折、1,000 次复拟合重抽，共同质量 43 前缀来自 25 题。固定参数可估计群体增量区间跨零。[T001h][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/blob/70d526d980082df85b182fed367b25510dd9c290/validation/RQ02_T001/H1_2_SENSITIVITY.md"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-067",
+      "history_task_id": "RQ02-T001",
+      "subunit": "校准候选与抽样框",
+      "original_requirement": "§10。V0/V1 一致与不一致、多数据集/长度/截断，人工继续 PENDING",
+      "source": {
+        "prompt_location": "附件08（3204–3544行）",
+        "archive_version": "70d526d980082df85b182fed367b25510dd9c290",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/70d526d980082df85b182fed367b25510dd9c290/validation/RQ02_T001"
+      },
+      "scientific_question": "内点有限样本、独立漂移与 H1.2 预测",
+      "receipt_evidence": "R8",
+      "frozen_or_candidate_protocol": "research/S2_finite_sampling/PROTOCOL.md",
+      "code_paths": [
+        "research/S2_finite_sampling/synthetic.py",
+        "research/S2_finite_sampling/finite_tilt.py",
+        "research/S2_finite_sampling/e001.py",
+        "research/S2_finite_sampling/h1_2.py",
+        "research/S2_finite_sampling/calibration.py"
+      ],
+      "execution_commit": "36db8fb58d5ce6cfaed291b23ccd4f0e95ad2500",
+      "raw_data_references": [
+        "授权存储/E001/e001-g128-001（见运行索引）；去文本统计 validation/RQ01_E001/rollout_audit.csv"
+      ],
+      "execution_and_statistics": "192 条按 23 个框架层候选和模板已归档；授权私有题目与上下文包在 T002 生成。[D13][] · [D14][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/70d526d980082df85b182fed367b25510dd9c290/validation/RQ02_T001",
+        "https://github.com/c15726592829-cdog/VPR/tree/446ffa7a1b4f4618cc103ba624bbc1d006d15651/validation/RQ02_T002"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "后续人工任务仍等待评审。",
+      "remediation": null
+    },
+    {
+      "id": "VPR-068",
+      "history_task_id": "RQ02-T001",
+      "subunit": "相关性、复现与独立精确枚举归档",
+      "original_requirement": "§§11–14 与 REVIEW01。文献边界、测试、复现、重新精确枚举",
+      "source": {
+        "prompt_location": "附件08（3204–3544行）",
+        "archive_version": "70d526d980082df85b182fed367b25510dd9c290",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/70d526d980082df85b182fed367b25510dd9c290/validation/RQ02_T001"
+      },
+      "scientific_question": "内点有限样本、独立漂移与 H1.2 预测",
+      "receipt_evidence": "R8、R9",
+      "frozen_or_candidate_protocol": "research/S2_finite_sampling/PROTOCOL.md",
+      "code_paths": [
+        "research/S2_finite_sampling/synthetic.py",
+        "research/S2_finite_sampling/finite_tilt.py",
+        "research/S2_finite_sampling/e001.py",
+        "research/S2_finite_sampling/h1_2.py",
+        "research/S2_finite_sampling/calibration.py"
+      ],
+      "execution_commit": "36db8fb58d5ce6cfaed291b23ccd4f0e95ad2500",
+      "raw_data_references": [
+        "授权存储/E001/e001-g128-001（见运行索引）；去文本统计 validation/RQ01_E001/rollout_audit.csv"
+      ],
+      "execution_and_statistics": "113 通过、1 POSIX 跳过、4 警告；CFVO 通过。源码、失败和重跑日志及独立枚举齐全。CPU 执行 `36db8fb58d5ce6cfaed291b23ccd4f0e95ad2500`。[D13][] · [T001r][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/70d526d980082df85b182fed367b25510dd9c290/validation/RQ02_T001",
+        "https://github.com/c15726592829-cdog/VPR/blob/70d526d980082df85b182fed367b25510dd9c290/validation/RQ02_T001/REVIEW01.md"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "执行平台为 Windows CPU，本项历史验收未强制独立 Linux 新跑。",
+      "remediation": null
+    },
+    {
+      "id": "VPR-069",
+      "history_task_id": "RQ02-T002-A",
+      "subunit": "确定性界与尖锐支持界",
+      "original_requirement": "§5。已知有界成本、端点最坏分布、风险预算与退化处理",
+      "source": {
+        "prompt_location": "附件09（3545–4003行）",
+        "archive_version": "446ffa7a1b4f4618cc103ba624bbc1d006d15651",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/446ffa7a1b4f4618cc103ba624bbc1d006d15651/validation/RQ02_T002"
+      },
+      "scientific_question": "有限样本风险和可保收益",
+      "receipt_evidence": "R9",
+      "frozen_or_candidate_protocol": "research/S2_finite_sampling/T002/PROTOCOL.md",
+      "code_paths": [
+        "research/S2_finite_sampling/T002/methods.py",
+        "research/S2_finite_sampling/T002/experiments.py",
+        "research/S2_finite_sampling/T002/private_packet.py"
+      ],
+      "execution_commit": "3fb94d050eb9c31c41d18691b1ed3b3be020eb58",
+      "raw_data_references": [
+        "授权存储/E001/e001-g128-001（见运行索引）；去文本统计 validation/RQ01_E001/rollout_audit.csv"
+      ],
+      "execution_and_statistics": "Popoviciu、精确分布无关界与数值核验，独立审查 MATHEMATICAL_PASS。[D14][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/446ffa7a1b4f4618cc103ba624bbc1d006d15651/validation/RQ02_T002"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-070",
+      "history_task_id": "RQ02-T002-B",
+      "subunit": "DKW 风险证书",
+      "original_requirement": "§6。分布置信集合、允许未观测支持、随机 M 与自适应选参条件",
+      "source": {
+        "prompt_location": "附件09（3545–4003行）",
+        "archive_version": "446ffa7a1b4f4618cc103ba624bbc1d006d15651",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/446ffa7a1b4f4618cc103ba624bbc1d006d15651/validation/RQ02_T002"
+      },
+      "scientific_question": "有限样本风险和可保收益",
+      "receipt_evidence": "R9",
+      "frozen_or_candidate_protocol": "research/S2_finite_sampling/T002/PROTOCOL.md",
+      "code_paths": [
+        "research/S2_finite_sampling/T002/methods.py",
+        "research/S2_finite_sampling/T002/experiments.py",
+        "research/S2_finite_sampling/T002/private_packet.py"
+      ],
+      "execution_commit": "3fb94d050eb9c31c41d18691b1ed3b3be020eb58",
+      "raw_data_references": [
+        "授权存储/E001/e001-g128-001（见运行索引）；去文本统计 validation/RQ01_E001/rollout_audit.csv"
+      ],
+      "execution_and_statistics": "矩盒、截剪联合及条件风险定理，边界检验；精确 DKW 对偶原型另归档，随后由 T003 完成。[D14][] · [T002r][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/446ffa7a1b4f4618cc103ba624bbc1d006d15651/validation/RQ02_T002",
+        "https://github.com/c15726592829-cdog/VPR/blob/446ffa7a1b4f4618cc103ba624bbc1d006d15651/validation/RQ02_T002/REVIEW01.md"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "参数空间与数据依赖停止不在保证范围。",
+      "remediation": null
+    },
+    {
+      "id": "VPR-071",
+      "history_task_id": "RQ02-T002-C",
+      "subunit": "稀有尾与效用下界",
+      "original_requirement": "§7。漏采、不可辨识、总体风险和安全收益损失",
+      "source": {
+        "prompt_location": "附件09（3545–4003行）",
+        "archive_version": "446ffa7a1b4f4618cc103ba624bbc1d006d15651",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/446ffa7a1b4f4618cc103ba624bbc1d006d15651/validation/RQ02_T002"
+      },
+      "scientific_question": "有限样本风险和可保收益",
+      "receipt_evidence": "R9",
+      "frozen_or_candidate_protocol": "research/S2_finite_sampling/T002/PROTOCOL.md",
+      "code_paths": [
+        "research/S2_finite_sampling/T002/methods.py",
+        "research/S2_finite_sampling/T002/experiments.py",
+        "research/S2_finite_sampling/T002/private_packet.py"
+      ],
+      "execution_commit": "3fb94d050eb9c31c41d18691b1ed3b3be020eb58",
+      "raw_data_references": [
+        "授权存储/E001/e001-g128-001（见运行索引）；去文本统计 validation/RQ01_E001/rollout_audit.csv"
+      ],
+      "execution_and_statistics": "两总体精确低成本尾的构造及收益损失下界，报告区别各类量。[D14][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/446ffa7a1b4f4618cc103ba624bbc1d006d15651/validation/RQ02_T002"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-072",
+      "history_task_id": "RQ02-T002-D",
+      "subunit": "独立二点精确枚举",
+      "original_requirement": "§8。M8 基准、更多 M/p/KL、饱和及回归",
+      "source": {
+        "prompt_location": "附件09（3545–4003行）",
+        "archive_version": "446ffa7a1b4f4618cc103ba624bbc1d006d15651",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/446ffa7a1b4f4618cc103ba624bbc1d006d15651/validation/RQ02_T002"
+      },
+      "scientific_question": "有限样本风险和可保收益",
+      "receipt_evidence": "R9",
+      "frozen_or_candidate_protocol": "research/S2_finite_sampling/T002/PROTOCOL.md",
+      "code_paths": [
+        "research/S2_finite_sampling/T002/methods.py",
+        "research/S2_finite_sampling/T002/experiments.py",
+        "research/S2_finite_sampling/T002/private_packet.py"
+      ],
+      "execution_commit": "3fb94d050eb9c31c41d18691b1ed3b3be020eb58",
+      "raw_data_references": [
+        "授权存储/E001/e001-g128-001（见运行索引）；去文本统计 validation/RQ01_E001/rollout_audit.csv"
+      ],
+      "execution_and_statistics": "全二项状态枚举复核内部解约 98.25%、总体超额约 71.64%、B 经验超额约 38.93%、B 超 0.025 约 15.30%；6×5×4 额外网格保留。[D14][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/446ffa7a1b4f4618cc103ba624bbc1d006d15651/validation/RQ02_T002"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-073",
+      "history_task_id": "RQ02-T002",
+      "subunit": "独立合成与风险/收益对照",
+      "original_requirement": "§§9–10。八类基线、已知总体 oracle、规模/分布/风险水平、全重复分母",
+      "source": {
+        "prompt_location": "附件09（3545–4003行）",
+        "archive_version": "446ffa7a1b4f4618cc103ba624bbc1d006d15651",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/446ffa7a1b4f4618cc103ba624bbc1d006d15651/validation/RQ02_T002"
+      },
+      "scientific_question": "有限样本风险和可保收益",
+      "receipt_evidence": "R9",
+      "frozen_or_candidate_protocol": "research/S2_finite_sampling/T002/PROTOCOL.md",
+      "code_paths": [
+        "research/S2_finite_sampling/T002/methods.py",
+        "research/S2_finite_sampling/T002/experiments.py",
+        "research/S2_finite_sampling/T002/private_packet.py"
+      ],
+      "execution_commit": "3fb94d050eb9c31c41d18691b1ed3b3be020eb58",
+      "raw_data_references": [
+        "授权存储/E001/e001-g128-001（见运行索引）；去文本统计 validation/RQ01_E001/rollout_audit.csv"
+      ],
+      "execution_and_statistics": "36 开发加 88 独立评价单元、63,488 次；高收益启发式总体风险、证书低效用及缺失均保留。[D14][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/446ffa7a1b4f4618cc103ba624bbc1d006d15651/validation/RQ02_T002"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "实用效用有限属于实验结果。",
+      "remediation": null
+    },
+    {
+      "id": "VPR-074",
+      "history_task_id": "RQ02-T002",
+      "subunit": "E001 独立 B 再分析",
+      "original_requirement": "§11。A 选参，B 评价，四档 G、双判、共同支持、按题",
+      "source": {
+        "prompt_location": "附件09（3545–4003行）",
+        "archive_version": "446ffa7a1b4f4618cc103ba624bbc1d006d15651",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/446ffa7a1b4f4618cc103ba624bbc1d006d15651/validation/RQ02_T002"
+      },
+      "scientific_question": "有限样本风险和可保收益",
+      "receipt_evidence": "R9",
+      "frozen_or_candidate_protocol": "research/S2_finite_sampling/T002/PROTOCOL.md",
+      "code_paths": [
+        "research/S2_finite_sampling/T002/methods.py",
+        "research/S2_finite_sampling/T002/experiments.py",
+        "research/S2_finite_sampling/T002/private_packet.py"
+      ],
+      "execution_commit": "3fb94d050eb9c31c41d18691b1ed3b3be020eb58",
+      "raw_data_references": [
+        "授权存储/E001/e001-g128-001（见运行索引）；去文本统计 validation/RQ01_E001/rollout_audit.csv"
+      ],
+      "execution_and_statistics": "V0 G128 截剪 DKW 题均 5.67 token、B 超额 0/85；历史无上限根与当轮截顶根的 36/85 与 17/85 区分，补充同数据对照。[D14][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/446ffa7a1b4f4618cc103ba624bbc1d006d15651/validation/RQ02_T002"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "B 经验观测与真实总体风险的对象不同。",
+      "remediation": null
+    },
+    {
+      "id": "VPR-075",
+      "history_task_id": "RQ02-T002",
+      "subunit": "E001 私有盲审包",
+      "original_requirement": "§12。现有 E001 候选，准备原始上下文材料，继续保留 PRE01 人工待审",
+      "source": {
+        "prompt_location": "附件09（3545–4003行）",
+        "archive_version": "446ffa7a1b4f4618cc103ba624bbc1d006d15651",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/446ffa7a1b4f4618cc103ba624bbc1d006d15651/validation/RQ02_T002"
+      },
+      "scientific_question": "有限样本风险和可保收益",
+      "receipt_evidence": "R9",
+      "frozen_or_candidate_protocol": "research/S2_finite_sampling/T002/PROTOCOL.md",
+      "code_paths": [
+        "research/S2_finite_sampling/T002/methods.py",
+        "research/S2_finite_sampling/T002/experiments.py",
+        "research/S2_finite_sampling/T002/private_packet.py"
+      ],
+      "execution_commit": "3fb94d050eb9c31c41d18691b1ed3b3be020eb58",
+      "raw_data_references": [
+        "授权存储/E001/e001-g128-001（见运行索引）；去文本统计 validation/RQ01_E001/rollout_audit.csv"
+      ],
+      "execution_and_statistics": "192 条私有审核包及 SHA-256 已核对；真实人工 PENDING。[T002packet][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/blob/446ffa7a1b4f4618cc103ba624bbc1d006d15651/validation/RQ02_T002/private_packet_summary.json"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "人工判定取决于外部评审者。",
+      "remediation": null
+    },
+    {
+      "id": "VPR-076",
+      "history_task_id": "RQ02-T002",
+      "subunit": "测试、文献、结果和独立审查",
+      "original_requirement": "§§13–16 及 REVIEW01。归档完整实证与 DKW 原型",
+      "source": {
+        "prompt_location": "附件09（3545–4003行）",
+        "archive_version": "446ffa7a1b4f4618cc103ba624bbc1d006d15651",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/446ffa7a1b4f4618cc103ba624bbc1d006d15651/validation/RQ02_T002"
+      },
+      "scientific_question": "有限样本风险和可保收益",
+      "receipt_evidence": "R9、R10",
+      "frozen_or_candidate_protocol": "research/S2_finite_sampling/T002/PROTOCOL.md",
+      "code_paths": [
+        "research/S2_finite_sampling/T002/methods.py",
+        "research/S2_finite_sampling/T002/experiments.py",
+        "research/S2_finite_sampling/T002/private_packet.py"
+      ],
+      "execution_commit": "3fb94d050eb9c31c41d18691b1ed3b3be020eb58",
+      "raw_data_references": [
+        "授权存储/E001/e001-g128-001（见运行索引）；去文本统计 validation/RQ01_E001/rollout_audit.csv"
+      ],
+      "execution_and_statistics": "CPU 执行 `3fb94d050eb9c31c41d18691b1ed3b3be020eb58`，118 过、1 POSIX 跳过、4 警告、CFVO 过，PASS 与原型复算可追溯。[D14][] · [T002r][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/446ffa7a1b4f4618cc103ba624bbc1d006d15651/validation/RQ02_T002",
+        "https://github.com/c15726592829-cdog/VPR/blob/446ffa7a1b4f4618cc103ba624bbc1d006d15651/validation/RQ02_T002/REVIEW01.md"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-077",
+      "history_task_id": "RQ02-T003-A/B",
+      "subunit": "凸重构和一维对偶",
+      "original_requirement": "§§4–5。内层存在性、可交换条件、变换及证明",
+      "source": {
+        "prompt_location": "附件10（4004–4384行）",
+        "archive_version": "bc4aecb3f84cd273bcdc9851cdbb4baedc100bc2",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/bc4aecb3f84cd273bcdc9851cdbb4baedc100bc2/validation/RQ02_T003"
+      },
+      "scientific_question": "精确置信集、效用差与统计风险保证",
+      "receipt_evidence": "R10",
+      "frozen_or_candidate_protocol": "research/S2_finite_sampling/T003/PROTOCOL.md",
+      "code_paths": [
+        "research/S2_finite_sampling/T003/dual.py",
+        "research/S2_finite_sampling/T003/bands.py",
+        "research/S2_finite_sampling/T003/rounding.py",
+        "research/S2_finite_sampling/T003/experiments.py"
+      ],
+      "execution_commit": "3e766855def84fde3cad56c0071daef2e075ece1",
+      "raw_data_references": [
+        "授权存储/E001/e001-g128-001（见运行索引）；去文本统计 validation/RQ01_E001/rollout_audit.csv"
+      ],
+      "execution_and_statistics": "数学证明、条件与定向证书通过独立审核。[D15][] · [T003r][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/bc4aecb3f84cd273bcdc9851cdbb4baedc100bc2/validation/RQ02_T003",
+        "https://github.com/c15726592829-cdog/VPR/blob/bc4aecb3f84cd273bcdc9851cdbb4baedc100bc2/validation/RQ02_T003/REVIEW01.md"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-078",
+      "history_task_id": "RQ02-T003-C",
+      "subunit": "分位端点合法性和定向证书",
+      "original_requirement": "§6。CDF 端点内部优化、处理广义逆、原始可行和数值间隙",
+      "source": {
+        "prompt_location": "附件10（4004–4384行）",
+        "archive_version": "bc4aecb3f84cd273bcdc9851cdbb4baedc100bc2",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/bc4aecb3f84cd273bcdc9851cdbb4baedc100bc2/validation/RQ02_T003"
+      },
+      "scientific_question": "精确置信集、效用差与统计风险保证",
+      "receipt_evidence": "R10",
+      "frozen_or_candidate_protocol": "research/S2_finite_sampling/T003/PROTOCOL.md",
+      "code_paths": [
+        "research/S2_finite_sampling/T003/dual.py",
+        "research/S2_finite_sampling/T003/bands.py",
+        "research/S2_finite_sampling/T003/rounding.py",
+        "research/S2_finite_sampling/T003/experiments.py"
+      ],
+      "execution_commit": "3e766855def84fde3cad56c0071daef2e075ece1",
+      "raw_data_references": [
+        "授权存储/E001/e001-g128-001（见运行索引）；去文本统计 validation/RQ01_E001/rollout_audit.csv"
+      ],
+      "execution_and_statistics": "区间/舍入证书、24 独立原始核对、2,160 个证书或回退记录；开发失败及修复有记录。[D15][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/bc4aecb3f84cd273bcdc9851cdbb4baedc100bc2/validation/RQ02_T003"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-079",
+      "history_task_id": "RQ02-T003-D",
+      "subunit": "复算 T002 同网格原型",
+      "original_requirement": "§7。V0 G128 主预算 85 前缀及 V1/四 G 比较",
+      "source": {
+        "prompt_location": "附件10（4004–4384行）",
+        "archive_version": "bc4aecb3f84cd273bcdc9851cdbb4baedc100bc2",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/bc4aecb3f84cd273bcdc9851cdbb4baedc100bc2/validation/RQ02_T003"
+      },
+      "scientific_question": "精确置信集、效用差与统计风险保证",
+      "receipt_evidence": "R10",
+      "frozen_or_candidate_protocol": "research/S2_finite_sampling/T003/PROTOCOL.md",
+      "code_paths": [
+        "research/S2_finite_sampling/T003/dual.py",
+        "research/S2_finite_sampling/T003/bands.py",
+        "research/S2_finite_sampling/T003/rounding.py",
+        "research/S2_finite_sampling/T003/experiments.py"
+      ],
+      "execution_commit": "3e766855def84fde3cad56c0071daef2e075ece1",
+      "raw_data_references": [
+        "授权存储/E001/e001-g128-001（见运行索引）；去文本统计 validation/RQ01_E001/rollout_audit.csv"
+      ],
+      "execution_and_statistics": "5.669386→6.270090 token，64 前缀参数提高，B 经验超额 0/85；独立复算共 3,846 个 B 评价量，最大收益/KL 差 5.68e-13 token/2.11e-15 nat。[T003r][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/blob/bc4aecb3f84cd273bcdc9851cdbb4baedc100bc2/validation/RQ02_T003/REVIEW01.md"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-080",
+      "history_task_id": "RQ02-T003-E",
+      "subunit": "一个替代置信带",
+      "original_requirement": "§8。带未观测支持、联合覆盖、随机成功条件、A 规则先定",
+      "source": {
+        "prompt_location": "附件10（4004–4384行）",
+        "archive_version": "bc4aecb3f84cd273bcdc9851cdbb4baedc100bc2",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/bc4aecb3f84cd273bcdc9851cdbb4baedc100bc2/validation/RQ02_T003"
+      },
+      "scientific_question": "精确置信集、效用差与统计风险保证",
+      "receipt_evidence": "R10",
+      "frozen_or_candidate_protocol": "research/S2_finite_sampling/T003/PROTOCOL.md",
+      "code_paths": [
+        "research/S2_finite_sampling/T003/dual.py",
+        "research/S2_finite_sampling/T003/bands.py",
+        "research/S2_finite_sampling/T003/rounding.py",
+        "research/S2_finite_sampling/T003/experiments.py"
+      ],
+      "execution_commit": "3e766855def84fde3cad56c0071daef2e075ece1",
+      "raw_data_references": [
+        "授权存储/E001/e001-g128-001（见运行索引）；去文本统计 validation/RQ01_E001/rollout_audit.csv"
+      ],
+      "execution_and_statistics": "11 结点二项顺序统计量带及 Bonferroni 覆盖，和 DKW 结果分列，B 未用于择带。[D15][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/bc4aecb3f84cd273bcdc9851cdbb4baedc100bc2/validation/RQ02_T003"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-081",
+      "history_task_id": "RQ02-T003",
+      "subunit": "保守性来源与合成评价",
+      "original_requirement": "§§9–10。支持界/置信集/求解和 oracle、风险与效用，保留全重复及已知总体",
+      "source": {
+        "prompt_location": "附件10（4004–4384行）",
+        "archive_version": "bc4aecb3f84cd273bcdc9851cdbb4baedc100bc2",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/bc4aecb3f84cd273bcdc9851cdbb4baedc100bc2/validation/RQ02_T003"
+      },
+      "scientific_question": "精确置信集、效用差与统计风险保证",
+      "receipt_evidence": "R10",
+      "frozen_or_candidate_protocol": "research/S2_finite_sampling/T003/PROTOCOL.md",
+      "code_paths": [
+        "research/S2_finite_sampling/T003/dual.py",
+        "research/S2_finite_sampling/T003/bands.py",
+        "research/S2_finite_sampling/T003/rounding.py",
+        "research/S2_finite_sampling/T003/experiments.py"
+      ],
+      "execution_commit": "3e766855def84fde3cad56c0071daef2e075ece1",
+      "raw_data_references": [
+        "授权存储/E001/e001-g128-001（见运行索引）；去文本统计 validation/RQ01_E001/rollout_audit.csv"
+      ],
+      "execution_and_statistics": "48 格、7,680 次，源研究的弱效用及负结果均保留，最佳收益保留 49.05% 低于预定 60%。[D15][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/bc4aecb3f84cd273bcdc9851cdbb4baedc100bc2/validation/RQ02_T003"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "门槛未达到",
+      "remediation": "保留阴性结果。"
+    },
+    {
+      "id": "VPR-082",
+      "history_task_id": "RQ02-T003",
+      "subunit": "E001 与 S2 决策",
+      "original_requirement": "§§11–12。两验证器、四 G、90 槽、同域根收益、交独立审核",
+      "source": {
+        "prompt_location": "附件10（4004–4384行）",
+        "archive_version": "bc4aecb3f84cd273bcdc9851cdbb4baedc100bc2",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/bc4aecb3f84cd273bcdc9851cdbb4baedc100bc2/validation/RQ02_T003"
+      },
+      "scientific_question": "精确置信集、效用差与统计风险保证",
+      "receipt_evidence": "R10",
+      "frozen_or_candidate_protocol": "research/S2_finite_sampling/T003/PROTOCOL.md",
+      "code_paths": [
+        "research/S2_finite_sampling/T003/dual.py",
+        "research/S2_finite_sampling/T003/bands.py",
+        "research/S2_finite_sampling/T003/rounding.py",
+        "research/S2_finite_sampling/T003/experiments.py"
+      ],
+      "execution_commit": "3e766855def84fde3cad56c0071daef2e075ece1",
+      "raw_data_references": [
+        "授权存储/E001/e001-g128-001（见运行索引）；去文本统计 validation/RQ01_E001/rollout_audit.csv"
+      ],
+      "execution_and_statistics": "E001 最佳 29.97% 低于 40%；理论通过，实用估计器未接受。S2 结束，T004 明确未授权，S3 机制研究获批。[T003sum][] · [T003r][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/blob/bc4aecb3f84cd273bcdc9851cdbb4baedc100bc2/validation/RQ02_T003/S2_FINAL_SUMMARY.md",
+        "https://github.com/c15726592829-cdog/VPR/blob/bc4aecb3f84cd273bcdc9851cdbb4baedc100bc2/validation/RQ02_T003/REVIEW01.md"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "门槛未达到",
+      "remediation": "沿用阶段决定。"
+    },
+    {
+      "id": "VPR-083",
+      "history_task_id": "RQ02-T003",
+      "subunit": "人工状态、复现、自动化与归档",
+      "original_requirement": "§§13–16 及 REVIEW01。保持人审 PENDING 与负面证据",
+      "source": {
+        "prompt_location": "附件10（4004–4384行）",
+        "archive_version": "bc4aecb3f84cd273bcdc9851cdbb4baedc100bc2",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/bc4aecb3f84cd273bcdc9851cdbb4baedc100bc2/validation/RQ02_T003"
+      },
+      "scientific_question": "精确置信集、效用差与统计风险保证",
+      "receipt_evidence": "R10、R11",
+      "frozen_or_candidate_protocol": "research/S2_finite_sampling/T003/PROTOCOL.md",
+      "code_paths": [
+        "research/S2_finite_sampling/T003/dual.py",
+        "research/S2_finite_sampling/T003/bands.py",
+        "research/S2_finite_sampling/T003/rounding.py",
+        "research/S2_finite_sampling/T003/experiments.py"
+      ],
+      "execution_commit": "3e766855def84fde3cad56c0071daef2e075ece1",
+      "raw_data_references": [
+        "授权存储/E001/e001-g128-001（见运行索引）；去文本统计 validation/RQ01_E001/rollout_audit.csv"
+      ],
+      "execution_and_statistics": "CPU 执行 `3e766855def84fde3cad56c0071daef2e075ece1`；Linux 129 通过、4 警告、CFVO 过、已归档独立复算。PRE01 56/E001 192 仍 PENDING。[D15][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/bc4aecb3f84cd273bcdc9851cdbb4baedc100bc2/validation/RQ02_T003"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-084",
+      "history_task_id": "RQ03-T001-A",
+      "subunit": "一阶变分、score 与完整路径 KL",
+      "original_requirement": "§4。参考支持、梯度、Fisher 与自然梯度的条件",
+      "source": {
+        "prompt_location": "附件11（4385–4829行）",
+        "archive_version": "a83e0972dbf73427d6ac24aee61f06c210f5b4ae",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/validation/RQ03_T001"
+      },
+      "scientific_question": "参数空间可实现性机制，H3.1–H3.3 真实模型待验证",
+      "receipt_evidence": "R11",
+      "frozen_or_candidate_protocol": "research/S3_parameter_realizability/T001/PROTOCOL.md",
+      "code_paths": [
+        "research/S3_parameter_realizability/T001/geometry.py",
+        "research/S3_parameter_realizability/T001/experiments.py",
+        "research/S3_parameter_realizability/T001/models.py",
+        "research/S3_parameter_realizability/T001/metadata_audit.py",
+        "research/S3_parameter_realizability/T001/candidate_replay.py"
+      ],
+      "execution_commit": "1961ec7726fe127b0a2f42d08058436c0ca67773",
+      "raw_data_references": [
+        "validation/RQ03_T001/numerical_results.json",
+        "validation/RQ03_T001/projection_summary.json"
+      ],
+      "execution_and_statistics": "数学证明、固定支持可枚举模型、双精度 autograd、方向差分和 KL Hessian。[S3src][] · [D16][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/research/S3_parameter_realizability/T001",
+        "https://github.com/c15726592829-cdog/VPR/tree/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/validation/RQ03_T001"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-085",
+      "history_task_id": "RQ03-T001-B",
+      "subunit": "几何能量损失分解",
+      "original_requirement": "§5。表示残差、约束损失、正交投影和伪逆条件",
+      "source": {
+        "prompt_location": "附件11（4385–4829行）",
+        "archive_version": "a83e0972dbf73427d6ac24aee61f06c210f5b4ae",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/validation/RQ03_T001"
+      },
+      "scientific_question": "参数空间可实现性机制，H3.1–H3.3 真实模型待验证",
+      "receipt_evidence": "R11",
+      "frozen_or_candidate_protocol": "research/S3_parameter_realizability/T001/PROTOCOL.md",
+      "code_paths": [
+        "research/S3_parameter_realizability/T001/geometry.py",
+        "research/S3_parameter_realizability/T001/experiments.py",
+        "research/S3_parameter_realizability/T001/models.py",
+        "research/S3_parameter_realizability/T001/metadata_audit.py",
+        "research/S3_parameter_realizability/T001/candidate_replay.py"
+      ],
+      "execution_commit": "1961ec7726fe127b0a2f42d08058436c0ca67773",
+      "raw_data_references": [
+        "validation/RQ03_T001/numerical_results.json",
+        "validation/RQ03_T001/projection_summary.json"
+      ],
+      "execution_and_statistics": "独立数值能量残差最大 4.44e-16；重复列和近奇异模型参数差异保留。[S3src][] · [D16][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/research/S3_parameter_realizability/T001",
+        "https://github.com/c15726592829-cdog/VPR/tree/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/validation/RQ03_T001"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-086",
+      "history_task_id": "RQ03-T001-C",
+      "subunit": "单边正确性和有限步边界",
+      "original_requirement": "§6。等值/不下降约束、KKT、非光滑与退化边界",
+      "source": {
+        "prompt_location": "附件11（4385–4829行）",
+        "archive_version": "a83e0972dbf73427d6ac24aee61f06c210f5b4ae",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/validation/RQ03_T001"
+      },
+      "scientific_question": "参数空间可实现性机制，H3.1–H3.3 真实模型待验证",
+      "receipt_evidence": "R11",
+      "frozen_or_candidate_protocol": "research/S3_parameter_realizability/T001/PROTOCOL.md",
+      "code_paths": [
+        "research/S3_parameter_realizability/T001/geometry.py",
+        "research/S3_parameter_realizability/T001/experiments.py",
+        "research/S3_parameter_realizability/T001/models.py",
+        "research/S3_parameter_realizability/T001/metadata_audit.py",
+        "research/S3_parameter_realizability/T001/candidate_replay.py"
+      ],
+      "execution_commit": "1961ec7726fe127b0a2f42d08058436c0ca67773",
+      "raw_data_references": [
+        "validation/RQ03_T001/numerical_results.json",
+        "validation/RQ03_T001/projection_summary.json"
+      ],
+      "execution_and_statistics": "活跃集、精确小问题独立 SLSQP 核对，单边优于等值或约束空间消失的情形。[D16][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/validation/RQ03_T001"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-087",
+      "history_task_id": "RQ03-T001-D",
+      "subunit": "同 KL 预算下的可实现率",
+      "original_requirement": "§7。局部完整路径 KL、可实现率与实际匹配的边界",
+      "source": {
+        "prompt_location": "附件11（4385–4829行）",
+        "archive_version": "a83e0972dbf73427d6ac24aee61f06c210f5b4ae",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/validation/RQ03_T001"
+      },
+      "scientific_question": "参数空间可实现性机制，H3.1–H3.3 真实模型待验证",
+      "receipt_evidence": "R11",
+      "frozen_or_candidate_protocol": "research/S3_parameter_realizability/T001/PROTOCOL.md",
+      "code_paths": [
+        "research/S3_parameter_realizability/T001/geometry.py",
+        "research/S3_parameter_realizability/T001/experiments.py",
+        "research/S3_parameter_realizability/T001/models.py",
+        "research/S3_parameter_realizability/T001/metadata_audit.py",
+        "research/S3_parameter_realizability/T001/candidate_replay.py"
+      ],
+      "execution_commit": "1961ec7726fe127b0a2f42d08058436c0ca67773",
+      "raw_data_references": [
+        "validation/RQ03_T001/numerical_results.json",
+        "validation/RQ03_T001/projection_summary.json"
+      ],
+      "execution_and_statistics": "五个冻结数值预算、精确与实际匹配对照、显示一阶偏差及退化。[S3src][] · [D16][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/research/S3_parameter_realizability/T001",
+        "https://github.com/c15726592829-cdog/VPR/tree/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/validation/RQ03_T001"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-088",
+      "history_task_id": "RQ03-T001-E",
+      "subunit": "精确反例",
+      "original_requirement": "§8。普通 MLE 破坏正确性、一维无安全下降方向、有限步下降",
+      "source": {
+        "prompt_location": "附件11（4385–4829行）",
+        "archive_version": "a83e0972dbf73427d6ac24aee61f06c210f5b4ae",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/validation/RQ03_T001"
+      },
+      "scientific_question": "参数空间可实现性机制，H3.1–H3.3 真实模型待验证",
+      "receipt_evidence": "R11",
+      "frozen_or_candidate_protocol": "research/S3_parameter_realizability/T001/PROTOCOL.md",
+      "code_paths": [
+        "research/S3_parameter_realizability/T001/geometry.py",
+        "research/S3_parameter_realizability/T001/experiments.py",
+        "research/S3_parameter_realizability/T001/models.py",
+        "research/S3_parameter_realizability/T001/metadata_audit.py",
+        "research/S3_parameter_realizability/T001/candidate_replay.py"
+      ],
+      "execution_commit": "1961ec7726fe127b0a2f42d08058436c0ca67773",
+      "raw_data_references": [
+        "validation/RQ03_T001/numerical_results.json",
+        "validation/RQ03_T001/projection_summary.json"
+      ],
+      "execution_and_statistics": "三种可枚举反例与差分，保留初始 MLE 的 −0.016、自由方向 −0.15 及有限步失配。[S3counter][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/blob/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/validation/RQ03_T001/COUNTEREXAMPLES.md"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-089",
+      "history_task_id": "RQ03-T001-F1",
+      "subunit": "嵌套精确期望",
+      "original_requirement": "§9。严格嵌套、同度量与约束下优化能量单调，完整/部分/零表示",
+      "source": {
+        "prompt_location": "附件11（4385–4829行）",
+        "archive_version": "a83e0972dbf73427d6ac24aee61f06c210f5b4ae",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/validation/RQ03_T001"
+      },
+      "scientific_question": "参数空间可实现性机制，H3.1–H3.3 真实模型待验证",
+      "receipt_evidence": "R11",
+      "frozen_or_candidate_protocol": "research/S3_parameter_realizability/T001/PROTOCOL.md",
+      "code_paths": [
+        "research/S3_parameter_realizability/T001/geometry.py",
+        "research/S3_parameter_realizability/T001/experiments.py",
+        "research/S3_parameter_realizability/T001/models.py",
+        "research/S3_parameter_realizability/T001/metadata_audit.py",
+        "research/S3_parameter_realizability/T001/candidate_replay.py"
+      ],
+      "execution_commit": "1961ec7726fe127b0a2f42d08058436c0ca67773",
+      "raw_data_references": [
+        "validation/RQ03_T001/numerical_results.json",
+        "validation/RQ03_T001/projection_summary.json"
+      ],
+      "execution_and_statistics": "一个固定基库 1–7 维精确切空间，能量和有效秩完整；理论和证据均有。[S3src][] · [S3num][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/research/S3_parameter_realizability/T001",
+        "https://github.com/c15726592829-cdog/VPR/blob/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/validation/RQ03_T001/NUMERICAL_VALIDATION_REPORT.md"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": null,
+      "remediation": null
+    },
+    {
+      "id": "VPR-090",
+      "history_task_id": "RQ03-T001-F2",
+      "subunit": "嵌套维度的有限样本对照",
+      "original_requirement": "§9 行 4626–4637。对嵌套及指定边界分别检验精确期望和有限样本",
+      "source": {
+        "prompt_location": "附件11（4385–4829行）",
+        "archive_version": "a83e0972dbf73427d6ac24aee61f06c210f5b4ae",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/validation/RQ03_T001"
+      },
+      "scientific_question": "参数空间可实现性机制，H3.1–H3.3 真实模型待验证",
+      "receipt_evidence": "R11",
+      "frozen_or_candidate_protocol": "research/S3_parameter_realizability/T001/PROTOCOL.md",
+      "code_paths": [
+        "research/S3_parameter_realizability/T001/geometry.py",
+        "research/S3_parameter_realizability/T001/experiments.py",
+        "research/S3_parameter_realizability/T001/models.py",
+        "research/S3_parameter_realizability/T001/metadata_audit.py",
+        "research/S3_parameter_realizability/T001/candidate_replay.py"
+      ],
+      "execution_commit": "1961ec7726fe127b0a2f42d08058436c0ca67773",
+      "raw_data_references": [
+        "validation/RQ03_T001/numerical_results.json",
+        "validation/RQ03_T001/projection_summary.json"
+      ],
+      "execution_and_statistics": "`design.json`、`experiments.py` 登记和运行的有限样本只包含 `nested_5` 这一嵌套维度，另有冲突、协同、稀有成功、近奇异单模型。精确 1–7 维和有限样本两个分支在结构化结果分开。[S3design][] · [S3fs][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/blob/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/research/S3_parameter_realizability/T001/design.json#L550",
+        "https://github.com/c15726592829-cdog/VPR/blob/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/validation/RQ03_T001/FINITE_SAMPLE_PROJECTION_ANALYSIS.md"
+      ],
+      "current_status": "PARTIAL",
+      "remaining": "缺少同一嵌套基库跨维度的有限样本比较，不能评价扩大空间时经验方向的偏差与约束违例变化。",
+      "remediation": "计划 M1。"
+    },
+    {
+      "id": "VPR-091",
+      "history_task_id": "RQ03-T001-F3",
+      "subunit": "共享参数多前缀的有限样本对照",
+      "original_requirement": "§9 行 4634–4637及 §11。多前缀共享参数，精确与有限样本各测",
+      "source": {
+        "prompt_location": "附件11（4385–4829行）",
+        "archive_version": "a83e0972dbf73427d6ac24aee61f06c210f5b4ae",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/validation/RQ03_T001"
+      },
+      "scientific_question": "参数空间可实现性机制，H3.1–H3.3 真实模型待验证",
+      "receipt_evidence": "R11",
+      "frozen_or_candidate_protocol": "research/S3_parameter_realizability/T001/PROTOCOL.md",
+      "code_paths": [
+        "research/S3_parameter_realizability/T001/geometry.py",
+        "research/S3_parameter_realizability/T001/experiments.py",
+        "research/S3_parameter_realizability/T001/models.py",
+        "research/S3_parameter_realizability/T001/metadata_audit.py",
+        "research/S3_parameter_realizability/T001/candidate_replay.py"
+      ],
+      "execution_commit": "1961ec7726fe127b0a2f42d08058436c0ca67773",
+      "raw_data_references": [
+        "validation/RQ03_T001/numerical_results.json",
+        "validation/RQ03_T001/projection_summary.json"
+      ],
+      "execution_and_statistics": "双前缀混合、总体与逐前缀约束结果仅出现在 `numerical_results.json` 的精确分支，20 个有限样本格未包含该模型。[S3code][] · [S3num][] · [S3fs][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/blob/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/research/S3_parameter_realizability/T001/experiments.py#L260",
+        "https://github.com/c15726592829-cdog/VPR/blob/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/validation/RQ03_T001/NUMERICAL_VALIDATION_REPORT.md",
+        "https://github.com/c15726592829-cdog/VPR/blob/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/validation/RQ03_T001/FINITE_SAMPLE_PROJECTION_ANALYSIS.md"
+      ],
+      "current_status": "MISSING",
+      "remaining": "缺独立 A/B 下总体/各前缀梯度误差、约束违例、退化与权衡。",
+      "remediation": "计划 M2。"
+    },
+    {
+      "id": "VPR-092",
+      "history_task_id": "RQ03-T001-G",
+      "subunit": "经验 F、b、g 与独立 A/B",
+      "original_requirement": "§10。普通 score/自由自然/等值/单边/MLE，原始、中心、伪逆与阻尼",
+      "source": {
+        "prompt_location": "附件11（4385–4829行）",
+        "archive_version": "a83e0972dbf73427d6ac24aee61f06c210f5b4ae",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/validation/RQ03_T001"
+      },
+      "scientific_question": "参数空间可实现性机制，H3.1–H3.3 真实模型待验证",
+      "receipt_evidence": "R11",
+      "frozen_or_candidate_protocol": "research/S3_parameter_realizability/T001/PROTOCOL.md",
+      "code_paths": [
+        "research/S3_parameter_realizability/T001/geometry.py",
+        "research/S3_parameter_realizability/T001/experiments.py",
+        "research/S3_parameter_realizability/T001/models.py",
+        "research/S3_parameter_realizability/T001/metadata_audit.py",
+        "research/S3_parameter_realizability/T001/candidate_replay.py"
+      ],
+      "execution_commit": "1961ec7726fe127b0a2f42d08058436c0ca67773",
+      "raw_data_references": [
+        "validation/RQ03_T001/numerical_results.json",
+        "validation/RQ03_T001/projection_summary.json"
+      ],
+      "execution_and_statistics": "五模型 × 四 G × 160 = 3,200 对，35,200 个方法评价。A 选方向，B 和总体各自验导数、路径残差、局部度量，零成功和失配保留。[S3fs][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/blob/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/validation/RQ03_T001/FINITE_SAMPLE_PROJECTION_ANALYSIS.md"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "样本覆盖边界见 F2/F3。S2 证书与路径收益不直接传到参数空间。",
+      "remediation": null
+    },
+    {
+      "id": "VPR-093",
+      "history_task_id": "RQ03-T001",
+      "subunit": "多前缀总体目标及精确约束",
+      "original_requirement": "§11。总体成功条件成本与题均区别，总体/逐前缀约束冲突",
+      "source": {
+        "prompt_location": "附件11（4385–4829行）",
+        "archive_version": "a83e0972dbf73427d6ac24aee61f06c210f5b4ae",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/validation/RQ03_T001"
+      },
+      "scientific_question": "参数空间可实现性机制，H3.1–H3.3 真实模型待验证",
+      "receipt_evidence": "R11",
+      "frozen_or_candidate_protocol": "research/S3_parameter_realizability/T001/PROTOCOL.md",
+      "code_paths": [
+        "research/S3_parameter_realizability/T001/geometry.py",
+        "research/S3_parameter_realizability/T001/experiments.py",
+        "research/S3_parameter_realizability/T001/models.py",
+        "research/S3_parameter_realizability/T001/metadata_audit.py",
+        "research/S3_parameter_realizability/T001/candidate_replay.py"
+      ],
+      "execution_commit": "1961ec7726fe127b0a2f42d08058436c0ca67773",
+      "raw_data_references": [
+        "validation/RQ03_T001/numerical_results.json",
+        "validation/RQ03_T001/projection_summary.json"
+      ],
+      "execution_and_statistics": "双前缀固定权重例、等值/不下降/总体等组合的精确界及 SLSQP。[S3src][] · [S3num][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/research/S3_parameter_realizability/T001",
+        "https://github.com/c15726592829-cdog/VPR/blob/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/validation/RQ03_T001/NUMERICAL_VALIDATION_REPORT.md"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "有限样本覆盖见 F3。",
+      "remediation": null
+    },
+    {
+      "id": "VPR-094",
+      "history_task_id": "RQ03-T001",
+      "subunit": "可枚举 CPU 数值与回归",
+      "original_requirement": "§§12、15、17。冻结设计、解析/AD/差分、谱/残差/负例、文献、复现归档",
+      "source": {
+        "prompt_location": "附件11（4385–4829行）",
+        "archive_version": "a83e0972dbf73427d6ac24aee61f06c210f5b4ae",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/validation/RQ03_T001"
+      },
+      "scientific_question": "参数空间可实现性机制，H3.1–H3.3 真实模型待验证",
+      "receipt_evidence": "R11",
+      "frozen_or_candidate_protocol": "research/S3_parameter_realizability/T001/PROTOCOL.md",
+      "code_paths": [
+        "research/S3_parameter_realizability/T001/geometry.py",
+        "research/S3_parameter_realizability/T001/experiments.py",
+        "research/S3_parameter_realizability/T001/models.py",
+        "research/S3_parameter_realizability/T001/metadata_audit.py",
+        "research/S3_parameter_realizability/T001/candidate_replay.py"
+      ],
+      "execution_commit": "1961ec7726fe127b0a2f42d08058436c0ca67773",
+      "raw_data_references": [
+        "validation/RQ03_T001/numerical_results.json",
+        "validation/RQ03_T001/projection_summary.json"
+      ],
+      "execution_and_statistics": "12 模型、7 层、20 格；Windows 主计算独立重跑 3 份 JSON 一致。Linux 137 过、4 警告，CFVO 过，首次导出错误留档。CPU 执行 `1961ec7726fe127b0a2f42d08058436c0ca67773`。[D16][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/validation/RQ03_T001"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "本轮已独立复算并给出限定结论。",
+      "remediation": "以审核分支附录作为复核入口。"
+    },
+    {
+      "id": "VPR-095",
+      "history_task_id": "RQ03-T001",
+      "subunit": "S3-PRE01 设计及资源",
+      "original_requirement": "§§13–14。核验 token、停止与实际采样，估算固定方向回放与需批步骤",
+      "source": {
+        "prompt_location": "附件11（4385–4829行）",
+        "archive_version": "a83e0972dbf73427d6ac24aee61f06c210f5b4ae",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/validation/RQ03_T001"
+      },
+      "scientific_question": "参数空间可实现性机制，H3.1–H3.3 真实模型待验证",
+      "receipt_evidence": "R11",
+      "frozen_or_candidate_protocol": "research/S3_parameter_realizability/T001/PROTOCOL.md",
+      "code_paths": [
+        "research/S3_parameter_realizability/T001/geometry.py",
+        "research/S3_parameter_realizability/T001/experiments.py",
+        "research/S3_parameter_realizability/T001/models.py",
+        "research/S3_parameter_realizability/T001/metadata_audit.py",
+        "research/S3_parameter_realizability/T001/candidate_replay.py"
+      ],
+      "execution_commit": "1961ec7726fe127b0a2f42d08058436c0ca67773",
+      "raw_data_references": [
+        "validation/RQ03_T001/numerical_results.json",
+        "validation/RQ03_T001/projection_summary.json"
+      ],
+      "execution_and_statistics": "已有 23,040 序列输入可恢复、候选 12 前缀/192 路径、16/32/64 维。原始无历史 logits/log-prob，候选已有序列回放可以避免新生成。资源为估计。[S3cand][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/blob/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/validation/RQ03_T001/S3_PRE01_CANDIDATE_PROTOCOL.md#L7"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "候选文档写 21,117 EOS。原始、归档 CSV 与元数据均为 22,117 EOS、923 截断。[S3meta][]",
+      "remediation": "计划 E1，追加勘误。"
+    },
+    {
+      "id": "VPR-096",
+      "history_task_id": "RQ03-T001",
+      "subunit": "真实模型的 H3.1–H3.3",
+      "original_requirement": "§§13–14、18。当前只做候选，真实 LLM 前后向/参数更新/续写另审批",
+      "source": {
+        "prompt_location": "附件11（4385–4829行）",
+        "archive_version": "a83e0972dbf73427d6ac24aee61f06c210f5b4ae",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/validation/RQ03_T001"
+      },
+      "scientific_question": "参数空间可实现性机制，H3.1–H3.3 真实模型待验证",
+      "receipt_evidence": "R11、T003 交接",
+      "frozen_or_candidate_protocol": "research/S3_parameter_realizability/T001/PROTOCOL.md",
+      "code_paths": [
+        "research/S3_parameter_realizability/T001/metadata_audit.py",
+        "research/S3_parameter_realizability/T001/candidate_replay.py"
+      ],
+      "execution_commit": "1961ec7726fe127b0a2f42d08058436c0ca67773",
+      "raw_data_references": [
+        "授权存储/E001/e001-g128-001（见运行索引）；去文本统计 validation/RQ01_E001/rollout_audit.csv"
+      ],
+      "execution_and_statistics": "PR #16 有理论、CPU 和候选，无真实模型计算授权或日志；H3 三项待模型验证。[D16][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/validation/RQ03_T001"
+      ],
+      "current_status": "NOT_AUTHORIZED",
+      "remaining": "真实模型验证属于后续候选任务。",
+      "remediation": "经负责人单独批准后按新协议。"
+    },
+    {
+      "id": "VPR-097",
+      "history_task_id": "RQ03-T001",
+      "subunit": "校准状态与研究交接",
+      "original_requirement": "§§16–18。原盲审不变，提交 PR 并交回独立审核",
+      "source": {
+        "prompt_location": "附件11（4385–4829行）",
+        "archive_version": "a83e0972dbf73427d6ac24aee61f06c210f5b4ae",
+        "archive_url": "https://github.com/c15726592829-cdog/VPR/tree/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/validation/RQ03_T001"
+      },
+      "scientific_question": "参数空间可实现性机制，H3.1–H3.3 真实模型待验证",
+      "receipt_evidence": "R11",
+      "frozen_or_candidate_protocol": "research/S3_parameter_realizability/T001/PROTOCOL.md",
+      "code_paths": [
+        "research/S3_parameter_realizability/T001/geometry.py",
+        "research/S3_parameter_realizability/T001/experiments.py",
+        "research/S3_parameter_realizability/T001/models.py",
+        "research/S3_parameter_realizability/T001/metadata_audit.py",
+        "research/S3_parameter_realizability/T001/candidate_replay.py"
+      ],
+      "execution_commit": "1961ec7726fe127b0a2f42d08058436c0ca67773",
+      "raw_data_references": [
+        "validation/RQ03_T001/numerical_results.json",
+        "validation/RQ03_T001/projection_summary.json"
+      ],
+      "execution_and_statistics": "两个队列真实判定 PENDING，PR 与制品远程可查，原归档为待审，独立复算已在本轮提交。[D16][] · [Task B](../RQ03_T001/REVIEW01.md)",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/validation/RQ03_T001"
+      ],
+      "current_status": "BLOCKED",
+      "remaining": "人工裁决依然依赖评审者。",
+      "remediation": "按原授权状态处理。"
+    },
+    {
+      "id": "EL-GRPO-Stage-0B",
+      "history_task_id": "EL-GRPO-Stage-0B",
+      "subunit": "Stage 0B 名称及执行映射",
+      "original_requirement": "恢复确切版本和阶段对应",
+      "source": {
+        "url": "https://chatgpt.com/c/6aa07739-71d4-83ee-a291-1a731d0be351",
+        "archive_version": "historical-chat-or-migrated-summary",
+        "code_repository": null
+      },
+      "scientific_question": "历史阶段名称；接受窗口与科学定义未核实",
+      "receipt_evidence": "旧预算校准与工程记录可定位，未见用 Stage 0B 标识的独立协议或执行收件。",
+      "frozen_or_candidate_protocol": null,
+      "code_paths": [],
+      "execution_commit": null,
+      "raw_data_references": [],
+      "execution_and_statistics": "现有对话有旧 κ 校准 v1/v2 和 32 步 pilot，未将其与 Stage 0B 按名等同。",
+      "archive_and_review_evidence_urls": [
+        "https://chatgpt.com/c/6aa07739-71d4-83ee-a291-1a731d0be351"
+      ],
+      "current_status": "UNKNOWN",
+      "remaining": "缺精确协议、阶段编号和运行标识的对应记录。",
+      "remediation": "恢复独立任务原件后追溯。"
+    },
+    {
+      "id": "EL-GRPO-CAL-v1",
+      "history_task_id": "EL-GRPO-CAL-v1",
+      "subunit": "早期 κ 校准失败",
+      "original_requirement": "固定旧参考预算并检查工程完整性",
+      "source": {
+        "url": "https://chatgpt.com/c/6aa07739-71d4-83ee-a291-1a731d0be351",
+        "archive_version": "historical-chat-or-migrated-summary",
+        "code_repository": null
+      },
+      "scientific_question": "校准可复现性",
+      "receipt_evidence": "9 月 20 日科研对话回顾首次校准失败；原执行指令未找到。",
+      "frozen_or_candidate_protocol": null,
+      "code_paths": [],
+      "execution_commit": null,
+      "raw_data_references": [],
+      "execution_and_statistics": "历史记录明确失败；2026-12 的 BPO 校准属于另一批。",
+      "archive_and_review_evidence_urls": [
+        "https://chatgpt.com/c/6aa07739-71d4-83ee-a291-1a731d0be351"
+      ],
+      "current_status": "PARTIAL",
+      "remaining": "原失败日志、冻结配置和实际记录尚不可读。",
+      "remediation": "寻回原日志；保留失败证据。"
+    },
+    {
+      "id": "EL-GRPO-CAL-v2",
+      "history_task_id": "EL-GRPO-CAL-v2",
+      "subunit": "旧 K259 校准 v2",
+      "original_requirement": "在 C0 的非截断成功轨迹中冻结临界成本 κ",
+      "source": {
+        "url": "https://chatgpt.com/c/6aa07739-71d4-83ee-a291-1a731d0be351",
+        "archive_version": "historical-chat-or-migrated-summary",
+        "code_repository": null
+      },
+      "scientific_question": "参考成功成本的测量可复现性",
+      "receipt_evidence": "09-09 科研对话载用户提交报告，原 Codex 收件未找到。",
+      "frozen_or_candidate_protocol": null,
+      "code_paths": [],
+      "execution_commit": null,
+      "raw_data_references": [],
+      "execution_and_statistics": "历史复核给出 κ≈259.57645，512 截尾和成本口径；聊天附件无法直接读取。",
+      "archive_and_review_evidence_urls": [
+        "https://chatgpt.com/c/6aa07739-71d4-83ee-a291-1a731d0be351"
+      ],
+      "current_status": "PARTIAL",
+      "remaining": "缺可下载原校准表、代码版本及完整截止记录。",
+      "remediation": "追回原协议和校验文件。"
+    },
+    {
+      "id": "EL-GRPO-PILOT32",
+      "history_task_id": "EL-GRPO-PILOT32",
+      "subunit": "旧 32 步双臂 pilot",
+      "original_requirement": "固定参考点比较旧代理 reward 的组内信用反转",
+      "source": {
+        "url": "https://chatgpt.com/c/6aa07739-71d4-83ee-a291-1a731d0be351",
+        "archive_version": "historical-chat-or-migrated-summary",
+        "code_repository": null
+      },
+      "scientific_question": "早期信用反转局部可观察",
+      "receipt_evidence": "09-09 用户转交结果并被历史科研对话复核，原执行指令未找到。",
+      "frozen_or_candidate_protocol": null,
+      "code_paths": [],
+      "execution_commit": null,
+      "raw_data_references": [],
+      "execution_and_statistics": "历史报告每臂 32 步、1,024 轨迹、128 个 G8 组，483/483 crossing 对符合反转预测。",
+      "archive_and_review_evidence_urls": [
+        "https://chatgpt.com/c/6aa07739-71d4-83ee-a291-1a731d0be351"
+      ],
+      "current_status": "PARTIAL",
+      "remaining": "原训练日志与轨迹层验证表未取得，未独立复算。",
+      "remediation": "仅追回已有证据。"
+    },
+    {
+      "id": "EL-GRPO-E1-S42",
+      "history_task_id": "EL-GRPO-E1-S42",
+      "subunit": "Experiment 1 首个长程基线",
+      "original_requirement": "单 seed 下旧 EL-GRPO 代理与 Vanilla 完整 1,600 步比较",
+      "source": {
+        "url": "https://chatgpt.com/c/6aa07739-71d4-83ee-a291-1a731d0be351",
+        "archive_version": "historical-chat-or-migrated-summary",
+        "code_repository": null
+      },
+      "scientific_question": "旧代理的长期成本和正确率变化",
+      "receipt_evidence": "09-16 用户转交完整旧结果，历史科研对话有过程回顾。",
+      "frozen_or_candidate_protocol": null,
+      "code_paths": [],
+      "execution_commit": null,
+      "raw_data_references": [],
+      "execution_and_statistics": "先有 seed 42 单独历史记录，后纳入三 seed 汇总。旧日志与 checkpoint 未直接读取。",
+      "archive_and_review_evidence_urls": [
+        "https://chatgpt.com/c/6aa07739-71d4-83ee-a291-1a731d0be351"
+      ],
+      "current_status": "PARTIAL",
+      "remaining": "原执行提交和单 seed 检查点索引不可核验。",
+      "remediation": "与多 seed 归档的 seed 42 对账，避免重复计数。"
+    },
+    {
+      "id": "EL-GRPO-E1-3-SEEDS",
+      "history_task_id": "EL-GRPO-E1-3-SEEDS",
+      "subunit": "Experiment 1／K259 三 seed",
+      "original_requirement": "旧代理与 Vanilla 各三种子、1,600 步及独立测试",
+      "source": {
+        "url": "https://github.com/c15726592829-cdog/VPR/blob/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/theory/foundations/PROJECT_THEORY_v4.1_CFVO.md#L48",
+        "archive_version": "historical-chat-or-migrated-summary",
+        "code_repository": null
+      },
+      "scientific_question": "历史机制与正确率损失；不能据此完成 VPR",
+      "receipt_evidence": "09-19 用户转交 4 件，旧研究曾作独立技术复核；原附件正文当前不可读。",
+      "frozen_or_candidate_protocol": null,
+      "code_paths": [],
+      "execution_commit": null,
+      "raw_data_references": [],
+      "execution_and_statistics": "迁入 VPR v4.1 明列 6 次训练、42/42 检查点，验证成功成本 286.452→125.522，正确率 71.54%→64.63%；历史 H1/H3/H4 不支持，H2 支持，H5 不确定。",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/blob/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/theory/foundations/PROJECT_THEORY_v4.1_CFVO.md#L48"
+      ],
+      "current_status": "PARTIAL",
+      "remaining": "执行有两层历史记录，原逐路径、运行代码和多 seed 结果原件未在已查范围取得。",
+      "remediation": "以旧研究负对照引用，恢复非迁入的原始报告。"
+    },
+    {
+      "id": "EL-GRPO-E2-STAGE2A",
+      "history_task_id": "EL-GRPO-E2-STAGE2A",
+      "subunit": "Experiment 2 Stage 2A 四臂筛选",
+      "original_requirement": "单训练 seed 下比较 κ 控制反转强度，固定其他设置",
+      "source": {
+        "url": "https://chatgpt.com/c/6aa07739-71d4-83ee-a291-1a731d0be351",
+        "archive_version": "historical-chat-or-migrated-summary",
+        "code_repository": null
+      },
+      "scientific_question": "控制 credit inversion 的机制筛选",
+      "receipt_evidence": "09-21 用户转交 3 件供审核，旧科研对话引用原报告。",
+      "frozen_or_candidate_protocol": null,
+      "code_paths": [],
+      "execution_commit": null,
+      "raw_data_references": [],
+      "execution_and_statistics": "历史报告四新臂 800/800 步、20/20 验证，测试题仍保留。",
+      "archive_and_review_evidence_urls": [
+        "https://chatgpt.com/c/6aa07739-71d4-83ee-a291-1a731d0be351"
+      ],
+      "current_status": "PARTIAL",
+      "remaining": "缺原对照 manifest 与可复查训练产物，独立重算未进行。",
+      "remediation": "追回指定版本，不把单 seed 当成确认性。"
+    },
+    {
+      "id": "EL-GRPO-E2-K512",
+      "history_task_id": "EL-GRPO-E2-K512",
+      "subunit": "Stage 2A 的 K512 子臂",
+      "original_requirement": "在该设计中去掉 success–failure inversion，观察成本与正确率",
+      "source": {
+        "url": "https://chatgpt.com/c/6aa07739-71d4-83ee-a291-1a731d0be351",
+        "archive_version": "historical-chat-or-migrated-summary",
+        "code_repository": null
+      },
+      "scientific_question": "inversion 非造成成本下降的必要条件；去除它不足以保证正确率",
+      "receipt_evidence": "同 Stage 2A 收件。",
+      "frozen_or_candidate_protocol": null,
+      "code_paths": [],
+      "execution_commit": null,
+      "raw_data_references": [],
+      "execution_and_statistics": "历史结果无反转，成功成本约 −92.90 token、正确率 −4.56 个百分点。与四臂记录重叠。",
+      "archive_and_review_evidence_urls": [
+        "https://chatgpt.com/c/6aa07739-71d4-83ee-a291-1a731d0be351"
+      ],
+      "current_status": "PARTIAL",
+      "remaining": "仍是单 seed 筛选，原样本与分析未直接核验。",
+      "remediation": "只引用范围限定的历史结果。"
+    },
+    {
+      "id": "EL-GRPO-E2-STAGE2B",
+      "history_task_id": "EL-GRPO-E2-STAGE2B",
+      "subunit": "Stage 2B 的多 seed 复验",
+      "original_requirement": "在另一批种子上确认 Stage 2A 无反转仍失正确率的结果",
+      "source": {
+        "url": "https://chatgpt.com/c/6aa07739-71d4-83ee-a291-1a731d0be351",
+        "archive_version": "historical-chat-or-migrated-summary",
+        "code_repository": null
+      },
+      "scientific_question": "K512 单 seed 现象能否跨种子复制",
+      "receipt_evidence": "09-21 明确尚未启动；09-22 仍是建议。未定位其后的正式授权或执行收件。",
+      "frozen_or_candidate_protocol": null,
+      "code_paths": [],
+      "execution_commit": null,
+      "raw_data_references": [],
+      "execution_and_statistics": "未找到实际日志、种子清单或原始路径。后续 VPR 新研究未继承该 GPU 义务。",
+      "archive_and_review_evidence_urls": [
+        "https://chatgpt.com/c/6aa07739-71d4-83ee-a291-1a731d0be351"
+      ],
+      "current_status": "UNKNOWN",
+      "remaining": "阶段在该时点未启动，后期情况缺证据。",
+      "remediation": "如历史留档补充，核对授权与原件；当前不列为 VPR 漏项。"
+    },
+    {
+      "id": "EL-GRPO-VERIFIED-ACTION",
+      "history_task_id": "EL-GRPO-VERIFIED-ACTION",
+      "subunit": "旧逻辑轨迹认证与作用量",
+      "original_requirement": "离线比较 Vanilla、K259、K512 的合法结构、动作与长度",
+      "source": {
+        "url": "https://chatgpt.com/c/6aa07739-71d4-83ee-a291-1a731d0be351",
+        "archive_version": "historical-chat-or-migrated-summary",
+        "code_repository": null
+      },
+      "scientific_question": "结构认证能否解释长度相同的正确性差别",
+      "receipt_evidence": "10 月研究对话有方案，无已送达执行和批准证据。",
+      "frozen_or_candidate_protocol": null,
+      "code_paths": [],
+      "execution_commit": null,
+      "raw_data_references": [],
+      "execution_and_statistics": "明确是建议的后续条件实验，未发现结果。",
+      "archive_and_review_evidence_urls": [
+        "https://chatgpt.com/c/6aa07739-71d4-83ee-a291-1a731d0be351"
+      ],
+      "current_status": "NOT_AUTHORIZED",
+      "remaining": "真实轨迹或新检查点回放均未批准为本轮任务。",
+      "remediation": "保留方案，按独立研究方向决定。"
+    },
+    {
+      "id": "BPO-20261202-V1",
+      "history_task_id": "BPO-20261202-V1",
+      "subunit": "首次冒烟的失败与修复",
+      "original_requirement": "固定冻结模型与评估，测试采样链",
+      "source": {
+        "url": "https://github.com/c15726592829-cdog/bpo-grpo-icml/blob/c62710edcf68ea65ea784c701e42d3b6ccd824be/experiments/2026-12-02-server-smoke/README.md",
+        "archive_version": "c62710edcf68ea65ea784c701e42d3b6ccd824be",
+        "code_repository": "bpo-grpo-icml"
+      },
+      "scientific_question": "生成数据格式与判分器口径",
+      "receipt_evidence": "BPO 同期配置、服务器作业和 Git 证据；原任务聊天未找到。",
+      "frozen_or_candidate_protocol": "https://github.com/c15726592829-cdog/bpo-grpo-icml/blob/c62710edcf68ea65ea784c701e42d3b6ccd824be/experiments/2026-12-02-server-smoke/README.md",
+      "code_paths": [
+        "experiments/2026-12-02-server-smoke/code/history/smoke_score.py"
+      ],
+      "execution_commit": null,
+      "raw_data_references": [
+        "授权历史服务器/EL-GRPO/experiments/20261202-smoke-v1r1"
+      ],
+      "execution_and_statistics": "首次读取数据前失败；v1r1 产生 112 条，保留旧判分和失败。",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/bpo-grpo-icml/blob/c62710edcf68ea65ea784c701e42d3b6ccd824be/experiments/2026-12-02-server-smoke/README.md"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "按失败诊断及历史对照验收；成功完整冒烟另计。",
+      "remediation": "保留失败与旧结果。"
+    },
+    {
+      "id": "BPO-20261202-V2",
+      "history_task_id": "BPO-20261202-V2",
+      "subunit": "四臂概率干预与独立估值",
+      "original_requirement": "根采样、分叉、两节点四臂对照、成本及正确性",
+      "source": {
+        "url": "https://github.com/c15726592829-cdog/bpo-grpo-icml/blob/c62710edcf68ea65ea784c701e42d3b6ccd824be/experiments/2026-12-02-server-smoke/README.md",
+        "archive_version": "c62710edcf68ea65ea784c701e42d3b6ccd824be",
+        "code_repository": "bpo-grpo-icml"
+      },
+      "scientific_question": "局部概率质量变化和可计算链路",
+      "receipt_evidence": "原配置、执行 manifest、原始账本对上；原任务聊天未找到。",
+      "frozen_or_candidate_protocol": "https://github.com/c15726592829-cdog/bpo-grpo-icml/blob/c62710edcf68ea65ea784c701e42d3b6ccd824be/experiments/2026-12-02-server-smoke/README.md",
+      "code_paths": [
+        "experiments/2026-12-02-server-smoke/code/run.py"
+      ],
+      "execution_commit": null,
+      "raw_data_references": [
+        "授权历史服务器/EL-GRPO/experiments/20261202-smoke-v2"
+      ],
+      "execution_and_statistics": "v2 真实生成 128 条，4 道题。四臂每臂 8 条并保留分叉访问数，推断受成功率饱和限制。",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/bpo-grpo-icml/blob/c62710edcf68ea65ea784c701e42d3b6ccd824be/experiments/2026-12-02-server-smoke/README.md"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "正式 DeepSeek/MATH 不是这个阶段的承诺。",
+      "remediation": "保持工程解释。"
+    },
+    {
+      "id": "BPO-20261202-CAL",
+      "history_task_id": "BPO-20261202-CAL",
+      "subunit": "校准、概率 QA 及同配置重放",
+      "original_requirement": "互斥开发校准、完整词表概率检查、跨进程确定性",
+      "source": {
+        "url": "https://github.com/c15726592829-cdog/bpo-grpo-icml/blob/c62710edcf68ea65ea784c701e42d3b6ccd824be/experiments/2026-12-02-server-smoke/README.md",
+        "archive_version": "c62710edcf68ea65ea784c701e42d3b6ccd824be",
+        "code_repository": "bpo-grpo-icml"
+      },
+      "scientific_question": "历史确定性工程假设及长度测量",
+      "receipt_evidence": "历史服务端记录与 Git 互证，原任务聊天未找到。",
+      "frozen_or_candidate_protocol": "https://github.com/c15726592829-cdog/bpo-grpo-icml/blob/c62710edcf68ea65ea784c701e42d3b6ccd824be/experiments/2026-12-02-server-smoke/README.md",
+      "code_paths": [
+        "experiments/2026-12-02-server-smoke/code/deterministic_replay.py"
+      ],
+      "execution_commit": null,
+      "raw_data_references": [
+        "授权历史服务器/EL-GRPO/experiments/20261202-deterministic-root-v1"
+      ],
+      "execution_and_statistics": "校准 16 条，12 自动正确、0 截断；概率补测总判定 false；两个进程重放彼此 32/32，与旧 v2 0/32。",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/bpo-grpo-icml/blob/c62710edcf68ea65ea784c701e42d3b6ccd824be/experiments/2026-12-02-server-smoke/README.md"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "未识别原版分叉底层成因。",
+      "remediation": "留存失败结果与保护范围。"
+    },
+    {
+      "id": "BPO-20261203-ORACLE",
+      "history_task_id": "BPO-20261203-ORACLE",
+      "subunit": "折扣与全尝试成本的精确枚举",
+      "original_requirement": "比较折扣奖励与全尝试成本的排序和两节点方向",
+      "source": {
+        "url": "https://github.com/c15726592829-cdog/bpo-grpo-icml/blob/c62710edcf68ea65ea784c701e42d3b6ccd824be/experiments/2026-12-03-variation-discount/README.md",
+        "archive_version": "c62710edcf68ea65ea784c701e42d3b6ccd824be",
+        "code_repository": "bpo-grpo-icml"
+      },
+      "scientific_question": "相同成功率/长度而失败成本不同可以改变排序",
+      "receipt_evidence": "可执行原 Git 计划；服务器训练授权与该 CPU 例分开。",
+      "frozen_or_candidate_protocol": "https://github.com/c15726592829-cdog/bpo-grpo-icml/blob/c62710edcf68ea65ea784c701e42d3b6ccd824be/experiments/2026-12-03-variation-discount/README.md",
+      "code_paths": [
+        "experiments/2026-12-03-variation-discount/discount_oracle.py",
+        "experiments/2026-12-03-variation-discount/verify_variation.py"
+      ],
+      "execution_commit": null,
+      "raw_data_references": [],
+      "execution_and_statistics": "枚举、两节点解析/差分和结构化结果均在私有祖先仓库。",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/bpo-grpo-icml/blob/c62710edcf68ea65ea784c701e42d3b6ccd824be/experiments/2026-12-03-variation-discount/README.md"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "属于合成机制对照。",
+      "remediation": "保留定义和真实模型边界。"
+    },
+    {
+      "id": "BPO-20261203-STEP-V1",
+      "history_task_id": "BPO-20261203-STEP-V1",
+      "subunit": "单步对照 v1 与共同格式问题",
+      "original_requirement": "共同标签/环境奖励下五组评估，保留失败",
+      "source": {
+        "url": "https://github.com/c15726592829-cdog/bpo-grpo-icml/blob/c62710edcf68ea65ea784c701e42d3b6ccd824be/experiments/2026-12-03-variation-discount/README.md",
+        "archive_version": "c62710edcf68ea65ea784c701e42d3b6ccd824be",
+        "code_repository": "bpo-grpo-icml"
+      },
+      "scientific_question": "折扣/普通/分叉策略的一步对照",
+      "receipt_evidence": "历史 README 的固定设计、服务器 manifest 与结果。",
+      "frozen_or_candidate_protocol": "https://github.com/c15726592829-cdog/bpo-grpo-icml/blob/c62710edcf68ea65ea784c701e42d3b6ccd824be/experiments/2026-12-03-variation-discount/README.md",
+      "code_paths": [
+        "experiments/2026-12-03-variation-discount/one_step.py"
+      ],
+      "execution_commit": null,
+      "raw_data_references": [
+        "授权历史服务器/EL-GRPO/experiments/20261203-variation-discount-step-v1"
+      ],
+      "execution_and_statistics": "原始 32 根样本和 80 评估全部在场，有 result.json；32 训练输出均无闭合标签，严格奖励为零。",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/bpo-grpo-icml/blob/c62710edcf68ea65ea784c701e42d3b6ccd824be/experiments/2026-12-03-variation-discount/README.md"
+      ],
+      "current_status": "VERIFIED_COMPLETE",
+      "remaining": "格式失败使该版本不具目标区分力。",
+      "remediation": "保持负面结果，不用作算法胜负。"
+    },
+    {
+      "id": "BPO-20261203-STEP-V2",
+      "history_task_id": "BPO-20261203-STEP-V2",
+      "subunit": "共同格式修订 v2 单步对照",
+      "original_requirement": "用冻结共同评估规则完成计划五组各 16 条，比较实际更新与预算",
+      "source": {
+        "url": "https://github.com/c15726592829-cdog/bpo-grpo-icml/blob/c62710edcf68ea65ea784c701e42d3b6ccd824be/experiments/2026-12-03-variation-discount/README.md",
+        "archive_version": "c62710edcf68ea65ea784c701e42d3b6ccd824be",
+        "code_repository": "bpo-grpo-icml"
+      },
+      "scientific_question": "既有单步比较是否有完整样本支持",
+      "receipt_evidence": "历史 README 明确 v2 修订；原执行任务消息未找到，服务器有实际执行。",
+      "frozen_or_candidate_protocol": "https://github.com/c15726592829-cdog/bpo-grpo-icml/blob/c62710edcf68ea65ea784c701e42d3b6ccd824be/experiments/2026-12-03-variation-discount/README.md",
+      "code_paths": [
+        "experiments/2026-12-03-variation-discount/one_step_native.py"
+      ],
+      "execution_commit": null,
+      "raw_data_references": [
+        "授权历史服务器/EL-GRPO/experiments/20261203-variation-discount-step-v2"
+      ],
+      "execution_and_statistics": "现存 root 32、estimate 两批各 16、confirm 16、extra_root 24、eval 44；冻结 80 个评估计划，缺 result.json。",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/bpo-grpo-icml/blob/c62710edcf68ea65ea784c701e42d3b6ccd824be/experiments/2026-12-03-variation-discount/README.md"
+      ],
+      "current_status": "PARTIAL",
+      "remaining": "当前运行存档缺 36 条计划评估和完成统计，其他续跑或错误原因未核实。",
+      "remediation": "先查其他归档与退出日志；可用已存 44 条做覆盖审计。重启模型或参数更新需新批准。"
+    },
+    {
+      "id": "BPO-DEEPSEEK-32",
+      "history_task_id": "BPO-DEEPSEEK-32",
+      "subunit": "正式 32 题机制实验及训练候选",
+      "original_requirement": "原计划在新模型和 MATH 上检验双分叉及等预算对照",
+      "source": {
+        "url": "https://github.com/c15726592829-cdog/bpo-grpo-icml/blob/c62710edcf68ea65ea784c701e42d3b6ccd824be/experiment-plan.md",
+        "archive_version": "c62710edcf68ea65ea784c701e42d3b6ccd824be",
+        "code_repository": "bpo-grpo-icml"
+      },
+      "scientific_question": "跨模型的局部干预和控成本机制",
+      "receipt_evidence": "BPO 原计划把模型/数据锁定、正式采样与训练作为下一阶段。",
+      "frozen_or_candidate_protocol": "https://github.com/c15726592829-cdog/bpo-grpo-icml/blob/c62710edcf68ea65ea784c701e42d3b6ccd824be/experiment-plan.md",
+      "code_paths": [],
+      "execution_commit": null,
+      "raw_data_references": [],
+      "execution_and_statistics": "现有报告只覆盖旧 Qwen/GSM8K 工程试验和单步对照。无可确认的正式 32 题运行证据。",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/bpo-grpo-icml/blob/c62710edcf68ea65ea784c701e42d3b6ccd824be/experiment-plan.md"
+      ],
+      "current_status": "UNKNOWN",
+      "remaining": "未确认独立授权与执行状态；VPR 未承接此配置。",
+      "remediation": "只查原项目交接和固定制品；保持 VPR 范围。"
+    },
+    {
+      "id": "ROADMAP-01",
+      "history_task_id": "S0-T01/T02/T03 的独立阶段验收",
+      "subunit": "S0-T01/T02/T03 的独立阶段验收",
+      "original_requirement": "历史讨论或候选；阶段依据见原记录",
+      "source": {
+        "urls": [
+          "https://github.com/c15726592829-cdog/VPR/blob/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/research/S0_foundation/README.md",
+          "https://github.com/c15726592829-cdog/VPR/blob/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/roadmap/CFVO_RESEARCH_ROADMAP_v1.0.md"
+        ]
+      },
+      "scientific_question": "S0-T01/T02/T03 的独立阶段验收",
+      "receipt_evidence": "主要是候选与阶段决策记录",
+      "frozen_or_candidate_protocol": "https://github.com/c15726592829-cdog/VPR/blob/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/research/S0_foundation/README.md",
+      "code_paths": [],
+      "execution_commit": null,
+      "raw_data_references": [],
+      "execution_and_statistics": "已有基础定理、既有 CFVO 核验、实验管理规范及后续各自冻结协议。可查范围未见一份独立的 S0 全阶段提示词、单独运行或独立总验收。保留为文件追溯项，当前无法认定遗漏计算。[S0][] · [Roadmap][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/blob/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/research/S0_foundation/README.md",
+        "https://github.com/c15726592829-cdog/VPR/blob/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/roadmap/CFVO_RESEARCH_ROADMAP_v1.0.md"
+      ],
+      "current_status": "UNKNOWN",
+      "remaining": "每项边界见审计正文",
+      "remediation": "保留原阶段与批准条件"
+    },
+    {
+      "id": "ROADMAP-02",
+      "history_task_id": "早期 G32、512、5,760 条正式采样；CAL01 候选长度暂未定",
+      "subunit": "早期 G32、512、5,760 条正式采样；CAL01 候选长度暂未定",
+      "original_requirement": "历史讨论或候选；阶段依据见原记录",
+      "source": {
+        "urls": [
+          "https://github.com/c15726592829-cdog/VPR/blob/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001/APPROVED_PROTOCOL.md"
+        ]
+      },
+      "scientific_question": "早期 G32、512、5,760 条正式采样；CAL01 候选长度暂未定",
+      "receipt_evidence": "主要是候选与阶段决策记录",
+      "frozen_or_candidate_protocol": "https://github.com/c15726592829-cdog/VPR/blob/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001/APPROVED_PROTOCOL.md",
+      "code_paths": [],
+      "execution_commit": null,
+      "raw_data_references": [],
+      "execution_and_statistics": "旧配置保留可追溯，正式冻结为 G128、1024，并已执行。G64 独立 GPU 运行仅是资源备选，G64 嵌套统计已完成。[Frozen][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/blob/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001/APPROVED_PROTOCOL.md"
+      ],
+      "current_status": "SUPERSEDED",
+      "remaining": "每项边界见审计正文",
+      "remediation": "保留原阶段与批准条件"
+    },
+    {
+      "id": "ROADMAP-03",
+      "history_task_id": "旧 LEN01 恢复 69 对、GPU 不确定性的底层实验",
+      "subunit": "旧 LEN01 恢复 69 对、GPU 不确定性的底层实验",
+      "original_requirement": "历史讨论或候选；阶段依据见原记录",
+      "source": {
+        "urls": [
+          "https://github.com/c15726592829-cdog/VPR/blob/1de10e5e4a8512b139efe6ab0ddd1045458a7091/validation/RQ01_LEN01/PAIRING_CHECK.md",
+          "https://github.com/c15726592829-cdog/VPR/blob/c63531fb11908df5d14fe6e1f00bbd7691240871/validation/RQ01_LEN01_R1/REPORT.md"
+        ]
+      },
+      "scientific_question": "旧 LEN01 恢复 69 对、GPU 不确定性的底层实验",
+      "receipt_evidence": "主要是候选与阶段决策记录",
+      "frozen_or_candidate_protocol": "https://github.com/c15726592829-cdog/VPR/blob/1de10e5e4a8512b139efe6ab0ddd1045458a7091/validation/RQ01_LEN01/PAIRING_CHECK.md",
+      "code_paths": [],
+      "execution_commit": null,
+      "raw_data_references": [],
+      "execution_and_statistics": "原方法停在预登记分叉，R1 完成修订的问题。独立短预算与截面边际的一般等价、以及底层分叉原因仍属边界。追加 GPU 实验没有单独签发。[LENpair][] · [LENRreport][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/blob/1de10e5e4a8512b139efe6ab0ddd1045458a7091/validation/RQ01_LEN01/PAIRING_CHECK.md",
+        "https://github.com/c15726592829-cdog/VPR/blob/c63531fb11908df5d14fe6e1f00bbd7691240871/validation/RQ01_LEN01_R1/REPORT.md"
+      ],
+      "current_status": "SUPERSEDED",
+      "remaining": "每项边界见审计正文",
+      "remediation": "保留原阶段与批准条件"
+    },
+    {
+      "id": "ROADMAP-04",
+      "history_task_id": "CAL01 的 2048、批量生成/vLLM 的一致性",
+      "subunit": "CAL01 的 2048、批量生成/vLLM 的一致性",
+      "original_requirement": "历史讨论或候选；阶段依据见原记录",
+      "source": {
+        "urls": [
+          "https://github.com/c15726592829-cdog/VPR/tree/24ffa2708f45472efcecd90df25e06803077f0e5/validation/RQ01_CAL01",
+          "https://github.com/c15726592829-cdog/VPR/blob/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001/APPROVED_PROTOCOL.md"
+        ]
+      },
+      "scientific_question": "CAL01 的 2048、批量生成/vLLM 的一致性",
+      "receipt_evidence": "主要是候选与阶段决策记录",
+      "frozen_or_candidate_protocol": "https://github.com/c15726592829-cdog/VPR/tree/24ffa2708f45472efcecd90df25e06803077f0e5/validation/RQ01_CAL01",
+      "code_paths": [],
+      "execution_commit": null,
+      "raw_data_references": [],
+      "execution_and_statistics": "候选长度/替代后台需重新审批，E001 的批准口径使用 1024 与冻结串行后端。[D9base][] · [Frozen][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/tree/24ffa2708f45472efcecd90df25e06803077f0e5/validation/RQ01_CAL01",
+        "https://github.com/c15726592829-cdog/VPR/blob/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001/APPROVED_PROTOCOL.md"
+      ],
+      "current_status": "NOT_AUTHORIZED",
+      "remaining": "每项边界见审计正文",
+      "remediation": "保留原阶段与批准条件"
+    },
+    {
+      "id": "ROADMAP-05",
+      "history_task_id": "E001 随机排列的 20 个重叠嵌套子集、另采留出随机批、多模型和跨任务确认",
+      "subunit": "E001 随机排列的 20 个重叠嵌套子集、另采留出随机批、多模型和跨任务确认",
+      "original_requirement": "历史讨论或候选；阶段依据见原记录",
+      "source": {
+        "urls": [
+          "https://github.com/c15726592829-cdog/VPR/blob/cca4b3d4490db06f652747087695192dc728d8bb/research/S1_path_frontier/E001_STATISTICAL_ANALYSIS_PLAN.md",
+          "https://github.com/c15726592829-cdog/VPR/blob/70d526d980082df85b182fed367b25510dd9c290/validation/RQ02_T001/E001_FINITE_SAMPLE_ANALYSIS.md"
+        ]
+      },
+      "scientific_question": "E001 随机排列的 20 个重叠嵌套子集、另采留出随机批、多模型和跨任务确认",
+      "receipt_evidence": "主要是候选与阶段决策记录",
+      "frozen_or_candidate_protocol": "https://github.com/c15726592829-cdog/VPR/blob/cca4b3d4490db06f652747087695192dc728d8bb/research/S1_path_frontier/E001_STATISTICAL_ANALYSIS_PLAN.md",
+      "code_paths": [],
+      "execution_commit": null,
+      "raw_data_references": [],
+      "execution_and_statistics": "SAP 把这些写作未来方案。主计划使用固定顺序嵌套；RQ02-T001 的复用经验重采样另有完整 CPU 证据。新的独立题、模型及重复生成仍需新批次与预登记。[E001sap][] · [T001e][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/blob/cca4b3d4490db06f652747087695192dc728d8bb/research/S1_path_frontier/E001_STATISTICAL_ANALYSIS_PLAN.md",
+        "https://github.com/c15726592829-cdog/VPR/blob/70d526d980082df85b182fed367b25510dd9c290/validation/RQ02_T001/E001_FINITE_SAMPLE_ANALYSIS.md"
+      ],
+      "current_status": "BLOCKED",
+      "remaining": "每项边界见审计正文",
+      "remediation": "保留原阶段与批准条件"
+    },
+    {
+      "id": "ROADMAP-06",
+      "history_task_id": "历史 E-S2 的附加参考生成、预算分配/梯度对照及 RQ02-T004",
+      "subunit": "历史 E-S2 的附加参考生成、预算分配/梯度对照及 RQ02-T004",
+      "original_requirement": "历史讨论或候选；阶段依据见原记录",
+      "source": {
+        "urls": [
+          "https://github.com/c15726592829-cdog/VPR/blob/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/roadmap/CFVO_RESEARCH_ROADMAP_v1.0.md",
+          "https://github.com/c15726592829-cdog/VPR/blob/bc4aecb3f84cd273bcdc9851cdbb4baedc100bc2/validation/RQ02_T003/REVIEW01.md"
+        ]
+      },
+      "scientific_question": "历史 E-S2 的附加参考生成、预算分配/梯度对照及 RQ02-T004",
+      "receipt_evidence": "主要是候选与阶段决策记录",
+      "frozen_or_candidate_protocol": "https://github.com/c15726592829-cdog/VPR/blob/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/roadmap/CFVO_RESEARCH_ROADMAP_v1.0.md",
+      "code_paths": [],
+      "execution_commit": null,
+      "raw_data_references": [],
+      "execution_and_statistics": "路线候选与已批准的 T001–T003 有别。T003 后 S2 理论结束、实用估计器未接受，T004 明确未授权。保持阴性效用结论。[Roadmap][] · [T003r][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/blob/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/roadmap/CFVO_RESEARCH_ROADMAP_v1.0.md",
+        "https://github.com/c15726592829-cdog/VPR/blob/bc4aecb3f84cd273bcdc9851cdbb4baedc100bc2/validation/RQ02_T003/REVIEW01.md"
+      ],
+      "current_status": "NOT_AUTHORIZED",
+      "remaining": "每项边界见审计正文",
+      "remediation": "保留原阶段与批准条件"
+    },
+    {
+      "id": "ROADMAP-07",
+      "history_task_id": "S3-PRE01 实际 score、真实模型局部干预和独立再生成",
+      "subunit": "S3-PRE01 实际 score、真实模型局部干预和独立再生成",
+      "original_requirement": "历史讨论或候选；阶段依据见原记录",
+      "source": {
+        "urls": [
+          "https://github.com/c15726592829-cdog/VPR/blob/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/validation/RQ03_T001/S3_PRE01_CANDIDATE_PROTOCOL.md#L7"
+        ]
+      },
+      "scientific_question": "S3-PRE01 实际 score、真实模型局部干预和独立再生成",
+      "receipt_evidence": "主要是候选与阶段决策记录",
+      "frozen_or_candidate_protocol": "https://github.com/c15726592829-cdog/VPR/blob/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/validation/RQ03_T001/S3_PRE01_CANDIDATE_PROTOCOL.md#L7",
+      "code_paths": [],
+      "execution_commit": null,
+      "raw_data_references": [],
+      "execution_and_statistics": "当前有可回放资料及候选方案。固定参考点是否与历史采样数值一致、H3.1–H3.3 仍待实际机制研究，PI 单独审批是前置条件。[S3cand][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/blob/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/validation/RQ03_T001/S3_PRE01_CANDIDATE_PROTOCOL.md#L7"
+      ],
+      "current_status": "NOT_AUTHORIZED",
+      "remaining": "每项边界见审计正文",
+      "remediation": "保留原阶段与批准条件"
+    },
+    {
+      "id": "ROADMAP-08",
+      "history_task_id": "S4 最小约束更新、S5 局部推理树、S6 GRPO/DRPO 等基线和综合训练消融",
+      "subunit": "S4 最小约束更新、S5 局部推理树、S6 GRPO/DRPO 等基线和综合训练消融",
+      "original_requirement": "历史讨论或候选；阶段依据见原记录",
+      "source": {
+        "urls": [
+          "https://github.com/c15726592829-cdog/VPR/blob/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/roadmap/CFVO_RESEARCH_ROADMAP_v1.0.md",
+          "https://chatgpt.com/c/6b0cd907-1f6c-83ee-8d30-d80bfe44baab"
+        ]
+      },
+      "scientific_question": "S4 最小约束更新、S5 局部推理树、S6 GRPO/DRPO 等基线和综合训练消融",
+      "receipt_evidence": "主要是候选与阶段决策记录",
+      "frozen_or_candidate_protocol": "https://github.com/c15726592829-cdog/VPR/blob/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/roadmap/CFVO_RESEARCH_ROADMAP_v1.0.md",
+      "code_paths": [],
+      "execution_commit": null,
+      "raw_data_references": [],
+      "execution_and_statistics": "路线图中的后期实验以更早阶段验收为依赖；S5 本来就是条件性增强。既有 BPO/CFVO 历史与 VPR 新实验不互相追认。[Roadmap][] · [科研对话][]",
+      "archive_and_review_evidence_urls": [
+        "https://github.com/c15726592829-cdog/VPR/blob/a83e0972dbf73427d6ac24aee61f06c210f5b4ae/roadmap/CFVO_RESEARCH_ROADMAP_v1.0.md",
+        "https://chatgpt.com/c/6b0cd907-1f6c-83ee-8d30-d80bfe44baab"
+      ],
+      "current_status": "NOT_AUTHORIZED",
+      "remaining": "每项边界见审计正文",
+      "remediation": "保留原阶段与批准条件"
+    }
+  ]
+}
