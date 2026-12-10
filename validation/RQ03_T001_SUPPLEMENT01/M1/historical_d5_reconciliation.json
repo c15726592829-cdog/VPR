@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "mother_pairs": 640,
+  "methods_per_pair": 11,
+  "metrics": [
+    "population_p_prime",
+    "population_cost_improvement",
+    "B_cost_improvement",
+    "B_path_residual",
+    "population_path_residual",
+    "A_budget_scaled_population_KL_quadratic"
+  ],
+  "fields_including_matching_nulls": 42240,
+  "max_absolute_difference": 0.0,
+  "old_protocol_evidence": "validation/RQ03_T001/projection_summary.json"
+}

@@ -1,0 +1,17 @@
+python -u -m research.S3_parameter_realizability.T001_SUPPLEMENT01.independent M1 <run-dir> --output <independent.json>
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "<checkout>\research\S3_parameter_realizability\T001_SUPPLEMENT01\independent.py", line 307, in <module>
+    main()
+  File "<checkout>\research\S3_parameter_realizability\T001_SUPPLEMENT01\independent.py", line 301, in main
+    result = audit(args.experiment,args.root)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<checkout>\research\S3_parameter_realizability\T001_SUPPLEMENT01\independent.py", line 249, in audit
+    raw = verify_draws(which,spec,old,summary,directory/"draws.jsonl.gz")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<checkout>\research\S3_parameter_realizability\T001_SUPPLEMENT01\independent.py", line 130, in verify_draws
+    if [t.tolist() for t in indices] != r[f"spawn_key_{label}"]:
+        ^^^^^^^^
+AttributeError: 'tuple' object has no attribute 'tolist'
+exit=1

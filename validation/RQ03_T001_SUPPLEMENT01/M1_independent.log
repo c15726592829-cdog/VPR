@@ -1,0 +1,3 @@
+python -u -m research.S3_parameter_realizability.T001_SUPPLEMENT01.independent M1 <run-dir> --output <independent.json>
+M1 PASS: 49280 directions and 2756080 comparisons
+exit=0

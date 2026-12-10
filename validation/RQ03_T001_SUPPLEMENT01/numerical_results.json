@@ -1,0 +1,131 @@
+{
+  "protocol_commit": "c00ca0c669ca0f9a7db6d960c11e8258327d2d6d",
+  "baseline_commit": "6f1da4e7e7792c7785cae815fbd04a987ad5a5c3",
+  "mode": "CPU_ONLY",
+  "summary": {
+    "M1": {
+      "sampling": {
+        "scheme": "RECOVERED_NESTED_5",
+        "mismatch_G": [],
+        "historical_row_counts_checked": 640
+      },
+      "execution": {
+        "status": "COMPLETE",
+        "experiment": "M1",
+        "start_utc": "2026-12-10T05:13:05Z",
+        "protocol_commit": "c00ca0c669ca0f9a7db6d960c11e8258327d2d6d",
+        "python": "3.12.16",
+        "numpy": "2.2.6",
+        "platform": "Windows",
+        "limits": {
+          "max_wall_seconds_each": 1800,
+          "max_peak_rss_bytes_each": 8589934592,
+          "max_output_bytes_each": 100000000,
+          "threads": 1,
+          "GPU": 0,
+          "LLM": 0,
+          "model_training": 0,
+          "BPO_readonly_max_seconds": 1200
+        },
+        "resources": {
+          "elapsed_seconds": 22.65600000000086,
+          "peak_rss_bytes": 819789824,
+          "file_bytes": 31058921
+        },
+        "counts": {
+          "pairs": 640,
+          "cases": 4480,
+          "directions": 49280
+        },
+        "GPU_requests": 0,
+        "LLM_requests": 0,
+        "training": 0
+      },
+      "independent_status": "PASS",
+      "independent_compared_fields": 2756080,
+      "data": [
+        "directions.jsonl.gz",
+        "draws.jsonl.gz",
+        "exact_optima.json",
+        "execution.json",
+        "historical_d5_reconciliation.json",
+        "independent.json",
+        "statistics.json"
+      ],
+      "historic_5d_reconciled_fields": 42240
+    },
+    "M2": {
+      "sampling": {
+        "scheme": "FRESH_STRATIFIED",
+        "root_seed": 2026121102
+      },
+      "execution": {
+        "status": "COMPLETE",
+        "experiment": "M2",
+        "start_utc": "2026-12-10T05:13:05Z",
+        "protocol_commit": "c00ca0c669ca0f9a7db6d960c11e8258327d2d6d",
+        "python": "3.12.16",
+        "numpy": "2.2.6",
+        "platform": "Windows",
+        "limits": {
+          "max_wall_seconds_each": 1800,
+          "max_peak_rss_bytes_each": 8589934592,
+          "max_output_bytes_each": 100000000,
+          "threads": 1,
+          "GPU": 0,
+          "LLM": 0,
+          "model_training": 0,
+          "BPO_readonly_max_seconds": 1200
+        },
+        "resources": {
+          "elapsed_seconds": 2.484999999998763,
+          "peak_rss_bytes": 166166528,
+          "file_bytes": 3994120
+        },
+        "counts": {
+          "pairs": 640,
+          "cases": 640,
+          "directions": 2560
+        },
+        "GPU_requests": 0,
+        "LLM_requests": 0,
+        "training": 0
+      },
+      "independent_status": "PASS",
+      "independent_compared_fields": 211108,
+      "data": [
+        "directions.jsonl.gz",
+        "draws.jsonl.gz",
+        "exact_gate.json",
+        "exact_optima.json",
+        "execution.json",
+        "independent.json",
+        "statistics.json"
+      ]
+    }
+  },
+  "E001_eos_erratum": {
+    "prior_printed_count": 21117,
+    "eos": 22117,
+    "length": 923,
+    "rollouts": 23040
+  },
+  "S3_PRE01": "PROPOSED_PENDING_PI",
+  "BPO_legacy_v2": {
+    "status": "PARTIAL",
+    "observed": 44,
+    "planned": 80,
+    "missing": 36,
+    "found_runtime_exit_code": false
+  },
+  "manual_review": {
+    "PRE01": {
+      "count": 56,
+      "status": "PENDING"
+    },
+    "E001": {
+      "count": 192,
+      "status": "PENDING"
+    }
+  }
+}
