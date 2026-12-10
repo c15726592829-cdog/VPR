@@ -15,3 +15,6 @@
 /validation/RQ02_T001/** text eol=lf
 /research/S2_finite_sampling/** text eol=lf
 /tests/test_rq02_t001.py text eol=lf
+
+/validation/RQ02_T002/** text eol=lf
+/tests/test_rq02_t002.py text eol=lf

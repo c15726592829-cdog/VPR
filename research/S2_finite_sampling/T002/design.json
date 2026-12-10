@@ -1,0 +1,281 @@
+{
+  "task": "VPR-RQ02-T002",
+  "status": "CPU_ONLY",
+  "reviewed_t001": "65352e8a747db2af141cb82f43399976e3fe9f49",
+  "review01_archive": "70d526d980082df85b182fed367b25510dd9c290",
+  "e001_evidence": "cca4b3d4490db06f652747087695192dc728d8bb",
+  "method": {
+    "t_cap": 8,
+    "t_grid_intervals": 80,
+    "conservative_fraction": 0.5,
+    "bootstrap_repetitions": 96,
+    "strict_margin": 0.025,
+    "tie_tol": 1e-10,
+    "default_alpha": 0.05,
+    "default_delta": 0.1
+  },
+  "synthetic": {
+    "development_seed": 2026121011,
+    "evaluation_seed": 2026121012,
+    "repetitions": 512,
+    "dev_bounds": [
+      0,
+      300
+    ],
+    "profiles": [
+      {
+        "m": 8
+      },
+      {
+        "m": 32
+      },
+      {
+        "m": 128
+      },
+      {
+        "g": 16,
+        "p_success": 0.15
+      },
+      {
+        "g": 64,
+        "p_success": 0.5
+      },
+      {
+        "g": 128,
+        "p_success": 0.8
+      }
+    ],
+    "evaluation_sensitivity": [
+      {
+        "alpha": 0.01,
+        "delta": 0.1
+      },
+      {
+        "alpha": 0.1,
+        "delta": 0.1
+      },
+      {
+        "alpha": 0.05,
+        "delta": 0
+      },
+      {
+        "alpha": 0.05,
+        "delta": 0.01
+      },
+      {
+        "alpha": 0.05,
+        "delta": 0.2
+      }
+    ],
+    "evaluation_distributions": [
+      {
+        "name": "independent_binary",
+        "cost": [
+          12,
+          64
+        ],
+        "probability": [
+          0.3,
+          0.7
+        ],
+        "bounds": [
+          0,
+          80
+        ]
+      },
+      {
+        "name": "independent_balanced",
+        "cost": [
+          40,
+          90,
+          140,
+          190,
+          240
+        ],
+        "probability": [
+          0.07,
+          0.23,
+          0.4,
+          0.23,
+          0.07
+        ],
+        "bounds": [
+          0,
+          300
+        ]
+      },
+      {
+        "name": "independent_right_tail",
+        "cost": [
+          25,
+          45,
+          75,
+          170,
+          298
+        ],
+        "probability": [
+          0.1,
+          0.2,
+          0.45,
+          0.2,
+          0.05
+        ],
+        "bounds": [
+          0,
+          300
+        ]
+      },
+      {
+        "name": "rare_half_percent",
+        "cost": [
+          1,
+          640,
+          800,
+          960
+        ],
+        "probability": [
+          0.005,
+          0.24,
+          0.51,
+          0.245
+        ],
+        "bounds": [
+          0,
+          1024
+        ]
+      },
+      {
+        "name": "rare_two_percent",
+        "cost": [
+          5,
+          75,
+          90,
+          101
+        ],
+        "probability": [
+          0.02,
+          0.18,
+          0.6,
+          0.2
+        ],
+        "bounds": [
+          0,
+          128
+        ]
+      },
+      {
+        "name": "independent_constant",
+        "cost": [
+          611
+        ],
+        "probability": [
+          1
+        ],
+        "bounds": [
+          0,
+          1024
+        ]
+      },
+      {
+        "name": "independent_saturation",
+        "cost": [
+          12,
+          45,
+          90
+        ],
+        "probability": [
+          0.82,
+          0.15,
+          0.03
+        ],
+        "bounds": [
+          0,
+          100
+        ]
+      },
+      {
+        "name": "known_zero_width",
+        "cost": [
+          23
+        ],
+        "probability": [
+          1
+        ],
+        "bounds": [
+          23,
+          23
+        ]
+      }
+    ]
+  },
+  "exact": {
+    "m": [
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "p_low": [
+      "1/100",
+      "1/10",
+      "2/5",
+      "4/5",
+      "9/10"
+    ],
+    "delta": [
+      0.01,
+      0.1,
+      0.2,
+      0.22
+    ]
+  },
+  "lower_bound": {
+    "p0_cost": [
+      0.7,
+      1
+    ],
+    "p0_mass": [
+      0.5,
+      0.5
+    ],
+    "rare_cost": 0,
+    "rare_probability": [
+      0.005,
+      0.01,
+      0.02
+    ],
+    "m": [
+      8,
+      32,
+      128,
+      512
+    ],
+    "g": [
+      16,
+      64,
+      128
+    ],
+    "p_success": [
+      0.15,
+      0.6
+    ],
+    "alpha": 0.05,
+    "delta": 0.1
+  },
+  "e001": {
+    "seed": 2026121013,
+    "scales": [
+      16,
+      32,
+      64,
+      128
+    ],
+    "bounds": [
+      0,
+      1024
+    ],
+    "question_bootstrap_repetitions": 2000
+  }
+}
