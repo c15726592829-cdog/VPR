@@ -1,0 +1,13 @@
+{
+  "execution": "CPU_ONLY",
+  "platform": "Windows",
+  "python": "3.12.16",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "seconds": {
+    "numerical": 0.0460665999999037,
+    "E001": 15.226279000000432,
+    "synthetic": 38.82861429999957
+  },
+  "elapsed": 54.10209660000055
+}

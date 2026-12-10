@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "witnesses": 2160,
+  "prefix_rows": 720,
+  "B_outcomes": 3846,
+  "max_reconciled_B_difference": 5.684341886080801e-13,
+  "synthetic_repeats": 7680,
+  "primal_crosschecks": 24
+}
