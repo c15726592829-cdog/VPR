@@ -1,0 +1,38 @@
+{
+  "review_id": "VPR-RQ02-T003-REVIEW01",
+  "status": "PASS",
+  "reviewed_commit": "c628693759e249ca23492fa52a2dd99a2be9d3ea",
+  "source": "https://chatgpt.com/c/6b0cd907-1f6c-83ee-8d30-d80bfe44baab",
+  "source_section": 3,
+  "e001_run": "e001-g128-001",
+  "existing_audit_rows": 23040,
+  "verifiers": [
+    "V0",
+    "V1"
+  ],
+  "G": [
+    16,
+    32,
+    64,
+    128
+  ],
+  "B_evaluations_independently_recomputed": 3846,
+  "max_gain_abs_error_token": 5.68e-13,
+  "max_KL_abs_error_nat": 2.11e-15,
+  "certificate_or_fallback_records": 2160,
+  "negative_safety_residuals": 0,
+  "synthetic_cells": 48,
+  "synthetic_repeats": 7680,
+  "gates": {
+    "synthetic": {
+      "observed": 0.4905,
+      "required": 0.6,
+      "status": "NOT_MET"
+    },
+    "E001": {
+      "observed": 0.2997,
+      "required": 0.4,
+      "status": "NOT_MET"
+    }
+  }
+}
