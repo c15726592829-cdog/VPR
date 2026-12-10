@@ -1,0 +1,5245 @@
+{
+  "status": "CANDIDATE_PENDING_REVIEW",
+  "human_labels": "PENDING",
+  "design": {
+    "seed": 2026121004,
+    "target": 192,
+    "length_upper_bounds": [
+      127,
+      511
+    ],
+    "strata": [
+      "dataset",
+      "verdict_pair",
+      "length_band",
+      "length_cap"
+    ],
+    "min_per_nonempty_stratum": 4
+  },
+  "frame": [
+    {
+      "stratum": [
+        "gsm8k",
+        "V0_only",
+        0,
+        false
+      ],
+      "population": 365,
+      "sample": 6
+    },
+    {
+      "stratum": [
+        "gsm8k",
+        "V0_only",
+        1,
+        false
+      ],
+      "population": 2075,
+      "sample": 15
+    },
+    {
+      "stratum": [
+        "gsm8k",
+        "V0_only",
+        2,
+        false
+      ],
+      "population": 4,
+      "sample": 4
+    },
+    {
+      "stratum": [
+        "gsm8k",
+        "V1_only",
+        0,
+        false
+      ],
+      "population": 4,
+      "sample": 4
+    },
+    {
+      "stratum": [
+        "gsm8k",
+        "V1_only",
+        1,
+        false
+      ],
+      "population": 1,
+      "sample": 1
+    },
+    {
+      "stratum": [
+        "gsm8k",
+        "both_correct",
+        0,
+        false
+      ],
+      "population": 464,
+      "sample": 7
+    },
+    {
+      "stratum": [
+        "gsm8k",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4330,
+      "sample": 22
+    },
+    {
+      "stratum": [
+        "gsm8k",
+        "both_correct",
+        2,
+        false
+      ],
+      "population": 10,
+      "sample": 4
+    },
+    {
+      "stratum": [
+        "gsm8k",
+        "neither",
+        0,
+        false
+      ],
+      "population": 295,
+      "sample": 5
+    },
+    {
+      "stratum": [
+        "gsm8k",
+        "neither",
+        1,
+        false
+      ],
+      "population": 3772,
+      "sample": 21
+    },
+    {
+      "stratum": [
+        "gsm8k",
+        "neither",
+        2,
+        false
+      ],
+      "population": 200,
+      "sample": 4
+    },
+    {
+      "stratum": [
+        "math",
+        "V0_only",
+        0,
+        false
+      ],
+      "population": 14,
+      "sample": 4
+    },
+    {
+      "stratum": [
+        "math",
+        "V0_only",
+        1,
+        false
+      ],
+      "population": 448,
+      "sample": 7
+    },
+    {
+      "stratum": [
+        "math",
+        "V0_only",
+        2,
+        false
+      ],
+      "population": 25,
+      "sample": 4
+    },
+    {
+      "stratum": [
+        "math",
+        "V1_only",
+        0,
+        false
+      ],
+      "population": 2,
+      "sample": 2
+    },
+    {
+      "stratum": [
+        "math",
+        "both_correct",
+        0,
+        false
+      ],
+      "population": 150,
+      "sample": 4
+    },
+    {
+      "stratum": [
+        "math",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4707,
+      "sample": 23
+    },
+    {
+      "stratum": [
+        "math",
+        "both_correct",
+        2,
+        false
+      ],
+      "population": 736,
+      "sample": 9
+    },
+    {
+      "stratum": [
+        "math",
+        "both_correct",
+        2,
+        true
+      ],
+      "population": 1,
+      "sample": 1
+    },
+    {
+      "stratum": [
+        "math",
+        "neither",
+        0,
+        false
+      ],
+      "population": 90,
+      "sample": 4
+    },
+    {
+      "stratum": [
+        "math",
+        "neither",
+        1,
+        false
+      ],
+      "population": 2741,
+      "sample": 17
+    },
+    {
+      "stratum": [
+        "math",
+        "neither",
+        2,
+        false
+      ],
+      "population": 1684,
+      "sample": 14
+    },
+    {
+      "stratum": [
+        "math",
+        "neither",
+        2,
+        true
+      ],
+      "population": 922,
+      "sample": 10
+    }
+  ],
+  "sample": [
+    {
+      "review_id": "dadb167ff4234c776738e636",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:intermediate_algebra:19",
+        "P2",
+        "B",
+        84
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        1,
+        false
+      ],
+      "population": 2741,
+      "sample": 17,
+      "inclusion_probability": 0.006202116016052536,
+      "generated_tokens": 429,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "4e070ce0b003bea1d3c17046",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:936",
+        "P0",
+        "A",
+        61
+      ],
+      "stratum": [
+        "math",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4707,
+      "sample": 23,
+      "inclusion_probability": 0.004886339494370087,
+      "generated_tokens": 315,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "a789f783931e9b56f7390a0c",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:703",
+        "P0",
+        "B",
+        15
+      ],
+      "stratum": [
+        "gsm8k",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4330,
+      "sample": 22,
+      "inclusion_probability": 0.005080831408775982,
+      "generated_tokens": 245,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "6b43fb86da25d8c41309562e",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:467",
+        "P1",
+        "A",
+        72
+      ],
+      "stratum": [
+        "gsm8k",
+        "neither",
+        0,
+        false
+      ],
+      "population": 295,
+      "sample": 5,
+      "inclusion_probability": 0.01694915254237288,
+      "generated_tokens": 106,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "answer_missing",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "9f036a882b6be8916db40ca1",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:1094",
+        "P0",
+        "B",
+        22
+      ],
+      "stratum": [
+        "math",
+        "V0_only",
+        0,
+        false
+      ],
+      "population": 14,
+      "sample": 4,
+      "inclusion_probability": 0.2857142857142857,
+      "generated_tokens": 104,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "0fb44c0fa3c7f0908bd4e95b",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:2157",
+        "P1",
+        "A",
+        47
+      ],
+      "stratum": [
+        "gsm8k",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4330,
+      "sample": 22,
+      "inclusion_probability": 0.005080831408775982,
+      "generated_tokens": 213,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "9cee3090bf9e2d5b90664a26",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:1745",
+        "P1",
+        "B",
+        82
+      ],
+      "stratum": [
+        "gsm8k",
+        "neither",
+        1,
+        false
+      ],
+      "population": 3772,
+      "sample": 21,
+      "inclusion_probability": 0.005567338282078473,
+      "generated_tokens": 297,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "answer_unparseable",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "45d1c571b4bf2ac32c93338f",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:3741",
+        "P0",
+        "B",
+        79
+      ],
+      "stratum": [
+        "gsm8k",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4330,
+      "sample": 22,
+      "inclusion_probability": 0.005080831408775982,
+      "generated_tokens": 388,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "f5a30d3bf3f8e3684258330b",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:1745",
+        "P1",
+        "B",
+        32
+      ],
+      "stratum": [
+        "gsm8k",
+        "V0_only",
+        2,
+        false
+      ],
+      "population": 4,
+      "sample": 4,
+      "inclusion_probability": 1.0,
+      "generated_tokens": 636,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "067071ad3e723ca4ae5fca86",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:1065",
+        "P0",
+        "A",
+        71
+      ],
+      "stratum": [
+        "math",
+        "V0_only",
+        2,
+        false
+      ],
+      "population": 25,
+      "sample": 4,
+      "inclusion_probability": 0.16,
+      "generated_tokens": 722,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_unparseable"
+      }
+    },
+    {
+      "review_id": "039a239fe303a6803130038f",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:intermediate_algebra:37",
+        "P2",
+        "B",
+        26
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        2,
+        true
+      ],
+      "population": 922,
+      "sample": 10,
+      "inclusion_probability": 0.010845986984815618,
+      "generated_tokens": 1024,
+      "finish_reason": "length",
+      "verifier_status": {
+        "V0": "answer_missing",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "a57acc62d6c6c524217db5eb",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:1065",
+        "P2",
+        "B",
+        69
+      ],
+      "stratum": [
+        "math",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4707,
+      "sample": 23,
+      "inclusion_probability": 0.004886339494370087,
+      "generated_tokens": 421,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "7b142ef70e97089656f096d4",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:210",
+        "P1",
+        "B",
+        116
+      ],
+      "stratum": [
+        "gsm8k",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4330,
+      "sample": 22,
+      "inclusion_probability": 0.005080831408775982,
+      "generated_tokens": 186,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "7ae90c0dea3e76c659dda9fa",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:1379",
+        "P1",
+        "A",
+        77
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        1,
+        false
+      ],
+      "population": 2741,
+      "sample": 17,
+      "inclusion_probability": 0.006202116016052536,
+      "generated_tokens": 240,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "588d831beb376acfcbfe9e0e",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:number_theory:309",
+        "P2",
+        "B",
+        48
+      ],
+      "stratum": [
+        "math",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4707,
+      "sample": 23,
+      "inclusion_probability": 0.004886339494370087,
+      "generated_tokens": 177,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "901df71911f9fcf142ac3678",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:intermediate_algebra:19",
+        "P1",
+        "B",
+        2
+      ],
+      "stratum": [
+        "math",
+        "both_correct",
+        2,
+        true
+      ],
+      "population": 1,
+      "sample": 1,
+      "inclusion_probability": 1.0,
+      "generated_tokens": 1024,
+      "finish_reason": "length",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "c8aeb2486aac9adf243e2d7b",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:1065",
+        "P1",
+        "B",
+        102
+      ],
+      "stratum": [
+        "math",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4707,
+      "sample": 23,
+      "inclusion_probability": 0.004886339494370087,
+      "generated_tokens": 507,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "6f745f6fe7f7df701cad1be8",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:1991",
+        "P2",
+        "B",
+        20
+      ],
+      "stratum": [
+        "gsm8k",
+        "neither",
+        1,
+        false
+      ],
+      "population": 3772,
+      "sample": 21,
+      "inclusion_probability": 0.005567338282078473,
+      "generated_tokens": 448,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "8e3fd4d35cee527595b23b52",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:intermediate_algebra:19",
+        "P1",
+        "A",
+        109
+      ],
+      "stratum": [
+        "math",
+        "both_correct",
+        2,
+        false
+      ],
+      "population": 736,
+      "sample": 9,
+      "inclusion_probability": 0.012228260869565218,
+      "generated_tokens": 519,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "2a3f3ef31c70ed997e3d71be",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:3671",
+        "P1",
+        "B",
+        58
+      ],
+      "stratum": [
+        "gsm8k",
+        "V0_only",
+        1,
+        false
+      ],
+      "population": 2075,
+      "sample": 15,
+      "inclusion_probability": 0.007228915662650603,
+      "generated_tokens": 334,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "e0a352abae55366112adf5ce",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:7092",
+        "P2",
+        "B",
+        57
+      ],
+      "stratum": [
+        "gsm8k",
+        "neither",
+        1,
+        false
+      ],
+      "population": 3772,
+      "sample": 21,
+      "inclusion_probability": 0.005567338282078473,
+      "generated_tokens": 239,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "answer_missing",
+        "V1": "answer_unparseable"
+      }
+    },
+    {
+      "review_id": "1033bfc9e4aacc5abeca9d4f",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:3741",
+        "P0",
+        "B",
+        107
+      ],
+      "stratum": [
+        "gsm8k",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4330,
+      "sample": 22,
+      "inclusion_probability": 0.005080831408775982,
+      "generated_tokens": 304,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "ce15bca8a5e3e578e7f8c508",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:164",
+        "P1",
+        "B",
+        10
+      ],
+      "stratum": [
+        "gsm8k",
+        "both_correct",
+        0,
+        false
+      ],
+      "population": 464,
+      "sample": 7,
+      "inclusion_probability": 0.015086206896551725,
+      "generated_tokens": 125,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "afa77d597d4ac6d9b06405f5",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:6252",
+        "P0",
+        "B",
+        12
+      ],
+      "stratum": [
+        "gsm8k",
+        "neither",
+        1,
+        false
+      ],
+      "population": 3772,
+      "sample": 21,
+      "inclusion_probability": 0.005567338282078473,
+      "generated_tokens": 269,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "answer_missing",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "25b6e104e160a073c2839379",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:intermediate_algebra:37",
+        "P2",
+        "A",
+        76
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        2,
+        false
+      ],
+      "population": 1684,
+      "sample": 14,
+      "inclusion_probability": 0.00831353919239905,
+      "generated_tokens": 960,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "dc97f3d1f61ba64a8cfff683",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:1745",
+        "P1",
+        "A",
+        57
+      ],
+      "stratum": [
+        "gsm8k",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4330,
+      "sample": 22,
+      "inclusion_probability": 0.005080831408775982,
+      "generated_tokens": 266,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "8716e1e8f69524234b793172",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:3741",
+        "P0",
+        "A",
+        28
+      ],
+      "stratum": [
+        "gsm8k",
+        "V0_only",
+        1,
+        false
+      ],
+      "population": 2075,
+      "sample": 15,
+      "inclusion_probability": 0.007228915662650603,
+      "generated_tokens": 445,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "64896fedffe74f5ab48bc7ac",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:467",
+        "P2",
+        "B",
+        89
+      ],
+      "stratum": [
+        "gsm8k",
+        "V0_only",
+        0,
+        false
+      ],
+      "population": 365,
+      "sample": 6,
+      "inclusion_probability": 0.01643835616438356,
+      "generated_tokens": 120,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "ad537848217737f2cd17de63",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:1094",
+        "P1",
+        "B",
+        101
+      ],
+      "stratum": [
+        "math",
+        "V0_only",
+        0,
+        false
+      ],
+      "population": 14,
+      "sample": 4,
+      "inclusion_probability": 0.2857142857142857,
+      "generated_tokens": 126,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "2307668f2df7ea74ce190e45",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:3190",
+        "P0",
+        "A",
+        78
+      ],
+      "stratum": [
+        "gsm8k",
+        "V1_only",
+        0,
+        false
+      ],
+      "population": 4,
+      "sample": 4,
+      "inclusion_probability": 1.0,
+      "generated_tokens": 122,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "answer_missing",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "26070bf93b2180e01f807a42",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:1745",
+        "P2",
+        "B",
+        27
+      ],
+      "stratum": [
+        "gsm8k",
+        "neither",
+        1,
+        false
+      ],
+      "population": 3772,
+      "sample": 21,
+      "inclusion_probability": 0.005567338282078473,
+      "generated_tokens": 212,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "answer_missing",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "be0b64fcee7b7b16395b12cc",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:intermediate_algebra:19",
+        "P0",
+        "A",
+        110
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        2,
+        true
+      ],
+      "population": 922,
+      "sample": 10,
+      "inclusion_probability": 0.010845986984815618,
+      "generated_tokens": 1024,
+      "finish_reason": "length",
+      "verifier_status": {
+        "V0": "answer_missing",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "980e310b03395866d434f48f",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:1094",
+        "P0",
+        "A",
+        37
+      ],
+      "stratum": [
+        "math",
+        "both_correct",
+        0,
+        false
+      ],
+      "population": 150,
+      "sample": 4,
+      "inclusion_probability": 0.02666666666666667,
+      "generated_tokens": 82,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "70ce25e2c1472fbcdc2f25ad",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:intermediate_algebra:37",
+        "P1",
+        "A",
+        82
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        2,
+        true
+      ],
+      "population": 922,
+      "sample": 10,
+      "inclusion_probability": 0.010845986984815618,
+      "generated_tokens": 1024,
+      "finish_reason": "length",
+      "verifier_status": {
+        "V0": "answer_missing",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "09a3669a80b0723b29d32825",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:164",
+        "P2",
+        "A",
+        126
+      ],
+      "stratum": [
+        "gsm8k",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4330,
+      "sample": 22,
+      "inclusion_probability": 0.005080831408775982,
+      "generated_tokens": 198,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "4bf1696d002d5cb4d05ca179",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:1991",
+        "P1",
+        "B",
+        53
+      ],
+      "stratum": [
+        "gsm8k",
+        "neither",
+        1,
+        false
+      ],
+      "population": 3772,
+      "sample": 21,
+      "inclusion_probability": 0.005567338282078473,
+      "generated_tokens": 377,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "364748a0192ee72041a12251",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:1065",
+        "P1",
+        "A",
+        79
+      ],
+      "stratum": [
+        "math",
+        "both_correct",
+        2,
+        false
+      ],
+      "population": 736,
+      "sample": 9,
+      "inclusion_probability": 0.012228260869565218,
+      "generated_tokens": 567,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "04a037546c9212cc52a65ce7",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:3190",
+        "P0",
+        "B",
+        30
+      ],
+      "stratum": [
+        "gsm8k",
+        "V1_only",
+        0,
+        false
+      ],
+      "population": 4,
+      "sample": 4,
+      "inclusion_probability": 1.0,
+      "generated_tokens": 79,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "answer_missing",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "52d075640a92ed63e778b7a5",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:6068",
+        "P0",
+        "A",
+        77
+      ],
+      "stratum": [
+        "gsm8k",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4330,
+      "sample": 22,
+      "inclusion_probability": 0.005080831408775982,
+      "generated_tokens": 295,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "af18f71e91c518f2e851c1fa",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:164",
+        "P0",
+        "B",
+        28
+      ],
+      "stratum": [
+        "gsm8k",
+        "neither",
+        0,
+        false
+      ],
+      "population": 295,
+      "sample": 5,
+      "inclusion_probability": 0.01694915254237288,
+      "generated_tokens": 116,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "answer_missing",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "2c6584edde297b258635ee2c",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:geometry:351",
+        "P0",
+        "B",
+        122
+      ],
+      "stratum": [
+        "math",
+        "V0_only",
+        1,
+        false
+      ],
+      "population": 448,
+      "sample": 7,
+      "inclusion_probability": 0.015625,
+      "generated_tokens": 400,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "ee6fb12e1d4083e3578bcb82",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:1094",
+        "P0",
+        "B",
+        8
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        0,
+        false
+      ],
+      "population": 90,
+      "sample": 4,
+      "inclusion_probability": 0.044444444444444446,
+      "generated_tokens": 81,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "answer_missing",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "4a180e3e40966590081af818",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:6252",
+        "P1",
+        "B",
+        66
+      ],
+      "stratum": [
+        "gsm8k",
+        "neither",
+        2,
+        false
+      ],
+      "population": 200,
+      "sample": 4,
+      "inclusion_probability": 0.02,
+      "generated_tokens": 559,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "d854f1aba79a430758a3e87a",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:1094",
+        "P0",
+        "A",
+        49
+      ],
+      "stratum": [
+        "math",
+        "V0_only",
+        1,
+        false
+      ],
+      "population": 448,
+      "sample": 7,
+      "inclusion_probability": 0.015625,
+      "generated_tokens": 220,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "4d29a2debd16bd9d7a4119e5",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:1745",
+        "P2",
+        "A",
+        34
+      ],
+      "stratum": [
+        "gsm8k",
+        "V0_only",
+        1,
+        false
+      ],
+      "population": 2075,
+      "sample": 15,
+      "inclusion_probability": 0.007228915662650603,
+      "generated_tokens": 340,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "70108854c951285386cdbd6b",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:467",
+        "P2",
+        "B",
+        3
+      ],
+      "stratum": [
+        "gsm8k",
+        "V0_only",
+        0,
+        false
+      ],
+      "population": 365,
+      "sample": 6,
+      "inclusion_probability": 0.01643835616438356,
+      "generated_tokens": 112,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "8a5b1b4c6693ef15144a5ce2",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:164",
+        "P1",
+        "B",
+        90
+      ],
+      "stratum": [
+        "gsm8k",
+        "both_correct",
+        0,
+        false
+      ],
+      "population": 464,
+      "sample": 7,
+      "inclusion_probability": 0.015086206896551725,
+      "generated_tokens": 121,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "6d47ab615dbc9a8e386ef67c",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:intermediate_algebra:19",
+        "P1",
+        "A",
+        17
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        2,
+        false
+      ],
+      "population": 1684,
+      "sample": 14,
+      "inclusion_probability": 0.00831353919239905,
+      "generated_tokens": 998,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "5fdbf8b848a62442de89a0a1",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:1094",
+        "P0",
+        "B",
+        108
+      ],
+      "stratum": [
+        "math",
+        "V0_only",
+        0,
+        false
+      ],
+      "population": 14,
+      "sample": 4,
+      "inclusion_probability": 0.2857142857142857,
+      "generated_tokens": 66,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "b29ee9153e428ee343d15460",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:7092",
+        "P2",
+        "A",
+        103
+      ],
+      "stratum": [
+        "gsm8k",
+        "V0_only",
+        1,
+        false
+      ],
+      "population": 2075,
+      "sample": 15,
+      "inclusion_probability": 0.007228915662650603,
+      "generated_tokens": 178,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "6e16753a99e854233b63a0a0",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:1065",
+        "P0",
+        "B",
+        31
+      ],
+      "stratum": [
+        "math",
+        "both_correct",
+        2,
+        false
+      ],
+      "population": 736,
+      "sample": 9,
+      "inclusion_probability": 0.012228260869565218,
+      "generated_tokens": 663,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "9b3eca87ec26e5ad42c8f43f",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:6068",
+        "P0",
+        "A",
+        87
+      ],
+      "stratum": [
+        "gsm8k",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4330,
+      "sample": 22,
+      "inclusion_probability": 0.005080831408775982,
+      "generated_tokens": 302,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "d5f53c812dcbc34e2bb187a1",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:2495",
+        "P2",
+        "B",
+        48
+      ],
+      "stratum": [
+        "gsm8k",
+        "V0_only",
+        1,
+        false
+      ],
+      "population": 2075,
+      "sample": 15,
+      "inclusion_probability": 0.007228915662650603,
+      "generated_tokens": 212,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "6d64e036fc917c603217fe9f",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:467",
+        "P1",
+        "A",
+        101
+      ],
+      "stratum": [
+        "gsm8k",
+        "V0_only",
+        0,
+        false
+      ],
+      "population": 365,
+      "sample": 6,
+      "inclusion_probability": 0.01643835616438356,
+      "generated_tokens": 108,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "9c2d40c1eb31f781fc258946",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:number_theory:309",
+        "P0",
+        "A",
+        43
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        1,
+        false
+      ],
+      "population": 2741,
+      "sample": 17,
+      "inclusion_probability": 0.006202116016052536,
+      "generated_tokens": 221,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "e401c7a9e0c4ff9e828dab78",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:3671",
+        "P0",
+        "B",
+        55
+      ],
+      "stratum": [
+        "gsm8k",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4330,
+      "sample": 22,
+      "inclusion_probability": 0.005080831408775982,
+      "generated_tokens": 288,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "e7eec1404d2ac0b0e7d80393",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:3671",
+        "P0",
+        "A",
+        63
+      ],
+      "stratum": [
+        "gsm8k",
+        "V1_only",
+        0,
+        false
+      ],
+      "population": 4,
+      "sample": 4,
+      "inclusion_probability": 1.0,
+      "generated_tokens": 77,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "answer_missing",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "61144d0821cae24910604070",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:intermediate_algebra:37",
+        "P1",
+        "B",
+        49
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        2,
+        true
+      ],
+      "population": 922,
+      "sample": 10,
+      "inclusion_probability": 0.010845986984815618,
+      "generated_tokens": 1024,
+      "finish_reason": "length",
+      "verifier_status": {
+        "V0": "answer_missing",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "7862b8b220f1aa01974bcd27",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:intermediate_algebra:19",
+        "P1",
+        "A",
+        24
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        2,
+        false
+      ],
+      "population": 1684,
+      "sample": 14,
+      "inclusion_probability": 0.00831353919239905,
+      "generated_tokens": 579,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "4f9486486a572b7980a16899",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:703",
+        "P2",
+        "A",
+        8
+      ],
+      "stratum": [
+        "gsm8k",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4330,
+      "sample": 22,
+      "inclusion_probability": 0.005080831408775982,
+      "generated_tokens": 155,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "294b702fc233a81ee84e5e93",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:number_theory:309",
+        "P0",
+        "B",
+        125
+      ],
+      "stratum": [
+        "math",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4707,
+      "sample": 23,
+      "inclusion_probability": 0.004886339494370087,
+      "generated_tokens": 245,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "5be390b39c5357cd44250522",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:number_theory:463",
+        "P2",
+        "B",
+        121
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        2,
+        true
+      ],
+      "population": 922,
+      "sample": 10,
+      "inclusion_probability": 0.010845986984815618,
+      "generated_tokens": 1024,
+      "finish_reason": "length",
+      "verifier_status": {
+        "V0": "answer_missing",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "1a1f94591d3c8d53d7aa0719",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:6252",
+        "P1",
+        "B",
+        96
+      ],
+      "stratum": [
+        "gsm8k",
+        "V0_only",
+        2,
+        false
+      ],
+      "population": 4,
+      "sample": 4,
+      "inclusion_probability": 1.0,
+      "generated_tokens": 564,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "f16589b8476bca838b6c7eeb",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:3671",
+        "P0",
+        "A",
+        45
+      ],
+      "stratum": [
+        "gsm8k",
+        "V0_only",
+        1,
+        false
+      ],
+      "population": 2075,
+      "sample": 15,
+      "inclusion_probability": 0.007228915662650603,
+      "generated_tokens": 346,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "a1a6d1165b04e413637cb865",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:1094",
+        "P0",
+        "A",
+        28
+      ],
+      "stratum": [
+        "math",
+        "both_correct",
+        0,
+        false
+      ],
+      "population": 150,
+      "sample": 4,
+      "inclusion_probability": 0.02666666666666667,
+      "generated_tokens": 126,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "a1c9c10d486e9a492702a1fb",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:703",
+        "P2",
+        "A",
+        49
+      ],
+      "stratum": [
+        "gsm8k",
+        "both_correct",
+        0,
+        false
+      ],
+      "population": 464,
+      "sample": 7,
+      "inclusion_probability": 0.015086206896551725,
+      "generated_tokens": 103,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "e70fc177e08d1bf7042b361b",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:number_theory:309",
+        "P2",
+        "A",
+        1
+      ],
+      "stratum": [
+        "math",
+        "V0_only",
+        1,
+        false
+      ],
+      "population": 448,
+      "sample": 7,
+      "inclusion_probability": 0.015625,
+      "generated_tokens": 396,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "cf02f2c178def3c530430541",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:geometry:351",
+        "P0",
+        "A",
+        41
+      ],
+      "stratum": [
+        "math",
+        "V0_only",
+        1,
+        false
+      ],
+      "population": 448,
+      "sample": 7,
+      "inclusion_probability": 0.015625,
+      "generated_tokens": 368,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "d95b996f00aaa3566cd073a8",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:number_theory:463",
+        "P0",
+        "A",
+        56
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        2,
+        false
+      ],
+      "population": 1684,
+      "sample": 14,
+      "inclusion_probability": 0.00831353919239905,
+      "generated_tokens": 523,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "37acac712715c9e6974e4261",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:5454",
+        "P0",
+        "B",
+        81
+      ],
+      "stratum": [
+        "gsm8k",
+        "V0_only",
+        1,
+        false
+      ],
+      "population": 2075,
+      "sample": 15,
+      "inclusion_probability": 0.007228915662650603,
+      "generated_tokens": 192,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "2793c68da34f51d0fab29df0",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:1094",
+        "P2",
+        "A",
+        10
+      ],
+      "stratum": [
+        "math",
+        "V0_only",
+        1,
+        false
+      ],
+      "population": 448,
+      "sample": 7,
+      "inclusion_probability": 0.015625,
+      "generated_tokens": 170,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_unparseable"
+      }
+    },
+    {
+      "review_id": "75368c3e9abe8649154870be",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:936",
+        "P1",
+        "A",
+        29
+      ],
+      "stratum": [
+        "math",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4707,
+      "sample": 23,
+      "inclusion_probability": 0.004886339494370087,
+      "generated_tokens": 377,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "5fbb7d232f92d07ebbfc77ca",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:1172",
+        "P2",
+        "B",
+        1
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        1,
+        false
+      ],
+      "population": 2741,
+      "sample": 17,
+      "inclusion_probability": 0.006202116016052536,
+      "generated_tokens": 295,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "99858fdae07e99190ae54c2e",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:1172",
+        "P1",
+        "A",
+        26
+      ],
+      "stratum": [
+        "math",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4707,
+      "sample": 23,
+      "inclusion_probability": 0.004886339494370087,
+      "generated_tokens": 381,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "4705381b6f717432468b307b",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:549",
+        "P0",
+        "B",
+        104
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        1,
+        false
+      ],
+      "population": 2741,
+      "sample": 17,
+      "inclusion_probability": 0.006202116016052536,
+      "generated_tokens": 249,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "25efce1582aa2e2102a950ef",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:1094",
+        "P2",
+        "B",
+        108
+      ],
+      "stratum": [
+        "math",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4707,
+      "sample": 23,
+      "inclusion_probability": 0.004886339494370087,
+      "generated_tokens": 153,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "d27fdbc2b2d582bf015b4f55",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:prealgebra:382",
+        "P0",
+        "A",
+        44
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        1,
+        false
+      ],
+      "population": 2741,
+      "sample": 17,
+      "inclusion_probability": 0.006202116016052536,
+      "generated_tokens": 249,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "eb9fdd3e6278778662a7ade6",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:703",
+        "P0",
+        "A",
+        95
+      ],
+      "stratum": [
+        "gsm8k",
+        "neither",
+        0,
+        false
+      ],
+      "population": 295,
+      "sample": 5,
+      "inclusion_probability": 0.01694915254237288,
+      "generated_tokens": 122,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "answer_unparseable",
+        "V1": "answer_unparseable"
+      }
+    },
+    {
+      "review_id": "951dac0e2679f5a5424e33c5",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:1991",
+        "P2",
+        "B",
+        23
+      ],
+      "stratum": [
+        "gsm8k",
+        "neither",
+        1,
+        false
+      ],
+      "population": 3772,
+      "sample": 21,
+      "inclusion_probability": 0.005567338282078473,
+      "generated_tokens": 442,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "7a40b28cfbfac24837cd4d21",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:1991",
+        "P1",
+        "A",
+        2
+      ],
+      "stratum": [
+        "gsm8k",
+        "neither",
+        1,
+        false
+      ],
+      "population": 3772,
+      "sample": 21,
+      "inclusion_probability": 0.005567338282078473,
+      "generated_tokens": 398,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "793933d89350bc576dd565d1",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:1745",
+        "P1",
+        "B",
+        121
+      ],
+      "stratum": [
+        "gsm8k",
+        "V0_only",
+        1,
+        false
+      ],
+      "population": 2075,
+      "sample": 15,
+      "inclusion_probability": 0.007228915662650603,
+      "generated_tokens": 316,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "09e99c8af9204fc8d1e0dac5",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:number_theory:463",
+        "P0",
+        "B",
+        96
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        1,
+        false
+      ],
+      "population": 2741,
+      "sample": 17,
+      "inclusion_probability": 0.006202116016052536,
+      "generated_tokens": 379,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "73daf7279840ce5335f567d6",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:703",
+        "P1",
+        "A",
+        59
+      ],
+      "stratum": [
+        "gsm8k",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4330,
+      "sample": 22,
+      "inclusion_probability": 0.005080831408775982,
+      "generated_tokens": 131,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "315ee488fd5161e820b35542",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:intermediate_algebra:990",
+        "P0",
+        "A",
+        47
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        2,
+        false
+      ],
+      "population": 1684,
+      "sample": 14,
+      "inclusion_probability": 0.00831353919239905,
+      "generated_tokens": 928,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "c0d5b8d64342e1241ccdbf19",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:549",
+        "P0",
+        "A",
+        37
+      ],
+      "stratum": [
+        "math",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4707,
+      "sample": 23,
+      "inclusion_probability": 0.004886339494370087,
+      "generated_tokens": 184,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "0b1b074ae2b578456fd39475",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:467",
+        "P2",
+        "B",
+        104
+      ],
+      "stratum": [
+        "gsm8k",
+        "both_correct",
+        0,
+        false
+      ],
+      "population": 464,
+      "sample": 7,
+      "inclusion_probability": 0.015086206896551725,
+      "generated_tokens": 121,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "e4e93b9af97bd3055d8e66e5",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:3671",
+        "P0",
+        "B",
+        76
+      ],
+      "stratum": [
+        "gsm8k",
+        "V1_only",
+        0,
+        false
+      ],
+      "population": 4,
+      "sample": 4,
+      "inclusion_probability": 1.0,
+      "generated_tokens": 118,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "answer_missing",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "83b9eadb890b848e3adc9015",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:1991",
+        "P2",
+        "B",
+        12
+      ],
+      "stratum": [
+        "gsm8k",
+        "neither",
+        1,
+        false
+      ],
+      "population": 3772,
+      "sample": 21,
+      "inclusion_probability": 0.005567338282078473,
+      "generated_tokens": 329,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "88da73ecae4f695b50dbbad2",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:210",
+        "P0",
+        "B",
+        7
+      ],
+      "stratum": [
+        "gsm8k",
+        "both_correct",
+        2,
+        false
+      ],
+      "population": 10,
+      "sample": 4,
+      "inclusion_probability": 0.4,
+      "generated_tokens": 541,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "29f3eff6404d057a85887dcb",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:prealgebra:382",
+        "P1",
+        "B",
+        127
+      ],
+      "stratum": [
+        "math",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4707,
+      "sample": 23,
+      "inclusion_probability": 0.004886339494370087,
+      "generated_tokens": 283,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "c03d8e1c33fd3a70b9c7298c",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:3671",
+        "P1",
+        "A",
+        2
+      ],
+      "stratum": [
+        "gsm8k",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4330,
+      "sample": 22,
+      "inclusion_probability": 0.005080831408775982,
+      "generated_tokens": 255,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "74da63750b0ef947ef144af2",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:2157",
+        "P2",
+        "A",
+        95
+      ],
+      "stratum": [
+        "gsm8k",
+        "neither",
+        1,
+        false
+      ],
+      "population": 3772,
+      "sample": 21,
+      "inclusion_probability": 0.005567338282078473,
+      "generated_tokens": 156,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "55e7df32d068dfba263b698b",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:1094",
+        "P0",
+        "B",
+        121
+      ],
+      "stratum": [
+        "math",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4707,
+      "sample": 23,
+      "inclusion_probability": 0.004886339494370087,
+      "generated_tokens": 266,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "4d0d25de0c51501b00bf05e2",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:164",
+        "P2",
+        "B",
+        126
+      ],
+      "stratum": [
+        "gsm8k",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4330,
+      "sample": 22,
+      "inclusion_probability": 0.005080831408775982,
+      "generated_tokens": 237,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "7d286279986251e5ae8330ac",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:1094",
+        "P0",
+        "A",
+        40
+      ],
+      "stratum": [
+        "math",
+        "both_correct",
+        0,
+        false
+      ],
+      "population": 150,
+      "sample": 4,
+      "inclusion_probability": 0.02666666666666667,
+      "generated_tokens": 88,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "baa816337a3716d4a30d3464",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:3190",
+        "P0",
+        "A",
+        94
+      ],
+      "stratum": [
+        "gsm8k",
+        "V0_only",
+        1,
+        false
+      ],
+      "population": 2075,
+      "sample": 15,
+      "inclusion_probability": 0.007228915662650603,
+      "generated_tokens": 297,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "b59179a85116dd86c965fe9b",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:intermediate_algebra:990",
+        "P0",
+        "A",
+        90
+      ],
+      "stratum": [
+        "math",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4707,
+      "sample": 23,
+      "inclusion_probability": 0.004886339494370087,
+      "generated_tokens": 481,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "8bf43b3dccbbdb5ab306f6ba",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:6068",
+        "P1",
+        "B",
+        64
+      ],
+      "stratum": [
+        "gsm8k",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4330,
+      "sample": 22,
+      "inclusion_probability": 0.005080831408775982,
+      "generated_tokens": 287,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "f73e74baba14a8cca81f3f18",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:467",
+        "P1",
+        "A",
+        12
+      ],
+      "stratum": [
+        "gsm8k",
+        "V0_only",
+        1,
+        false
+      ],
+      "population": 2075,
+      "sample": 15,
+      "inclusion_probability": 0.007228915662650603,
+      "generated_tokens": 143,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "20debd6e45629e3a9aece57b",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:1094",
+        "P0",
+        "A",
+        89
+      ],
+      "stratum": [
+        "math",
+        "V1_only",
+        0,
+        false
+      ],
+      "population": 2,
+      "sample": 2,
+      "inclusion_probability": 1.0,
+      "generated_tokens": 118,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "answer_missing",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "8cacb5f3a1fb7a2fcffde66a",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:intermediate_algebra:19",
+        "P2",
+        "B",
+        65
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        2,
+        false
+      ],
+      "population": 1684,
+      "sample": 14,
+      "inclusion_probability": 0.00831353919239905,
+      "generated_tokens": 702,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "5ec07dcd3ae8c54e0c50c0c6",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:5454",
+        "P0",
+        "B",
+        52
+      ],
+      "stratum": [
+        "gsm8k",
+        "neither",
+        1,
+        false
+      ],
+      "population": 3772,
+      "sample": 21,
+      "inclusion_probability": 0.005567338282078473,
+      "generated_tokens": 132,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "answer_missing",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "2ac429d8250a522109b93e63",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:3671",
+        "P2",
+        "B",
+        47
+      ],
+      "stratum": [
+        "gsm8k",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4330,
+      "sample": 22,
+      "inclusion_probability": 0.005080831408775982,
+      "generated_tokens": 225,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "587e9ed968ca5e2623694814",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:1065",
+        "P0",
+        "B",
+        4
+      ],
+      "stratum": [
+        "math",
+        "both_correct",
+        2,
+        false
+      ],
+      "population": 736,
+      "sample": 9,
+      "inclusion_probability": 0.012228260869565218,
+      "generated_tokens": 631,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "748c89e1325eed8504bbd7ce",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:467",
+        "P2",
+        "B",
+        75
+      ],
+      "stratum": [
+        "gsm8k",
+        "V0_only",
+        0,
+        false
+      ],
+      "population": 365,
+      "sample": 6,
+      "inclusion_probability": 0.01643835616438356,
+      "generated_tokens": 116,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "2ee0fe3c976c531fb993644f",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:1094",
+        "P0",
+        "A",
+        71
+      ],
+      "stratum": [
+        "math",
+        "V1_only",
+        0,
+        false
+      ],
+      "population": 2,
+      "sample": 2,
+      "inclusion_probability": 1.0,
+      "generated_tokens": 123,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "answer_missing",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "27fe16e14cba238afb5a0784",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:1065",
+        "P1",
+        "B",
+        1
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        1,
+        false
+      ],
+      "population": 2741,
+      "sample": 17,
+      "inclusion_probability": 0.006202116016052536,
+      "generated_tokens": 281,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "6819bf46ca80fc58c0eba997",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:1991",
+        "P2",
+        "B",
+        90
+      ],
+      "stratum": [
+        "gsm8k",
+        "neither",
+        2,
+        false
+      ],
+      "population": 200,
+      "sample": 4,
+      "inclusion_probability": 0.02,
+      "generated_tokens": 532,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "0d9d8ded3af5189aad03db89",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:703",
+        "P2",
+        "A",
+        59
+      ],
+      "stratum": [
+        "gsm8k",
+        "both_correct",
+        0,
+        false
+      ],
+      "population": 464,
+      "sample": 7,
+      "inclusion_probability": 0.015086206896551725,
+      "generated_tokens": 122,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "816192f6a8b269f2bcdfb00b",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:164",
+        "P2",
+        "B",
+        23
+      ],
+      "stratum": [
+        "gsm8k",
+        "neither",
+        1,
+        false
+      ],
+      "population": 3772,
+      "sample": 21,
+      "inclusion_probability": 0.005567338282078473,
+      "generated_tokens": 263,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "8fdb6cc9732be261d1ca6b78",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:prealgebra:382",
+        "P0",
+        "B",
+        127
+      ],
+      "stratum": [
+        "math",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4707,
+      "sample": 23,
+      "inclusion_probability": 0.004886339494370087,
+      "generated_tokens": 304,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "c575cee9befbe04602d36f16",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:1745",
+        "P0",
+        "A",
+        49
+      ],
+      "stratum": [
+        "gsm8k",
+        "V0_only",
+        1,
+        false
+      ],
+      "population": 2075,
+      "sample": 15,
+      "inclusion_probability": 0.007228915662650603,
+      "generated_tokens": 270,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "6dac4488489f302d0d491f23",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:7092",
+        "P0",
+        "B",
+        104
+      ],
+      "stratum": [
+        "gsm8k",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4330,
+      "sample": 22,
+      "inclusion_probability": 0.005080831408775982,
+      "generated_tokens": 275,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "f96e5950ccd943da20795e6b",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:intermediate_algebra:37",
+        "P2",
+        "B",
+        49
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        2,
+        true
+      ],
+      "population": 922,
+      "sample": 10,
+      "inclusion_probability": 0.010845986984815618,
+      "generated_tokens": 1024,
+      "finish_reason": "length",
+      "verifier_status": {
+        "V0": "answer_missing",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "35444c6055d538eaa6b911aa",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:intermediate_algebra:19",
+        "P2",
+        "A",
+        84
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        2,
+        false
+      ],
+      "population": 1684,
+      "sample": 14,
+      "inclusion_probability": 0.00831353919239905,
+      "generated_tokens": 601,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "21a1de7fff3a20ed0feee86a",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:936",
+        "P0",
+        "A",
+        57
+      ],
+      "stratum": [
+        "math",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4707,
+      "sample": 23,
+      "inclusion_probability": 0.004886339494370087,
+      "generated_tokens": 424,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "0409e7a6884136a355f667f2",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:1065",
+        "P1",
+        "B",
+        40
+      ],
+      "stratum": [
+        "math",
+        "both_correct",
+        2,
+        false
+      ],
+      "population": 736,
+      "sample": 9,
+      "inclusion_probability": 0.012228260869565218,
+      "generated_tokens": 624,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "a2ef77bb8b7e8669c96e5c36",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:intermediate_algebra:19",
+        "P0",
+        "A",
+        124
+      ],
+      "stratum": [
+        "math",
+        "both_correct",
+        2,
+        false
+      ],
+      "population": 736,
+      "sample": 9,
+      "inclusion_probability": 0.012228260869565218,
+      "generated_tokens": 517,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "81320f34962680e42321af6e",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:1379",
+        "P0",
+        "B",
+        57
+      ],
+      "stratum": [
+        "math",
+        "V0_only",
+        2,
+        false
+      ],
+      "population": 25,
+      "sample": 4,
+      "inclusion_probability": 0.16,
+      "generated_tokens": 618,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "e4f9ce7ed8cf9c694b717c84",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:164",
+        "P0",
+        "A",
+        55
+      ],
+      "stratum": [
+        "gsm8k",
+        "neither",
+        1,
+        false
+      ],
+      "population": 3772,
+      "sample": 21,
+      "inclusion_probability": 0.005567338282078473,
+      "generated_tokens": 160,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "answer_missing",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "d35a0a2d471828fd85e9f476",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:precalculus:712",
+        "P0",
+        "B",
+        84
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        2,
+        false
+      ],
+      "population": 1684,
+      "sample": 14,
+      "inclusion_probability": 0.00831353919239905,
+      "generated_tokens": 695,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "5c09fa04198e9e3fb457896e",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:1172",
+        "P0",
+        "B",
+        58
+      ],
+      "stratum": [
+        "math",
+        "V0_only",
+        2,
+        false
+      ],
+      "population": 25,
+      "sample": 4,
+      "inclusion_probability": 0.16,
+      "generated_tokens": 621,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_unparseable"
+      }
+    },
+    {
+      "review_id": "6109a9eee1751af16680c653",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:precalculus:17",
+        "P0",
+        "A",
+        103
+      ],
+      "stratum": [
+        "math",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4707,
+      "sample": 23,
+      "inclusion_probability": 0.004886339494370087,
+      "generated_tokens": 344,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "1ebc01c311957698a556796c",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:intermediate_algebra:990",
+        "P1",
+        "A",
+        38
+      ],
+      "stratum": [
+        "math",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4707,
+      "sample": 23,
+      "inclusion_probability": 0.004886339494370087,
+      "generated_tokens": 359,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "43256affb3d7ef5cf4b97870",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:precalculus:712",
+        "P1",
+        "B",
+        89
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        2,
+        true
+      ],
+      "population": 922,
+      "sample": 10,
+      "inclusion_probability": 0.010845986984815618,
+      "generated_tokens": 1024,
+      "finish_reason": "length",
+      "verifier_status": {
+        "V0": "answer_missing",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "2cd18628a0d96ba2548dd085",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:precalculus:712",
+        "P1",
+        "A",
+        125
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        2,
+        false
+      ],
+      "population": 1684,
+      "sample": 14,
+      "inclusion_probability": 0.00831353919239905,
+      "generated_tokens": 908,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "b8cadc9574320b28cc5b0e1d",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:6252",
+        "P0",
+        "B",
+        96
+      ],
+      "stratum": [
+        "gsm8k",
+        "V1_only",
+        1,
+        false
+      ],
+      "population": 1,
+      "sample": 1,
+      "inclusion_probability": 1.0,
+      "generated_tokens": 176,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "answer_missing",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "4929230ee5eb105ed723375f",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:1065",
+        "P0",
+        "A",
+        39
+      ],
+      "stratum": [
+        "math",
+        "both_correct",
+        2,
+        false
+      ],
+      "population": 736,
+      "sample": 9,
+      "inclusion_probability": 0.012228260869565218,
+      "generated_tokens": 553,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "a895950aa3b04217e2d13647",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:1745",
+        "P2",
+        "B",
+        13
+      ],
+      "stratum": [
+        "gsm8k",
+        "neither",
+        1,
+        false
+      ],
+      "population": 3772,
+      "sample": 21,
+      "inclusion_probability": 0.005567338282078473,
+      "generated_tokens": 299,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "answer_unparseable",
+        "V1": "answer_unparseable"
+      }
+    },
+    {
+      "review_id": "76d4bdf4ef924d286b7afe9b",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:precalculus:712",
+        "P2",
+        "B",
+        112
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        2,
+        true
+      ],
+      "population": 922,
+      "sample": 10,
+      "inclusion_probability": 0.010845986984815618,
+      "generated_tokens": 1024,
+      "finish_reason": "length",
+      "verifier_status": {
+        "V0": "answer_missing",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "2e92a8c0f4c250b004e7ab26",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:936",
+        "P2",
+        "A",
+        39
+      ],
+      "stratum": [
+        "math",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4707,
+      "sample": 23,
+      "inclusion_probability": 0.004886339494370087,
+      "generated_tokens": 337,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "2ef07795e4cac747bea3f474",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:1094",
+        "P1",
+        "A",
+        56
+      ],
+      "stratum": [
+        "math",
+        "V0_only",
+        0,
+        false
+      ],
+      "population": 14,
+      "sample": 4,
+      "inclusion_probability": 0.2857142857142857,
+      "generated_tokens": 110,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "8537709e8223fc66e8ad8a68",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:1991",
+        "P0",
+        "B",
+        69
+      ],
+      "stratum": [
+        "gsm8k",
+        "neither",
+        1,
+        false
+      ],
+      "population": 3772,
+      "sample": 21,
+      "inclusion_probability": 0.005567338282078473,
+      "generated_tokens": 418,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "f3a726a3a9e4e39b5641a560",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:number_theory:309",
+        "P1",
+        "A",
+        64
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        0,
+        false
+      ],
+      "population": 90,
+      "sample": 4,
+      "inclusion_probability": 0.044444444444444446,
+      "generated_tokens": 84,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "615c8dd6a71d9156a21bb7ae",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:precalculus:17",
+        "P0",
+        "B",
+        67
+      ],
+      "stratum": [
+        "math",
+        "V0_only",
+        2,
+        false
+      ],
+      "population": 25,
+      "sample": 4,
+      "inclusion_probability": 0.16,
+      "generated_tokens": 544,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_unparseable"
+      }
+    },
+    {
+      "review_id": "2ca91b700e9a64c19d936796",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:549",
+        "P0",
+        "B",
+        57
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        1,
+        false
+      ],
+      "population": 2741,
+      "sample": 17,
+      "inclusion_probability": 0.006202116016052536,
+      "generated_tokens": 193,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "cc6477a80cc0d9588298a9cc",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:936",
+        "P1",
+        "B",
+        13
+      ],
+      "stratum": [
+        "math",
+        "V0_only",
+        1,
+        false
+      ],
+      "population": 448,
+      "sample": 7,
+      "inclusion_probability": 0.015625,
+      "generated_tokens": 329,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "c797590bc07962c7a55e7835",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:1379",
+        "P2",
+        "A",
+        25
+      ],
+      "stratum": [
+        "math",
+        "both_correct",
+        0,
+        false
+      ],
+      "population": 150,
+      "sample": 4,
+      "inclusion_probability": 0.02666666666666667,
+      "generated_tokens": 123,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "94b28c8405c425d84f412f10",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:intermediate_algebra:990",
+        "P0",
+        "A",
+        9
+      ],
+      "stratum": [
+        "math",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4707,
+      "sample": 23,
+      "inclusion_probability": 0.004886339494370087,
+      "generated_tokens": 297,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "e928fc0ac556e12c4393035d",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:1991",
+        "P2",
+        "A",
+        36
+      ],
+      "stratum": [
+        "gsm8k",
+        "neither",
+        1,
+        false
+      ],
+      "population": 3772,
+      "sample": 21,
+      "inclusion_probability": 0.005567338282078473,
+      "generated_tokens": 437,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "6373d7fd7cc48fa528001c80",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:6252",
+        "P0",
+        "A",
+        89
+      ],
+      "stratum": [
+        "gsm8k",
+        "both_correct",
+        2,
+        false
+      ],
+      "population": 10,
+      "sample": 4,
+      "inclusion_probability": 0.4,
+      "generated_tokens": 564,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "735cc7e1b8dbb6ceeb2c2df4",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:prealgebra:382",
+        "P2",
+        "B",
+        60
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        1,
+        false
+      ],
+      "population": 2741,
+      "sample": 17,
+      "inclusion_probability": 0.006202116016052536,
+      "generated_tokens": 228,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "ecee4352b1a8f1e8adb986b5",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:703",
+        "P1",
+        "B",
+        48
+      ],
+      "stratum": [
+        "gsm8k",
+        "both_correct",
+        0,
+        false
+      ],
+      "population": 464,
+      "sample": 7,
+      "inclusion_probability": 0.015086206896551725,
+      "generated_tokens": 122,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "f23a824ebb2b5489e617051a",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:6252",
+        "P2",
+        "B",
+        84
+      ],
+      "stratum": [
+        "gsm8k",
+        "both_correct",
+        2,
+        false
+      ],
+      "population": 10,
+      "sample": 4,
+      "inclusion_probability": 0.4,
+      "generated_tokens": 549,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "7ded745a3be5c96b3260fd26",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:549",
+        "P1",
+        "B",
+        70
+      ],
+      "stratum": [
+        "math",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4707,
+      "sample": 23,
+      "inclusion_probability": 0.004886339494370087,
+      "generated_tokens": 166,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "19395de11dcedad9a2f57088",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:2495",
+        "P2",
+        "A",
+        91
+      ],
+      "stratum": [
+        "gsm8k",
+        "V0_only",
+        1,
+        false
+      ],
+      "population": 2075,
+      "sample": 15,
+      "inclusion_probability": 0.007228915662650603,
+      "generated_tokens": 217,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "30a578c9c2bba3f03d430075",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:936",
+        "P2",
+        "A",
+        122
+      ],
+      "stratum": [
+        "math",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4707,
+      "sample": 23,
+      "inclusion_probability": 0.004886339494370087,
+      "generated_tokens": 329,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "a9d45f4a4b97ef46cf5d386a",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:prealgebra:382",
+        "P1",
+        "A",
+        118
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        1,
+        false
+      ],
+      "population": 2741,
+      "sample": 17,
+      "inclusion_probability": 0.006202116016052536,
+      "generated_tokens": 246,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "96e312a74329a9368785a2b3",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:7092",
+        "P1",
+        "A",
+        20
+      ],
+      "stratum": [
+        "gsm8k",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4330,
+      "sample": 22,
+      "inclusion_probability": 0.005080831408775982,
+      "generated_tokens": 155,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "df8486ea49d4eab797d8a3b3",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:3741",
+        "P1",
+        "B",
+        95
+      ],
+      "stratum": [
+        "gsm8k",
+        "neither",
+        1,
+        false
+      ],
+      "population": 3772,
+      "sample": 21,
+      "inclusion_probability": 0.005567338282078473,
+      "generated_tokens": 294,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "65d14d1a78704d718912a351",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:1745",
+        "P1",
+        "A",
+        110
+      ],
+      "stratum": [
+        "gsm8k",
+        "neither",
+        1,
+        false
+      ],
+      "population": 3772,
+      "sample": 21,
+      "inclusion_probability": 0.005567338282078473,
+      "generated_tokens": 369,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "answer_missing",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "e0d2259420c6513685df3940",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:6252",
+        "P1",
+        "B",
+        116
+      ],
+      "stratum": [
+        "gsm8k",
+        "neither",
+        2,
+        false
+      ],
+      "population": 200,
+      "sample": 4,
+      "inclusion_probability": 0.02,
+      "generated_tokens": 537,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "answer_missing",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "58c0aa1f8fa9b12efdab15ff",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:549",
+        "P1",
+        "A",
+        32
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        0,
+        false
+      ],
+      "population": 90,
+      "sample": 4,
+      "inclusion_probability": 0.044444444444444446,
+      "generated_tokens": 98,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "4d820390f813aa9bde34da40",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:precalculus:712",
+        "P2",
+        "B",
+        118
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        2,
+        true
+      ],
+      "population": 922,
+      "sample": 10,
+      "inclusion_probability": 0.010845986984815618,
+      "generated_tokens": 1024,
+      "finish_reason": "length",
+      "verifier_status": {
+        "V0": "answer_missing",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "e4d0de950272af030038dbc2",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:number_theory:309",
+        "P2",
+        "B",
+        4
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        1,
+        false
+      ],
+      "population": 2741,
+      "sample": 17,
+      "inclusion_probability": 0.006202116016052536,
+      "generated_tokens": 262,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "f2a54c6f53e845b3bba7fcd0",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:210",
+        "P1",
+        "B",
+        98
+      ],
+      "stratum": [
+        "gsm8k",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4330,
+      "sample": 22,
+      "inclusion_probability": 0.005080831408775982,
+      "generated_tokens": 262,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "5f7a2139e9e7c10e522893db",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:7092",
+        "P1",
+        "A",
+        25
+      ],
+      "stratum": [
+        "gsm8k",
+        "neither",
+        0,
+        false
+      ],
+      "population": 295,
+      "sample": 5,
+      "inclusion_probability": 0.01694915254237288,
+      "generated_tokens": 104,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "answer_missing",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "78822001d5fdeec7944d0f35",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:164",
+        "P1",
+        "A",
+        93
+      ],
+      "stratum": [
+        "gsm8k",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4330,
+      "sample": 22,
+      "inclusion_probability": 0.005080831408775982,
+      "generated_tokens": 133,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "9568635e7239aa2a8597ae33",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:6252",
+        "P1",
+        "B",
+        107
+      ],
+      "stratum": [
+        "gsm8k",
+        "V0_only",
+        2,
+        false
+      ],
+      "population": 4,
+      "sample": 4,
+      "inclusion_probability": 1.0,
+      "generated_tokens": 515,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "f148667317490c61a36e7fd8",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:intermediate_algebra:37",
+        "P0",
+        "A",
+        40
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        2,
+        true
+      ],
+      "population": 922,
+      "sample": 10,
+      "inclusion_probability": 0.010845986984815618,
+      "generated_tokens": 1024,
+      "finish_reason": "length",
+      "verifier_status": {
+        "V0": "answer_missing",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "0c2d044d9779029f55d78d7a",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:intermediate_algebra:990",
+        "P2",
+        "A",
+        64
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        1,
+        false
+      ],
+      "population": 2741,
+      "sample": 17,
+      "inclusion_probability": 0.006202116016052536,
+      "generated_tokens": 318,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "860c9af2d836326a991d9328",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:5454",
+        "P1",
+        "B",
+        98
+      ],
+      "stratum": [
+        "gsm8k",
+        "both_correct",
+        0,
+        false
+      ],
+      "population": 464,
+      "sample": 7,
+      "inclusion_probability": 0.015086206896551725,
+      "generated_tokens": 100,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "a05512411dc75fe50c3c698d",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:intermediate_algebra:19",
+        "P2",
+        "A",
+        17
+      ],
+      "stratum": [
+        "math",
+        "both_correct",
+        2,
+        false
+      ],
+      "population": 736,
+      "sample": 9,
+      "inclusion_probability": 0.012228260869565218,
+      "generated_tokens": 627,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "b4dfe44542efe8e297795c8a",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:1379",
+        "P0",
+        "A",
+        3
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        1,
+        false
+      ],
+      "population": 2741,
+      "sample": 17,
+      "inclusion_probability": 0.006202116016052536,
+      "generated_tokens": 490,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "d214af774618e141d4a71313",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:intermediate_algebra:19",
+        "P2",
+        "B",
+        43
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        2,
+        false
+      ],
+      "population": 1684,
+      "sample": 14,
+      "inclusion_probability": 0.00831353919239905,
+      "generated_tokens": 706,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "f0a86e63621526d3c166b405",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:3671",
+        "P0",
+        "A",
+        2
+      ],
+      "stratum": [
+        "gsm8k",
+        "both_correct",
+        2,
+        false
+      ],
+      "population": 10,
+      "sample": 4,
+      "inclusion_probability": 0.4,
+      "generated_tokens": 512,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "61c2b0da96106fd16712c725",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:1991",
+        "P0",
+        "B",
+        89
+      ],
+      "stratum": [
+        "gsm8k",
+        "neither",
+        2,
+        false
+      ],
+      "population": 200,
+      "sample": 4,
+      "inclusion_probability": 0.02,
+      "generated_tokens": 528,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "answer_missing",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "343f3a204b376a216349290c",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:precalculus:712",
+        "P1",
+        "A",
+        29
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        2,
+        false
+      ],
+      "population": 1684,
+      "sample": 14,
+      "inclusion_probability": 0.00831353919239905,
+      "generated_tokens": 916,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "answer_missing",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "6a2981156ef6365e836d2326",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:164",
+        "P0",
+        "B",
+        112
+      ],
+      "stratum": [
+        "gsm8k",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4330,
+      "sample": 22,
+      "inclusion_probability": 0.005080831408775982,
+      "generated_tokens": 278,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "e88626fe3140f71d2b1d4de7",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:210",
+        "P2",
+        "A",
+        37
+      ],
+      "stratum": [
+        "gsm8k",
+        "V0_only",
+        1,
+        false
+      ],
+      "population": 2075,
+      "sample": 15,
+      "inclusion_probability": 0.007228915662650603,
+      "generated_tokens": 402,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "1f786b96d055ba5c5814580d",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:intermediate_algebra:19",
+        "P0",
+        "B",
+        118
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        2,
+        false
+      ],
+      "population": 1684,
+      "sample": 14,
+      "inclusion_probability": 0.00831353919239905,
+      "generated_tokens": 925,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "001042efad726acf5d13a2a4",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:1745",
+        "P0",
+        "A",
+        90
+      ],
+      "stratum": [
+        "gsm8k",
+        "V0_only",
+        1,
+        false
+      ],
+      "population": 2075,
+      "sample": 15,
+      "inclusion_probability": 0.007228915662650603,
+      "generated_tokens": 296,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "c47f1123c998e8e2cbbb337f",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:1172",
+        "P0",
+        "A",
+        78
+      ],
+      "stratum": [
+        "math",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4707,
+      "sample": 23,
+      "inclusion_probability": 0.004886339494370087,
+      "generated_tokens": 368,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "a4e0de9bc8bb1ff17a01282c",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:precalculus:17",
+        "P1",
+        "B",
+        29
+      ],
+      "stratum": [
+        "math",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4707,
+      "sample": 23,
+      "inclusion_probability": 0.004886339494370087,
+      "generated_tokens": 367,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "a715795e4197e7d50926fc26",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:1172",
+        "P0",
+        "A",
+        118
+      ],
+      "stratum": [
+        "math",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4707,
+      "sample": 23,
+      "inclusion_probability": 0.004886339494370087,
+      "generated_tokens": 457,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "512fa06856a6a818ba8a0c21",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:number_theory:309",
+        "P2",
+        "B",
+        102
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        0,
+        false
+      ],
+      "population": 90,
+      "sample": 4,
+      "inclusion_probability": 0.044444444444444446,
+      "generated_tokens": 104,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "d8539413bcdc8b81c7c65ec1",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:1991",
+        "P0",
+        "A",
+        104
+      ],
+      "stratum": [
+        "gsm8k",
+        "neither",
+        1,
+        false
+      ],
+      "population": 3772,
+      "sample": 21,
+      "inclusion_probability": 0.005567338282078473,
+      "generated_tokens": 368,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "answer_missing",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "5daf94b065148a8dbf4f9a60",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:prealgebra:382",
+        "P2",
+        "B",
+        117
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        1,
+        false
+      ],
+      "population": 2741,
+      "sample": 17,
+      "inclusion_probability": 0.006202116016052536,
+      "generated_tokens": 322,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "4e3431f1bc082328b18d055e",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:467",
+        "P1",
+        "B",
+        110
+      ],
+      "stratum": [
+        "gsm8k",
+        "neither",
+        0,
+        false
+      ],
+      "population": 295,
+      "sample": 5,
+      "inclusion_probability": 0.01694915254237288,
+      "generated_tokens": 100,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "answer_missing",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "e83b780f8ebeec20694848a8",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:intermediate_algebra:19",
+        "P0",
+        "B",
+        37
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        2,
+        false
+      ],
+      "population": 1684,
+      "sample": 14,
+      "inclusion_probability": 0.00831353919239905,
+      "generated_tokens": 817,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "650efc4aedcba61c21622372",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:6252",
+        "P2",
+        "B",
+        19
+      ],
+      "stratum": [
+        "gsm8k",
+        "neither",
+        1,
+        false
+      ],
+      "population": 3772,
+      "sample": 21,
+      "inclusion_probability": 0.005567338282078473,
+      "generated_tokens": 261,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "0a9ef24a9f81bfdaeaabe87a",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:6252",
+        "P2",
+        "B",
+        34
+      ],
+      "stratum": [
+        "gsm8k",
+        "neither",
+        1,
+        false
+      ],
+      "population": 3772,
+      "sample": 21,
+      "inclusion_probability": 0.005567338282078473,
+      "generated_tokens": 277,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "88ea7c54348eb5719909cb79",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:2157",
+        "P0",
+        "A",
+        23
+      ],
+      "stratum": [
+        "gsm8k",
+        "V0_only",
+        1,
+        false
+      ],
+      "population": 2075,
+      "sample": 15,
+      "inclusion_probability": 0.007228915662650603,
+      "generated_tokens": 303,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_unparseable"
+      }
+    },
+    {
+      "review_id": "fdd155f98eba90c5288dee0c",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:intermediate_algebra:19",
+        "P2",
+        "A",
+        39
+      ],
+      "stratum": [
+        "math",
+        "both_correct",
+        2,
+        false
+      ],
+      "population": 736,
+      "sample": 9,
+      "inclusion_probability": 0.012228260869565218,
+      "generated_tokens": 789,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "90120755394695da27be8bda",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:precalculus:712",
+        "P0",
+        "A",
+        13
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        2,
+        false
+      ],
+      "population": 1684,
+      "sample": 14,
+      "inclusion_probability": 0.00831353919239905,
+      "generated_tokens": 831,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "81c2b734dfbd082a998abdb9",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:703",
+        "P2",
+        "B",
+        24
+      ],
+      "stratum": [
+        "gsm8k",
+        "V0_only",
+        0,
+        false
+      ],
+      "population": 365,
+      "sample": 6,
+      "inclusion_probability": 0.01643835616438356,
+      "generated_tokens": 126,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "0ae41301e536df4956bc107d",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:prealgebra:382",
+        "P2",
+        "A",
+        104
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        1,
+        false
+      ],
+      "population": 2741,
+      "sample": 17,
+      "inclusion_probability": 0.006202116016052536,
+      "generated_tokens": 270,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "84bf234eaa218800d854be25",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:1745",
+        "P0",
+        "A",
+        12
+      ],
+      "stratum": [
+        "gsm8k",
+        "both_correct",
+        1,
+        false
+      ],
+      "population": 4330,
+      "sample": 22,
+      "inclusion_probability": 0.005080831408775982,
+      "generated_tokens": 292,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "correct"
+      }
+    },
+    {
+      "review_id": "88e86f0e5f817e78ef21d3aa",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:algebra:549",
+        "P0",
+        "B",
+        6
+      ],
+      "stratum": [
+        "math",
+        "neither",
+        1,
+        false
+      ],
+      "population": 2741,
+      "sample": 17,
+      "inclusion_probability": 0.006202116016052536,
+      "generated_tokens": 230,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "incorrect",
+        "V1": "incorrect"
+      }
+    },
+    {
+      "review_id": "9502b1a68500568ed7aa0405",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:467",
+        "P1",
+        "A",
+        73
+      ],
+      "stratum": [
+        "gsm8k",
+        "V0_only",
+        0,
+        false
+      ],
+      "population": 365,
+      "sample": 6,
+      "inclusion_probability": 0.01643835616438356,
+      "generated_tokens": 119,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "12d8917170a052b9c5eed8bb",
+      "rollout_key": [
+        "e001-g128-001",
+        "math",
+        "math:train:geometry:351",
+        "P1",
+        "A",
+        55
+      ],
+      "stratum": [
+        "math",
+        "V0_only",
+        1,
+        false
+      ],
+      "population": 448,
+      "sample": 7,
+      "inclusion_probability": 0.015625,
+      "generated_tokens": 313,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_missing"
+      }
+    },
+    {
+      "review_id": "0dd7ba2d0827508f8159aedd",
+      "rollout_key": [
+        "e001-g128-001",
+        "gsm8k",
+        "gsm8k:train:main:7092",
+        "P2",
+        "B",
+        72
+      ],
+      "stratum": [
+        "gsm8k",
+        "V0_only",
+        2,
+        false
+      ],
+      "population": 4,
+      "sample": 4,
+      "inclusion_probability": 1.0,
+      "generated_tokens": 562,
+      "finish_reason": "eos",
+      "verifier_status": {
+        "V0": "correct",
+        "V1": "answer_missing"
+      }
+    }
+  ]
+}

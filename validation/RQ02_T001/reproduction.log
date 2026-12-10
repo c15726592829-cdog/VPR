@@ -1,0 +1,7 @@
+Synthetic cells completed: 154
+E001 rows verified: 23040, planned prefixes: 90
+CPU analysis finished in 15.81 seconds.
+numerical_results.json SHA256 b640a185b89bbcba396e12a7c1094ae4b642aa0c1decce4900dc93511277c860 matched
+finite_sample_summary.json SHA256 9cd01baee4cc452c2910640e1a5f238b30ec7494ff1d882be2b5729b5e8413ab matched
+h1_2_sensitivity.json SHA256 681529a7b9da13f6c2a4360e083f328b17af43257586a50a2990acdfabbecee5 matched
+calibration_candidate_sample.json SHA256 ed260daab2b258d1749de65ba8714a6e9a6ebef6b4bf0b96739df91b95f9afab matched

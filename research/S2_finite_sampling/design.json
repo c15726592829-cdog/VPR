@@ -1,0 +1,167 @@
+{
+  "task": "VPR-RQ02-T001",
+  "execution": "CPU_ONLY",
+  "evidence_commit": "cca4b3d4490db06f652747087695192dc728d8bb",
+  "e001_execution_commit": "a46821850058700f9bc136b5f71173c0e354567b",
+  "run_id": "e001-g128-001",
+  "sources": {
+    "rollout_audit.csv": "b8c0d03868f8144857e1a4a87d24beaed4a0c330fd23608cc03404ce8f73e15b",
+    "prefix_summary.json": "a00694dc1a1dc1da1ef949ba9aa206ff97ec050d418a12bc1ee3e8c0c179e886",
+    "scientific_results.json": "74fd9ac658002aa97c8499a0c60b6934ac229e8038d257541423b65ef704b07b"
+  },
+  "synthetic": {
+    "seed": 2026121001,
+    "repetitions": 4000,
+    "fixed_m": [
+      8,
+      32,
+      128,
+      512
+    ],
+    "g": [
+      16,
+      64,
+      128
+    ],
+    "p": [
+      0.15,
+      0.6
+    ],
+    "fixed_delta": [
+      0.01,
+      0.1,
+      0.2
+    ],
+    "random_delta": [
+      0.1,
+      0.2
+    ],
+    "confidence": 0.95,
+    "excess_margin": 0.025,
+    "distributions": [
+      {
+        "name": "two_point",
+        "cost": [
+          20,
+          70
+        ],
+        "probability": [
+          0.4,
+          0.6
+        ]
+      },
+      {
+        "name": "symmetric",
+        "cost": [
+          20,
+          40,
+          60,
+          80,
+          100
+        ],
+        "probability": [
+          0.1,
+          0.2,
+          0.4,
+          0.2,
+          0.1
+        ]
+      },
+      {
+        "name": "skewed",
+        "cost": [
+          15,
+          30,
+          70,
+          110,
+          260
+        ],
+        "probability": [
+          0.05,
+          0.15,
+          0.5,
+          0.2,
+          0.1
+        ]
+      },
+      {
+        "name": "rare_low",
+        "cost": [
+          4,
+          95,
+          120,
+          150
+        ],
+        "probability": [
+          0.01,
+          0.24,
+          0.5,
+          0.25
+        ]
+      },
+      {
+        "name": "constant",
+        "cost": [
+          75
+        ],
+        "probability": [
+          1
+        ]
+      },
+      {
+        "name": "near_saturation",
+        "cost": [
+          20,
+          60,
+          100
+        ],
+        "probability": [
+          0.8,
+          0.15,
+          0.05
+        ],
+        "fixed_extra_delta": [
+          0.22
+        ],
+        "random_extra_delta": [
+          0.22
+        ]
+      }
+    ]
+  },
+  "e001": {
+    "delta": 0.1,
+    "g": [
+      16,
+      32,
+      64,
+      128
+    ],
+    "resample_repetitions": 384,
+    "seed": 2026121002,
+    "question_bootstrap_repetitions": 2000,
+    "drift_margin": 0.025
+  },
+  "h1_2": {
+    "seed": 2026121003,
+    "bootstrap_repetitions": 1000,
+    "folds": 5,
+    "ridge": 1
+  },
+  "calibration": {
+    "seed": 2026121004,
+    "target": 192,
+    "length_upper_bounds": [
+      127,
+      511
+    ],
+    "strata": [
+      "dataset",
+      "verdict_pair",
+      "length_band",
+      "length_cap"
+    ],
+    "min_per_nonempty_stratum": 4
+  },
+  "formal_config_sha256": "5cf457d4b19e07c31826a0f02d009ef0793182f0eae6899f102c86bfb838ea3c"
+}

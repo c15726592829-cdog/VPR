@@ -1,0 +1,28 @@
+Synthetic cells completed: 154
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "<checkout>/research\S2_finite_sampling\run.py", line 59, in <module>
+    main()
+  File "<checkout>/research\S2_finite_sampling\run.py", line 42, in main
+    write_json(folder, "finite_sample_summary.json", finite, compact=True)
+  File "<checkout>/research\S2_finite_sampling\run.py", line 21, in write_json
+    json.dump(data, file, ensure_ascii=False, allow_nan=False, indent=None if compact else 2)
+  File "<python-stdlib>/json/__init__.py", line 179, in dump
+    for chunk in iterable:
+                 ^^^^^^^^
+  File "<python-stdlib>/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "<python-stdlib>/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "<python-stdlib>/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "<python-stdlib>/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  [Previous line repeated 2 more times]
+  File "<python-stdlib>/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "<python-stdlib>/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type int64 is not JSON serializable

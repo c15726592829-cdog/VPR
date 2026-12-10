@@ -1,6 +1,6 @@
 # VPR 项目状态
 
-更新于 2026-12-10。当前工作为 S1 的 [VPR-RQ01](research/S1_path_frontier/README.md)，候选算法仍为 CFVO。REV01 独立二审为 CONDITIONAL PASS，PRE01 的 ChatGPT 独立工程审核为 ENGINEERING PASS，CAL01 探索性主验证器获 CONDITIONAL APPROVAL。E001 探索性采样和分析已完成，状态为 EXECUTED_PENDING_REVIEW。S0 共用基础其余验收继续跟踪。
+更新于 2026-12-10。当前工作为 S2 的 [VPR-RQ02-T001](research/S2_finite_sampling/README.md)，候选算法仍为 CFVO。REV01 独立二审为 CONDITIONAL PASS，PRE01 的 ChatGPT 独立工程审核为 ENGINEERING PASS，CAL01 探索性主验证器获 CONDITIONAL APPROVAL。E001 探索性结果在 RQ02-T001 交接中被记录为独立审核 PASS。RQ02-T001 已获独立审核 PASS，精确枚举已归档。T002 的 CPU 研究已获授权。S0 共用基础其余验收继续跟踪。
 
 ## 数学理论与复核
 
@@ -10,7 +10,7 @@
 
 ## 科学猜想
 
-[RQ01-H1.1–H1.3](research/S1_path_frontier/HYPOTHESES.md) 已预登记，均为 EXPERIMENT_PENDING。PRE01 真实路径用于工程检查与 CAL01 测量诊断，科学猜想等待正式实验。
+[RQ01-H1.1–H1.3](research/S1_path_frontier/HYPOTHESES.md) 已预登记。E001 已取得探索性结果，确认性研究仍待设计。PRE01 真实路径用于工程检查与 CAL01 测量诊断。
 
 ## 工程、实验与论文
 
@@ -23,7 +23,8 @@
 - CAL01 的 E001 探索性验证器选择获 CONDITIONAL APPROVAL。V0 为主验证器，CAL01-V1.0 用于辅助敏感性分析，人员校准仍待完成。[审批决定](validation/RQ01_CAL01/APPROVAL_DECISION.md) · [E001 候选协议](research/S1_path_frontier/E001_PROTOCOL_CANDIDATE_v2.md)
 - LEN01 获授权在一张 H20 执行，完成 3/72 对、6/144 请求。同 seed 第 3 对在 token 186 分叉，按预登记条件停止，状态为 EXECUTED_INCOMPLETE。CPU 复核 288 条 PRE01 及 6 条 LEN01 续写的两版标签，新增共享题级 Bootstrap 的跨 G 配对分析。G128 为 E001 优先候选，G64 为资源备选，正式长度未定。[LEN01 证据](validation/RQ01_LEN01/README.md) · [E001 最终候选](experiments/LEN01/e001_final_candidate.yaml)
 - LEN01-R1 在一张 H20 完成 69 次新 T1024 生成，按全部一致原则复用三条历史 T1024，共完成 72 个父轨迹和 144 个确定性截面。T512/T1024 触顶为 14/72、0/72，两版验证器均观察到八条 MATH 终答恢复，平均增加 31.17 token。建议 E001 探索性 pilot 采用统一 1024 cap，待负责人批准。跨 G 已补齐绝对 KL 漂移和超预算统计。原 LEN01 分叉原因仍未解决。[R1 证据](validation/RQ01_LEN01_R1/REPORT.md)
-- E001 正式探索性运行 e001-g128-001 已按 G128、1024 token 冻结协议完成 23,040 次续写和 120 次参考生成。两版自动验证结果及统计制品已归档，H1.1–H1.3 仍待独立科研审核。[冻结协议](validation/RQ01_E001/APPROVED_PROTOCOL.md) · [执行与科学报告](validation/RQ01_E001/README.md)
+- E001 正式探索性运行 e001-g128-001 已按 G128、1024 token 冻结协议完成 23,040 次续写和 120 次参考生成。两版自动验证结果及统计制品已归档。RQ02-T001 交接记录了 E001 探索性审核 PASS，人工校准仍为 PENDING。[冻结协议](validation/RQ01_E001/APPROVED_PROTOCOL.md) · [执行与科学报告](validation/RQ01_E001/README.md)
+- RQ02-T001 完成影响函数、内点根及独立 A/B 漂移推导；CPU 验证 154 个合成配置，并从 23,040 条既有审计记录复算 E001。新增 H1.2 探索性分析和 192 条 E001 盲审候选。两批人工标注仍为 PENDING。[RQ02 证据](validation/RQ02_T001/README.md) · [REVIEW01](validation/RQ02_T001/REVIEW01.md)
 - 历史 EL-GRPO 实验作为历史资料，不计入 VPR 的正式实验和阶段验收。
 - 当前无正式论文计划。
 
@@ -46,6 +47,7 @@
 | S0-T03 | 建立正式实验管理规范 | 规范已建立，待结合 S0 协议审阅 |
 | S1-T01 | 复核正确性保持的理论压缩前沿 | REV01 补充边际收益与曲率，待独立二审 |
 | S1-T02 | 开展相关工作与原创性审查 | 已完成首轮定向核查，原创性边界待评审 |
-| S1-T03 | 制定并冻结 E001 实验协议 | 已冻结并完成首次执行，探索性结果待独立审核 |
+| S1-T03 | 制定并冻结 E001 实验协议 | 已冻结并完成首次执行，探索性审核 PASS |
+| RQ02-T001 | 有限样本变分估计理论与 E001 再分析 | 独立审核 PASS，人工校准 PENDING |
 
 研究顺序和阶段依赖见 [VPR 研究路线](roadmap/README.md)。
