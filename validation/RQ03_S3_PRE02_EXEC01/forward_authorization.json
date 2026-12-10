@@ -1,0 +1,19 @@
+{
+  "stage": "FORWARD",
+  "approval": "APPROVED",
+  "approval_evidence": "研究负责人在 EXEC01 资源确认中选择「批准单卡前向方案（4 小时）」",
+  "approved_window": "From start, at most four hours on one eligible shared H20",
+  "gpu_count": 1,
+  "initial_free_gib": 32,
+  "stop_free_gib": 4,
+  "allocator_gib": 24,
+  "max_seconds": 14400,
+  "approved_scope": [
+    "PRE02 Task 3 frozen forward",
+    "same-device repeatability",
+    "registered shape validation"
+  ],
+  "score_resource_envelope": "PENDING_TASK3_PASS_AND_SEPARATE_RESOURCE_CONFIRMATION",
+  "preprocessing_and_cpu_audit": "APPROVED_IN_TASK_0",
+  "base": "97ac4868c6c7b87f3d8b07c3681e899e1dbf8783"
+}
