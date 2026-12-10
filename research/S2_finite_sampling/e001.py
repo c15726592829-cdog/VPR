@@ -156,8 +156,8 @@ def observed(plan, grouped, formal, settings, label):
                     fixed_relative=gain / b["mean"] if b["mean"] else None,
                     same_relative=b["gain"] / b["mean"] if b["mean"] else None,
                     variance_ratio_drift=delta * (b["variance"] / a["variance"] - 1.) if a["variance"] else None,
-                    quality_fixed=quality(float(tb.ess_fraction[0])) and abs(drift) <= margin
-                    and tb.kl[0] <= delta + margin,
+                    quality_fixed=(quality(float(tb.ess_fraction[0])) and abs(drift) <= margin
+                                   and float(tb.kl[0]) <= delta + margin),
                     quality_independent=quality(relative_ess),
                 )
             prefixes[k] = row

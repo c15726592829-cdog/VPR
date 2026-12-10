@@ -93,3 +93,17 @@ def test_checked_in_e001_inventory_and_subsets():
         if records:
             assert [r["rollout_id"] for r in records[:16]] == list(range(16))
     assert e001.counts_and_fit([], "V0", .1)[0]["status"] == "no_success"
+
+
+def test_quality_results_round_trip_to_strict_json():
+    plan = {("math", "q", "P0"): {"constructed": True, "missing_reason": None}}
+    rows = [{"V0_correct": "True", "V0_verification_status": "correct", "generated_tokens": x}
+            for x in (12, 15, 30, 40)]
+    grouped = {("math", "q", "P0", batch): rows for batch in ("A", "B")}
+    options = {"kl_abs_tolerance": .02, "kl_relative_tolerance": .25, "min_success_per_batch": 2,
+               "min_relative_ess": .5, "min_ess": 2}
+    settings = {"g": [4], "delta": .1}
+    output, _ = e001.observed(plan, grouped, {"analysis": options}, settings, "V0")
+    result = output[4][("math", "q", "P0")]
+    assert result["quality_fixed"] is True
+    assert json.loads(json.dumps(result, allow_nan=False))["quality_fixed"] is True
