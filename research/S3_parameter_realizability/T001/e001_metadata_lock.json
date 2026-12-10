@@ -1,0 +1,32 @@
+{
+  "run": "e001-g128-001",
+  "rollouts": 23040,
+  "prefixes": 90,
+  "G": 128,
+  "locked_sha256": {
+    "rollouts": "16a19fee5c5c9b556f9b5012fa547fb0a9ea48eaff13f5a31fefc13e2cef123f",
+    "prefixes": "9a1a23e656a2e92f99f9c016efd171907cc08868772144d7bd5f9262bb02e91b"
+  },
+  "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "eos_ids": [
+    151645,
+    151643
+  ],
+  "verifiers": [
+    "V0",
+    "V1"
+  ],
+  "decode": {
+    "temperature": 1,
+    "top_p": 1,
+    "top_k": 0,
+    "do_sample": true,
+    "max_new_tokens": 1024,
+    "eos_token_ids": [
+      151645,
+      151643
+    ],
+    "pad_token_id": 151643,
+    "repetition_penalty": 1
+  }
+}

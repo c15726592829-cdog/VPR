@@ -21,3 +21,7 @@
 
 /validation/RQ02_T003/** text eol=lf
 /tests/test_rq02_t003.py text eol=lf
+
+/validation/RQ03_T001/** text eol=lf
+/research/S3_parameter_realizability/T001/** text eol=lf
+/tests/test_rq03_t001.py text eol=lf
