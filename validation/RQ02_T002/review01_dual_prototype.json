@@ -1,0 +1,27 @@
+{
+  "review_id": "VPR-RQ02-T002-REVIEW01",
+  "status": "PRELIMINARY_REVIEWER_REPORTED",
+  "reviewed_commit": "a2a7fba9365ab2283863804440adc4d703cf576b",
+  "run": "e001-g128-001",
+  "label": "V0",
+  "G": 128,
+  "delta": 0.1,
+  "alpha": 0.05,
+  "t_cap": 8,
+  "t_step": 0.1,
+  "corresponding_B_evaluable": 85,
+  "t002_clipped_DKW_B_question_gain": 5.669386,
+  "prototype_dual_inherits_prior_certificate_B_question_gain_approx": 6.27009,
+  "relative_gain_improvement_approx": 0.106,
+  "prefixes_with_larger_t": 64,
+  "B_empirical_over_budget": 0,
+  "source": {
+    "chat": "https://chatgpt.com/c/6b0cd907-1f6c-83ee-8d30-d80bfe44baab",
+    "sections": [
+      5,
+      6,
+      8
+    ],
+    "prototype_source_code": "NOT_SUPPLIED"
+  }
+}

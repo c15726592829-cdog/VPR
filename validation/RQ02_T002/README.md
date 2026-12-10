@@ -1,6 +1,6 @@
 # VPR-RQ02-T002 审核交接
 
-状态为 EXECUTED_PENDING_REVIEW。CPU 执行及设计提交为 `3fb94d050eb9c31c41d18691b1ed3b3be020eb58`。前置 T001 的固定审核提交为 `65352e8a747db2af141cb82f43399976e3fe9f49`，独立精确枚举及 PASS 已另归档至 PR #13。
+独立审核为 PASS，实际优化效用有限。[REVIEW01 与原型结果](REVIEW01.md)。CPU 执行及设计提交为 `3fb94d050eb9c31c41d18691b1ed3b3be020eb58`。前置 T001 的固定审核提交为 `65352e8a747db2af141cb82f43399976e3fe9f49`，独立精确枚举及 PASS 已另归档至 PR #13。
 
 | 审核事项 | 材料 |
 | --- | --- |
