@@ -13,7 +13,7 @@ from .runtime import Budget, ResourceStop, fingerprint, load_reference
 
 
 DESIGN_SHA = "8ce5a2a9b16eaf9a67f70f4435c50455e3588d03b2988fd312f03c525189c0e8"
-PATH_SHA = "a05d5cdd581f0d83440058d5e3e37d5f4562d941c667144c09ac"
+PATH_SHA = "a05d5cdd581f0d83440058d5e3f63624ad49e3e37d5f4562d941c667144c09ac"
 
 
 def load_design():
