@@ -1,0 +1,47 @@
+{
+  "gpu_wall_seconds": 3151.8341958522797,
+  "resource": {
+    "gpu": "NVIDIA H20-3e",
+    "physical_index": 6,
+    "driver": "595.71.05",
+    "initial_free_bytes": 142949416960,
+    "minimum_checked_free_bytes": 135210926080,
+    "total_bytes": 150111977472,
+    "peak_allocated_bytes": 7301581312,
+    "peak_reserved_bytes": 7444889600,
+    "host_peak_rss_bytes": 10169671680
+  },
+  "io": {
+    "rchar": 4075484099,
+    "wchar": 1328618,
+    "read_bytes": 6713344,
+    "write_bytes": 2826240
+  },
+  "score_timings": {
+    "VJP": {
+      "count": 624,
+      "seconds_sum": 44.82820915803313,
+      "mean_seconds": 0.07184007877889925,
+      "p50_seconds": 0.07210530154407024,
+      "p95_seconds": 0.11899622436612844,
+      "calls_per_second": 13.919806561984428
+    },
+    "JVP": {
+      "count": 2496,
+      "seconds_sum": 181.38246066868305,
+      "mean_seconds": 0.07266925507559417,
+      "p50_seconds": 0.07121431455016136,
+      "p95_seconds": 0.11917875986546278,
+      "calls_per_second": 13.76097771966632
+    },
+    "FD_seconds_per_forward_per_pair": {
+      "count": 144,
+      "seconds_sum": 7.532707212763252,
+      "mean_seconds": 0.05231046675530036,
+      "p50_seconds": 0.05763691480689007,
+      "p95_seconds": 0.0814011486619711,
+      "calls_per_second": 19.11663309520508
+    }
+  },
+  "cross_device": "NOT_APPLICABLE_SINGLE_APPROVED_H20"
+}

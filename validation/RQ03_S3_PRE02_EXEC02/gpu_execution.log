@@ -1,0 +1,175 @@
+EXEC02 reference loaded; beginning 18 canonical/AD primal probes
+probe 1/18 O1 offset=0 passed=True
+probe 2/18 O1 offset=154 passed=True
+probe 3/18 O1 offset=309 passed=True
+probe 4/18 O5 offset=0 passed=True
+probe 5/18 O5 offset=72 passed=True
+probe 6/18 O5 offset=144 passed=True
+probe 7/18 gsm8k.SHORT_EOS offset=0 passed=True
+probe 8/18 gsm8k.SHORT_EOS offset=55 passed=True
+probe 9/18 gsm8k.SHORT_EOS offset=111 passed=True
+probe 10/18 math.SHORT_EOS offset=0 passed=True
+probe 11/18 math.SHORT_EOS offset=28 passed=True
+probe 12/18 math.SHORT_EOS offset=56 passed=True
+probe 13/18 math.CAP_LOW_PREFIX offset=0 passed=True
+probe 14/18 math.CAP_LOW_PREFIX offset=511 passed=True
+probe 15/18 math.CAP_LOW_PREFIX offset=1023 passed=True
+probe 16/18 math.CAP_HIGH_PREFIX offset=0 passed=True
+probe 17/18 math.CAP_HIGH_PREFIX offset=511 passed=True
+probe 18/18 math.CAP_HIGH_PREFIX offset=1023 passed=True
+AD path=O1 positions=64/310
+AD path=O1 positions=128/310
+AD path=O1 positions=192/310
+AD path=O1 positions=256/310
+AD path=O1 positions=310/310
+AD path=O5 positions=64/145
+AD path=O5 positions=128/145
+AD path=O5 positions=145/145
+AD path=gsm8k.SHORT_EOS positions=64/112
+AD path=gsm8k.SHORT_EOS positions=112/112
+AD path=math.SHORT_EOS positions=57/57
+FD pair 1/144 O1 dir=1 h=2^-3 seconds=48.217
+FD pair 2/144 O1 dir=1 h=2^-4 seconds=48.710
+FD pair 3/144 O1 dir=1 h=2^-5 seconds=48.733
+FD pair 4/144 O1 dir=1 h=2^-6 seconds=48.636
+FD pair 5/144 O1 dir=1 h=2^-7 seconds=48.632
+FD pair 6/144 O1 dir=1 h=2^-8 seconds=48.801
+FD pair 7/144 O1 dir=1 h=2^-9 seconds=48.354
+FD pair 8/144 O1 dir=1 h=2^-10 seconds=48.802
+FD pair 9/144 O1 dir=1 h=2^-11 seconds=48.852
+FD pair 10/144 O1 dir=16 h=2^-3 seconds=49.293
+FD pair 11/144 O1 dir=16 h=2^-4 seconds=48.476
+FD pair 12/144 O1 dir=16 h=2^-5 seconds=48.861
+FD pair 13/144 O1 dir=16 h=2^-6 seconds=48.832
+FD pair 14/144 O1 dir=16 h=2^-7 seconds=47.949
+FD pair 15/144 O1 dir=16 h=2^-8 seconds=52.863
+FD pair 16/144 O1 dir=16 h=2^-9 seconds=45.004
+FD pair 17/144 O1 dir=16 h=2^-10 seconds=49.940
+FD pair 18/144 O1 dir=16 h=2^-11 seconds=50.542
+FD pair 19/144 O1 dir=32 h=2^-3 seconds=50.030
+FD pair 20/144 O1 dir=32 h=2^-4 seconds=50.489
+FD pair 21/144 O1 dir=32 h=2^-5 seconds=50.447
+FD pair 22/144 O1 dir=32 h=2^-6 seconds=49.813
+FD pair 23/144 O1 dir=32 h=2^-7 seconds=50.349
+FD pair 24/144 O1 dir=32 h=2^-8 seconds=50.400
+FD pair 25/144 O1 dir=32 h=2^-9 seconds=50.035
+FD pair 26/144 O1 dir=32 h=2^-10 seconds=50.494
+FD pair 27/144 O1 dir=32 h=2^-11 seconds=50.312
+FD pair 28/144 O1 dir=64 h=2^-3 seconds=49.927
+FD pair 29/144 O1 dir=64 h=2^-4 seconds=50.724
+FD pair 30/144 O1 dir=64 h=2^-5 seconds=50.710
+FD pair 31/144 O1 dir=64 h=2^-6 seconds=49.981
+FD pair 32/144 O1 dir=64 h=2^-7 seconds=50.683
+FD pair 33/144 O1 dir=64 h=2^-8 seconds=50.562
+FD pair 34/144 O1 dir=64 h=2^-9 seconds=49.163
+FD pair 35/144 O1 dir=64 h=2^-10 seconds=53.835
+FD pair 36/144 O1 dir=64 h=2^-11 seconds=44.636
+FD pair 37/144 O5 dir=1 h=2^-3 seconds=16.230
+FD pair 38/144 O5 dir=1 h=2^-4 seconds=17.058
+FD pair 39/144 O5 dir=1 h=2^-5 seconds=16.873
+FD pair 40/144 O5 dir=1 h=2^-6 seconds=16.946
+FD pair 41/144 O5 dir=1 h=2^-7 seconds=17.032
+FD pair 42/144 O5 dir=1 h=2^-8 seconds=16.949
+FD pair 43/144 O5 dir=1 h=2^-9 seconds=17.036
+FD pair 44/144 O5 dir=1 h=2^-10 seconds=16.731
+FD pair 45/144 O5 dir=1 h=2^-11 seconds=16.747
+FD pair 46/144 O5 dir=16 h=2^-3 seconds=16.878
+FD pair 47/144 O5 dir=16 h=2^-4 seconds=17.118
+FD pair 48/144 O5 dir=16 h=2^-5 seconds=16.802
+FD pair 49/144 O5 dir=16 h=2^-6 seconds=16.854
+FD pair 50/144 O5 dir=16 h=2^-7 seconds=17.070
+FD pair 51/144 O5 dir=16 h=2^-8 seconds=16.949
+FD pair 52/144 O5 dir=16 h=2^-9 seconds=16.160
+FD pair 53/144 O5 dir=16 h=2^-10 seconds=16.931
+FD pair 54/144 O5 dir=16 h=2^-11 seconds=17.151
+FD pair 55/144 O5 dir=32 h=2^-3 seconds=16.893
+FD pair 56/144 O5 dir=32 h=2^-4 seconds=16.912
+FD pair 57/144 O5 dir=32 h=2^-5 seconds=17.030
+FD pair 58/144 O5 dir=32 h=2^-6 seconds=16.887
+FD pair 59/144 O5 dir=32 h=2^-7 seconds=16.792
+FD pair 60/144 O5 dir=32 h=2^-8 seconds=16.530
+FD pair 61/144 O5 dir=32 h=2^-9 seconds=16.947
+FD pair 62/144 O5 dir=32 h=2^-10 seconds=17.066
+FD pair 63/144 O5 dir=32 h=2^-11 seconds=16.837
+FD pair 64/144 O5 dir=64 h=2^-3 seconds=17.089
+FD pair 65/144 O5 dir=64 h=2^-4 seconds=17.095
+FD pair 66/144 O5 dir=64 h=2^-5 seconds=16.807
+FD pair 67/144 O5 dir=64 h=2^-6 seconds=17.175
+FD pair 68/144 O5 dir=64 h=2^-7 seconds=16.905
+FD pair 69/144 O5 dir=64 h=2^-8 seconds=16.489
+FD pair 70/144 O5 dir=64 h=2^-9 seconds=17.056
+FD pair 71/144 O5 dir=64 h=2^-10 seconds=16.989
+FD pair 72/144 O5 dir=64 h=2^-11 seconds=17.166
+FD pair 73/144 gsm8k.SHORT_EOS dir=1 h=2^-3 seconds=12.319
+FD pair 74/144 gsm8k.SHORT_EOS dir=1 h=2^-4 seconds=12.412
+FD pair 75/144 gsm8k.SHORT_EOS dir=1 h=2^-5 seconds=12.086
+FD pair 76/144 gsm8k.SHORT_EOS dir=1 h=2^-6 seconds=12.315
+FD pair 77/144 gsm8k.SHORT_EOS dir=1 h=2^-7 seconds=12.300
+FD pair 78/144 gsm8k.SHORT_EOS dir=1 h=2^-8 seconds=11.871
+FD pair 79/144 gsm8k.SHORT_EOS dir=1 h=2^-9 seconds=12.128
+FD pair 80/144 gsm8k.SHORT_EOS dir=1 h=2^-10 seconds=12.279
+FD pair 81/144 gsm8k.SHORT_EOS dir=1 h=2^-11 seconds=12.328
+FD pair 82/144 gsm8k.SHORT_EOS dir=16 h=2^-3 seconds=12.120
+FD pair 83/144 gsm8k.SHORT_EOS dir=16 h=2^-4 seconds=12.273
+FD pair 84/144 gsm8k.SHORT_EOS dir=16 h=2^-5 seconds=12.312
+FD pair 85/144 gsm8k.SHORT_EOS dir=16 h=2^-6 seconds=12.159
+FD pair 86/144 gsm8k.SHORT_EOS dir=16 h=2^-7 seconds=12.158
+FD pair 87/144 gsm8k.SHORT_EOS dir=16 h=2^-8 seconds=12.355
+FD pair 88/144 gsm8k.SHORT_EOS dir=16 h=2^-9 seconds=12.300
+FD pair 89/144 gsm8k.SHORT_EOS dir=16 h=2^-10 seconds=12.059
+FD pair 90/144 gsm8k.SHORT_EOS dir=16 h=2^-11 seconds=11.553
+FD pair 91/144 gsm8k.SHORT_EOS dir=32 h=2^-3 seconds=10.964
+FD pair 92/144 gsm8k.SHORT_EOS dir=32 h=2^-4 seconds=13.042
+FD pair 93/144 gsm8k.SHORT_EOS dir=32 h=2^-5 seconds=12.177
+FD pair 94/144 gsm8k.SHORT_EOS dir=32 h=2^-6 seconds=13.028
+FD pair 95/144 gsm8k.SHORT_EOS dir=32 h=2^-7 seconds=13.017
+FD pair 96/144 gsm8k.SHORT_EOS dir=32 h=2^-8 seconds=13.035
+FD pair 97/144 gsm8k.SHORT_EOS dir=32 h=2^-9 seconds=13.044
+FD pair 98/144 gsm8k.SHORT_EOS dir=32 h=2^-10 seconds=7.179
+FD pair 99/144 gsm8k.SHORT_EOS dir=32 h=2^-11 seconds=6.710
+FD pair 100/144 gsm8k.SHORT_EOS dir=64 h=2^-3 seconds=6.582
+FD pair 101/144 gsm8k.SHORT_EOS dir=64 h=2^-4 seconds=6.589
+FD pair 102/144 gsm8k.SHORT_EOS dir=64 h=2^-5 seconds=6.592
+FD pair 103/144 gsm8k.SHORT_EOS dir=64 h=2^-6 seconds=6.593
+FD pair 104/144 gsm8k.SHORT_EOS dir=64 h=2^-7 seconds=6.589
+FD pair 105/144 gsm8k.SHORT_EOS dir=64 h=2^-8 seconds=6.602
+FD pair 106/144 gsm8k.SHORT_EOS dir=64 h=2^-9 seconds=6.593
+FD pair 107/144 gsm8k.SHORT_EOS dir=64 h=2^-10 seconds=6.642
+FD pair 108/144 gsm8k.SHORT_EOS dir=64 h=2^-11 seconds=6.697
+FD pair 109/144 math.SHORT_EOS dir=1 h=2^-3 seconds=2.886
+FD pair 110/144 math.SHORT_EOS dir=1 h=2^-4 seconds=2.923
+FD pair 111/144 math.SHORT_EOS dir=1 h=2^-5 seconds=2.756
+FD pair 112/144 math.SHORT_EOS dir=1 h=2^-6 seconds=2.748
+FD pair 113/144 math.SHORT_EOS dir=1 h=2^-7 seconds=2.752
+FD pair 114/144 math.SHORT_EOS dir=1 h=2^-8 seconds=2.754
+FD pair 115/144 math.SHORT_EOS dir=1 h=2^-9 seconds=2.764
+FD pair 116/144 math.SHORT_EOS dir=1 h=2^-10 seconds=2.752
+FD pair 117/144 math.SHORT_EOS dir=1 h=2^-11 seconds=2.752
+FD pair 118/144 math.SHORT_EOS dir=16 h=2^-3 seconds=2.752
+FD pair 119/144 math.SHORT_EOS dir=16 h=2^-4 seconds=2.759
+FD pair 120/144 math.SHORT_EOS dir=16 h=2^-5 seconds=2.750
+FD pair 121/144 math.SHORT_EOS dir=16 h=2^-6 seconds=2.749
+FD pair 122/144 math.SHORT_EOS dir=16 h=2^-7 seconds=2.747
+FD pair 123/144 math.SHORT_EOS dir=16 h=2^-8 seconds=2.749
+FD pair 124/144 math.SHORT_EOS dir=16 h=2^-9 seconds=2.857
+FD pair 125/144 math.SHORT_EOS dir=16 h=2^-10 seconds=2.748
+FD pair 126/144 math.SHORT_EOS dir=16 h=2^-11 seconds=2.739
+FD pair 127/144 math.SHORT_EOS dir=32 h=2^-3 seconds=2.742
+FD pair 128/144 math.SHORT_EOS dir=32 h=2^-4 seconds=2.757
+FD pair 129/144 math.SHORT_EOS dir=32 h=2^-5 seconds=2.761
+FD pair 130/144 math.SHORT_EOS dir=32 h=2^-6 seconds=2.747
+FD pair 131/144 math.SHORT_EOS dir=32 h=2^-7 seconds=2.756
+FD pair 132/144 math.SHORT_EOS dir=32 h=2^-8 seconds=2.747
+FD pair 133/144 math.SHORT_EOS dir=32 h=2^-9 seconds=2.753
+FD pair 134/144 math.SHORT_EOS dir=32 h=2^-10 seconds=2.748
+FD pair 135/144 math.SHORT_EOS dir=32 h=2^-11 seconds=2.751
+FD pair 136/144 math.SHORT_EOS dir=64 h=2^-3 seconds=2.749
+FD pair 137/144 math.SHORT_EOS dir=64 h=2^-4 seconds=2.759
+FD pair 138/144 math.SHORT_EOS dir=64 h=2^-5 seconds=2.759
+FD pair 139/144 math.SHORT_EOS dir=64 h=2^-6 seconds=2.753
+FD pair 140/144 math.SHORT_EOS dir=64 h=2^-7 seconds=2.748
+FD pair 141/144 math.SHORT_EOS dir=64 h=2^-8 seconds=2.862
+FD pair 142/144 math.SHORT_EOS dir=64 h=2^-9 seconds=2.786
+FD pair 143/144 math.SHORT_EOS dir=64 h=2^-10 seconds=2.751
+FD pair 144/144 math.SHORT_EOS dir=64 h=2^-11 seconds=2.744
+SCORE_EXECUTED_AWAITING_NUMERICAL_GATE

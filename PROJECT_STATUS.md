@@ -12,6 +12,8 @@ S3-PRE02 已独立复算 DIAG01 并核对 M1/M2 归档，完成 FP32 参考测�
 
 S3-PRE02-EXEC01 已在共享 H20 完成两轮三路回放和 576 项形状干预。三路与同卡重复性通过，四项 batch 形状 TV 超限，状态为 STOPPED_REFERENCE_KERNEL_GATE_FAILED。Score 和 Fisher 均为 NOT_RUN。[执行证据](validation/RQ03_S3_PRE02_EXEC01/EXECUTION_REPORT.md)
 
+S3-PRE02-EXEC02 已独立复核并保留 EXEC01 的 batch 失败，限定单路径 canonical 参考和 16 个 Score 主项均通过，144 对有限差分全部执行。当前状态为 CANONICAL_SCORE_VALIDATION_COMPLETE_PENDING_REVIEW。人工采样器已通过合成验证，真实新采样和 Fisher 仍为 NOT_RUN。[执行报告](validation/RQ03_S3_PRE02_EXEC02/EXECUTION_REPORT.md)
+
 ## 数学理论与复核
 
 项目已完成基础数学建模及理想路径空间中的主要数学推导。现有理论文件记录了离散推理路径、正确性约束的路径变分问题、解析解、正确性保持与成本单调下降、变分动力学及其量子虚时间对应、McLachlan 投影、Fisher 信息几何，以及前缀树与 Doob 变换。

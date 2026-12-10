@@ -10,4 +10,6 @@
 
 S3-PRE02-EXEC01 的单设备三路回放和重复性通过，shape 门槛有四项 TV 超限，Score 保持 NOT_RUN。[执行证据](../../validation/RQ03_S3_PRE02_EXEC01/EXECUTION_REPORT.md)
 
+[S3-PRE02-EXEC02](PRE02_EXEC02/PROTOCOL.md) 完成限定单路径参考和同族 Score 验证，等待独立科研审核。EXEC01 批形状失败保持原状，未启动新采样或几何估计。[执行证据](../../validation/RQ03_S3_PRE02_EXEC02/EXECUTION_REPORT.md)
+
 [研究路线](../../roadmap/README.md)
