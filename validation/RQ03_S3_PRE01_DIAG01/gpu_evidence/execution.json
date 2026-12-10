@@ -1,0 +1,71 @@
+{
+  "execution_commit": "4d4fe35636ebabb1bbd9d06c1b76ff198db25b65",
+  "protocol_commit": "ca1dbcee699b30040dbff989d7430e4a9d2c4e2b",
+  "design_sha256": "1cbfe3842afd6e3b1613223b2e558d03b32069c64c5cc96d5689c376b546a5bd",
+  "generated_requests": 0,
+  "training_steps": 0,
+  "parameter_perturbations": 0,
+  "gradient_extractions": 0,
+  "score": "NOT_RUN",
+  "fisher": "NOT_RUN",
+  "conditions": [
+    {
+      "id": "D0",
+      "dtype": "bfloat16",
+      "attention": "sdpa",
+      "status": "COMPLETE",
+      "replay": "COMPLETE",
+      "layerwise": "COMPLETE",
+      "kernels": "COMPLETE",
+      "elapsed_seconds": 80.32476999238133,
+      "free_start_bytes": 113039835136,
+      "free_end_bytes": 145132093440,
+      "peak_cuda_allocated_bytes": 3773720576,
+      "peak_cuda_reserved_bytes": 4424990720
+    },
+    {
+      "id": "D1",
+      "dtype": "float32",
+      "attention": "sdpa",
+      "status": "COMPLETE",
+      "replay": "COMPLETE",
+      "layerwise": "COMPLETE",
+      "kernels": "COMPLETE",
+      "elapsed_seconds": 78.44774229824543,
+      "free_start_bytes": 149523529728,
+      "free_end_bytes": 142103805952,
+      "peak_cuda_allocated_bytes": 6730658816,
+      "peak_cuda_reserved_bytes": 7449083904
+    },
+    {
+      "id": "D2",
+      "dtype": "bfloat16",
+      "attention": "eager",
+      "status": "COMPLETE",
+      "replay": "COMPLETE",
+      "layerwise": "COMPLETE",
+      "kernels": "COMPLETE",
+      "elapsed_seconds": 93.55633960664272,
+      "free_start_bytes": 149519335424,
+      "free_end_bytes": 145123704832,
+      "peak_cuda_allocated_bytes": 3773720576,
+      "peak_cuda_reserved_bytes": 4427087872
+    },
+    {
+      "id": "D3",
+      "dtype": "float32",
+      "attention": "eager",
+      "status": "COMPLETE",
+      "replay": "COMPLETE",
+      "layerwise": "COMPLETE",
+      "kernels": "COMPLETE",
+      "elapsed_seconds": 84.92090562358499,
+      "free_start_bytes": 149517238272,
+      "free_end_bytes": 142084931584,
+      "peak_cuda_allocated_bytes": 6730658816,
+      "peak_cuda_reserved_bytes": 7465861120
+    }
+  ],
+  "status": "COMPLETE",
+  "elapsed_seconds": 342.53107376024127
+}

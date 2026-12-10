@@ -1,0 +1,43 @@
+....F...                                                                 [100%]
+=================================== FAILURES ===================================
+__________ test_exact_first_last_and_every_position[prompt4-suffix4] ___________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f45e99bdb10>
+prompt = [3, 2], suffix = [1, 2]
+
+    @pytest.mark.parametrize("prompt,suffix", [
+        ([1], [EOS]),
+        ([1, 2, 3], [EOS]),
+        ([1, 2, 3], [2, 4, EOS]),
+        ([1, 2, 3], [2, 4, 5]),
+        ([3, 2], [1, 2]),
+    ])
+    def test_exact_first_last_and_every_position(monkeypatch, prompt, suffix):
+        monkeypatch.setattr(run, "DynamicCache", ArtificialCache)
+        model = ArtificialModel()
+        seq = torch.tensor([prompt + suffix])
+        target = [logp(logits_for(prompt + suffix[:i]), token) for i, token in enumerate(suffix)]
+        tf = run.full_logp(model, seq, len(suffix))
+        assert model.calls == [(prompt + suffix[:-1], list(range(len(prompt) + len(suffix) - 1)), len(suffix))]
+        model.calls.clear()
+        kv = run.cached_logp(model, seq, len(suffix))
+        expected_calls = [(prompt, list(range(len(prompt))), 1)] + [
+            ([token], [len(prompt) + i], 1) for i, token in enumerate(suffix[:-1])
+        ]
+        assert model.calls == expected_calls
+        assert tf.tolist() == pytest.approx(target, abs=5e-7)
+        assert kv.tolist() == pytest.approx(target, abs=5e-7)
+        assert float(tf.sum()) == pytest.approx(sum(target), abs=1e-6)
+        # The first target must use the last prompt token, and the last target is scored
+        # without feeding it back. A shift of either scored target would be detectable.
+        if len(suffix) > 1:
+>           assert abs(target[0] - logp(logits_for(prompt + suffix[:1]), suffix[0])) > .1
+E           assert 0.0 > 0.1
+E            +  where 0.0 = abs((-4.053688992759016 - -4.053688992759016))
+E            +    where -4.053688992759016 = logp([-2.6500000000000004, -3.18, -3.71, -0.0, -0.53, -1.06, ...], 1)
+E            +      where [-2.6500000000000004, -3.18, -3.71, -0.0, -0.53, -1.06, ...] = logits_for(([3, 2] + [1]))
+
+tests/test_s3_pre01_diag01.py:82: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_s3_pre01_diag01.py::test_exact_first_last_and_every_position[prompt4-suffix4]
+1 failed, 7 passed in 3.09s

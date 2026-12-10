@@ -1,0 +1,87 @@
+{
+  "total_detected": 8,
+  "eligible_h20_count": 8,
+  "devices": [
+    {
+      "index": 0,
+      "name": "NVIDIA H20-3e",
+      "total_mib": 143771,
+      "used_mib": 104216,
+      "free_mib": 38943,
+      "utilization_pct": 100,
+      "driver": "595.71.05",
+      "compute_processes": 5
+    },
+    {
+      "index": 1,
+      "name": "NVIDIA H20-3e",
+      "total_mib": 143771,
+      "used_mib": 16950,
+      "free_mib": 126209,
+      "utilization_pct": 53,
+      "driver": "595.71.05",
+      "compute_processes": 1
+    },
+    {
+      "index": 2,
+      "name": "NVIDIA H20-3e",
+      "total_mib": 143771,
+      "used_mib": 60406,
+      "free_mib": 82753,
+      "utilization_pct": 99,
+      "driver": "595.71.05",
+      "compute_processes": 1
+    },
+    {
+      "index": 3,
+      "name": "NVIDIA H20-3e",
+      "total_mib": 143771,
+      "used_mib": 21207,
+      "free_mib": 121952,
+      "utilization_pct": 56,
+      "driver": "595.71.05",
+      "compute_processes": 1
+    },
+    {
+      "index": 4,
+      "name": "NVIDIA H20-3e",
+      "total_mib": 143771,
+      "used_mib": 46333,
+      "free_mib": 96826,
+      "utilization_pct": 69,
+      "driver": "595.71.05",
+      "compute_processes": 1
+    },
+    {
+      "index": 5,
+      "name": "NVIDIA H20-3e",
+      "total_mib": 143771,
+      "used_mib": 17666,
+      "free_mib": 125493,
+      "utilization_pct": 50,
+      "driver": "595.71.05",
+      "compute_processes": 1
+    },
+    {
+      "index": 6,
+      "name": "NVIDIA H20-3e",
+      "total_mib": 143771,
+      "used_mib": 35032,
+      "free_mib": 108127,
+      "utilization_pct": 47,
+      "driver": "595.71.05",
+      "compute_processes": 1
+    },
+    {
+      "index": 7,
+      "name": "NVIDIA H20-3e",
+      "total_mib": 143771,
+      "used_mib": 66102,
+      "free_mib": 77057,
+      "utilization_pct": 89,
+      "driver": "595.71.05",
+      "compute_processes": 1
+    }
+  ],
+  "selected": 6
+}

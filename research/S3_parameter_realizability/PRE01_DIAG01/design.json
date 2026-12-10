@@ -1,0 +1,90 @@
+{
+  "baseline_commit": "76035519a114bbb0b76852787a8ba96bfd1c5153",
+  "baseline_execution_commit": "3a8390359f50e3e3708e3284f6fe523847ce754f",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "configurations": [
+    {
+      "id": "D0",
+      "dtype": "bfloat16",
+      "attention": "sdpa"
+    },
+    {
+      "id": "D1",
+      "dtype": "float32",
+      "attention": "sdpa"
+    },
+    {
+      "id": "D2",
+      "dtype": "bfloat16",
+      "attention": "eager"
+    },
+    {
+      "id": "D3",
+      "dtype": "float32",
+      "attention": "eager"
+    }
+  ],
+  "weights": "Load exact locked BF16 reference first, promote that model in place to FP32 for D1 and D3 before GPU transfer.",
+  "control": {
+    "tf32": false,
+    "dropout": false,
+    "deterministic_algorithms": false,
+    "probability_dtype": "float32",
+    "historical_path_sum_dtype": "float32",
+    "diagnostic_statistics_dtype": "float64"
+  },
+  "repeats": 2,
+  "sentinel_ordinals": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "repeat_order": [
+    "repeat1: TF then KV",
+    "repeat2: TF then KV"
+  ],
+  "layerwise_ordinals": [
+    1,
+    5
+  ],
+  "target_offsets_zero_based": [
+    "0",
+    "(T-1)//2",
+    "T-1"
+  ],
+  "kernel_probe": "sentinel 1, one full TF forward, KV prefill and first decode step, separate from measurement",
+  "original_thresholds": {
+    "path_token_max_nat": 0.02,
+    "pooled_p99_nat": 0.01,
+    "path_abs_nat_intercept": 0.05,
+    "path_abs_nat_per_token": 0.002
+  },
+  "layer_localization": {
+    "first_significant_scale_relative_rmse": 0.001,
+    "jump_factor": 2,
+    "scale_floor": 1e-12
+  },
+  "assessment": {
+    "substantial_paired_p99_and_rmse_reduction": 0.5,
+    "minimum_paths_showing_reduction": 6,
+    "interaction_abs_log_ratio_threshold": 0.22314355131420976,
+    "d0_original_p99_and_max_relative_deviation": 0.25
+  },
+  "resource": {
+    "gpu_count": 1,
+    "gpu": "shared H20",
+    "min_start_free_gib": 32,
+    "stop_below_free_gib": 4,
+    "pytorch_allocator_gib": 24,
+    "total_gpu_seconds": 1200,
+    "generation_requests": 0,
+    "training_steps": 0,
+    "parameter_perturbations": 0,
+    "gradient_extractions": 0
+  }
+}

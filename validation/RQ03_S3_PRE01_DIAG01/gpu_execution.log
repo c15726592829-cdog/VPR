@@ -1,0 +1,96 @@
+Starting D0
+repeat=1 sentinel=1/8 T=310
+repeat=1 sentinel=2/8 T=429
+repeat=1 sentinel=3/8 T=183
+repeat=1 sentinel=4/8 T=174
+repeat=1 sentinel=5/8 T=145
+repeat=1 sentinel=6/8 T=178
+repeat=1 sentinel=7/8 T=107
+repeat=1 sentinel=8/8 T=177
+repeat=2 sentinel=1/8 T=310
+repeat=2 sentinel=2/8 T=429
+repeat=2 sentinel=3/8 T=183
+repeat=2 sentinel=4/8 T=174
+repeat=2 sentinel=5/8 T=145
+repeat=2 sentinel=6/8 T=178
+repeat=2 sentinel=7/8 T=107
+repeat=2 sentinel=8/8 T=177
+USDT:2026-12-10 13:53:49 [pid redacted] SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-12-10 13:53:49 [pid redacted] SyncActivityProfilerHandler.cpp:59] profiler_stop
+USDT:2026-12-10 13:53:50 [pid redacted] SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-12-10 13:53:50 [pid redacted] SyncActivityProfilerHandler.cpp:59] profiler_stop
+USDT:2026-12-10 13:53:50 [pid redacted] SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-12-10 13:53:50 [pid redacted] SyncActivityProfilerHandler.cpp:59] profiler_stop
+D0 status=COMPLETE
+Starting D1
+repeat=1 sentinel=1/8 T=310
+repeat=1 sentinel=2/8 T=429
+repeat=1 sentinel=3/8 T=183
+repeat=1 sentinel=4/8 T=174
+repeat=1 sentinel=5/8 T=145
+repeat=1 sentinel=6/8 T=178
+repeat=1 sentinel=7/8 T=107
+repeat=1 sentinel=8/8 T=177
+repeat=2 sentinel=1/8 T=310
+repeat=2 sentinel=2/8 T=429
+repeat=2 sentinel=3/8 T=183
+repeat=2 sentinel=4/8 T=174
+repeat=2 sentinel=5/8 T=145
+repeat=2 sentinel=6/8 T=178
+repeat=2 sentinel=7/8 T=107
+repeat=2 sentinel=8/8 T=177
+USDT:2026-12-10 13:55:08 [pid redacted] SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-12-10 13:55:08 [pid redacted] SyncActivityProfilerHandler.cpp:59] profiler_stop
+USDT:2026-12-10 13:55:08 [pid redacted] SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-12-10 13:55:08 [pid redacted] SyncActivityProfilerHandler.cpp:59] profiler_stop
+USDT:2026-12-10 13:55:09 [pid redacted] SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-12-10 13:55:09 [pid redacted] SyncActivityProfilerHandler.cpp:59] profiler_stop
+D1 status=COMPLETE
+Starting D2
+repeat=1 sentinel=1/8 T=310
+repeat=1 sentinel=2/8 T=429
+repeat=1 sentinel=3/8 T=183
+repeat=1 sentinel=4/8 T=174
+repeat=1 sentinel=5/8 T=145
+repeat=1 sentinel=6/8 T=178
+repeat=1 sentinel=7/8 T=107
+repeat=1 sentinel=8/8 T=177
+repeat=2 sentinel=1/8 T=310
+repeat=2 sentinel=2/8 T=429
+repeat=2 sentinel=3/8 T=183
+repeat=2 sentinel=4/8 T=174
+repeat=2 sentinel=5/8 T=145
+repeat=2 sentinel=6/8 T=178
+repeat=2 sentinel=7/8 T=107
+repeat=2 sentinel=8/8 T=177
+USDT:2026-12-10 13:56:42 [pid redacted] SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-12-10 13:56:42 [pid redacted] SyncActivityProfilerHandler.cpp:59] profiler_stop
+USDT:2026-12-10 13:56:42 [pid redacted] SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-12-10 13:56:42 [pid redacted] SyncActivityProfilerHandler.cpp:59] profiler_stop
+USDT:2026-12-10 13:56:42 [pid redacted] SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-12-10 13:56:42 [pid redacted] SyncActivityProfilerHandler.cpp:59] profiler_stop
+D2 status=COMPLETE
+Starting D3
+repeat=1 sentinel=1/8 T=310
+repeat=1 sentinel=2/8 T=429
+repeat=1 sentinel=3/8 T=183
+repeat=1 sentinel=4/8 T=174
+repeat=1 sentinel=5/8 T=145
+repeat=1 sentinel=6/8 T=178
+repeat=1 sentinel=7/8 T=107
+repeat=1 sentinel=8/8 T=177
+repeat=2 sentinel=1/8 T=310
+repeat=2 sentinel=2/8 T=429
+repeat=2 sentinel=3/8 T=183
+repeat=2 sentinel=4/8 T=174
+repeat=2 sentinel=5/8 T=145
+repeat=2 sentinel=6/8 T=178
+repeat=2 sentinel=7/8 T=107
+repeat=2 sentinel=8/8 T=177
+USDT:2026-12-10 13:58:07 [pid redacted] SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-12-10 13:58:07 [pid redacted] SyncActivityProfilerHandler.cpp:59] profiler_stop
+USDT:2026-12-10 13:58:07 [pid redacted] SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-12-10 13:58:07 [pid redacted] SyncActivityProfilerHandler.cpp:59] profiler_stop
+USDT:2026-12-10 13:58:07 [pid redacted] SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-12-10 13:58:08 [pid redacted] SyncActivityProfilerHandler.cpp:59] profiler_stop
+D3 status=COMPLETE

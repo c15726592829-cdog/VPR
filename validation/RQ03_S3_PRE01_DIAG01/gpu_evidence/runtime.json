@@ -1,0 +1,19 @@
+{
+  "gpu": "NVIDIA H20-3e",
+  "physical_gpu_index": "6",
+  "initial_free_bytes": 113039835136,
+  "total_bytes": 150111977472,
+  "torch": "2.13.0+cu130",
+  "cuda": "13.0",
+  "transformers": "4.57.6",
+  "deterministic_algorithms": false,
+  "matmul_allow_tf32": false,
+  "cudnn_allow_tf32": false,
+  "sdp_enabled": {
+    "flash": true,
+    "mem_efficient": true,
+    "math": true,
+    "cudnn": true
+  },
+  "cublas_workspace_config": null
+}

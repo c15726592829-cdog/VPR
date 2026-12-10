@@ -1,0 +1,109 @@
+{
+  "status": "VERIFIED",
+  "baseline": "76035519a114bbb0b76852787a8ba96bfd1c5153",
+  "manifest_files": 21,
+  "sentinels": 8,
+  "tokens": 1703,
+  "over_token_threshold": 162,
+  "paths_over_token_threshold": 8,
+  "paths_over_path_threshold": 2,
+  "max_token_abs_nat": 0.2231593132019043,
+  "p99_token_abs_nat": 0.1141275429725647,
+  "path_rows": [
+    {
+      "ordinal": 1,
+      "tokens": 310,
+      "path_signed_nat": -0.47684097290039,
+      "path_absolute_nat": 0.47684097290039,
+      "sum_token_absolute_nat": 2.152570792365026,
+      "max_token_absolute_nat": 0.19615399837493896,
+      "path_limit_nat": 0.67,
+      "tokens_over_0_02": 31
+    },
+    {
+      "ordinal": 2,
+      "tokens": 429,
+      "path_signed_nat": 0.42330169677734,
+      "path_absolute_nat": 0.42330169677734,
+      "sum_token_absolute_nat": 2.4172807061902404,
+      "max_token_absolute_nat": 0.19903278350830078,
+      "path_limit_nat": 0.908,
+      "tokens_over_0_02": 33
+    },
+    {
+      "ordinal": 3,
+      "tokens": 183,
+      "path_signed_nat": 0.102016448974609,
+      "path_absolute_nat": 0.102016448974609,
+      "sum_token_absolute_nat": 1.0224675308729445,
+      "max_token_absolute_nat": 0.184492826461792,
+      "path_limit_nat": 0.416,
+      "tokens_over_0_02": 10
+    },
+    {
+      "ordinal": 4,
+      "tokens": 174,
+      "path_signed_nat": 0.179803848266602,
+      "path_absolute_nat": 0.179803848266602,
+      "sum_token_absolute_nat": 0.7323629093777413,
+      "max_token_absolute_nat": 0.16290712356567383,
+      "path_limit_nat": 0.398,
+      "tokens_over_0_02": 7
+    },
+    {
+      "ordinal": 5,
+      "tokens": 145,
+      "path_signed_nat": 0.238847732543946,
+      "path_absolute_nat": 0.238847732543946,
+      "sum_token_absolute_nat": 1.0861306588303066,
+      "max_token_absolute_nat": 0.11415445804595947,
+      "path_limit_nat": 0.34,
+      "tokens_over_0_02": 20
+    },
+    {
+      "ordinal": 6,
+      "tokens": 178,
+      "path_signed_nat": -0.56438446044922,
+      "path_absolute_nat": 0.56438446044922,
+      "sum_token_absolute_nat": 2.2844760586767734,
+      "max_token_absolute_nat": 0.12371206283569336,
+      "path_limit_nat": 0.406,
+      "tokens_over_0_02": 31
+    },
+    {
+      "ordinal": 7,
+      "tokens": 107,
+      "path_signed_nat": 0.343366622924805,
+      "path_absolute_nat": 0.343366622924805,
+      "sum_token_absolute_nat": 0.8648771392602157,
+      "max_token_absolute_nat": 0.2231593132019043,
+      "path_limit_nat": 0.264,
+      "tokens_over_0_02": 13
+    },
+    {
+      "ordinal": 8,
+      "tokens": 177,
+      "path_signed_nat": 0.25738525390625,
+      "path_absolute_nat": 0.25738525390625,
+      "sum_token_absolute_nat": 1.3818810671807,
+      "max_token_absolute_nat": 0.19947481155395508,
+      "path_limit_nat": 0.404,
+      "tokens_over_0_02": 17
+    }
+  ],
+  "score_status": "NOT_RUN",
+  "gpu_diagnostic": {
+    "conditions_recomputed": [
+      "D0",
+      "D1",
+      "D2",
+      "D3"
+    ],
+    "sentinels_per_repeat": 8,
+    "tokens_per_repeat": 1703,
+    "conditional_sites": 24,
+    "source_binding": "MATCHED"
+  },
+  "raw_asset_verification": "VERIFIED",
+  "original_gate_thresholds_preserved": true
+}

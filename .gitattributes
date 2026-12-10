@@ -35,3 +35,7 @@
 /RESEARCH_HANDOVER_SUPPLEMENT01.md text eol=lf
 /research/S3_parameter_realizability/PRE01/** text eol=lf
 /validation/RQ03_S3_PRE01/** text eol=lf
+/research/S3_parameter_realizability/PRE01_DIAG01/** text eol=lf
+/validation/RQ03_S3_PRE01_DIAG01/** text eol=lf
+/tests/test_s3_pre01_diag01.py text eol=lf
+/validation/RQ03_S3_PRE01/REVIEW01.md text eol=lf

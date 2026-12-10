@@ -1,0 +1,14 @@
+{
+  "id": "D2",
+  "dtype": "bfloat16",
+  "attention": "eager",
+  "status": "COMPLETE",
+  "replay": "COMPLETE",
+  "layerwise": "COMPLETE",
+  "kernels": "COMPLETE",
+  "elapsed_seconds": 93.55633960664272,
+  "free_start_bytes": 149519335424,
+  "free_end_bytes": 145123704832,
+  "peak_cuda_allocated_bytes": 3773720576,
+  "peak_cuda_reserved_bytes": 4427087872
+}
