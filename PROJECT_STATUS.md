@@ -6,6 +6,8 @@
 
 RQ03-T001-SUPPLEMENT01 已完成获批的 M1/M2 CPU 补做，原有限样本覆盖缺口已填补，独立复算和 143 项 Linux CPU 回归通过。S3-PRE01 依候选协议 v2 完成 8 条哨兵回放，三项一致性门槛均失败，已按协议停止，等待独立审核。[回放执行报告](validation/RQ03_S3_PRE01/EXECUTION_REPORT.md)历史 BPO v2 仍为 PARTIAL，人工裁决状态为 PENDING。[补做任务交接](RESEARCH_HANDOVER_SUPPLEMENT01.md)
 
+S3-PRE01-DIAG01 已独立复核原失败，并完成获批的 D0–D3 四格共享 H20 诊断、逐层定位和重复性检查，根因为 ROOT_CAUSE_PARTIALLY_IDENTIFIED。原回放仍为 FAIL，score 为 NOT_RUN，等待科研复核。[诊断执行报告](validation/RQ03_S3_PRE01_DIAG01/EXECUTION_REPORT.md)
+
 ## 数学理论与复核
 
 项目已完成基础数学建模及理想路径空间中的主要数学推导。现有理论文件记录了离散推理路径、正确性约束的路径变分问题、解析解、正确性保持与成本单调下降、变分动力学及其量子虚时间对应、McLachlan 投影、Fisher 信息几何，以及前缀树与 Doob 变换。

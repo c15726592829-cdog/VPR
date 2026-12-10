@@ -1,0 +1,14 @@
+{
+  "id": "D1",
+  "dtype": "float32",
+  "attention": "sdpa",
+  "status": "COMPLETE",
+  "replay": "COMPLETE",
+  "layerwise": "COMPLETE",
+  "kernels": "COMPLETE",
+  "elapsed_seconds": 78.44774229824543,
+  "free_start_bytes": 149523529728,
+  "free_end_bytes": 142103805952,
+  "peak_cuda_allocated_bytes": 6730658816,
+  "peak_cuda_reserved_bytes": 7449083904
+}

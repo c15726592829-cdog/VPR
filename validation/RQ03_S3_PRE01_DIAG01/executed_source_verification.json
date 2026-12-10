@@ -1,0 +1,37 @@
+{
+  "research/S3_parameter_realizability/PRE01/run.py": {
+    "git_sha256": "68f873fd7c60063b3860713fc6cfc9e82a62f92c0162d1e7f4a5f6b9f029e542",
+    "server_sha256": "1d4b990c556e77be4b57abbbbf8afab63be0a5c27fd4b9bf76c70fa753018764",
+    "comparison": "CRLF_TO_LF_ONLY"
+  },
+  "research/S3_parameter_realizability/PRE01/inputs.py": {
+    "git_sha256": "dabbd0b20e907e76a21c42962f056dac88800afe1664633590e2cc7a91e88978",
+    "server_sha256": "c9e33f4b3dda8569006f318e4876b95633fa60dac2b9a264c7610c31d75851a4",
+    "comparison": "CRLF_TO_LF_ONLY"
+  },
+  "research/S3_parameter_realizability/PRE01_DIAG01/gpu.py": {
+    "git_sha256": "7f2791ab32982dd13ef986fadfff0db4f3ab798e5eebeb467ae6aa2e37ed7c1d",
+    "server_sha256": "7f2791ab32982dd13ef986fadfff0db4f3ab798e5eebeb467ae6aa2e37ed7c1d",
+    "comparison": "EXACT"
+  },
+  "research/S3_parameter_realizability/PRE01_DIAG01/probes.py": {
+    "git_sha256": "bf34a3e50112a0ef81a9c2dacbf2262717c0d0a2ca71a91ccb7792be83c46b28",
+    "server_sha256": "bf34a3e50112a0ef81a9c2dacbf2262717c0d0a2ca71a91ccb7792be83c46b28",
+    "comparison": "EXACT"
+  },
+  "research/S3_parameter_realizability/PRE01_DIAG01/launch.sh": {
+    "git_sha256": "ab3753670a807d268286b0b7fe22d2f1d94b1cb5a13c8b80dff7ebe0b7ed279f",
+    "server_sha256": "ab3753670a807d268286b0b7fe22d2f1d94b1cb5a13c8b80dff7ebe0b7ed279f",
+    "comparison": "EXACT"
+  },
+  "research/S3_parameter_realizability/PRE01_DIAG01/design.json": {
+    "git_sha256": "1cbfe3842afd6e3b1613223b2e558d03b32069c64c5cc96d5689c376b546a5bd",
+    "server_sha256": "1cbfe3842afd6e3b1613223b2e558d03b32069c64c5cc96d5689c376b546a5bd",
+    "comparison": "EXACT"
+  },
+  "src/vpr/sampling.py": {
+    "git_sha256": "2c278b36c81ba4aa7a780f1f52c6222b7be67949ac0aeb635a1aff9a903d7842",
+    "server_sha256": "f73a58c22d0d64de1eb668c9032f725d6ff63e8e730662214d59e1a34ea2b8ff",
+    "comparison": "CRLF_TO_LF_ONLY"
+  }
+}
