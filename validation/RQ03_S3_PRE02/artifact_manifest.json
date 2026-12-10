@@ -1,0 +1,131 @@
+{
+  "task": "VPR-S3-PRE02",
+  "status": "DESIGN_COMPLETE_EXECUTION_PENDING_APPROVAL",
+  "predecessor_commit": "198cec090c4c0abf400c40c6f5c04fad223b9307",
+  "independent_review_commit": "cb0b00db4f7e2ecf51bc6479e3a75baf22a136df",
+  "supplement_commit": "c0957828c1c5069e4b87318d880c9c9e1c568fe6",
+  "cpu_validation": {
+    "token_differences": 13624,
+    "conditional_artifact_records": 24,
+    "fixed_engineering_paths": 16,
+    "deterministic_reproduction": "BYTE_EQUAL",
+    "markdown_links": "PASS"
+  },
+  "execution": {
+    "model_forward": 0,
+    "gpu_runs": 0,
+    "gradients": 0,
+    "perturbations": 0,
+    "generation": 0,
+    "training": 0,
+    "geometry": "NOT_RUN"
+  },
+  "checksum_scope": "Committed and staged Git blobs changed from fixed predecessor, excluding this manifest.",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 1818,
+      "sha256": "e91ef6b6ca0647b34ff1aedd798e5f0e99b926bd75e27c77c2bbc24857b2c0ae"
+    },
+    {
+      "path": "PROJECT_STATUS.md",
+      "bytes": 9474,
+      "sha256": "fca9ffd053894ab17fbb93a9c86bd79a9b04c7c8914a94149e1b1644ec605111"
+    },
+    {
+      "path": "research/S3_parameter_realizability/PRE02/ACCEPTANCE_CRITERIA.md",
+      "bytes": 2025,
+      "sha256": "f0c2340cbdee55dd962de2ffc7b1a2365d1db5175d68e70657a00ba680e901f3"
+    },
+    {
+      "path": "research/S3_parameter_realizability/PRE02/HYPOTHESES.md",
+      "bytes": 1088,
+      "sha256": "d9290e524f8dc455b52b78d72b4f4b7123d18c8ae6ee03fa818056bf967f7a22"
+    },
+    {
+      "path": "research/S3_parameter_realizability/PRE02/PROTOCOL.md",
+      "bytes": 2010,
+      "sha256": "acf5b15eb28624149b418bb602639dc68f2d62dd563c59eb72a150e51174c216"
+    },
+    {
+      "path": "research/S3_parameter_realizability/PRE02/THEORY.md",
+      "bytes": 5318,
+      "sha256": "39e4e7352b81a2afb9d12e469fbc279aadcbb2dfe4d63adc357fec870704b787"
+    },
+    {
+      "path": "research/S3_parameter_realizability/PRE02/audit_diag01.py",
+      "bytes": 16178,
+      "sha256": "e7cf7ba3da60e89b3f3536d74333abee783ccceff9cfd891e3e34b9157a380b3"
+    },
+    {
+      "path": "research/S3_parameter_realizability/PRE02/design.json",
+      "bytes": 5139,
+      "sha256": "8ce5a2a9b16eaf9a67f70f4435c50455e3588d03b2988fd312f03c525189c0e8"
+    },
+    {
+      "path": "research/S3_parameter_realizability/PRE02/select_paths.py",
+      "bytes": 4929,
+      "sha256": "770bba7b05b328dc3b9058daeb6c6375cd8fcae18dee3da94118a5cb1ac6224a"
+    },
+    {
+      "path": "research/S3_parameter_realizability/README.md",
+      "bytes": 1092,
+      "sha256": "beff96043a0d7ff657512868c22e64166c9d769785b69f4dd4230f3c3c31b354"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE01_DIAG01/REVIEW01.md",
+      "bytes": 3876,
+      "sha256": "caa3fd14f10e3f58b991ff965463cbf67f2e763bcecff92c257ea48ffc363c53"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02/APPROVAL_CHECKLIST.md",
+      "bytes": 1282,
+      "sha256": "149f8fe33ce89be00dccd6175c90344603f5885e5cfc356992a3352bd5faa538"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02/DIAG01_REVIEW_INDEX.md",
+      "bytes": 1430,
+      "sha256": "015839f31486a0733d5c76b8b4442675466ff11c4f5bdcffda051027fa36315e"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02/GPU_RESOURCE_PLAN.md",
+      "bytes": 2601,
+      "sha256": "a25533644c274c4eadfbb71c86ff269e3737282a9d3f97b4d36a28f0d4b9de53"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02/LIMITATIONS.md",
+      "bytes": 1265,
+      "sha256": "4b987eaa9f967acd7e89511eabeb454edf0ad4ac44b86afc4c639c13ddbfc831"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02/NEW_SAMPLING_PROTOCOL.md",
+      "bytes": 5265,
+      "sha256": "444410cd2d9f82a0c438fee62b21c86ca39d79d9a7ffe76e1e04ee3013b47a96"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02/REFERENCE_KERNEL_VALIDATION_PLAN.md",
+      "bytes": 3412,
+      "sha256": "e403636e99e8c12c1f1eefbe54d3bb6c088df78e7ccb1ab2f64ae9dc5b519ba3"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02/REFERENCE_MEASURE_SPEC.md",
+      "bytes": 3546,
+      "sha256": "e310a75a956c5bc324ffae04c4bd4656dbb31f05e56b469d12da8e6d71383c51"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02/SCORE_VALIDATION_PLAN.md",
+      "bytes": 2737,
+      "sha256": "521141e7091c6a501da77ee37a6b64702d05a78b9594cb6392350aa0c5daec05"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02/diag01_recomputed.json",
+      "bytes": 36642,
+      "sha256": "ed83e73d5f56f880b4e3dae91a8b13878b2f649f4b79e83f1687838f15505e71"
+    },
+    {
+      "path": "validation/RQ03_S3_PRE02/engineering_paths.json",
+      "bytes": 6433,
+      "sha256": "a05d5cdd581f0d83440058d5e3f63624ad49e3e37d5f4562d941c667144c09ac"
+    }
+  ]
+}

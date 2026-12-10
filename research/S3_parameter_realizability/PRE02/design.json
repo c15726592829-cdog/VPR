@@ -1,0 +1,198 @@
+{
+  "task": "VPR-S3-PRE02",
+  "status": "DESIGN_COMPLETE_EXECUTION_PENDING_APPROVAL",
+  "reviewed_commit": "198cec090c4c0abf400c40c6f5c04fad223b9307",
+  "diag01_review": "validation/RQ03_S3_PRE01_DIAG01/REVIEW01.md",
+  "reference": {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "asset_hashes": "validation/RQ03_S3_PRE01_DIAG01/gpu_evidence/inputs.json",
+    "reference_weights": "BF16_LOCKED_VALUES_THEN_FP32_PROMOTION",
+    "probability_normalization_dtype": "float64",
+    "path_accumulation_dtype": "float64",
+    "dtype": "float32",
+    "attention": "eager",
+    "tf32": false,
+    "autocast": false,
+    "dropout": false,
+    "use_cache": false,
+    "sliding_window": false,
+    "deterministic_algorithms": true,
+    "cublas_workspace_config": ":4096:8",
+    "canonical_shape": "[1,effective_history_length]",
+    "position_and_cache_positions": "arange(L)",
+    "attention_mask": "ones([1,L])",
+    "logits_to_keep": 1,
+    "eos_ids": [
+      151645,
+      151643
+    ],
+    "pad_id": 151643,
+    "max_new_tokens": 1024,
+    "decode": {
+      "temperature": 1,
+      "top_p": 1,
+      "top_k": 0,
+      "repetition_penalty": 1,
+      "force_eos": false
+    },
+    "canonical_runtime_candidate": {
+      "torch": "2.13.0+cu130",
+      "transformers": "4.57.6",
+      "cuda": "13.0",
+      "hardware": "shared NVIDIA H20 in an approved environment",
+      "driver_binding": "Record and freeze per run before data or model execution",
+      "float32_matmul_precision": "highest"
+    }
+  },
+  "kernel_validation": {
+    "status": "NOT_RUN",
+    "approval": "PENDING_APPROVAL",
+    "paths": "validation/RQ03_S3_PRE02/engineering_paths.json",
+    "expected_paths": 16,
+    "expected_eos": 14,
+    "expected_caps": 2,
+    "canonical_steps_per_repeat": 6186,
+    "repeats": 2,
+    "modes": [
+      "uncached_prefix",
+      "kv",
+      "teacher_forced"
+    ],
+    "capture_offsets": [
+      "0",
+      "floor((T-1)/2)",
+      "T-1"
+    ],
+    "replay_gate": {
+      "token_max_nat": 0.02,
+      "p99_nat": 0.01,
+      "path_intercept_nat": 0.05,
+      "path_per_token_nat": 0.002
+    },
+    "shape": {
+      "future_token_ids": [
+        15,
+        16
+      ],
+      "future_alternating_lengths": [
+        16,
+        64
+      ],
+      "batch_sizes": [
+        2,
+        4
+      ],
+      "padding_multiples_base": 32,
+      "padding_extra": [
+        32,
+        64
+      ],
+      "max_logp_abs_nat": 0.0005,
+      "max_total_variation": 1e-05
+    },
+    "repeat_gate": {
+      "canonical_full_logit_digests_exact": true,
+      "selected_logp_max_nat": 1e-06,
+      "path_logp_max_nat": 5e-05
+    }
+  },
+  "score_validation": {
+    "status": "NOT_RUN",
+    "gradient_approval": "PENDING_APPROVAL",
+    "functional_perturbation_approval": "PENDING_APPROVAL",
+    "parameter": "model.layers.27.self_attn.o_proj.weight",
+    "shape": [
+      1536,
+      1536
+    ],
+    "direction_bank": "validation/RQ03_T001_SUPPLEMENT01/S3_PRE01_DIRECTION_BANK.npy",
+    "direction_bank_sha256": "1753eb068a42b39feb8d232b5577ca3ed54c09086edd299b49e28b68ec4a8333",
+    "direction_format": "FP64 factor outer product, one FP32 cast; immutable thereafter",
+    "directions_one_based": [
+      1,
+      16,
+      32,
+      64
+    ],
+    "path_ids": [
+      "O1",
+      "O5",
+      "gsm8k.SHORT_EOS",
+      "math.SHORT_EOS"
+    ],
+    "complete_targets": 624,
+    "ntests": 16,
+    "fd_step_sizes": [
+      0.125,
+      0.0625,
+      0.03125,
+      0.015625,
+      0.0078125,
+      0.00390625,
+      0.001953125,
+      0.0009765625,
+      0.00048828125
+    ],
+    "vjp_jvp_atol": 0.0001,
+    "vjp_jvp_rtol": 0.01,
+    "fd_atol": 0.0005,
+    "fd_rtol": 0.02,
+    "fd_center_relative_direction_error_max": 0.01,
+    "fd_adjacent_valid_agreements_min": 3,
+    "fd_perturbed_weight_in_place": false,
+    "verify_weight_hashes": true
+  },
+  "candidate_sampling": {
+    "dataset": "S3_REFERENCE_FP32",
+    "status": "DESIGN_ONLY_NOT_RUN",
+    "approval": "PENDING_APPROVAL",
+    "law": "Certified inverse CDF of canonical logits' normalized conditional weights; readiness not established",
+    "prefix_inventory": "validation/RQ03_T001/candidate_replay_inventory.json",
+    "prefixes": 12,
+    "mixture": {
+      "gsm8k": 0.5,
+      "math": 0.5,
+      "uniform_within_dataset": true
+    },
+    "batches": [
+      "A",
+      "B"
+    ],
+    "G_candidates": [
+      32,
+      64,
+      128
+    ],
+    "dimensions_strictly_nested": [
+      16,
+      32,
+      64
+    ],
+    "B_used_for_selection": false,
+    "final_G": "PENDING",
+    "exact_quality_human_labels": "PENDING"
+  },
+  "geometry": {
+    "status": "NOT_RUN",
+    "Fisher": "E[zz^T]",
+    "b": "E[R*(mu_plus-C)*z]",
+    "g": "E[R*z]",
+    "constraints": [
+      "free",
+      "mixture_equal",
+      "mixture_one_sided",
+      "per_prefix_equal",
+      "per_prefix_one_sided"
+    ]
+  },
+  "budget": {
+    "allocated_gpu_count": "PENDING",
+    "gpu_window": "PENDING",
+    "gpu_forwards_this_stage": 0,
+    "new_generation_this_stage": 0,
+    "autodiff_this_stage": 0,
+    "parameter_perturbations_this_stage": 0,
+    "training_this_stage": 0
+  }
+}
