@@ -1,0 +1,7 @@
+Independent primal validation: 24 cases.
+E001: 23040 rows, 90 planned prefixes.
+Independent synthetic evaluation: 48 cells, 7680 repeats.
+Registered CPU run completed.
+numerical_results.json non-timing SHA-256 7f8115a0a922313176ff5a433f73aff4bea48f8dd369f66c58b4afd293013f3d matched
+dual_certificate_summary.json non-timing SHA-256 b202a01f23715d899fd682d09acff68d11acb282a62e9dbb7f9410a52db021fd matched
+risk_utility_summary.json non-timing SHA-256 a085a16d1b363b8b78760607340677beca173cb24a4dba0f3759523a0d51f150 matched
