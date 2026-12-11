@@ -1,0 +1,150 @@
+{
+  "status": "RESOURCE_PROJECTIONS_ONLY",
+  "pilot_elapsed_rates": {
+    "sample": {
+      "status": "MEASURED",
+      "denominator": 854,
+      "per_step": {
+        "elapsed_seconds_per_token_all_including_startup": 0.32371262202270557,
+        "canonical_non_ad_forward_seconds_per_token": 0.038083516619663325,
+        "certificate_seconds_per_token": 0.2417286945205941,
+        "score_ad_and_checks_seconds_per_token": 0.0,
+        "fraction_fallbacks": 1,
+        "mean_fraction_fallback_seconds_including_fast_attempt": 44.424780398607254,
+        "mean_fast_certificate_seconds": 0.18993576844894314,
+        "certificate_elapsed_share": 0.7467385516516528
+      }
+    },
+    "replay": {
+      "status": "MEASURED",
+      "denominator": 854,
+      "per_step": {
+        "elapsed_seconds_per_token_all_including_startup": 0.7316420936184899,
+        "canonical_non_ad_forward_seconds_per_token": 0.0377876132037447,
+        "certificate_seconds_per_token": 0.6522541927954562,
+        "score_ad_and_checks_seconds_per_token": 0.0,
+        "fraction_fallbacks": 1,
+        "mean_fraction_fallback_seconds_including_fast_attempt": 44.83617086336017,
+        "mean_fast_certificate_seconds": 0.6004603940727143,
+        "certificate_elapsed_share": 0.8914935300805287
+      }
+    },
+    "score": {
+      "status": "MEASURED",
+      "denominator": 854,
+      "per_step": {
+        "elapsed_seconds_per_token_all_including_startup": 0.09875547371159113,
+        "canonical_non_ad_forward_seconds_per_token": 0.0,
+        "certificate_seconds_per_token": 0.0,
+        "score_ad_and_checks_seconds_per_token": 0.05567827228831882,
+        "fraction_fallbacks": 0,
+        "mean_fraction_fallback_seconds_including_fast_attempt": null,
+        "mean_fast_certificate_seconds": null,
+        "certificate_elapsed_share": 0.0
+      }
+    }
+  },
+  "formal": {
+    "32": {
+      "paths": 768,
+      "max_tokens": 786432,
+      "private_storage_bytes_prior": 8140578816,
+      "scenarios": {
+        "old_e001_mean": {
+          "tokens": 276108.5,
+          "serial_h20_hours": {
+            "sample": 24.8277240271545,
+            "replay": 56.11461139051689,
+            "score": 7.574229364804683
+          }
+        },
+        "all_1024": {
+          "tokens": 786432,
+          "serial_h20_hours": {
+            "sample": 70.71610132293344,
+            "replay": 159.82965415793785,
+            "score": 21.573462417209456
+          }
+        },
+        "pilot_four_path_mean": {
+          "tokens": 163968.0,
+          "serial_h20_hours": {
+            "sample": 14.744030891060829,
+            "replay": 33.323858557343485,
+            "score": 4.497982642650603
+          }
+        }
+      }
+    },
+    "64": {
+      "paths": 1536,
+      "max_tokens": 1572864,
+      "private_storage_bytes_prior": 16193642496,
+      "scenarios": {
+        "old_e001_mean": {
+          "tokens": 552217.0,
+          "serial_h20_hours": {
+            "sample": 49.655448054309,
+            "replay": 112.22922278103378,
+            "score": 15.148458729609366
+          }
+        },
+        "all_1024": {
+          "tokens": 1572864,
+          "serial_h20_hours": {
+            "sample": 141.43220264586688,
+            "replay": 319.6593083158757,
+            "score": 43.14692483441891
+          }
+        },
+        "pilot_four_path_mean": {
+          "tokens": 327936.0,
+          "serial_h20_hours": {
+            "sample": 29.488061782121658,
+            "replay": 66.64771711468697,
+            "score": 8.995965285301207
+          }
+        }
+      }
+    },
+    "128": {
+      "paths": 3072,
+      "max_tokens": 3145728,
+      "private_storage_bytes_prior": 32299769856,
+      "scenarios": {
+        "old_e001_mean": {
+          "tokens": 1104434.0,
+          "serial_h20_hours": {
+            "sample": 99.310896108618,
+            "replay": 224.45844556206757,
+            "score": 30.296917459218733
+          }
+        },
+        "all_1024": {
+          "tokens": 3145728,
+          "serial_h20_hours": {
+            "sample": 282.86440529173376,
+            "replay": 639.3186166317514,
+            "score": 86.29384966883782
+          }
+        },
+        "pilot_four_path_mean": {
+          "tokens": 655872.0,
+          "serial_h20_hours": {
+            "sample": 58.976123564243316,
+            "replay": 133.29543422937394,
+            "score": 17.991930570602413
+          }
+        }
+      }
+    }
+  },
+  "observed_max_context_tokens": 360,
+  "observed_max_continuation": 251,
+  "assumptions": [
+    "Serial extrapolation reserves the H20 during CPU certification and synchronous I/O.",
+    "Startup overhead is included in the observed rate. Queue time is excluded.",
+    "Linear token projections do not correct for longer unobserved contexts or resource contention.",
+    "Independent single-path shard estimates are conditional on prior cross-device canonical verification."
+  ]
+}
