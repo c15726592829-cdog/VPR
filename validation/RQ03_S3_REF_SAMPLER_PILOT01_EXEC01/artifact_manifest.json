@@ -1,0 +1,177 @@
+{
+  "task": "VPR-S3-REF-SAMPLER-PILOT01-EXEC01",
+  "run_id": "pilot01-exec01-001",
+  "baseline_commit": "44c984040c6fd51a0475f70a3d5730e0fa534eb4",
+  "execution_commit": "5ebc2249a04c9282ce177353fcacead32174de6a",
+  "status": "PILOT_EXECUTED_PENDING_REVIEW",
+  "design_sha256": "0516610b29738541a7ea2c2e76af5abf8d468c78642a1e5d1c77d16025c4f0d3",
+  "exec01_design_sha256": "5c3b9bc510b87cd8c5da05b19ceb8a0d3359bfbe5d0a998b6cdb511bac528a15",
+  "archive_verification_tool_sha256": "43c6c1e07f61b2f43bfdb5751bc84be7da4516c0762c64f47425fbce1cefdd5c",
+  "source_exports": {
+    "numerical_results_sha256": "020f1f590e61ff0026312d8064d4f8b2e4f7806da15d68aeb489fef9a521ebe4",
+    "raw_data_index_sha256": "796477b6512380ad28c2000d5746bbb417624ceb6703bd331514ab0c357a03c6"
+  },
+  "raw_index": {
+    "files": 948,
+    "bytes": 27344187,
+    "retention": "authorized server; metadata only in GitHub"
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 2483,
+      "sha256": "41ac60f2b8a4b2e5e46b22cb74a33503dd0fa0e05829f5aacce75f3239780392"
+    },
+    {
+      "path": "PROJECT_STATUS.md",
+      "bytes": 11042,
+      "sha256": "51e669c93492fcd1f138365ad2a899411ac81fc5f84ef1d6896f58f4ac64b627"
+    },
+    {
+      "path": "research/S3_parameter_realizability/README.md",
+      "bytes": 2213,
+      "sha256": "b307b36a38a72990c508b09341000341d7ebbdaa32105f2a6943530a163c1112"
+    },
+    {
+      "path": "research/S3_parameter_realizability/REF_SAMPLER_PILOT01/EXEC01_PROTOCOL.md",
+      "bytes": 2297,
+      "sha256": "4d07a00764d033bf359694b57e2389a91567e8b8bf7057f1cf17a875b80f9c60"
+    },
+    {
+      "path": "research/S3_parameter_realizability/REF_SAMPLER_PILOT01/estimate_exec01_resources.py",
+      "bytes": 4425,
+      "sha256": "0122666337d909491f8ca09a6c519e29428ae84f3769591069ed06ad6d07b323"
+    },
+    {
+      "path": "research/S3_parameter_realizability/REF_SAMPLER_PILOT01/exec01_design.json",
+      "bytes": 1146,
+      "sha256": "5c3b9bc510b87cd8c5da05b19ceb8a0d3359bfbe5d0a998b6cdb511bac528a15"
+    },
+    {
+      "path": "research/S3_parameter_realizability/REF_SAMPLER_PILOT01/jvp_gate.py",
+      "bytes": 1608,
+      "sha256": "5399c46acca2610d5b8a7c97b024cc9e28d78e82becbb122f81070042cab74f0"
+    },
+    {
+      "path": "research/S3_parameter_realizability/REF_SAMPLER_PILOT01/launch_exec01.py",
+      "bytes": 6299,
+      "sha256": "055a25dabbc07497213bd522d7c9fd15b51e88db21c4ecac516e9d76447c7200"
+    },
+    {
+      "path": "research/S3_parameter_realizability/REF_SAMPLER_PILOT01/pilot.py",
+      "bytes": 30533,
+      "sha256": "0d1c517fe18e043adb1cd9d722c1e9a3c9e7e884686774c72b62d4a16dee4cd2"
+    },
+    {
+      "path": "research/S3_parameter_realizability/REF_SAMPLER_PILOT01/primal_gate.py",
+      "bytes": 5806,
+      "sha256": "fef5258720da87615259aa703bb49e57bd9de7328ea77a2498514419605b12f9"
+    },
+    {
+      "path": "research/S3_parameter_realizability/REF_SAMPLER_PILOT01/sampling_ledger.py",
+      "bytes": 7557,
+      "sha256": "5760ee54f44986aaf49490b3182a2366dcad50187555b91abdc8e685876e8284"
+    },
+    {
+      "path": "research/S3_parameter_realizability/REF_SAMPLER_PILOT01/score_backend.py",
+      "bytes": 5865,
+      "sha256": "42bb07bd57240e64ea8c80ba384ed3fced45f849e62606e98a5f016c36773de2"
+    },
+    {
+      "path": "research/S3_parameter_realizability/REF_SAMPLER_PILOT01/verify_exec01.py",
+      "bytes": 16161,
+      "sha256": "43c6c1e07f61b2f43bfdb5751bc84be7da4516c0762c64f47425fbce1cefdd5c"
+    },
+    {
+      "path": "tests/test_s3_ref_sampler_pilot01_exec01.py",
+      "bytes": 6663,
+      "sha256": "a6cf14ceafc16c7b53cff506118cb5430efee8188e421af96ef87fea519ba8b4"
+    },
+    {
+      "path": "validation/RQ03_S3_REF_SAMPLER_PILOT01_EXEC01/CERTIFICATION_REPORT.md",
+      "bytes": 1823,
+      "sha256": "4686656a006403201cb72aee9d92da4d3e727c6af7e6d3ada0781de6dda669d2"
+    },
+    {
+      "path": "validation/RQ03_S3_REF_SAMPLER_PILOT01_EXEC01/EXECUTION_REPORT.md",
+      "bytes": 1391,
+      "sha256": "90ffc1222423129efbc1da3d212df93458c54526ffdf34c04fd39ebe635d078a"
+    },
+    {
+      "path": "validation/RQ03_S3_REF_SAMPLER_PILOT01_EXEC01/FORMAL_SAMPLING_RESOURCE_PLAN.md",
+      "bytes": 2526,
+      "sha256": "1add8f93eba557993e2cd788f4ac71d8da5d69ec9a8771b091f8b463287fc6ba"
+    },
+    {
+      "path": "validation/RQ03_S3_REF_SAMPLER_PILOT01_EXEC01/INDEPENDENT_REPLAY_REPORT.md",
+      "bytes": 622,
+      "sha256": "335ea3ab214d52fcf151fb2ed76852e0a2823caa35adfa29a34394a02571cb16"
+    },
+    {
+      "path": "validation/RQ03_S3_REF_SAMPLER_PILOT01_EXEC01/INDEPENDENT_VERIFICATION.md",
+      "bytes": 1360,
+      "sha256": "346cf4304ed17529e15bb155642cbcdb57b0b83950b80ce72dd9cd10bb4a8d75"
+    },
+    {
+      "path": "validation/RQ03_S3_REF_SAMPLER_PILOT01_EXEC01/LIMITATIONS.md",
+      "bytes": 1009,
+      "sha256": "9a429a10324c2e193fa014d23a5073b579f19fab1adda0b60462c447dc43ea71"
+    },
+    {
+      "path": "validation/RQ03_S3_REF_SAMPLER_PILOT01_EXEC01/PRODUCTION_SCORE_REPORT.md",
+      "bytes": 957,
+      "sha256": "f867329ea874da425e05a9634ca51870ed55dcb64650ed3c8a0dcbb94485af06"
+    },
+    {
+      "path": "validation/RQ03_S3_REF_SAMPLER_PILOT01_EXEC01/RESOURCE_REPORT.md",
+      "bytes": 1921,
+      "sha256": "fa7949f79ef3d4d0964053976f8738c05931e19b355c92a71d8379d3f8127efc"
+    },
+    {
+      "path": "validation/RQ03_S3_REF_SAMPLER_PILOT01_EXEC01/SAMPLING_REPORT.md",
+      "bytes": 941,
+      "sha256": "8da0e33b9f8576f68750a0729f60f102128f58e226c5086b0e5ba007173d23c9"
+    },
+    {
+      "path": "validation/RQ03_S3_REF_SAMPLER_PILOT01_EXEC01/approval_scope.json",
+      "bytes": 732,
+      "sha256": "81fb18207982cdf524562e47ed5f285dd6b9ef2e11c9b352cd27b52b1d8c1b6b"
+    },
+    {
+      "path": "validation/RQ03_S3_REF_SAMPLER_PILOT01_EXEC01/cpu_tests.log",
+      "bytes": 3758,
+      "sha256": "81515d030d8d8c03ab09ee66f76e1d421edc978efe3b500435696cf6fd92305a"
+    },
+    {
+      "path": "validation/RQ03_S3_REF_SAMPLER_PILOT01_EXEC01/execution_status.json",
+      "bytes": 2000,
+      "sha256": "9a30ca14e9f8280c27bac5a94cfc673e54df066f28a2841f24b58c23b744246b"
+    },
+    {
+      "path": "validation/RQ03_S3_REF_SAMPLER_PILOT01_EXEC01/formal_sampling_resources.json",
+      "bytes": 4892,
+      "sha256": "f83410e3929e5e9564a58800a71f05024deecdd2fd5ea112696d495c85e06fed"
+    },
+    {
+      "path": "validation/RQ03_S3_REF_SAMPLER_PILOT01_EXEC01/numerical_results.json",
+      "bytes": 102072,
+      "sha256": "020f1f590e61ff0026312d8064d4f8b2e4f7806da15d68aeb489fef9a521ebe4"
+    },
+    {
+      "path": "validation/RQ03_S3_REF_SAMPLER_PILOT01_EXEC01/raw_data_index.json",
+      "bytes": 162665,
+      "sha256": "796477b6512380ad28c2000d5746bbb417624ceb6703bd331514ab0c357a03c6"
+    },
+    {
+      "path": "validation/RQ03_S3_REF_SAMPLER_PILOT01_EXEC01/reproduction_commands.md",
+      "bytes": 2352,
+      "sha256": "ba5f8327387a2d707816132bd7248cd0447d54a391f282a9e7274a41529a229d"
+    },
+    {
+      "path": "validation/RQ03_S3_REF_SAMPLER_PILOT01_EXEC01/seed_commitment.json",
+      "bytes": 323,
+      "sha256": "befdde95b696af4269b90c915a16a11ed2cfd0372700ae00735f40f806158a18"
+    }
+  ],
+  "self_excluded": "The evidence Git commit binds this manifest."
+}

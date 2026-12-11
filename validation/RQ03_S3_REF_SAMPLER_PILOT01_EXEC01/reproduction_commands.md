@@ -27,4 +27,13 @@ python -B -m "$m.sampling_ledger" --sample-dir "$PRIVATE_RUN/stages/sample" \
   --private-seed "$PRIVATE_RUN/seed.bin" --output "$PRIVATE_LEDGER_AUDIT"
 ```
 
+在独立 CPU 归档步骤中，从固定执行代码读取回执，在授权服务器检查受限原始证据与校验值。归档工具的源码单独归入证据提交，四段运行均保留固定执行提交。归档工具可以通过 `PYTHONPATH` 使用该执行提交的数值模块，且没有模型调用。
+
+```bash
+PYTHONPATH="$PRIVATE_EXECUTION_CHECKOUT" python -B "$PRIVATE_ARCHIVE_TOOL" \
+  --run "$PRIVATE_RUN" --output "$FRESH_REDACTED_EXPORT"
+python -B -m "$m.estimate_exec01_resources" \
+  --results "$FRESH_REDACTED_EXPORT/numerical_results.json" --output "$FRESH_RESOURCE_ESTIMATE"
+```
+
 [执行补件](../../research/S3_parameter_realizability/REF_SAMPLER_PILOT01/EXEC01_PROTOCOL.md) · [种子承诺](seed_commitment.json) · [授权范围](approval_scope.json)

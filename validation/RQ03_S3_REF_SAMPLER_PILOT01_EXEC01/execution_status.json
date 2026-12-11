@@ -1,0 +1,75 @@
+{
+  "run_id": "pilot01-exec01-001",
+  "execution_commit": "5ebc2249a04c9282ce177353fcacead32174de6a",
+  "status": "PILOT_EXECUTED_PENDING_REVIEW",
+  "phases": {
+    "certify": {
+      "status": "PASS",
+      "reason": null,
+      "receipt_verified": true,
+      "counters": {
+        "model_forwards": 18,
+        "ad_primals": 0,
+        "pullbacks": 0,
+        "jvp_calls": 0,
+        "committed_generated_tokens": 0,
+        "training_steps": 0,
+        "persistent_parameter_updates": 0
+      },
+      "actual_wall_seconds": 109.722796
+    },
+    "sample": {
+      "status": "PASS",
+      "reason": null,
+      "receipt_verified": true,
+      "counters": {
+        "model_forwards": 854,
+        "ad_primals": 0,
+        "pullbacks": 0,
+        "jvp_calls": 0,
+        "committed_generated_tokens": 854,
+        "training_steps": 0,
+        "persistent_parameter_updates": 0
+      },
+      "actual_wall_seconds": 281.167685
+    },
+    "replay": {
+      "status": "PASS",
+      "reason": null,
+      "receipt_verified": true,
+      "counters": {
+        "model_forwards": 854,
+        "ad_primals": 0,
+        "pullbacks": 0,
+        "jvp_calls": 0,
+        "committed_generated_tokens": 0,
+        "training_steps": 0,
+        "persistent_parameter_updates": 0
+      },
+      "actual_wall_seconds": 629.403706
+    },
+    "score": {
+      "status": "PASS",
+      "reason": null,
+      "receipt_verified": true,
+      "counters": {
+        "model_forwards": 0,
+        "ad_primals": 854,
+        "pullbacks": 854,
+        "jvp_calls": 16,
+        "committed_generated_tokens": 0,
+        "training_steps": 0,
+        "persistent_parameter_updates": 0
+      },
+      "actual_wall_seconds": 89.024687
+    }
+  },
+  "training": "NOT_RUN",
+  "formal_fisher": "NOT_RUN",
+  "persistent_parameter_updates": "NOT_RUN",
+  "formal_sampling": "NOT_RUN",
+  "human_verification": "PENDING",
+  "c2_generation_token_cap": 4096,
+  "pilot_capacity_h20_hours": 6.5,
+  "actual_window_h20_hours": 0.30814413166666665
+}

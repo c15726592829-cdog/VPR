@@ -14,4 +14,6 @@ S3-PRE02-EXEC01 的单设备三路回放和重复性通过，shape 门槛有四�
 
 [S3-REF-SAMPLER-PILOT01](REF_SAMPLER_PILOT01/PROTOCOL.md) 完成 CPU 硬门槛修订与真实词表认证预登记。EXEC02 补充审核仍为 CONDITIONAL_PASS。资源和实际研究阶段等待独立批准。[审批清单](../../validation/RQ03_S3_REF_SAMPLER_PILOT01/APPROVAL_CHECKLIST.md)
 
+S3-REF-SAMPLER-PILOT01-EXEC01 已完成分段批准的 H20 工程验证。新参考路径与独立回放逐位置一致，全部 64 方向的生产 Score 和 D8/D48 的局部 JVP 已产生完整证据，等待独立科研审核。正式 G 规模与 Fisher 待另行批准。[执行证据](../../validation/RQ03_S3_REF_SAMPLER_PILOT01_EXEC01/EXECUTION_REPORT.md)
+
 [研究路线](../../roadmap/README.md)
