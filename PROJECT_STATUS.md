@@ -14,6 +14,8 @@ S3-PRE02-EXEC01 已在共享 H20 完成两轮三路回放和 576 项形状干预
 
 S3-PRE02-EXEC02 已独立复核并保留 EXEC01 的 batch 失败，限定单路径 canonical 参考和 16 个 Score 主项均通过，144 对有限差分全部执行。当前状态为 CANONICAL_SCORE_VALIDATION_COMPLETE_PENDING_REVIEW。人工采样器已通过合成验证，真实新采样和 Fisher 仍为 NOT_RUN。[执行报告](validation/RQ03_S3_PRE02_EXEC02/EXECUTION_REPORT.md)
 
+2026-12-11，EXEC02-REVIEW01 的 R1 归档复算缺口已关闭，整体仍为 CONDITIONAL_PASS。EXEC01 batch FAIL 与 EXEC02 的 56 项有限差分单档超限继续保留。PILOT01 已完成 CPU 原值停止闸门、真实词表证书设计及分段资源准备。真实前向、生成、回放、64 方向 Score 和正式 Fisher 仍未执行。[PILOT01 准备报告](validation/RQ03_S3_REF_SAMPLER_PILOT01/READINESS_REPORT.md)
+
 ## 数学理论与复核
 
 项目已完成基础数学建模及理想路径空间中的主要数学推导。现有理论文件记录了离散推理路径、正确性约束的路径变分问题、解析解、正确性保持与成本单调下降、变分动力学及其量子虚时间对应、McLachlan 投影、Fisher 信息几何，以及前缀树与 Doob 变换。

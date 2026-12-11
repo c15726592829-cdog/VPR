@@ -1,0 +1,226 @@
+{
+  "task_id": "VPR-S3-REF-SAMPLER-PILOT01",
+  "baseline_commit": "babddd8a3ba38814a392bdcf6c1f34e72d8c3df2",
+  "state": "CPU_PREPARATION_PENDING_SEPARATE_APPROVALS",
+  "historical": {
+    "exec01": "STOPPED_REFERENCE_KERNEL_GATE_FAILED",
+    "batch": "BATCH_EQUIVALENCE_FAILED",
+    "exec02_review": "CONDITIONAL_PASS",
+    "exec02_scope": "POST_EXEC01_CANONICAL_B1_UNPADDED_NO_CACHE",
+    "fd_single_step_exceedances": 56
+  },
+  "reference": {
+    "version": "S3_REFERENCE_FP32_CANONICAL_V1",
+    "qid_manifest": "validation/RQ03_S3_PRE02/engineering_paths.json",
+    "ref_spec": "research/S3_parameter_realizability/PRE02/design.json",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "parameter_bank_sha256": "1753eb068a42b39feb8d232b5577ca3ed54c09086edd299b49e28b68ec4a8333",
+    "batch_size": 1,
+    "padding": false,
+    "cache": false,
+    "dtype": "float32",
+    "attention": "eager",
+    "tf32": false,
+    "normalization": "float64",
+    "vocabulary": 151936,
+    "eos": [
+      151645,
+      151643
+    ],
+    "score_direction_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64
+    ],
+    "max_tokens": 1024
+  },
+  "certification": {
+    "engine": "Q30_INT64_INTERVAL_V1",
+    "precision_bits": 30,
+    "range_cutoff": 32,
+    "term_count": 17,
+    "squarings": 5,
+    "probes_in_order": [
+      "O1",
+      "O5",
+      "gsm8k.SHORT_EOS",
+      "math.SHORT_EOS",
+      "math.CAP_LOW_PREFIX",
+      "math.CAP_HIGH_PREFIX"
+    ],
+    "offsets": [
+      "first",
+      "floor((T-1)/2)",
+      "last"
+    ],
+    "positions": 18,
+    "diagnostic_bit_cells_per_position": 64,
+    "diagnostic_uniform_bits": 24,
+    "high_precision_position": {
+      "path": "O5",
+      "offset": 0,
+      "precision_bits": 96
+    },
+    "bit_schedule": [
+      24,
+      32,
+      40,
+      48,
+      56,
+      64,
+      80,
+      96,
+      128
+    ],
+    "additional_fraction_precision_rule": "2*bits+32",
+    "unresolved": "NO_DRAW_PRESERVE_STREAM_CURSOR",
+    "real_model_new_tokens": 0
+  },
+  "pilot": {
+    "snapshot_source": "E001 prompts only",
+    "prefix_anchor_ids": [
+      "O1",
+      "O5"
+    ],
+    "batches": [
+      "A",
+      "B"
+    ],
+    "rollouts_per_prefix_batch": 1,
+    "path_order": [
+      "O1.A0",
+      "O1.B0",
+      "O5.A0",
+      "O5.B0"
+    ],
+    "max_model_generated_tokens": 4096,
+    "positions_scope": "all_actual_nonpadding_tokens_including_eos",
+    "validation_label_plan": "V0 primary and CAL01-V1.0 auxiliary reported separately; no effect on generation, replay or Score",
+    "seed_policy": "32 private bytes committed in approved sampling record before C2"
+  },
+  "score": {
+    "primal_policy": "BYTE_EXACT_SHA256_OF_FULL_FP32_LE_ROW_AND_BYTE_EXACT_FP64_LOGP_ALL_POSITIONS_BEFORE_PULLBACK",
+    "direction_projection_precision": "float64",
+    "block_size": 8,
+    "independent_projection_offsets": [
+      "first",
+      "last"
+    ],
+    "projection_atol": 1e-10,
+    "projection_rtol": 1e-8,
+    "forbidden": [
+      "parameter_perturbation",
+      "optimizer",
+      "discard_failed_rows",
+      "partial_score_publish"
+    ]
+  },
+  "required_approvals": {
+    "ALLOW_CERTIFY_H20": {
+      "status": "PENDING",
+      "proposed_gpu_count": 1,
+      "proposed_minutes": 30,
+      "forwards": 18,
+      "real_sample_requests": 0
+    },
+    "ALLOW_PILOT_GENERATE": {
+      "status": "PENDING",
+      "proposed_gpu_count": 1,
+      "proposed_minutes": 120,
+      "paths": 4,
+      "max_new_tokens": 4096
+    },
+    "ALLOW_PILOT_REPLAY": {
+      "status": "PENDING",
+      "proposed_gpu_count": 1,
+      "proposed_minutes": 120,
+      "max_forward_calls": 4096,
+      "real_sample_requests": 0
+    },
+    "ALLOW_PILOT_SCORE64": {
+      "status": "PENDING",
+      "proposed_gpu_count": 1,
+      "proposed_minutes": 120,
+      "max_ad_primals": 4096,
+      "real_sample_requests": 0
+    },
+    "ALLOW_FORMAL_G": {
+      "status": "PENDING",
+      "scope": "Defined separately after pilot; no execution through this pilot runner"
+    }
+  },
+  "authorization_boundary": {
+    "new_gpu_this_turn": 0,
+    "new_generation_this_turn": 0,
+    "new_ad_this_turn": 0,
+    "real_fisher": "NOT_RUN",
+    "training": 0,
+    "persistent_updates": 0
+  },
+  "proposed_allocator": {
+    "min_start_free_gib": 32,
+    "stop_below_free_gib": 4,
+    "allocator_gib": 24
+  }
+}

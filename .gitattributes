@@ -49,3 +49,6 @@
 /validation/RQ03_S3_PRE02_EXEC02/** text eol=lf
 /validation/RQ03_S3_PRE02_EXEC01/REVIEW01.md text eol=lf
 /tests/test_s3_pre02_exec02.py text eol=lf
+/research/S3_parameter_realizability/REF_SAMPLER_PILOT01/** text eol=lf
+/validation/RQ03_S3_REF_SAMPLER_PILOT01/** text eol=lf
+/tests/test_s3_ref_sampler_pilot01.py text eol=lf

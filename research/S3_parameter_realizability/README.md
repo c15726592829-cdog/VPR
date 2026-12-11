@@ -12,4 +12,6 @@ S3-PRE02-EXEC01 的单设备三路回放和重复性通过，shape 门槛有四�
 
 [S3-PRE02-EXEC02](PRE02_EXEC02/PROTOCOL.md) 完成限定单路径参考和同族 Score 验证，等待独立科研审核。EXEC01 批形状失败保持原状，未启动新采样或几何估计。[执行证据](../../validation/RQ03_S3_PRE02_EXEC02/EXECUTION_REPORT.md)
 
+[S3-REF-SAMPLER-PILOT01](REF_SAMPLER_PILOT01/PROTOCOL.md) 完成 CPU 硬门槛修订与真实词表认证预登记。EXEC02 补充审核仍为 CONDITIONAL_PASS。资源和实际研究阶段等待独立批准。[审批清单](../../validation/RQ03_S3_REF_SAMPLER_PILOT01/APPROVAL_CHECKLIST.md)
+
 [研究路线](../../roadmap/README.md)

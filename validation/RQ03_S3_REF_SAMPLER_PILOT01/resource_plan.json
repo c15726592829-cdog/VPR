@@ -1,0 +1,129 @@
+{
+  "task": "VPR-S3-REF-SAMPLER-PILOT01",
+  "authorization": "PLAN_ONLY",
+  "certificate_source": "EXEC02 exact canonical hashes for each of the 18 fixed probe positions",
+  "authorization_proposals": {
+    "ALLOW_CERTIFY_H20": {
+      "status": "PENDING",
+      "proposed_gpu_count": 1,
+      "proposed_minutes": 30,
+      "forwards": 18,
+      "real_sample_requests": 0
+    },
+    "ALLOW_PILOT_GENERATE": {
+      "status": "PENDING",
+      "proposed_gpu_count": 1,
+      "proposed_minutes": 120,
+      "paths": 4,
+      "max_new_tokens": 4096
+    },
+    "ALLOW_PILOT_REPLAY": {
+      "status": "PENDING",
+      "proposed_gpu_count": 1,
+      "proposed_minutes": 120,
+      "max_forward_calls": 4096,
+      "real_sample_requests": 0
+    },
+    "ALLOW_PILOT_SCORE64": {
+      "status": "PENDING",
+      "proposed_gpu_count": 1,
+      "proposed_minutes": 120,
+      "max_ad_primals": 4096,
+      "real_sample_requests": 0
+    },
+    "ALLOW_FORMAL_G": {
+      "status": "PENDING",
+      "scope": "Defined separately after pilot; no execution through this pilot runner"
+    }
+  },
+  "gpu_memory_proposal": {
+    "min_start_free_gib": 32,
+    "stop_below_free_gib": 4,
+    "allocator_gib": 24
+  },
+  "pilot_counts": {
+    "prefixes": [
+      "O1",
+      "O5"
+    ],
+    "paths": 4,
+    "sample_token_cap": 4096,
+    "replay_forward_cap": 4096,
+    "vjp_cap": 4096,
+    "position_direction_projections_cap": 262144,
+    "fixed_vocabulary_anchor_bytes": 10939392,
+    "text_and_probe_estimate_bytes": 65037312,
+    "proposed_scratch_bytes": 2147483648,
+    "proposed_host_memory_bytes": 25769803776
+  },
+  "projection_workspace_lower_components_bytes": {
+    "64_fp32_directions": 603979776,
+    "8_direction_float64_cast": 150994944,
+    "fp64_target_gradient": 18874368
+  },
+  "historical_vjp_cost_ratio_only_up_to_419_context_tokens": 1.9421831670463932,
+  "historical_priors": {
+    "longest_replay_context": 1210,
+    "max_planned_formal_context": 1911,
+    "peak_vjp_fd_reserved_bytes": 7444889600
+  },
+  "formal": {
+    "32": {
+      "status": "PLANNING_ONLY",
+      "paths_max": 768,
+      "tokens_max": 786432,
+      "canonical_model_hours_proxy": 4.812794099636535,
+      "independent_model_replay_hours_proxy": 4.812794099636535,
+      "full_cap_model_hours_proxy": 20.4811011856084,
+      "score_old_4_direction_kernel_hours_proxy": 9.34732768677428,
+      "production_64_projection_actual_cost": "NOT_MEASURED",
+      "cdf_and_queue_cost": "NOT_MEASURED",
+      "binary_core_token_bytes_92_per_token": 72351744,
+      "raw_vocab_samples_at_most": 144,
+      "raw_vocab_bytes_upper": 87515136,
+      "private_text_planning_bytes": 8140578816,
+      "fp64_position_by_direction_bytes": 402653184
+    },
+    "64": {
+      "status": "PLANNING_ONLY",
+      "paths_max": 1536,
+      "tokens_max": 1572864,
+      "canonical_model_hours_proxy": 9.62558819927307,
+      "independent_model_replay_hours_proxy": 9.62558819927307,
+      "full_cap_model_hours_proxy": 40.9622023712168,
+      "score_old_4_direction_kernel_hours_proxy": 18.69465537354856,
+      "production_64_projection_actual_cost": "NOT_MEASURED",
+      "cdf_and_queue_cost": "NOT_MEASURED",
+      "binary_core_token_bytes_92_per_token": 144703488,
+      "raw_vocab_samples_at_most": 144,
+      "raw_vocab_bytes_upper": 87515136,
+      "private_text_planning_bytes": 16193642496,
+      "fp64_position_by_direction_bytes": 805306368
+    },
+    "128": {
+      "status": "PLANNING_ONLY",
+      "paths_max": 3072,
+      "tokens_max": 3145728,
+      "canonical_model_hours_proxy": 19.25117639854614,
+      "independent_model_replay_hours_proxy": 19.25117639854614,
+      "full_cap_model_hours_proxy": 81.9244047424336,
+      "score_old_4_direction_kernel_hours_proxy": 37.38931074709712,
+      "production_64_projection_actual_cost": "NOT_MEASURED",
+      "cdf_and_queue_cost": "NOT_MEASURED",
+      "binary_core_token_bytes_92_per_token": 289406976,
+      "raw_vocab_samples_at_most": 144,
+      "raw_vocab_bytes_upper": 87515136,
+      "private_text_planning_bytes": 32299769856,
+      "fp64_position_by_direction_bytes": 1610612736
+    }
+  },
+  "counters_this_preparation": {
+    "gpu_slots": 0,
+    "model_calls": 0,
+    "new_generations": 0,
+    "gradient_calls": 0,
+    "fisher_calls": 0,
+    "training": 0,
+    "persistent_updates": 0
+  }
+}
