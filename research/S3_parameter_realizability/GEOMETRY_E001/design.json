@@ -1,0 +1,152 @@
+{
+  "task": "VPR-S3-GEOMETRY-E001",
+  "status": "CPU_PREREGISTRATION_GPU_APPROVAL_REQUIRED",
+  "baseline": {
+    "archive": "b5ece394f98e874e9c855862e0659bdda3dac97a",
+    "execution": "5ebc2249a04c9282ce177353fcacead32174de6a",
+    "run_id": "pilot01-exec01-001",
+    "review": "VPR-S3-REF-SAMPLER-PILOT01-EXEC01-REVIEW01",
+    "review_status": "PASS_ENGINEERING_SCOPE"
+  },
+  "reference": {
+    "design": "research/S3_parameter_realizability/PRE02/design.json",
+    "sha256": "8ce5a2a9b16eaf9a67f70f4435c50455e3588d03b2988fd312f03c525189c0e8",
+    "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "direction_bank_sha256": "1753eb068a42b39feb8d232b5577ca3ed54c09086edd299b49e28b68ec4a8333",
+    "mode": "FP32_EAGER_B1_UNPADDED_NO_CACHE_TF32_DISABLED",
+    "logp": "FP64",
+    "eos": [
+      151645,
+      151643
+    ],
+    "max_new_tokens": 1024
+  },
+  "data": {
+    "manifest": "validation/RQ03_S3_GEOMETRY_E001/prefix_manifest.json",
+    "sha256": "7d2db9fb138b58fba903815686293fbce2ff0712b75e8017ac88436c5e08d5e0",
+    "prefixes": 12,
+    "uniform_within_dataset": true,
+    "dataset_weights": {
+      "gsm8k": 0.5,
+      "math": 0.5
+    },
+    "batches": [
+      "A",
+      "B"
+    ],
+    "coordinate_order": "index_then_prefix_then_batch",
+    "namespace": "VPR-S3-GEOMETRY-E001-REFERENCE-V1",
+    "seed_commitment": "PENDING_BEFORE_C2",
+    "pilot_or_historical_sample_inclusion": false,
+    "cost": "generated_token_count_including_native_eos"
+  },
+  "sampling": {
+    "candidates": {
+      "32": {
+        "paths": 768,
+        "max_generated_tokens": 786432
+      },
+      "64": {
+        "paths": 1536,
+        "max_generated_tokens": 1572864
+      },
+      "128": {
+        "paths": 3072,
+        "max_generated_tokens": 3145728
+      }
+    },
+    "candidate_for_execution": 32,
+    "restart_forward_budget": "COUNT_ALL_ATTEMPTS_UNDER_APPROVED_RESOURCE_WINDOW",
+    "authorized_G": null,
+    "route_partition": "prefix index plus rollout index modulo ordered qualified devices, before first token",
+    "full_vocab_capture": "first_middle_last for index 0 and G-1 in each prefix/batch"
+  },
+  "qualification": {
+    "old_c1_anchor_positions": 18,
+    "pilot_endpoints": 8,
+    "added_history_max_prefix_last": 1,
+    "no_grad_repeats": 2,
+    "max_canonical_forwards_per_device": 54,
+    "ad_positions_per_device": 10,
+    "jvp_directions": [
+      8,
+      48
+    ],
+    "max_jvps_per_device": 20,
+    "generated_tokens": 0,
+    "jvp_abs_tol": 0.0001,
+    "jvp_rel_tol": 0.01,
+    "device_time_limit_minutes_candidate": 30
+  },
+  "stats": {
+    "dimensions": [
+      16,
+      32,
+      64
+    ],
+    "co_primary_G": 32,
+    "primary_fit": "RAW_FISHER_CENTERED_RESPONSE_A_ONLY",
+    "sensitivity_metric": "CONDITIONALLY_CENTERED_SCORE",
+    "svd_rcond": 1e-10,
+    "reduced_kkt_tolerance": 1e-10,
+    "span_inclusion_tol": 1e-8,
+    "trace_ridge_multipliers": [
+      0,
+      0.000001,
+      0.0001,
+      0.01
+    ],
+    "bootstrap_reps": 2000,
+    "bootstrap_rng": "NumPy PCG64 with fixed SeedSequence 20261211, separated batch/replicate substreams",
+    "primary_family_size": 4,
+    "alpha": 0.05,
+    "min_valid_bootstrap_fraction": 0.9,
+    "h3_2_min_common_prefixes": 8,
+    "B_used_for_selection": false
+  },
+  "labels": {
+    "primary": "V0",
+    "sensitivity": "CAL01-V1.0",
+    "human": "PENDING",
+    "human_stratification": {
+      "length_breaks": [
+        128,
+        384
+      ],
+      "factors": [
+        "dataset",
+        "v0_v1_agreement",
+        "length",
+        "truncated"
+      ],
+      "draws_per_nonempty_stratum": 4
+    },
+    "verifier_files": {
+      "experiments/E001/verify_dual.py": "a4dfd57e7fe2eaca258884bece2fbe5ddcd5b9e2e0c6b5d08de41338f5c3cd10",
+      "experiments/E001/verify_answers.py": "27ec39c2b38cfb6e50aa38031282d6aab7a058bedb8b31fafeaa896692907c32",
+      "experiments/CAL01/verifier.py": "bd23d369739edfc747936cc6e26f3d1cff2d1aa9fc265d35d634f988401c4c21",
+      "src/vpr/assistant_context.py": "ab7ed64a456df4216126c7dda5e8bb16b277cbae5049f51511bebaa376c3ed47",
+      "src/vpr/verification.py": "8c635164ebbaa3b13fb74710cad016ca910aa8bde5ecc24fc478bd1042a7ee42"
+    }
+  },
+  "permissions": {
+    "MULTI_GPU_REFERENCE_AND_LOCAL_AD": "PENDING",
+    "G32_GENERATE": "PENDING",
+    "G32_INDEPENDENT_REPLAY": "PENDING",
+    "G32_PRODUCTION_SCORE": "PENDING",
+    "DUAL_LABELS_AND_HUMAN_REVIEW": "PENDING",
+    "FORMAL_FISHER_AND_H3": "PENDING"
+  },
+  "resource_candidates": {
+    "gpu_count": 2,
+    "per_process_allocator_gib": 24,
+    "min_initial_free_gib": 32,
+    "runtime_stop_below_gib": 4,
+    "g32_total_H20_hours": 120,
+    "restricted_disk_gib": 20,
+    "replay_workers_per_device": 2,
+    "replay_inflight_per_device": 4
+  },
+  "training": "NOT_RUN",
+  "persistent_parameter_updates": "NOT_RUN"
+}

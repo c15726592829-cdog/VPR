@@ -1,0 +1,44 @@
+test_boundary_uses_more_bits_then_certifies_same_draw (test_s3_ref_sampler_pilot01.IntervalTests) ... ok
+test_budget_interrupt_leaves_exact_bits_of_unresolved_draw (test_s3_ref_sampler_pilot01.IntervalTests) ... ok
+test_independent_fraction_bounds_fit_fast_envelope (test_s3_ref_sampler_pilot01.IntervalTests) ... ok
+test_nonfinite_or_broken_word_rejected (test_s3_ref_sampler_pilot01.IntervalTests) ... ok
+test_vocab_cardinality_and_known_uniform_cells (test_s3_ref_sampler_pilot01.IntervalTests) ... ok
+test_approved_commit_requires_matching_clean_checkout (test_s3_ref_sampler_pilot01.PipelineBoundaryTests) ... ok
+test_native_eos_takes_precedence_at_cap (test_s3_ref_sampler_pilot01.PipelineBoundaryTests) ... ok
+test_pending_stage_never_creates_an_output_or_loads_model (test_s3_ref_sampler_pilot01.PipelineBoundaryTests) ... ok
+test_receipt_rejects_mutated_prerequisite_ledger (test_s3_ref_sampler_pilot01.PipelineBoundaryTests) ... ok
+test_reject_unapproved_wrong_scope_expired_or_other_device_without_cuda (test_s3_ref_sampler_pilot01.PipelineBoundaryTests) ... ok
+test_every_position_returns_all_64_directions (test_s3_ref_sampler_pilot01.ScoreGateTests) ... ok
+test_final_position_with_incomplete_or_nonfinite_projection_cannot_publish (test_s3_ref_sampler_pilot01.ScoreGateTests) ... ok
+test_history_and_vocab_are_checked_before_pullback (test_s3_ref_sampler_pilot01.ScoreGateTests) ... ok
+test_late_hidden_logit_change_stops_before_reverse_or_next_path (test_s3_ref_sampler_pilot01.ScoreGateTests) ... ok
+test_missing_replay_or_wrong_target_fails_before_any_ad (test_s3_ref_sampler_pilot01.ScoreGateTests) ... ok
+test_scalar_last_bit_is_checked_before_pullback (test_s3_ref_sampler_pilot01.ScoreGateTests) ... ok
+test_atomic_step_before_marker_change_keeps_committed_token (test_s3_ref_sampler_pilot01_exec01.InterruptedLedgerTests) ... ok
+test_bad_certificate_is_not_considered_a_committed_token (test_s3_ref_sampler_pilot01_exec01.InterruptedLedgerTests) ... ok
+test_pending_cell_reconstruction_and_corruption (test_s3_ref_sampler_pilot01_exec01.InterruptedLedgerTests) ... ok
+test_jvp_primal_and_directional_mismatches_are_fatal (test_s3_ref_sampler_pilot01_exec01.LocalJvpTests) ... ok
+test_jvp_requires_separate_score_scope_and_same_frozen_plan (test_s3_ref_sampler_pilot01_exec01.LocalJvpTests) ... ok
+test_two_registered_directions_and_singleton_dedup (test_s3_ref_sampler_pilot01_exec01.LocalJvpTests) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.168s
+
+OK
+test_artificial_word_width_bounds_tail_fallback_and_unresolved (test_s3_geometry_e001.CertificationTests) ... ok
+test_genuine_binary32_neighbors_and_invalid_rows (test_s3_geometry_e001.CertificationTests) ... ok
+test_ordered_worker_gate_stops_on_failed_evidence (test_s3_geometry_e001.CertificationTests) ... ok
+test_centering_rank_ridge_and_zero_success (test_s3_geometry_e001.GeometryTests) ... ok
+test_coordinates_and_g_bootstrap_share_only_registered_prefix_blocks (test_s3_geometry_e001.GeometryTests) ... ok
+test_exact_formal_input_denominator_and_insufficient_bootstrap_coverage (test_s3_geometry_e001.GeometryTests) ... ok
+test_weighted_mixture_exact_derivatives_and_decomposition (test_s3_geometry_e001.GeometryTests) ... ok
+test_commit_before_stale_activity_marker_and_duplicate_work (test_s3_geometry_e001.RecoveryTests) ... ok
+test_cursor_or_rng_cell_corruption_never_advances (test_s3_geometry_e001.RecoveryTests) ... ok
+test_os_exit_during_transaction_rolls_back_then_reuses_same_draw (test_s3_geometry_e001.RecoveryTests) ... ok
+test_recovery_rejects_kernel_or_raw_row_mismatch (test_s3_geometry_e001.RecoveryTests) ... ok
+test_sample_then_replay_then_score_on_artificial_eos (test_s3_geometry_e001.RecoveryTests) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 1.949s
+
+OK

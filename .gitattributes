@@ -54,3 +54,6 @@
 /tests/test_s3_ref_sampler_pilot01.py text eol=lf
 /validation/RQ03_S3_REF_SAMPLER_PILOT01_EXEC01/** text eol=lf
 /tests/test_s3_ref_sampler_pilot01_exec01.py text eol=lf
+/research/S3_parameter_realizability/GEOMETRY_E001/** text eol=lf
+/validation/RQ03_S3_GEOMETRY_E001/** text eol=lf
+/tests/test_s3_geometry_e001.py text eol=lf
