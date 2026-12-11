@@ -1,0 +1,38 @@
+{
+  "task": "VPR-S3-GEOMETRY-E001",
+  "baseline": "b5ece394f98e874e9c855862e0659bdda3dac97a",
+  "phase": "CPU_PREP_COMPLETE_GPU_APPROVAL_REQUIRED",
+  "pilot_review": "PASS_ENGINEERING_SCOPE",
+  "stages": {
+    "theory": "CPU_VALIDATED",
+    "frozen_prefixes": "12_VERIFIED",
+    "acceleration": "CPU_EXACT_CANDIDATE_PASS",
+    "interruption": "CPU_FAULT_INJECTION_PASS",
+    "multi_gpu": "NOT_RUN_AWAITING_APPROVAL",
+    "generation": "NOT_RUN_AWAITING_APPROVAL",
+    "replay": "NOT_RUN_AWAITING_A_B_EVIDENCE_AND_APPROVAL",
+    "production_score": "NOT_RUN_AWAITING_REPLAY_AND_APPROVAL",
+    "labels": "PENDING_AFTER_GENERATION",
+    "human": "PENDING",
+    "formal_fisher": "NOT_RUN_AWAITING_SEPARATE_APPROVAL",
+    "H3": "NOT_RUN",
+    "G64": "NOT_AUTHORIZED",
+    "G128": "NOT_AUTHORIZED"
+  },
+  "counters": {
+    "new_gpu_jobs": 0,
+    "new_model_forwards": 0,
+    "new_tokens": 0,
+    "real_autodiff": 0,
+    "formal_paths": 0,
+    "training": 0,
+    "persistent_parameter_updates": 0
+  },
+  "formal_plan": {
+    "G32_execution_candidate": 32,
+    "paths": 768,
+    "new_token_cap": 786432,
+    "max_possible_context": 1911
+  },
+  "experiment_result": "NOT_RUN"
+}

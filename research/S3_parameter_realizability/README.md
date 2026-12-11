@@ -16,4 +16,6 @@ S3-PRE02-EXEC01 的单设备三路回放和重复性通过，shape 门槛有四�
 
 S3-REF-SAMPLER-PILOT01-EXEC01 已完成分段批准的 H20 工程验证。新参考路径与独立回放逐位置一致，全部 64 方向的生产 Score 和 D8/D48 的局部 JVP 已产生完整证据，等待独立科研审核。正式 G 规模与 Fisher 待另行批准。[执行证据](../../validation/RQ03_S3_REF_SAMPLER_PILOT01_EXEC01/EXECUTION_REPORT.md)
 
+PILOT01-EXEC01 的四路径工程范围已获独立 PASS。S3-GEOMETRY-E001 完成固定前缀混合几何、统计和双验证器规则预登记，CPU 向量区间与断点验证通过。多设备资格与正式样本和科学分析待分阶段授权。[GEOMETRY-E001 协议](GEOMETRY_E001/PROTOCOL.md) · [CPU 准备](../../validation/RQ03_S3_GEOMETRY_E001/EXECUTION_REPORT.md)
+
 [研究路线](../../roadmap/README.md)

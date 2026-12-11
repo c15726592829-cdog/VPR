@@ -1,0 +1,32 @@
+{
+  "status": "PROPOSALS_ONLY_GPU_APPROVAL_REQUIRED",
+  "CPU_q30": {
+    "rows": 38,
+    "scalar_median_seconds": 0.993107695132494,
+    "vector_median_seconds": 0.02957659400999546,
+    "pipeline_workers": 2,
+    "queue_limit": 4,
+    "cpu_pipeline_test_packets": 20
+  },
+  "recorded_previous_G32_historical_length_H20_hours": 88.52,
+  "initial_G32_candidate_H20_hours": 120,
+  "qualification_candidate": {
+    "H20_devices": 2,
+    "minutes_per_card": 30,
+    "full_vocab_probes_per_device": 27,
+    "max_new_tokens": 0
+  },
+  "scope_G32_paths": 768,
+  "max_new_tokens": 786432,
+  "per_allocator_GiB": 24,
+  "initial_free_GiB": 32,
+  "stop_below_free_GiB": 4,
+  "private_disk_candidate_GiB": 20,
+  "pilot_score_max_observed_context": 360,
+  "qualification_history_max_context": 1415,
+  "formal_max_possible_context": 1911,
+  "GPU_pipeline": "NOT_MEASURED",
+  "long_history_AD": "NOT_MEASURED",
+  "actual_new_H20_hours": 0,
+  "windows": "PENDING"
+}

@@ -1,0 +1,45 @@
+{
+  "scope": "CPU_PREPARATION_ONLY",
+  "pilot_archive_review": "pilot_review_recheck.json",
+  "actual_cpu": {
+    "prefixes": 12,
+    "qualification_positions_prepared": 27,
+    "retained_word_rows": 38,
+    "retained_anchors": 18,
+    "successfully_verified_original_draws": 20,
+    "actual_cpu_unit_tests": 34
+  },
+  "synthetic_geometry": {
+    "p": 0.75,
+    "mu_plus": 6,
+    "V": 4,
+    "uncentered_energy": 8,
+    "between_prefix_energy": 4,
+    "F": [
+      [
+        0.5,
+        0
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "b": [
+      1,
+      2
+    ],
+    "g": [
+      0.25,
+      0
+    ],
+    "free_chi": 1,
+    "mixture_equality_chi": 0.5
+  },
+  "formal_sampling": null,
+  "formal_replay": null,
+  "formal_scores": null,
+  "formal_labels": null,
+  "formal_fisher": null,
+  "H3": null
+}

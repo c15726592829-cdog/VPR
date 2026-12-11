@@ -1,0 +1,14 @@
+{
+  "archive_sha": "b5ece394f98e874e9c855862e0659bdda3dac97a",
+  "execution_sha": "5ebc2249a04c9282ce177353fcacead32174de6a",
+  "artifact_entries_rehashed": 31,
+  "anchor_rows": 18,
+  "c1_unresolved_preserved": 3,
+  "new_tokens": 854,
+  "replayed_positions": 854,
+  "paths": 4,
+  "directions_each": 64,
+  "jvp_checks": 16,
+  "gpu_calls": 0,
+  "raw_model_weight_recomputation": false
+}
