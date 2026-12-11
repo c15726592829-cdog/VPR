@@ -1,0 +1,18 @@
+{
+  "scope": "CPU_SYNTHETIC_ONLY",
+  "synthetic_vocabulary": 151936,
+  "cpu_q30_seconds": 1.2474990000046091,
+  "cpu_fraction_full_width": 151936,
+  "cpu_fraction_full_seconds": 26.685520500002895,
+  "cpu_full_vocabulary_weight_envelopes_checked": 151936,
+  "cdf_deterministic_cells": 256,
+  "fast_certified": 250,
+  "fast_unresolved": 6,
+  "weights_and_word_width_valid": true,
+  "full_vocabulary_containment": "PASS",
+  "high_precision_bits": 96,
+  "real_gpu_calls": 0,
+  "real_model_calls": 0,
+  "model_generation_calls": 0,
+  "derivative_calls": 0
+}
