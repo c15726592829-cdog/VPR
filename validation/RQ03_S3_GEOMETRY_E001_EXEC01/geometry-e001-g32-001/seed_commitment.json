@@ -1,0 +1,16 @@
+{
+  "run_id": "geometry-e001-g32-001",
+  "approved_G": 32,
+  "planned_paths": 768,
+  "max_new_tokens": 786432,
+  "namespace": "VPR-S3-GEOMETRY-E001-REFERENCE-V1",
+  "execution_commit": "f3b5b0ca616becf4457626e619c7dceda1265d8f",
+  "design_sha256": "5b92ead662e553d9abe5a3b7dfc919c3037b0df59c02191242cf0ba5faf0bc28",
+  "algorithm": "SHA-256 of 32 secret bytes",
+  "seed_sha256": "c6339da6b15aac72209f6649f1a31b817f1073d652259539cc8084baac5b6c9c",
+  "prepared_utc": "2026-12-11T05:52:32.307134+00:00",
+  "qualified_device_order": [
+    "5184909a279b6be97f0cbd47adb408e29a306d1c91bdd58931514992eebeb97e",
+    "d2ae4877b4b187f8556edb4b200cf2600608b92f7a43d25ea35e71d3ace9601f"
+  ]
+}
