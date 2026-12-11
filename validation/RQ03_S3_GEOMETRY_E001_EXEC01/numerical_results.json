@@ -1,0 +1,27 @@
+{
+  "scope": "CPU_SYNTHETIC_CASES_ONLY",
+  "windows_cpu_regressions": 40,
+  "linux_cpu_regressions": 40,
+  "t001_math_regressions": 8,
+  "synthetic_predictors": {
+    "p_A": 0.75,
+    "V_A": 4,
+    "chi_A": 0.5,
+    "delta_nats": 0.01,
+    "P_raw_A": 2.6666666666666665,
+    "P_KL_A": 0.26666666666666666,
+    "matched_A_KL_quadratic": 0.01,
+    "matched_B_KL_quadratic_after_artificial_score_scaling": 0.04
+  },
+  "negative_gates": {
+    "wrong_execution_commit_with_hashes_refreshed": "REJECTED",
+    "all_64_direction_mismatches_individually": "REJECTED",
+    "missing_or_extra_direction_id": "REJECTED"
+  },
+  "formal_Q": null,
+  "formal_A": null,
+  "formal_B": null,
+  "formal_C": null,
+  "formal_D": null,
+  "formal_S": null
+}

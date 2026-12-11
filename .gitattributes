@@ -57,3 +57,5 @@
 /research/S3_parameter_realizability/GEOMETRY_E001/** text eol=lf
 /validation/RQ03_S3_GEOMETRY_E001/** text eol=lf
 /tests/test_s3_geometry_e001.py text eol=lf
+/tests/test_s3_geometry_e001_exec01.py text eol=lf
+/validation/RQ03_S3_GEOMETRY_E001_EXEC01/** text eol=lf

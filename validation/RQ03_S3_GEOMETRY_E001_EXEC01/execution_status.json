@@ -1,0 +1,39 @@
+{
+  "task": "VPR-S3-GEOMETRY-E001-EXEC01",
+  "baseline_commit": "68c8c2ee3ba40a49206fe6b2c0c1ab44b06d1ac3",
+  "review_id": "VPR-S3-GEOMETRY-E001-REVIEW01",
+  "review_status": "CONDITIONAL_PASS",
+  "status": "CPU_SUPPLEMENT_AWAITING_AUTHORIZATION",
+  "stage_status": {
+    "CPU": "PASS",
+    "Q": "NOT_RUN_AWAITING_AUTHORIZATION",
+    "A": "NOT_RUN_AWAITING_AUTHORIZATION_AND_Q",
+    "B": "NOT_RUN_AWAITING_AUTHORIZATION_AND_A",
+    "C": "NOT_RUN_AWAITING_AUTHORIZATION_AND_A_B",
+    "D": "NOT_RUN_AWAITING_AUTHORIZATION_AND_DATA",
+    "S": "NOT_RUN_AWAITING_INDEPENDENT_AUTHORIZATION_AND_DATA"
+  },
+  "approvals": {
+    "MULTI_GPU_REFERENCE_AND_LOCAL_AD": "PENDING",
+    "G32_GENERATE": "PENDING",
+    "G32_INDEPENDENT_REPLAY": "PENDING",
+    "G32_PRODUCTION_SCORE": "PENDING",
+    "DUAL_LABELS_AND_HUMAN_REVIEW": "PENDING",
+    "FORMAL_FISHER_AND_H3": "PENDING"
+  },
+  "counters": {
+    "new_gpu_devices": 0,
+    "new_model_forwards": 0,
+    "new_generated_tokens": 0,
+    "actual_score_backwards": 0,
+    "formal_paths_complete": 0
+  },
+  "formal_paths_planned": 768,
+  "formal_max_generated_tokens": 786432,
+  "human_calibration": "PENDING",
+  "qualification_run_id": null,
+  "formal_run_id": null,
+  "formal_results": "NOT_RUN",
+  "training": "NOT_RUN",
+  "persistent_parameter_updates": "NOT_RUN"
+}

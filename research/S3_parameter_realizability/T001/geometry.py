@@ -74,7 +74,8 @@ def _cone(free, rows, rcond, tol):
     return best[1], best[2]
 
 
-def project(q, score, f, gradients=None, *, kind="free", damping=0., rcond=1e-10, tol=1e-10):
+def project(q, score, f, gradients=None, *, kind="free", damping=0., rcond=1e-10, tol=1e-10,
+            rank_diagnostics=False):
     """Use SVD of the weighted score matrix to avoid squaring its condition number."""
     if kind not in {"free", "equal", "nondecreasing"} or damping < 0.:
         raise ValueError("Unknown constraint or negative damping.")
@@ -95,10 +96,12 @@ def project(q, score, f, gradients=None, *, kind="free", damping=0., rcond=1e-10
     constraints = g.T @ whitening
     if kind == "free":
         constraints = constraints[:0]
+        constraint_ids = np.empty(0, dtype=int)
     else:
         norm = np.linalg.norm(constraints, axis=1)
         nontrivial = norm > tol
         constraints = constraints[nontrivial] / norm[nontrivial, None]
+        constraint_ids = np.flatnonzero(nontrivial)
     if kind == "nondecreasing":
         wh, lambdas = _cone(free, constraints, rcond, tol)
     else:
@@ -123,6 +126,13 @@ def project(q, score, f, gradients=None, *, kind="free", damping=0., rcond=1e-10
         "actual_constraint_derivatives": (g.T @ v).tolist(),
         "nontrivial_constraints": len(constraints),
     }
+    if rank_diagnostics:
+        s_constraints = np.linalg.svd(constraints, compute_uv=False) if len(constraints) else np.empty(0)
+        constraint_rank = int(np.sum(s_constraints > rcond * s_constraints[0])) if len(s_constraints) else 0
+        tight = (constraint_ids[np.abs(resid_constraints) <= tol] if kind == "nondecreasing" else constraint_ids)
+        kkt.update(constraint_rank=constraint_rank, retained_constraint_ids=constraint_ids.tolist(),
+                   active_constraint_ids=tight.tolist(),
+                   nonzero_dual_constraint_ids=constraint_ids[np.abs(lambdas) > tol].tolist())
     return Projection(v, wh, rank, s, float(actual @ actual), metric_energy, actual_dot_target, res,
                       None if damping else repr_loss, None if damping else constraint_loss,
                       None if damping else metric_energy,

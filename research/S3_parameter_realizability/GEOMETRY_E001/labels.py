@@ -74,11 +74,14 @@ def prepare(args):
                 and type(v0["correct"]) is bool and type(v1["correct"]) is bool,"MISSING_REQUIRED_AUTOMATIC_LABEL")
         row={"prefix_id":c.prefix,"batch":c.batch,"rollout_index":c.index,"dataset":r["dataset"],
              "cost_tokens":r["generated_tokens"],"stop":r["stop"],"V0":v0["correct"],"V1":v1["correct"],
-             "V0_status":v0["verification_status"],"V1_status":v1["verification_status"],"human":"PENDING"}
+             "V0_status":v0["verification_status"],"V1_status":v1["verification_status"],
+             "V0_version":v0["version"],"V1_version":v1["version"],"human":"PENDING"}
         private.append(row|{"question":r["question"],"assistant_text":r["assistant_context"]["assistant_full_text"]})
         z=declared_result(args.run,"score",r["device"],c.uid,score["paths"][c.uid])
         require(z["positions_verified"]==row["cost_tokens"] and len(z["score"])==64,"LABEL_SCORE_PATH_LENGTH")
-        release.append(row|{"score":z["score"]})
+        release.append(row|{"score":z["score"],"device_sha256":r["device"],
+                            "gold_identity_sha256":hashlib.sha256(
+                                (r["question_id"]+"\0"+r["ground_truth"]).encode()).hexdigest()})
     require(len(release)==768,"INVALID_COMPLETE_LABEL_DENOMINATOR")
     args.output.mkdir(mode=0o700)
     selected=choose_blind(private,config["labels"]["human_stratification"])
@@ -89,7 +92,9 @@ def prepare(args):
     file=args.output/"labeled_score_dataset.json"
     write(file,release,durable=True)
     write(args.output/"COMPLETE.json",{"status":"PASS","stage":"DUAL_LABELS","execution_commit":args.execution_commit,
-          "approved_G":32,"score_receipt_sha256":digest_file(args.run/"score_COMPLETE.json"),
+          "approved_G":32,"run_plan_sha256":plan_sha,"qualification_sha256":plan["qualification_sha256"],
+          "qualified_gpu_uuid_sha256":plan["qualified_gpu_uuid_sha256"],
+          "score_receipt_sha256":digest_file(args.run/"score_COMPLETE.json"),
           "labeled_dataset_sha256":digest_file(file),"paths":768,"human_status":"PENDING",
           "blind_candidates":len(selected)},durable=True)
 

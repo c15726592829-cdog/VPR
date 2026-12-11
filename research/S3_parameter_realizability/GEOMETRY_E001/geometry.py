@@ -97,7 +97,7 @@ def fit(a, d, mode, *, trace_multiplier=0.):
     g=a.g_prefix[:,:d].T if stratified else a.g[:d]
     damping=trace_multiplier*float(np.trace(a.F[:d,:d]))/d
     try:
-        result=project(a.q,a.z[:,:d],a.fc,g,kind=kind,damping=damping,rcond=RCOND,tol=TOL)
+        result=project(a.q,a.z[:,:d],a.fc,g,kind=kind,damping=damping,rcond=RCOND,tol=TOL,rank_diagnostics=True)
     except (ArithmeticError,np.linalg.LinAlgError) as e:
         return {"status":"NUMERIC_FAILURE","reason":type(e).__name__,"solution":None,"chi":None}
     if not np.isfinite(result.direction).all():
@@ -150,9 +150,22 @@ def retained_span_error(m, small, large):
     return float(np.linalg.norm(u_small-u_large@(u_large.T@u_small),ord=2)) if u_small.size else 0.
 
 
-def stratified_bootstrap_indices(G, rng, *, groups=12):
+def stratified_bootstrap_indices(G, rng, *, groups=12, device=None):
     """Preserve coordinate nesting using shared draws within fixed added-ID blocks."""
     if G not in (32,64,128):
         raise ValueError("Unregistered largest G")
     blocks = [(0,32),(32,64),(64,128)]
-    return np.concatenate([rng.integers(lo,hi,size=(groups,hi-lo)) for lo,hi in blocks if hi<=G],axis=1)
+    if device is None:
+        return np.concatenate([rng.integers(lo,hi,size=(groups,hi-lo)) for lo,hi in blocks if hi<=G],axis=1)
+    device=np.asarray(device)
+    if device.shape!=(groups,G):
+        raise ValueError("Missing fixed-prefix by device strata")
+    chosen=np.empty((groups,G),dtype=int)
+    for lo,hi in blocks:
+        if hi>G:
+            break
+        for x,row in enumerate(device[:,lo:hi]):
+            for label in np.unique(row):
+                cell=np.flatnonzero(row==label)+lo
+                chosen[x,cell]=rng.choice(cell,size=len(cell),replace=True)
+    return chosen

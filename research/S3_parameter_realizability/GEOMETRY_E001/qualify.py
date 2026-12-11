@@ -11,9 +11,9 @@ from research.S3_parameter_realizability.REF_SAMPLER_PILOT01.primal_gate import 
 
 from .access import DESIGN, ROOT, permit
 from .prefixes import load_frozen
+from .reference_binding import PILOT_ARCHIVE, approved_pilot_reference, identity, verified_score_preparer
 
 
-PILOT_ARCHIVE = ROOT/"validation/RQ03_S3_REF_SAMPLER_PILOT01_EXEC01"
 OLD = ROOT/"validation/RQ03_S3_PRE02_EXEC02"
 FROZEN = ROOT/"validation/RQ03_S3_GEOMETRY_E001/qualification_probe_manifest.json"
 
@@ -112,15 +112,16 @@ def qualify(args):
     parameter=spec["score_validation"]["parameter"]
     budget=Budget(approval,deadline)
     model,weights=load_reference(args.snapshot,spec["reference"],parameter,budget)
-    old=read(PILOT_ARCHIVE/"numerical_results.json")
-    reference=old["stage_records"]["score"]["weights"]["promoted_fp32"]
-    require(weights["promoted_fp32"]==reference,"QUALIFY_REFERENCE_WEIGHT_MISMATCH")
+    reference,expected_directions=approved_pilot_reference()
+    actual_reference=identity(inputs,weights)
+    write(args.output/"reference_identity.json",actual_reference,durable=True)
+    require(actual_reference==reference,"QUALIFY_REFERENCE_IDENTITY_MISMATCH")
     checks,jvp=[],[]
     counts=Counter()
-    prepare,directions=make_vjp_preparer(model,spec["score_validation"],budget.device,budget,
-                                         {p.route:p.last for p in work},checks,Counter(),
-                                         plan["max_jvps_per_device"],jvp,counts)
-    require(directions==old["c4_score"]["direction_hashes"],"QUALIFY_DIRECTION_BANK_MISMATCH")
+    prepared=make_vjp_preparer(model,spec["score_validation"],budget.device,budget,
+                              {p.route:p.last for p in work},checks,Counter(),
+                              plan["max_jvps_per_device"],jvp,counts)
+    prepare=verified_score_preparer(prepared,expected_directions,report=args.output/"direction_binding.json")
     report=[]
     for point in work:
         rec={"route":point.route,"offset":point.offset,"context_tokens":len(point.history),"rounds":[],"status":"STARTED"}
@@ -161,17 +162,24 @@ def qualify(args):
     require(fingerprint(model,parameter)==weights["device_fp32_before"],"QUALIFICATION_WEIGHTS_CHANGED")
     write(args.output/"COMPLETE.json",{"status":"PASS","scope":"QUALIFICATION_ONLY","execution_commit":args.execution_commit,
           "design_sha256":digest_file(DESIGN),"gpu_uuid_sha256":approval["gpu_uuid_sha256"],
-          "input_hashes":inputs,"weight_sha256":reference["sha256"],"direction_sha256":directions,
+          "approval_sha256":digest_file(args.approval),"input_hashes":inputs,
+          "reference_identity":actual_reference,"direction_sha256":prepared[1],
+          "weight_sha256":actual_reference["weight_sha256"],"projection_checks":checks,
           "counts":dict(counts),"new_tokens":0,"jvp_checks":jvp,"probe_sha256":digest_file(args.output/"probes.json"),
           "resource":budget.snapshot()},durable=True)
 
 
 def compare(directories):
+    require(len(directories)==2,"TWO_DEVICE_QUALIFICATION_REQUIRED")
+    expected_reference,expected_directions=approved_pilot_reference()
     types=[]
     for root in directories:
         meta,rows=read(root/"COMPLETE.json"),read(root/"probes.json")
         require(meta["status"]=="PASS" and meta["scope"]=="QUALIFICATION_ONLY"
                 and len(rows)==27 and all(r["status"]=="PASS" for r in rows)
+                and meta["counts"]=={"model_forwards":54,"ad_primals":10,"pullbacks":10,"jvp_calls":20}
+                and meta["new_tokens"]==0 and len(meta["jvp_checks"])==20 and len(meta["projection_checks"])==10
+                and meta["reference_identity"]==expected_reference and meta["direction_sha256"]==expected_directions
                 and meta["probe_sha256"]==digest_file(root/"probes.json"),"INCOMPLETE_DEVICE")
         types.append((meta,rows))
     devices=[t[0]["gpu_uuid_sha256"] for t in types]
@@ -179,7 +187,7 @@ def compare(directories):
     first,template=types[0]
     for current,rows in types[1:]:
         require(all(first[k]==current[k] for k in ("execution_commit","design_sha256","input_hashes","weight_sha256",
-                    "direction_sha256")) and first["resource"]["driver"]==current["resource"]["driver"],
+                    "direction_sha256","reference_identity")) and first["resource"]["driver"]==current["resource"]["driver"],
                 "CROSS_DEVICE_ASSET_OR_DRIVER_MISMATCH")
         for a,b in zip(template,rows,strict=True):
             require(all(a[k]==b[k] for k in ("route","offset","context_tokens","rounds")),"CROSS_DEVICE_RAW_PRIMAL_MISMATCH")
@@ -189,6 +197,7 @@ def compare(directories):
     return {"status":"PASS","scope":"DEVICE_IDENTITY_ONLY","execution_commit":first["execution_commit"],
             "design_sha256":first["design_sha256"],"gpu_uuid_sha256":devices,
             "driver":first["resource"]["driver"],"weight_sha256":first["weight_sha256"],
+            "reference_identity":first["reference_identity"],"direction_sha256":first["direction_sha256"],
             "device_receipt_sha256":[digest_file(f/"COMPLETE.json") for f in directories],"new_tokens":0}
 
 

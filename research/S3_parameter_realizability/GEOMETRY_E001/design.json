@@ -102,6 +102,8 @@
     "alpha": 0.05,
     "min_valid_bootstrap_fraction": 0.9,
     "h3_2_min_common_prefixes": 8,
+    "secondary_local_kl_delta_nats": 0.01,
+    "bootstrap_additional_strata": "fixed_prefix_x_device",
     "B_used_for_selection": false
   },
   "labels": {

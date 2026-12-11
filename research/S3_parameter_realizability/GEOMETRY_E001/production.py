@@ -5,6 +5,7 @@ from dataclasses import replace
 import hashlib
 import math
 from pathlib import Path
+import shutil
 import time
 
 from research.S3_parameter_realizability.REF_SAMPLER_PILOT01.certified_cdf import enclose_fast_h20
@@ -15,7 +16,7 @@ from .coordinates import coordinates, fixed_shards
 from .ledger import Ledger
 from .path_pipeline import independent_replay, sample_path, validated_score
 from .prefixes import load_frozen
-from .qualify import PILOT_ARCHIVE
+from .reference_binding import approved_pilot_reference, identity, verified_score_preparer
 
 
 SCOPES={"sample":"G32_GENERATE","replay":"G32_INDEPENDENT_REPLAY","score":"G32_PRODUCTION_SCORE"}
@@ -30,14 +31,18 @@ def study_plan(run):
     require(plan["approved_G"]==32 and plan["design_sha256"]==digest_file(DESIGN)
             and plan["prefix_manifest_sha256"]==design["data"]["sha256"],"FORMAL_PLAN_OUTSIDE_APPROVAL")
     devices=plan["qualified_gpu_uuid_sha256"]
-    require(1<=len(devices)<=2 and len(set(devices))==len(devices) and all(
+    require(len(devices)==2 and len(set(devices))==len(devices) and all(
         len(x)==64 and all(c in "0123456789abcdef" for c in x) for x in devices),"INVALID_FORMAL_DEVICE_SET")
     cohort=run/"qualification.json"
     qual=read(cohort)
+    require(qual.get("execution_commit")==plan["execution_commit"],"QUALIFICATION_EXECUTION_COMMIT_MISMATCH")
+    expected_reference,expected_directions=approved_pilot_reference()
     require(qual["scope"]=="DEVICE_IDENTITY_ONLY" and qual["status"]=="PASS"
             and qual["design_sha256"]==plan["design_sha256"]
             and qual["gpu_uuid_sha256"]==devices and digest_file(cohort)==plan["qualification_sha256"],
             "FORMAL_QUALIFICATION_REQUIRED")
+    require(qual.get("reference_identity")==expected_reference and qual.get("direction_sha256")==expected_directions,
+            "QUALIFIED_REFERENCE_OR_DIRECTION_IDENTITY_MISMATCH")
     seconds=plan["stage_device_seconds"]
     require(set(seconds)==set(STAGES) and all(set(xs)==set(devices) for xs in seconds.values())
             and all(type(v) is int and v>0 for xs in seconds.values() for v in xs.values())
@@ -48,9 +53,15 @@ def study_plan(run):
 def passing(run,phase,plan,plan_sha):
     path=run/f"{phase}_COMPLETE.json"
     r=read(path)
+    cohort=read(run/"qualification.json")
     require(r["status"]=="PASS" and r["stage"]==STAGES[phase] and r["execution_commit"]==plan["execution_commit"]
             and r["run_plan_sha256"]==plan_sha and r["approved_G"]==32
+            and r.get("qualification_sha256")==plan["qualification_sha256"]
+            and r.get("reference_identity")==cohort["reference_identity"]
+            and r.get("qualified_gpu_uuid_sha256")==plan["qualified_gpu_uuid_sha256"]
             and set(r["paths"])=={x.uid for x in coordinates(32)},"FORMAL_PARENT_RECEIPT_INCOMPLETE")
+    if phase=="score":
+        require(r.get("direction_sha256")==cohort["direction_sha256"],"PRODUCTION_SCORE_DIRECTION_EVIDENCE_MISMATCH")
     return r
 
 
@@ -94,6 +105,15 @@ def run_shard(args):
     with (directory/"process.lock").open("ab") as lock:
         flock(lock,LOCK_EX|LOCK_NB)
         require(not (directory/"COMPLETE.json").exists(),"SHARD_ALREADY_COMPLETE")
+        if args.phase=="sample":
+            reservation=directory/"initial_disk_reservation.json"
+            if not reservation.exists():
+                free=shutil.disk_usage(args.run).free
+                require(free>=read(DESIGN)["resource_candidates"]["restricted_disk_gib"]*1024**3,
+                        "FORMAL_DISK_RESERVE_UNAVAILABLE")
+                write(reservation,{"run_plan_sha256":plan_sha,"free_bytes_before_sampling":free},durable=True)
+            else:
+                require(read(reservation)["run_plan_sha256"]==plan_sha,"FORMAL_DISK_RESERVATION_CHANGED")
         claim=directory/"time_claims.json"
         claims=read(claim) if claim.exists() else []
         reserved=sum(x["charged_seconds"] for x in claims)
@@ -139,14 +159,18 @@ def execute(args,plan,plan_sha,seed,device,directory,shard,approval,deadline,pre
     parameter=spec["score_validation"]["parameter"]
     budget=Budget(approval,deadline)
     model,weights=load_reference(args.snapshot,spec["reference"],parameter,budget)
-    reference=read(PILOT_ARCHIVE/"numerical_results.json")["stage_records"]["score"]["weights"]["promoted_fp32"]
-    require(reference==weights["promoted_fp32"],"FORMAL_WEIGHT_FINGERPRINT_MISMATCH")
+    cohort=read(args.run/"qualification.json")
+    actual_reference=identity(assets,weights)
+    write(directory/"reference_identity.json",actual_reference,durable=True)
+    require(actual_reference==cohort["reference_identity"],"FORMAL_QUALIFIED_REFERENCE_MISMATCH")
     require(all(len(ids)+1023<=model.config.max_position_embeddings for ids in prompts.values()),"MODEL_CONTEXT_LIMIT")
-    binding={"execution_commit":args.execution_commit,"run_plan_sha256":plan_sha,"weight_sha256":reference["sha256"],
+    binding={"execution_commit":args.execution_commit,"run_plan_sha256":plan_sha,
+             "qualification_sha256":plan["qualification_sha256"],"reference_identity":actual_reference,
              "device":device,"seed_sha256":plan["seed_sha256"],"namespace":design["data"]["namespace"]}
     bind(directory/"binding.json",binding)
     outputs={}
     counts=Counter()
+    phase_seconds=Counter()
 
     def forward(history):
         budget()
@@ -159,8 +183,9 @@ def execute(args,plan,plan_sha,seed,device,directory,shard,approval,deadline,pre
     if args.phase=="score":
         offsets,projection_checks=[],[]
         final_offsets={}
-        prepare,_=make_vjp_preparer(model,spec["score_validation"],budget.device,budget,final_offsets,
-                                    projection_checks,Counter(),0,offsets,counts)
+        prepared=make_vjp_preparer(model,spec["score_validation"],budget.device,budget,final_offsets,
+                                    projection_checks,phase_seconds,0,offsets,counts)
+        prepare=verified_score_preparer(prepared,cohort["direction_sha256"],report=directory/"direction_binding.json")
 
         def counted_prepare(*items):
             counts["ad_primals"]+=1
@@ -190,6 +215,7 @@ def execute(args,plan,plan_sha,seed,device,directory,shard,approval,deadline,pre
             if failure or (coord.index in (0,31) and i in audit_positions):
                 (place/f"{i:04}.{'failure' if failure else 'replayed'}.f32").write_bytes(raw)
         audit_positions=set()
+        start=time.perf_counter()
         if args.phase=="sample":
             with Ledger(place/"journal.sqlite",route_binding,prompts[coord.prefix],seed) as ledger:
                 result=sample_path(ledger,forward,lambda raw:enclose_fast_h20(raw,budget.device),budget,
@@ -205,6 +231,10 @@ def execute(args,plan,plan_sha,seed,device,directory,shard,approval,deadline,pre
                 final_offsets[route]=T-1
                 score=validated_score(route,sample,replay,counted_prepare)
                 result=score
+        n=len(result["positions"]) if "positions" in result else result["positions_verified"]
+        result["path_wall_seconds"]=time.perf_counter()-start
+        result["max_context_tokens"]=len(prompts[coord.prefix])+n-1
+        result["shard_peak_reserved_bytes_through_path"]=torch.cuda.max_memory_reserved(budget.device)
         write(file,result,durable=True)
         outputs[route]=digest_file(file)
         write(seal,{"sha256":outputs[route]},durable=True)
@@ -212,13 +242,16 @@ def execute(args,plan,plan_sha,seed,device,directory,shard,approval,deadline,pre
     require(fingerprint(model,parameter)==weights["device_fp32_before"],"FORMAL_GPU_WEIGHTS_CHANGED")
     write(directory/"COMPLETE.json",{"status":"PASS","execution_commit":args.execution_commit,
           "run_plan_sha256":plan_sha,"device":device,"stage":STAGES[args.phase],"paths":outputs,
-          "inputs":assets,"weight_sha256":reference["sha256"],"counts":dict(counts),
+          "qualification_sha256":plan["qualification_sha256"],"inputs":assets,"reference_identity":actual_reference,
+          "direction_sha256":prepared[1] if args.phase=="score" else None,"counts":dict(counts),
+          "phase_seconds":dict(phase_seconds),
           "projection_checks":projection_checks if args.phase=="score" else None,
           "resource":budget.snapshot()},durable=True)
 
 
 def collect(run,phase):
     plan,plan_sha=study_plan(run)
+    cohort=read(run/"qualification.json")
     aggregated={}
     tokens=0
     for dev,shard in fixed_shards(32,plan["qualified_gpu_uuid_sha256"]).items():
@@ -226,7 +259,11 @@ def collect(run,phase):
         part=read(root/"COMPLETE.json")
         require(part["status"]=="PASS" and part["execution_commit"]==plan["execution_commit"]
                 and part["run_plan_sha256"]==plan_sha and part["stage"]==STAGES[phase] and part["device"]==dev
+                and part.get("qualification_sha256")==plan["qualification_sha256"]
+                and part.get("reference_identity")==cohort["reference_identity"]
                 and set(part["paths"])=={c.uid for c in shard},"DEVICE_SHARD_INCOMPLETE")
+        if phase=="score":
+            require(part.get("direction_sha256")==cohort["direction_sha256"],"PRODUCTION_SCORE_DIRECTION_EVIDENCE_MISMATCH")
         for route,h in part["paths"].items():
             row=declared_result(run,phase,dev,route,h)
             if phase=="score":
@@ -240,7 +277,10 @@ def collect(run,phase):
     for prior in BEFORE[phase]:
         require(passing(run,prior,plan,plan_sha)["tokens"]==tokens,"FORMAL_PAIRED_TOKEN_DENOMINATOR_MISMATCH")
     write(run/f"{phase}_COMPLETE.json",{"status":"PASS","stage":STAGES[phase],"execution_commit":plan["execution_commit"],
-          "run_plan_sha256":plan_sha,"approved_G":32,"tokens":tokens,"paths":aggregated},durable=True)
+          "run_plan_sha256":plan_sha,"approved_G":32,"tokens":tokens,"paths":aggregated,
+          "qualification_sha256":plan["qualification_sha256"],"qualified_gpu_uuid_sha256":plan["qualified_gpu_uuid_sha256"],
+          "reference_identity":cohort["reference_identity"],
+          "direction_sha256":cohort["direction_sha256"] if phase=="score" else None},durable=True)
 
 
 if __name__ == "__main__":
