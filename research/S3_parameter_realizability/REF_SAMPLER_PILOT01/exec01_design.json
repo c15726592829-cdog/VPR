@@ -1,0 +1,29 @@
+{
+  "task": "VPR-S3-REF-SAMPLER-PILOT01-EXEC01",
+  "baseline_commit": "44c984040c6fd51a0475f70a3d5730e0fa534eb4",
+  "base_design_sha256": "0516610b29738541a7ea2c2e76af5abf8d468c78642a1e5d1c77d16025c4f0d3",
+  "review": "VPR-S3-REF-SAMPLER-PILOT01-REVIEW01",
+  "review_status": "CONDITIONAL_PASS",
+  "jvp": {
+    "directions": [8, 48],
+    "positions": ["first", "last"],
+    "deduplicate_singleton": true,
+    "max_calls": 16,
+    "absolute_tolerance": 0.0001,
+    "relative_tolerance": 0.01,
+    "primal_binding": "each target FP64 logp and complete FP32 row must match the accepted VJP primal",
+    "authority_field": "extra_jvp_max_calls"
+  },
+  "resource": {
+    "gpu_count": 1,
+    "allocator_gib": 24,
+    "initial_free_gib": 32,
+    "stop_free_gib": 4,
+    "host_available_gib": 24,
+    "private_disk_gib": 2,
+    "max_gpu_seconds": {"certify": 1800, "sample": 7200, "replay": 7200, "score": 7200},
+    "total_gpu_seconds": 23400
+  },
+  "interruption": "STOP_AND_AUDIT_ORIGINAL_LEDGER_NO_RESUME_ENTRYPOINT_OR_REDRAW",
+  "conditional_permissions": ["ALLOW_CERTIFY_H20", "ALLOW_PILOT_GENERATE", "ALLOW_PILOT_REPLAY", "ALLOW_PILOT_SCORE64"]
+}

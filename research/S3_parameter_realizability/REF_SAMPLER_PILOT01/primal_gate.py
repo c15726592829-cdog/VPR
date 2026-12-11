@@ -14,10 +14,11 @@ PUBLIC_ID = re.compile(r"[A-Za-z0-9_.-]+")
 
 
 class ScoreGateError(RuntimeError):
-    def __init__(self, code, path_id=None, offset=None):
+    def __init__(self, code, path_id=None, offset=None, detail=None):
         self.code = code
         self.path_id = path_id
         self.offset = offset
+        self.detail = detail
         where = "" if path_id is None else f" {path_id}"
         where += "" if offset is None else f" offset={offset}"
         super().__init__(code + where)
@@ -113,9 +114,13 @@ def calculate_scores(paths, expected_ids, prepare_vjp, *, vocabulary=VOCABULARY)
                 raise ScoreGateError("AD_LOGITS_SHAPE_MISMATCH", p.path_id, pos.offset)
             actual_sha = sha256(actual.logits_fp32_le)
             if actual_sha != pos.logits_sha256:
-                raise ScoreGateError("AD_LOGITS_HASH_MISMATCH", p.path_id, pos.offset)
+                raise ScoreGateError("AD_LOGITS_HASH_MISMATCH", p.path_id, pos.offset, detail={
+                    "expected_sha256": pos.logits_sha256, "actual_sha256": actual_sha,
+                })
             if actual.logp_bits != pos.logp_bits:
-                raise ScoreGateError("AD_LOGP_BITS_MISMATCH", p.path_id, pos.offset)
+                raise ScoreGateError("AD_LOGP_BITS_MISMATCH", p.path_id, pos.offset, detail={
+                    "expected_logp_bits": pos.logp_bits, "actual_logp_bits": actual.logp_bits,
+                })
             values = tuple(actual.pullback_all_directions())
             if len(values) != len(DIRECTIONS) or not all(isfinite(x) for x in values):
                 raise ScoreGateError("INCOMPLETE_OR_NONFINITE_PROJECTIONS", p.path_id, pos.offset)

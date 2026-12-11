@@ -1,0 +1,21 @@
+{
+  "task": "VPR-S3-REF-SAMPLER-PILOT01-EXEC01",
+  "approval_id": "research-lead-pilot01-exec01-conditional",
+  "source": "Research lead explicitly approved four conditionally executable scopes and additional D8/D48 JVP in this chat",
+  "scopes": {
+    "ALLOW_CERTIFY_H20": "APPROVED",
+    "ALLOW_PILOT_GENERATE": "APPROVED",
+    "ALLOW_PILOT_REPLAY": "APPROVED",
+    "ALLOW_PILOT_SCORE64": "APPROVED"
+  },
+  "extra_jvp_max_calls": 16,
+  "gpu_count": 1,
+  "allocator_gib": 24,
+  "initial_free_gib": 32,
+  "stop_free_gib": 4,
+  "stage_minutes": {"certify": 30, "sample": 120, "replay": 120, "score": 120},
+  "total_h20_hours": 6.5,
+  "formal_fisher": "NOT_RUN",
+  "training": "NOT_RUN",
+  "persistent_parameter_updates": "NOT_RUN"
+}

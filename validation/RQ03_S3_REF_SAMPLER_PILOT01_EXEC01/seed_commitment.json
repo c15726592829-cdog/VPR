@@ -1,0 +1,8 @@
+{
+  "run_id": "pilot01-exec01-001",
+  "seed_bytes": 32,
+  "seed_sha256": "56631d539beeba21c72605032c2138f15c890152301505357db19f0581db3e64",
+  "purpose": "Pre-generation commitment for the four pre-registered C2 streams",
+  "rng_domain": "VPR-S3-REF-SAMPLER-PILOT01",
+  "path_order": ["O1.A0", "O1.B0", "O5.A0", "O5.B0"]
+}
