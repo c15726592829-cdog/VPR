@@ -1,0 +1,56 @@
+{
+  "scope": "CPU verification of preserved receipt, SQLite, PRNG, integer witness, path logp and Score evidence",
+  "gpu_model_weights_recomputed": false,
+  "independent_replay_rerun": false,
+  "complete_receipts": {
+    "sample": {
+      "path": "sample_COMPLETE.json",
+      "sha256": "37ce8c221fd59f872b7df12298919851e9a7e7eece0c405ec2caf0f91c29805e",
+      "paths": 768,
+      "tokens": 277653
+    },
+    "replay": {
+      "path": "replay_COMPLETE.json",
+      "sha256": "93dc8d9ea900d87fddc1d41f6833201c032d813bcc825605ab597900f808bf44",
+      "paths": 768,
+      "tokens": 277653
+    },
+    "score": {
+      "path": "score_COMPLETE.json",
+      "sha256": "1cc9371fd2f85bdb17c4b6383e313f1d75c784f8f7251d9b6d543af5fb1bc422",
+      "paths": 768,
+      "tokens": 277653
+    }
+  },
+  "coverage": {
+    "planned_paths": 768,
+    "sample_complete_paths": 768,
+    "replay_complete_paths": 768,
+    "score_complete_paths": 768,
+    "dual_label_paths": 768,
+    "committed_tokens": 277653,
+    "sample_forward_attempts": 277653,
+    "sample_sealed_tokens": 277653,
+    "replay_verified_tokens": 277653,
+    "score_verified_positions": 277653,
+    "replay_scalar_checks": 96,
+    "q30_tokens": 277427,
+    "fraction_tokens": 226,
+    "fraction_rate": 0.0008139656333625065,
+    "mean_random_bits": 24.0065117250669,
+    "exhausted_draws": 0,
+    "pending_checkpoints": 0,
+    "seal_stop_counts": {
+      "eos": 690,
+      "length": 78
+    },
+    "maximum_context": 1190
+  },
+  "audited_rng_streams": 768,
+  "labeled_score_rows_verified": 768,
+  "blind_review_preparation": {
+    "human": "PENDING",
+    "nonempty_strata": 18,
+    "blind_candidates": 65
+  }
+}

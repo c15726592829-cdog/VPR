@@ -1,0 +1,27 @@
+{
+  "approved_G": 32,
+  "execution_commit": "f3b5b0ca616becf4457626e619c7dceda1265d8f",
+  "design_sha256": "5b92ead662e553d9abe5a3b7dfc919c3037b0df59c02191242cf0ba5faf0bc28",
+  "prefix_manifest_sha256": "7d2db9fb138b58fba903815686293fbce2ff0712b75e8017ac88436c5e08d5e0",
+  "qualified_gpu_uuid_sha256": [
+    "5184909a279b6be97f0cbd47adb408e29a306d1c91bdd58931514992eebeb97e",
+    "d2ae4877b4b187f8556edb4b200cf2600608b92f7a43d25ea35e71d3ace9601f"
+  ],
+  "qualification_sha256": "bb7e7da249746cdc4c5b8cf1eacc2e801d97159d6783f9da92b7dcf10b81b8a6",
+  "seed_sha256": "c6339da6b15aac72209f6649f1a31b817f1073d652259539cc8084baac5b6c9c",
+  "seed_commitment_sha256": "dc1398655c55ddff2a3b716daa09bed98e157119f5d702533d2d8545e231ae5d",
+  "stage_device_seconds": {
+    "sample": {
+      "5184909a279b6be97f0cbd47adb408e29a306d1c91bdd58931514992eebeb97e": 93600,
+      "d2ae4877b4b187f8556edb4b200cf2600608b92f7a43d25ea35e71d3ace9601f": 93600
+    },
+    "replay": {
+      "5184909a279b6be97f0cbd47adb408e29a306d1c91bdd58931514992eebeb97e": 79200,
+      "d2ae4877b4b187f8556edb4b200cf2600608b92f7a43d25ea35e71d3ace9601f": 79200
+    },
+    "score": {
+      "5184909a279b6be97f0cbd47adb408e29a306d1c91bdd58931514992eebeb97e": 43200,
+      "d2ae4877b4b187f8556edb4b200cf2600608b92f7a43d25ea35e71d3ace9601f": 43200
+    }
+  }
+}

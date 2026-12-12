@@ -1,6 +1,7 @@
 """Single-path sampling, independent replay and Score adapters."""
 import math
 import struct
+import time
 
 from research.S3_parameter_realizability.REF_SAMPLER_PILOT01.certified_cdf import certified_draw
 from research.S3_parameter_realizability.REF_SAMPLER_PILOT01.pilot import bindings, proof_row, require, stop_kind
@@ -59,14 +60,17 @@ def independent_replay(route,binding,sample,seed,forward,budget,capture,*,worker
     require(stop_kind(ids)==sample["termination"] in ("eos","length"),"REPLAY_WRONG_STOP")
     verified=[]
     current={}
+    timing={"gpu_forward_and_value_wall_seconds":0.}
     def producer():
         cursor=0
         for i,(target,row) in enumerate(zip(ids,sample["positions"],strict=True)):
             history=prompt+tuple(ids[:i])
             require(row["offset"]==i and row["target"]==target and row["history_sha256"]==history_sha256(history)
                     and row["certificate"]["bit_start"]==cursor,"REPLAY_WRONG_HISTORY_OR_CURSOR")
+            start=time.perf_counter()
             raw,probs=forward(history)
             bits=fp64_bits(float(probs[target]))
+            timing["gpu_forward_and_value_wall_seconds"]+=time.perf_counter()-start
             if sha256(raw)!=row["logits_sha256"] or bits!=row["logp_bits"]:
                 capture(i,raw,True)
                 raise ValueError("REPLAY_RAW_OR_PROBABILITY_MISMATCH")
@@ -74,7 +78,7 @@ def independent_replay(route,binding,sample,seed,forward,budget,capture,*,worker
             capture(i,raw,False)
             yield ReplayWord((route,i),raw,row["logits_sha256"],bits,row["logp_bits"],seed,
                              binding["namespace"],binding["prefix_sha256"],binding["batch"],binding["index"],
-                             cursor,row["certificate"])
+                             cursor,row["certificate"],binding["index"] in (0,31) and i in (0,len(ids)-1))
             cursor=row["certificate"]["bit_end"]
     def accept(key):
         _,offset=key
@@ -82,10 +86,10 @@ def independent_replay(route,binding,sample,seed,forward,budget,capture,*,worker
         row=sample["positions"][offset]
         verified.append({"offset":offset,"history_sha256":row["history_sha256"],"target":row["target"],
                          "logits_sha256":digest,"logp_bits":bits})
-    replay_ordered(producer(),accept,budget,workers=workers,limit=limit)
+    replay_ordered(producer(),accept,budget,workers=workers,limit=limit,timing=timing)
     total=math.fsum(decode_logp(r) for r in verified)
     require(len(verified)==len(ids) and fp64_bits(total)==fp64_bits(sample["path_logp"]),"REPLAY_PATH_SUM_MISMATCH")
-    return {"positions":verified,"termination":sample["termination"],"path_logp":total}
+    return {"positions":verified,"termination":sample["termination"],"path_logp":total,"timing":timing}
 
 
 def validated_score(route,sample,replay,prepare):

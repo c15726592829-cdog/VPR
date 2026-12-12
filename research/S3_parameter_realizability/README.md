@@ -18,4 +18,6 @@ S3-REF-SAMPLER-PILOT01-EXEC01 已完成分段批准的 H20 工程验证。新参
 
 PILOT01-EXEC01 的四路径工程范围已获独立 PASS。S3-GEOMETRY-E001 完成固定前缀混合几何、统计和双验证器规则预登记，CPU 向量区间与断点验证通过。多设备资格与正式样本和科学分析待分阶段授权。[GEOMETRY-E001 协议](GEOMETRY_E001/PROTOCOL.md) · [CPU 准备](../../validation/RQ03_S3_GEOMETRY_E001/EXECUTION_REPORT.md)
 
+GEOMETRY-E001-EXEC01 在 PR #26 固定基线上完成 CPU 补件，增加次要预测量、KL 匹配、重采样诊断及生产身份校验。双设备资格和正式 G32 保持分阶段待授权。[执行补件](GEOMETRY_E001/EXEC01_PROTOCOL.md)
+
 [研究路线](../../roadmap/README.md)

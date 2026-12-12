@@ -1,0 +1,20 @@
+{
+  "status": "CANDIDATE_AWAITING_APPROVAL",
+  "h20_device_count": 2,
+  "q_minutes_per_device": 30,
+  "formal_abc_H20_hours": 120,
+  "per_process_allocator_GiB": 24,
+  "start_min_free_GiB": 32,
+  "stop_below_free_GiB": 4,
+  "queues_per_card_cpu_workers": 2,
+  "work_inflight_per_card_max": 4,
+  "restricted_disk_GiB": 20,
+  "qualification_positions_per_card": 27,
+  "canonical_forwards_per_card": 54,
+  "vjp_positions_per_card": 10,
+  "local_jvps_per_card": 20,
+  "qualification_generated_tokens": 0,
+  "approved_devices": [],
+  "actual_Q_H20_hours": 0,
+  "actual_ABC_H20_hours": 0
+}

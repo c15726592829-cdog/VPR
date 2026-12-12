@@ -1,0 +1,41 @@
+{
+  "approval_id": "PI-GEOMETRY-E001-EXEC01-FINAL-CONDITIONAL",
+  "approval_source": "User explicitly granted authorization in the final conditional execution instruction",
+  "review": "VPR-S3-GEOMETRY-E001-EXEC01-REVIEW01",
+  "execution_commit": "f3b5b0ca616becf4457626e619c7dceda1265d8f",
+  "design_sha256": "5b92ead662e553d9abe5a3b7dfc919c3037b0df59c02191242cf0ba5faf0bc28",
+  "recorded_utc": "2026-12-11T05:49:26.103634+00:00",
+  "scopes": {
+    "MULTI_GPU_REFERENCE_AND_LOCAL_AD": {
+      "status": "APPROVED_CONDITIONAL"
+    },
+    "G32_GENERATE": {
+      "status": "APPROVED_CONDITIONAL"
+    },
+    "G32_INDEPENDENT_REPLAY": {
+      "status": "APPROVED_CONDITIONAL"
+    },
+    "G32_PRODUCTION_SCORE": {
+      "status": "APPROVED_CONDITIONAL"
+    },
+    "DUAL_LABELS_AND_HUMAN_REVIEW": {
+      "status": "APPROVED_CONDITIONAL"
+    },
+    "FORMAL_FISHER_AND_H3": {
+      "status": "APPROVED_CONDITIONAL"
+    }
+  },
+  "resource_limits": {
+    "gpu_count": 2,
+    "q_per_device_seconds": 1800,
+    "q_total_H20_hours": 1,
+    "abc_total_H20_hours": 120,
+    "allocator_gib": 24,
+    "initial_free_gib": 32,
+    "stop_free_gib": 4,
+    "disk_min_gib": 20,
+    "replay_workers_per_card": 2,
+    "replay_max_inflight_per_card": 4
+  },
+  "production_requires_both_qualification_devices": true
+}

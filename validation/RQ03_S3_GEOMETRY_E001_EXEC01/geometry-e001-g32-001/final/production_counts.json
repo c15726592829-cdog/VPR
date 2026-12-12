@@ -1,0 +1,24 @@
+{
+  "planned_paths": 768,
+  "sample_complete_paths": 768,
+  "replay_complete_paths": 768,
+  "score_complete_paths": 768,
+  "dual_label_paths": 768,
+  "committed_tokens": 277653,
+  "sample_forward_attempts": 277653,
+  "sample_sealed_tokens": 277653,
+  "replay_verified_tokens": 277653,
+  "score_verified_positions": 277653,
+  "replay_scalar_checks": 96,
+  "q30_tokens": 277427,
+  "fraction_tokens": 226,
+  "fraction_rate": 0.0008139656333625065,
+  "mean_random_bits": 24.0065117250669,
+  "exhausted_draws": 0,
+  "pending_checkpoints": 0,
+  "seal_stop_counts": {
+    "eos": 690,
+    "length": 78
+  },
+  "maximum_context": 1190
+}

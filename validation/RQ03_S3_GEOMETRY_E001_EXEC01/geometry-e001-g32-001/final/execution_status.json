@@ -1,0 +1,467 @@
+{
+  "status": "EXECUTED_PENDING_REVIEW",
+  "run_id": "geometry-e001-g32-001",
+  "execution_commit": "f3b5b0ca616becf4457626e619c7dceda1265d8f",
+  "stages": {
+    "Q": {
+      "status": "PASS",
+      "qualification_sha256": "bb7e7da249746cdc4c5b8cf1eacc2e801d97159d6783f9da92b7dcf10b81b8a6",
+      "new_tokens": 0
+    },
+    "A": {
+      "status": "PASS",
+      "start_utc": "2026-12-11T05:57:29.225238+00:00",
+      "start_devices": [
+        {
+          "index": 4,
+          "name": "NVIDIA H20-3e",
+          "uuid_sha256": "5184909a279b6be97f0cbd47adb408e29a306d1c91bdd58931514992eebeb97e",
+          "driver": "595.71.05",
+          "total_mib": 143771,
+          "free_mib": 125890,
+          "gpu_utilization_pct": 60,
+          "compute_contexts": 1
+        },
+        {
+          "index": 3,
+          "name": "NVIDIA H20-3e",
+          "uuid_sha256": "d2ae4877b4b187f8556edb4b200cf2600608b92f7a43d25ea35e71d3ace9601f",
+          "driver": "595.71.05",
+          "total_mib": 143771,
+          "free_mib": 134790,
+          "gpu_utilization_pct": 49,
+          "compute_contexts": 1
+        }
+      ],
+      "start_disk_available_bytes": 2558535368704,
+      "phase": "CERTIFIED_SAMPLING",
+      "workers": [
+        {
+          "start_utc": "2026-12-11T05:57:29.856137+00:00",
+          "returncode": 0,
+          "device": "5184909a279b6be97f0cbd47adb408e29a306d1c91bdd58931514992eebeb97e",
+          "physical_index": 4,
+          "window_expires_utc": "2026-12-12T07:57:29.225238+00:00",
+          "approved_seconds": 93600,
+          "approval_sha256": "cdf840d752895b6a4dfb76b93d3d7b10097807b2a450fda3a2eea3b67ff79a85",
+          "end_utc": "2026-12-11T16:57:45.018979+00:00",
+          "wall_seconds": 39615.16286222637
+        },
+        {
+          "start_utc": "2026-12-11T05:57:29.858205+00:00",
+          "returncode": 0,
+          "device": "d2ae4877b4b187f8556edb4b200cf2600608b92f7a43d25ea35e71d3ace9601f",
+          "physical_index": 3,
+          "window_expires_utc": "2026-12-12T07:57:29.225238+00:00",
+          "approved_seconds": 93600,
+          "approval_sha256": "3123a5948ecb24ebd994eb19aab1005c2648073aa1c4229cdb709ccb6de8cf14",
+          "end_utc": "2026-12-11T16:30:36.594557+00:00",
+          "wall_seconds": 37986.73637851328
+        }
+      ],
+      "aggregate_device_wall_seconds": 77601.89924073964,
+      "complete_receipt_sha256": "37ce8c221fd59f872b7df12298919851e9a7e7eece0c405ec2caf0f91c29805e",
+      "complete_paths": 768,
+      "tokens": 277653,
+      "end_utc": "2026-12-11T16:57:46.439652+00:00"
+    },
+    "B": {
+      "status": "PASS",
+      "start_utc": "2026-12-11T16:57:46.441331+00:00",
+      "start_devices": [
+        {
+          "index": 4,
+          "name": "NVIDIA H20-3e",
+          "uuid_sha256": "5184909a279b6be97f0cbd47adb408e29a306d1c91bdd58931514992eebeb97e",
+          "driver": "595.71.05",
+          "total_mib": 143771,
+          "free_mib": 143154,
+          "gpu_utilization_pct": 0,
+          "compute_contexts": 0
+        },
+        {
+          "index": 3,
+          "name": "NVIDIA H20-3e",
+          "uuid_sha256": "d2ae4877b4b187f8556edb4b200cf2600608b92f7a43d25ea35e71d3ace9601f",
+          "driver": "595.71.05",
+          "total_mib": 143771,
+          "free_mib": 143152,
+          "gpu_utilization_pct": 0,
+          "compute_contexts": 0
+        }
+      ],
+      "start_disk_available_bytes": 2552345145344,
+      "phase": "INDEPENDENT_REPLAY",
+      "workers": [
+        {
+          "start_utc": "2026-12-11T16:57:46.794555+00:00",
+          "returncode": 0,
+          "device": "5184909a279b6be97f0cbd47adb408e29a306d1c91bdd58931514992eebeb97e",
+          "physical_index": 4,
+          "window_expires_utc": "2026-12-12T14:57:46.441331+00:00",
+          "approved_seconds": 79200,
+          "approval_sha256": "f6a31ba4172a8a649b85df8bd40aca2e015241ff1d64e8571c4d210d9bfe7dd4",
+          "end_utc": "2026-12-11T21:06:03.712342+00:00",
+          "wall_seconds": 14896.917814906687
+        },
+        {
+          "start_utc": "2026-12-11T16:57:46.796435+00:00",
+          "returncode": 0,
+          "device": "d2ae4877b4b187f8556edb4b200cf2600608b92f7a43d25ea35e71d3ace9601f",
+          "physical_index": 3,
+          "window_expires_utc": "2026-12-12T14:57:46.441331+00:00",
+          "approved_seconds": 79200,
+          "approval_sha256": "be7c0126e2baed6d8580b6e31b902e07b6c14a14c7515d89ed49c30c3e5a78a8",
+          "end_utc": "2026-12-11T20:34:14.878393+00:00",
+          "wall_seconds": 12988.08198255673
+        }
+      ],
+      "aggregate_device_wall_seconds": 27884.999797463417,
+      "complete_receipt_sha256": "93dc8d9ea900d87fddc1d41f6833201c032d813bcc825605ab597900f808bf44",
+      "complete_paths": 768,
+      "tokens": 277653,
+      "end_utc": "2026-12-11T21:06:04.334219+00:00"
+    },
+    "C": {
+      "status": "PASS",
+      "start_utc": "2026-12-11T21:06:04.336591+00:00",
+      "start_devices": [
+        {
+          "index": 4,
+          "name": "NVIDIA H20-3e",
+          "uuid_sha256": "5184909a279b6be97f0cbd47adb408e29a306d1c91bdd58931514992eebeb97e",
+          "driver": "595.71.05",
+          "total_mib": 143771,
+          "free_mib": 143154,
+          "gpu_utilization_pct": 0,
+          "compute_contexts": 0
+        },
+        {
+          "index": 3,
+          "name": "NVIDIA H20-3e",
+          "uuid_sha256": "d2ae4877b4b187f8556edb4b200cf2600608b92f7a43d25ea35e71d3ace9601f",
+          "driver": "595.71.05",
+          "total_mib": 143771,
+          "free_mib": 143152,
+          "gpu_utilization_pct": 0,
+          "compute_contexts": 0
+        }
+      ],
+      "start_disk_available_bytes": 2552144072704,
+      "phase": "PRODUCTION_SCORE",
+      "workers": [
+        {
+          "start_utc": "2026-12-11T21:06:04.691533+00:00",
+          "returncode": 0,
+          "device": "5184909a279b6be97f0cbd47adb408e29a306d1c91bdd58931514992eebeb97e",
+          "physical_index": 4,
+          "window_expires_utc": "2026-12-12T09:06:04.336591+00:00",
+          "approved_seconds": 43200,
+          "approval_sha256": "20692181cdd6352dc28bdadcfff1800df15b3540123df2f29532de9e9c1fc76c",
+          "end_utc": "2026-12-12T00:05:43.085238+00:00",
+          "wall_seconds": 10778.393734753132
+        },
+        {
+          "start_utc": "2026-12-11T21:06:04.694041+00:00",
+          "returncode": 0,
+          "device": "d2ae4877b4b187f8556edb4b200cf2600608b92f7a43d25ea35e71d3ace9601f",
+          "physical_index": 3,
+          "window_expires_utc": "2026-12-12T09:06:04.336591+00:00",
+          "approved_seconds": 43200,
+          "approval_sha256": "c630d72d0057e71cdc7f5070b4a47b44bc344740e42b0dd57eee3fedd2169e2e",
+          "end_utc": "2026-12-12T00:06:55.764685+00:00",
+          "wall_seconds": 10851.070684354752
+        }
+      ],
+      "aggregate_device_wall_seconds": 21629.464419107884,
+      "complete_receipt_sha256": "1cc9371fd2f85bdb17c4b6383e313f1d75c784f8f7251d9b6d543af5fb1bc422",
+      "complete_paths": 768,
+      "tokens": 277653,
+      "end_utc": "2026-12-12T00:07:01.942708+00:00"
+    },
+    "D": {
+      "status": "PASS",
+      "start_utc": "2026-12-12T00:07:01.945601+00:00",
+      "approval_sha256": "8e5f46f32358bb96e92ab8fecbd795ffd6375bfbb7059127f9c21c1f5306a0ad",
+      "expires_utc": "2026-12-12T04:07:01.945601+00:00",
+      "worker": {
+        "start_utc": "2026-12-12T00:07:01.946704+00:00",
+        "returncode": 0,
+        "end_utc": "2026-12-12T00:07:14.710455+00:00",
+        "wall_seconds": 12.763782382011414
+      },
+      "end_utc": "2026-12-12T00:07:14.710507+00:00",
+      "complete_paths": 768,
+      "human_status": "PENDING",
+      "blind_candidates": 65,
+      "receipt_sha256": "35a57b39c1e92d083b4915c3cbecab4c769ae09cdba4aa7a1a4d3a957b88bbfd"
+    },
+    "S": {
+      "status": "PASS",
+      "start_utc": "2026-12-12T00:07:14.712522+00:00",
+      "approval_sha256": "8eb3b3bafa4ec4a6d330833650977a8b83296aa25e3c8145d80d0dd05c4ee5f3",
+      "expires_utc": "2026-12-12T12:07:14.712522+00:00",
+      "worker": {
+        "start_utc": "2026-12-12T00:07:14.714283+00:00",
+        "returncode": 0,
+        "end_utc": "2026-12-12T00:09:20.204212+00:00",
+        "wall_seconds": 125.48997244983912
+      },
+      "end_utc": "2026-12-12T00:09:20.204279+00:00",
+      "analysis_sha256": "a3368495d9feac7f363720ab716431d991ff80938d7370cbc285b42c3d25083b",
+      "finding_scope": "AUTOMATIC_EXPLORATORY"
+    }
+  },
+  "updated_utc": "2026-12-12T00:09:20.310923+00:00",
+  "run_plan_sha256": "b4073ec9b2ba535b2fd4bab0d81f07c334c28354bc63ecc6c60c8cdbb20d1339",
+  "pre_sampling_archive_commit": "e046e72ef658767b9895ac529e1eb74864f4445e",
+  "new_generated_tokens": 277653,
+  "totals": {
+    "planned_paths": 768,
+    "sample_complete_paths": 768,
+    "replay_complete_paths": 768,
+    "score_complete_paths": 768,
+    "dual_label_paths": 768,
+    "committed_tokens": 277653,
+    "sample_forward_attempts": 277653,
+    "sample_sealed_tokens": 277653,
+    "replay_verified_tokens": 277653,
+    "score_verified_positions": 277653,
+    "replay_scalar_checks": 96,
+    "q30_tokens": 277427,
+    "fraction_tokens": 226,
+    "fraction_rate": 0.0008139656333625065,
+    "mean_random_bits": 24.0065117250669,
+    "exhausted_draws": 0,
+    "pending_checkpoints": 0,
+    "seal_stop_counts": {
+      "eos": 690,
+      "length": 78
+    },
+    "maximum_context": 1190
+  },
+  "receipts": {
+    "sample": {
+      "path": "sample_COMPLETE.json",
+      "sha256": "37ce8c221fd59f872b7df12298919851e9a7e7eece0c405ec2caf0f91c29805e",
+      "paths": 768,
+      "tokens": 277653
+    },
+    "replay": {
+      "path": "replay_COMPLETE.json",
+      "sha256": "93dc8d9ea900d87fddc1d41f6833201c032d813bcc825605ab597900f808bf44",
+      "paths": 768,
+      "tokens": 277653
+    },
+    "score": {
+      "path": "score_COMPLETE.json",
+      "sha256": "1cc9371fd2f85bdb17c4b6383e313f1d75c784f8f7251d9b6d543af5fb1bc422",
+      "paths": 768,
+      "tokens": 277653
+    }
+  },
+  "human_calibration": "PENDING",
+  "G64_G128": "NOT_RUN",
+  "training": "NOT_RUN",
+  "persistent_update": "NOT_RUN",
+  "parameter_perturbation": "NOT_RUN",
+  "verified_pre_sampling_publication": {
+    "status": "VERIFIED_ON_GITHUB",
+    "run_id": "geometry-e001-g32-001",
+    "archive_commit": "e046e72ef658767b9895ac529e1eb74864f4445e",
+    "execution_commit": "f3b5b0ca616becf4457626e619c7dceda1265d8f",
+    "seed_commitment_sha256": "dc1398655c55ddff2a3b716daa09bed98e157119f5d702533d2d8545e231ae5d",
+    "seed_sha256": "c6339da6b15aac72209f6649f1a31b817f1073d652259539cc8084baac5b6c9c",
+    "plan_sha256": "b4073ec9b2ba535b2fd4bab0d81f07c334c28354bc63ecc6c60c8cdbb20d1339",
+    "verified_utc": "2026-12-11T05:54:18.0469144Z",
+    "pull_request_url": "https://github.com/c15726592829-cdog/VPR/pull/27",
+    "remote_blob_sha": "3153f27869a1a49be3c3888c17ce930840ca81aa"
+  },
+  "stage_approvals": {
+    "analysis": {
+      "status": "APPROVED",
+      "scope": "FORMAL_FISHER_AND_H3",
+      "approval_id": "PI-GEOMETRY-E001-EXEC01-FINAL-CONDITIONAL",
+      "execution_commit": "f3b5b0ca616becf4457626e619c7dceda1265d8f",
+      "design_sha256": "5b92ead662e553d9abe5a3b7dfc919c3037b0df59c02191242cf0ba5faf0bc28",
+      "approved_G": 32,
+      "run_plan_sha256": "b4073ec9b2ba535b2fd4bab0d81f07c334c28354bc63ecc6c60c8cdbb20d1339",
+      "max_seconds": 43200,
+      "not_before_utc": "2026-12-12T00:07:14.712522+00:00",
+      "expires_utc": "2026-12-12T12:07:14.712522+00:00"
+    },
+    "labels": {
+      "status": "APPROVED",
+      "scope": "DUAL_LABELS_AND_HUMAN_REVIEW",
+      "approval_id": "PI-GEOMETRY-E001-EXEC01-FINAL-CONDITIONAL",
+      "execution_commit": "f3b5b0ca616becf4457626e619c7dceda1265d8f",
+      "design_sha256": "5b92ead662e553d9abe5a3b7dfc919c3037b0df59c02191242cf0ba5faf0bc28",
+      "approved_G": 32,
+      "run_plan_sha256": "b4073ec9b2ba535b2fd4bab0d81f07c334c28354bc63ecc6c60c8cdbb20d1339",
+      "max_seconds": 14400,
+      "not_before_utc": "2026-12-12T00:07:01.945601+00:00",
+      "expires_utc": "2026-12-12T04:07:01.945601+00:00"
+    },
+    "q-device-0": {
+      "status": "APPROVED",
+      "scope": "MULTI_GPU_REFERENCE_AND_LOCAL_AD",
+      "approval_id": "PI-GEOMETRY-E001-EXEC01-FINAL-CONDITIONAL",
+      "execution_commit": "f3b5b0ca616becf4457626e619c7dceda1265d8f",
+      "design_sha256": "5b92ead662e553d9abe5a3b7dfc919c3037b0df59c02191242cf0ba5faf0bc28",
+      "not_before_utc": "2026-12-11T05:49:26.103634+00:00",
+      "expires_utc": "2026-12-11T06:19:26.103634+00:00",
+      "max_seconds": 1800,
+      "max_jvp_calls": 20,
+      "gpu_count": 1,
+      "allocator_gib": 24,
+      "initial_free_gib": 32,
+      "stop_free_gib": 4,
+      "physical_gpu_index": 4,
+      "gpu_uuid_sha256": "5184909a279b6be97f0cbd47adb408e29a306d1c91bdd58931514992eebeb97e",
+      "driver": "595.71.05"
+    },
+    "q-device-1": {
+      "status": "APPROVED",
+      "scope": "MULTI_GPU_REFERENCE_AND_LOCAL_AD",
+      "approval_id": "PI-GEOMETRY-E001-EXEC01-FINAL-CONDITIONAL",
+      "execution_commit": "f3b5b0ca616becf4457626e619c7dceda1265d8f",
+      "design_sha256": "5b92ead662e553d9abe5a3b7dfc919c3037b0df59c02191242cf0ba5faf0bc28",
+      "not_before_utc": "2026-12-11T05:49:26.103634+00:00",
+      "expires_utc": "2026-12-11T06:19:26.103634+00:00",
+      "max_seconds": 1800,
+      "max_jvp_calls": 20,
+      "gpu_count": 1,
+      "allocator_gib": 24,
+      "initial_free_gib": 32,
+      "stop_free_gib": 4,
+      "physical_gpu_index": 3,
+      "gpu_uuid_sha256": "d2ae4877b4b187f8556edb4b200cf2600608b92f7a43d25ea35e71d3ace9601f",
+      "driver": "595.71.05"
+    },
+    "replay-gpu3": {
+      "status": "APPROVED",
+      "scope": "G32_INDEPENDENT_REPLAY",
+      "approval_id": "PI-GEOMETRY-E001-EXEC01-FINAL-CONDITIONAL",
+      "execution_commit": "f3b5b0ca616becf4457626e619c7dceda1265d8f",
+      "design_sha256": "5b92ead662e553d9abe5a3b7dfc919c3037b0df59c02191242cf0ba5faf0bc28",
+      "approved_G": 32,
+      "run_plan_sha256": "b4073ec9b2ba535b2fd4bab0d81f07c334c28354bc63ecc6c60c8cdbb20d1339",
+      "max_seconds": 79200,
+      "not_before_utc": "2026-12-11T16:57:46.441331+00:00",
+      "expires_utc": "2026-12-12T14:57:46.441331+00:00",
+      "physical_gpu_index": 3,
+      "gpu_uuid_sha256": "d2ae4877b4b187f8556edb4b200cf2600608b92f7a43d25ea35e71d3ace9601f",
+      "driver": "595.71.05",
+      "allocator_gib": 24,
+      "initial_free_gib": 32,
+      "stop_free_gib": 4,
+      "gpu_count": 1
+    },
+    "replay-gpu4": {
+      "status": "APPROVED",
+      "scope": "G32_INDEPENDENT_REPLAY",
+      "approval_id": "PI-GEOMETRY-E001-EXEC01-FINAL-CONDITIONAL",
+      "execution_commit": "f3b5b0ca616becf4457626e619c7dceda1265d8f",
+      "design_sha256": "5b92ead662e553d9abe5a3b7dfc919c3037b0df59c02191242cf0ba5faf0bc28",
+      "approved_G": 32,
+      "run_plan_sha256": "b4073ec9b2ba535b2fd4bab0d81f07c334c28354bc63ecc6c60c8cdbb20d1339",
+      "max_seconds": 79200,
+      "not_before_utc": "2026-12-11T16:57:46.441331+00:00",
+      "expires_utc": "2026-12-12T14:57:46.441331+00:00",
+      "physical_gpu_index": 4,
+      "gpu_uuid_sha256": "5184909a279b6be97f0cbd47adb408e29a306d1c91bdd58931514992eebeb97e",
+      "driver": "595.71.05",
+      "allocator_gib": 24,
+      "initial_free_gib": 32,
+      "stop_free_gib": 4,
+      "gpu_count": 1
+    },
+    "sample-gpu3": {
+      "status": "APPROVED",
+      "scope": "G32_GENERATE",
+      "approval_id": "PI-GEOMETRY-E001-EXEC01-FINAL-CONDITIONAL",
+      "execution_commit": "f3b5b0ca616becf4457626e619c7dceda1265d8f",
+      "design_sha256": "5b92ead662e553d9abe5a3b7dfc919c3037b0df59c02191242cf0ba5faf0bc28",
+      "approved_G": 32,
+      "run_plan_sha256": "b4073ec9b2ba535b2fd4bab0d81f07c334c28354bc63ecc6c60c8cdbb20d1339",
+      "max_seconds": 93600,
+      "not_before_utc": "2026-12-11T05:57:29.225238+00:00",
+      "expires_utc": "2026-12-12T07:57:29.225238+00:00",
+      "physical_gpu_index": 3,
+      "gpu_uuid_sha256": "d2ae4877b4b187f8556edb4b200cf2600608b92f7a43d25ea35e71d3ace9601f",
+      "driver": "595.71.05",
+      "allocator_gib": 24,
+      "initial_free_gib": 32,
+      "stop_free_gib": 4,
+      "gpu_count": 1,
+      "max_path_forward_attempts": 1024
+    },
+    "sample-gpu4": {
+      "status": "APPROVED",
+      "scope": "G32_GENERATE",
+      "approval_id": "PI-GEOMETRY-E001-EXEC01-FINAL-CONDITIONAL",
+      "execution_commit": "f3b5b0ca616becf4457626e619c7dceda1265d8f",
+      "design_sha256": "5b92ead662e553d9abe5a3b7dfc919c3037b0df59c02191242cf0ba5faf0bc28",
+      "approved_G": 32,
+      "run_plan_sha256": "b4073ec9b2ba535b2fd4bab0d81f07c334c28354bc63ecc6c60c8cdbb20d1339",
+      "max_seconds": 93600,
+      "not_before_utc": "2026-12-11T05:57:29.225238+00:00",
+      "expires_utc": "2026-12-12T07:57:29.225238+00:00",
+      "physical_gpu_index": 4,
+      "gpu_uuid_sha256": "5184909a279b6be97f0cbd47adb408e29a306d1c91bdd58931514992eebeb97e",
+      "driver": "595.71.05",
+      "allocator_gib": 24,
+      "initial_free_gib": 32,
+      "stop_free_gib": 4,
+      "gpu_count": 1,
+      "max_path_forward_attempts": 1024
+    },
+    "score-gpu3": {
+      "status": "APPROVED",
+      "scope": "G32_PRODUCTION_SCORE",
+      "approval_id": "PI-GEOMETRY-E001-EXEC01-FINAL-CONDITIONAL",
+      "execution_commit": "f3b5b0ca616becf4457626e619c7dceda1265d8f",
+      "design_sha256": "5b92ead662e553d9abe5a3b7dfc919c3037b0df59c02191242cf0ba5faf0bc28",
+      "approved_G": 32,
+      "run_plan_sha256": "b4073ec9b2ba535b2fd4bab0d81f07c334c28354bc63ecc6c60c8cdbb20d1339",
+      "max_seconds": 43200,
+      "not_before_utc": "2026-12-11T21:06:04.336591+00:00",
+      "expires_utc": "2026-12-12T09:06:04.336591+00:00",
+      "physical_gpu_index": 3,
+      "gpu_uuid_sha256": "d2ae4877b4b187f8556edb4b200cf2600608b92f7a43d25ea35e71d3ace9601f",
+      "driver": "595.71.05",
+      "allocator_gib": 24,
+      "initial_free_gib": 32,
+      "stop_free_gib": 4,
+      "gpu_count": 1
+    },
+    "score-gpu4": {
+      "status": "APPROVED",
+      "scope": "G32_PRODUCTION_SCORE",
+      "approval_id": "PI-GEOMETRY-E001-EXEC01-FINAL-CONDITIONAL",
+      "execution_commit": "f3b5b0ca616becf4457626e619c7dceda1265d8f",
+      "design_sha256": "5b92ead662e553d9abe5a3b7dfc919c3037b0df59c02191242cf0ba5faf0bc28",
+      "approved_G": 32,
+      "run_plan_sha256": "b4073ec9b2ba535b2fd4bab0d81f07c334c28354bc63ecc6c60c8cdbb20d1339",
+      "max_seconds": 43200,
+      "not_before_utc": "2026-12-11T21:06:04.336591+00:00",
+      "expires_utc": "2026-12-12T09:06:04.336591+00:00",
+      "physical_gpu_index": 4,
+      "gpu_uuid_sha256": "5184909a279b6be97f0cbd47adb408e29a306d1c91bdd58931514992eebeb97e",
+      "driver": "595.71.05",
+      "allocator_gib": 24,
+      "initial_free_gib": 32,
+      "stop_free_gib": 4,
+      "gpu_count": 1
+    }
+  },
+  "preflight_recovery": {
+    "old_status": "STOPPED",
+    "stop_utc": "2026-12-11T05:57:00.078215+00:00",
+    "reason": "PowerShell RFC3339 fractional seconds exceeded the host Python ISO parser precision",
+    "affected_scope": "Launcher parsing before GPU work",
+    "new_tokens_before_fix": 0,
+    "plan_seed_and_execution_commit_unchanged": true,
+    "prior_status_sha256": "6437d3c2e6034e69c1b52b11909d3792ab301bf7680c1ee1790b9ae7734ffc2b"
+  }
+}

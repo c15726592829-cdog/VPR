@@ -1,0 +1,32 @@
+{
+  "run_id": "geometry-e001-g32-001",
+  "status": "Q_PASSED_PRE_SAMPLING_COMMITMENT",
+  "execution_commit": "f3b5b0ca616becf4457626e619c7dceda1265d8f",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2675,
+      "sha256": "0d60ae1c92458896c297f9942a953696b18d9150df62c127a254230fc3aff989"
+    },
+    {
+      "path": "qualification_evidence.json",
+      "bytes": 130477,
+      "sha256": "6c1850d68dd159d163957dba5ecab8913ada59f2073e2b16e3528797471d3d47"
+    },
+    {
+      "path": "approval_scope.json",
+      "bytes": 1294,
+      "sha256": "7f2d3925c7b6696f1da890351bf8ece076d6a729596685acc9eb5f8b1b4421a9"
+    },
+    {
+      "path": "seed_commitment.json",
+      "bytes": 679,
+      "sha256": "dc1398655c55ddff2a3b716daa09bed98e157119f5d702533d2d8545e231ae5d"
+    },
+    {
+      "path": "run_plan.json",
+      "bytes": 1311,
+      "sha256": "b4073ec9b2ba535b2fd4bab0d81f07c334c28354bc63ecc6c60c8cdbb20d1339"
+    }
+  ]
+}
