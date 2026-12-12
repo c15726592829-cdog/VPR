@@ -1,0 +1,119 @@
+{
+  "run_id": "geometry-e001-g32-001",
+  "execution_commit": "f3b5b0ca616becf4457626e619c7dceda1265d8f",
+  "status": "EXECUTED_PENDING_REVIEW",
+  "pre_sampling_archive_commit": "e046e72ef658767b9895ac529e1eb74864f4445e",
+  "immutable_server_export_inventory_sha256": "45ca502421c917d61de4f576ce26d356f41b99040e272c82cc9275c445cf7cdb",
+  "release_checks": {
+    "evidence_numeric_verification": "PASS",
+    "independent_primary_bootstrap": "PASS",
+    "published_positions": 277653
+  },
+  "files": [
+    {
+      "path": "audit-geometry-bootstrap.py",
+      "bytes": 5324,
+      "sha256": "1c451c0b7af813e9da9a1d38ff952f043e6342108f3a5fef0f4e232a174a0585"
+    },
+    {
+      "path": "audit-geometry-moments.py",
+      "bytes": 8941,
+      "sha256": "a90ae2e54f267f025cf47652f4ca3cb46fb00a19b51feb941b5dc780d4725baa",
+      "source_export_sha256": "b8ba8e93659145f6129ebee78e2394fd879f87f2ba080ae9037a40a58c16279e"
+    },
+    {
+      "path": "audit-geometry-run.py",
+      "bytes": 25804,
+      "sha256": "328fa0e0a0c5968497e2ef971fe920c36be8929797799c1c0e1180a57feccf1e",
+      "source_export_sha256": "daa42cbd75c924f8299c518cea4c41e858c0e0019046a58398bec435d908fe26"
+    },
+    {
+      "path": "execution_log_summary.json",
+      "bytes": 141,
+      "sha256": "aea001c7344df817b16769640c8d4286a2c992197fc5f1b22a35b5a46b687ac6"
+    },
+    {
+      "path": "EXECUTION_REPORT.md",
+      "bytes": 2759,
+      "sha256": "9ec518b7018da5cfdbb69dd62b7039a1a72cd21072eec51054db6a25c7dc5169",
+      "source_export_sha256": "a9a3038285436312a5aada613ffe8579fa542153b2c47749e361fc041d2615a3"
+    },
+    {
+      "path": "execution_status.json",
+      "bytes": 19045,
+      "sha256": "c3e51da9ef70156378e62438390618192b08a4405da4d45509a25c5b8c7a010c"
+    },
+    {
+      "path": "formal_analysis.json",
+      "bytes": 4631718,
+      "sha256": "a3368495d9feac7f363720ab716431d991ff80938d7370cbc285b42c3d25083b"
+    },
+    {
+      "path": "gpu_resource_summary.json",
+      "bytes": 9005,
+      "sha256": "c99c4363f45cf662fbc040f414e20424ee20ff49df45637cf83ee81af8d66db6"
+    },
+    {
+      "path": "independent_bootstrap_check.json",
+      "bytes": 6400,
+      "sha256": "b23eb305c68c688cb484ace083f48a5d3db995d2d22ae163c21006c0eda77967"
+    },
+    {
+      "path": "independent_science_recomputation.json",
+      "bytes": 2525,
+      "sha256": "908e3033d8881063e7e4515436991c6688d340cd7cdfb8f5413a24148db9f354"
+    },
+    {
+      "path": "independent_verification.json",
+      "bytes": 1656,
+      "sha256": "11127875ef240247b19bcb74f13316b1f7d7bb9c46cdccbe5037b4624229395e"
+    },
+    {
+      "path": "labeled_score_dataset.json",
+      "bytes": 1784618,
+      "sha256": "d79e27565aaaeba1c1bcf30079703c3872c9d2e6b985590a753150bbe224ab6a"
+    },
+    {
+      "path": "LIMITATIONS.md",
+      "bytes": 1138,
+      "sha256": "34a5a1587b71be9c675b35bb0637c3184d0783833969f379ab7cd7c472d35fbf"
+    },
+    {
+      "path": "production_audit_summary.json",
+      "bytes": 3435,
+      "sha256": "86a9a34c7c15def4115fe0401f5cc0277fbbf87990b01072332f591d8e5162b9"
+    },
+    {
+      "path": "production_counts.json",
+      "bytes": 627,
+      "sha256": "934e28b537e16c96e3e4f862b67513d913a708d348e88c305ead8f943e33cab7"
+    },
+    {
+      "path": "raw_data_index.json",
+      "bytes": 2233549,
+      "sha256": "da0502d06f713e70d2bc35da575a0e3638bcadfff516bff1b5902d4672d6a002"
+    },
+    {
+      "path": "reproduction_commands.md",
+      "bytes": 938,
+      "sha256": "e3c97a39795a95a4af054af4dc8341b6a27dd93fb0695286958d4cbca4176b93"
+    },
+    {
+      "path": "rollout_audit.csv",
+      "bytes": 542051,
+      "sha256": "a36cc499cb5de42b5528ecdfc18046a6652995668de997ab0320cc5d624701f1"
+    },
+    {
+      "path": "SCIENTIFIC_RESULTS.md",
+      "bytes": 3166,
+      "sha256": "989bad71635ed140c3cf4c7be52be4c8506121aa195c3b06644d40287eff718b",
+      "source_export_sha256": "a87a3c6cf8019ab7dbc2ac4113d99ba278cc8857c4eea17b73760d071cf853bb"
+    },
+    {
+      "path": "write-geometry-reports.py",
+      "bytes": 11691,
+      "sha256": "d4b82769b3a643d128ed20c367013ba0bafff66bf3eae3acc0e78a50f10050d6",
+      "source_export_sha256": "a4be3888ecac0eac03341973e8a15f9c3d2c9c0eedef74d7d3c3d47e601e8d6f"
+    }
+  ]
+}

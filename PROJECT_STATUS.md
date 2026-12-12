@@ -1,5 +1,7 @@
 # VPR 项目状态
 
+GEOMETRY-E001-EXEC01 运行 geometry-e001-g32-001 已到达 EXECUTED_PENDING_REVIEW。封账采样 768/768 条，已生成 277653 个认证 token，独立回放 768/768 条，生产 Score 768/768 条。人工校准保持 PENDING。[实际执行归档](validation/RQ03_S3_GEOMETRY_E001_EXEC01/geometry-e001-g32-001/final/EXECUTION_REPORT.md)
+
 2026-12-11，GEOMETRY-E001-EXEC01 已获负责人六项条件执行授权。运行 geometry-e001-g32-001 的两张 H20 已通过 Q，独立复算已归档。已冻结 G32 的 768 条路径、资源计划及公开种子承诺，此提交为生成前快照。人工校准仍为 PENDING。[正式运行证据](validation/RQ03_S3_GEOMETRY_E001_EXEC01/geometry-e001-g32-001/README.md)
 
 更新于 2026-12-10。当前工作为 S3 的 [VPR-RQ03-T001](research/S3_parameter_realizability/T001/README.md)，候选算法仍为 CFVO。REV01 独立二审为 CONDITIONAL PASS，PRE01 的 ChatGPT 独立工程审核为 ENGINEERING PASS，CAL01 探索性主验证器获 CONDITIONAL APPROVAL。E001 探索性结果在 RQ02-T001 交接中被记录为独立审核 PASS。RQ02-T001 已获独立审核 PASS，精确枚举已归档。T002 独立科研审核 PASS，实际优化效用有限。T003 独立审核 PASS。S2 理论专项完成，实用估计器未验收，T004 未授权。S3-T001 已完成独立数学与数值复核，实验完整性为 PARTIAL。S3-PRE01 经批准执行共享 H20 回放，状态为 STOPPED_REPLAY_GATE_FAILED，score 为 NOT_RUN。S0 共用基础其余验收继续跟踪。

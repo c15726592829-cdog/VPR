@@ -1,0 +1,235 @@
+{
+  "status": "PASS",
+  "scope": "four registered primary estimates in three bootstrap analyses",
+  "seed": 20261211,
+  "replicates": 6000,
+  "intervals": 24,
+  "data_sha256": "d79e27565aaaeba1c1bcf30079703c3872c9d2e6b985590a753150bbe224ab6a",
+  "analysis_sha256": "a3368495d9feac7f363720ab716431d991ff80938d7370cbc285b42c3d25083b",
+  "absolute_tolerance": 1e-08,
+  "relative_tolerance": 1e-07,
+  "comparisons": {
+    "V0_primary": {
+      "H3_1_free_B_correctness": {
+        "nominal_98_75": {
+          "valid": 2000,
+          "interval": [
+            -3.4836158838777793,
+            3.2999699681878654
+          ],
+          "max_abs_endpoint_difference": 5.329070518200751e-15
+        },
+        "nominal_95": {
+          "valid": 2000,
+          "interval": [
+            -2.6177579047471595,
+            2.529833538957766
+          ],
+          "max_abs_endpoint_difference": 5.773159728050814e-15
+        }
+      },
+      "H3_1_free_minus_equal_B_cost": {
+        "nominal_98_75": {
+          "valid": 2000,
+          "interval": [
+            -77.78354197443794,
+            121.20178631548023
+          ],
+          "max_abs_endpoint_difference": 1.1368683772161603e-13
+        },
+        "nominal_95": {
+          "valid": 2000,
+          "interval": [
+            -48.38550331484099,
+            80.92110137053254
+          ],
+          "max_abs_endpoint_difference": 1.8474111129762605e-13
+        }
+      },
+      "H3_2_local_A_chi_B_cost_rank_correlation": {
+        "nominal_98_75": {
+          "valid": 2000,
+          "interval": [
+            -0.7152272727272732,
+            0.8364393939393955
+          ],
+          "max_abs_endpoint_difference": 0.0
+        },
+        "nominal_95": {
+          "valid": 2000,
+          "interval": [
+            -0.5878787878787878,
+            0.6848484848484848
+          ],
+          "max_abs_endpoint_difference": 0.0
+        }
+      },
+      "H3_3_equal_B_cost_d64_minus_d16": {
+        "nominal_98_75": {
+          "valid": 2000,
+          "interval": [
+            -752.7445017560971,
+            379.151880220618
+          ],
+          "max_abs_endpoint_difference": 3.979039320256561e-13
+        },
+        "nominal_95": {
+          "valid": 2000,
+          "interval": [
+            -601.7389096872181,
+            263.15115924957684
+          ],
+          "max_abs_endpoint_difference": 6.252776074688882e-13
+        }
+      }
+    },
+    "V1_sensitivity": {
+      "H3_1_free_B_correctness": {
+        "nominal_98_75": {
+          "valid": 2000,
+          "interval": [
+            -1.7378257344074148,
+            3.3994582414313577
+          ],
+          "max_abs_endpoint_difference": 2.220446049250313e-15
+        },
+        "nominal_95": {
+          "valid": 2000,
+          "interval": [
+            -1.285242872395085,
+            2.7420510300413463
+          ],
+          "max_abs_endpoint_difference": 7.105427357601002e-15
+        }
+      },
+      "H3_1_free_minus_equal_B_cost": {
+        "nominal_98_75": {
+          "valid": 2000,
+          "interval": [
+            -148.50385829695404,
+            240.51350894038677
+          ],
+          "max_abs_endpoint_difference": 1.9895196601282805e-13
+        },
+        "nominal_95": {
+          "valid": 2000,
+          "interval": [
+            -90.45229336272405,
+            176.5540169971099
+          ],
+          "max_abs_endpoint_difference": 9.663381206337363e-13
+        }
+      },
+      "H3_2_local_A_chi_B_cost_rank_correlation": {
+        "nominal_98_75": {
+          "valid": 2000,
+          "interval": [
+            -0.7394696969696973,
+            0.8181818181818182
+          ],
+          "max_abs_endpoint_difference": 0.0
+        },
+        "nominal_95": {
+          "valid": 2000,
+          "interval": [
+            -0.6121212121212121,
+            0.6727272727272726
+          ],
+          "max_abs_endpoint_difference": 0.0
+        }
+      },
+      "H3_3_equal_B_cost_d64_minus_d16": {
+        "nominal_98_75": {
+          "valid": 2000,
+          "interval": [
+            -766.9255794995254,
+            725.8262125552468
+          ],
+          "max_abs_endpoint_difference": 3.410605131648481e-13
+        },
+        "nominal_95": {
+          "valid": 2000,
+          "interval": [
+            -582.5090709016962,
+            604.7691735262653
+          ],
+          "max_abs_endpoint_difference": 1.1368683772161603e-13
+        }
+      }
+    },
+    "V0_device_stratified": {
+      "H3_1_free_B_correctness": {
+        "nominal_98_75": {
+          "valid": 2000,
+          "interval": [
+            -3.212005815368862,
+            3.071153170211029
+          ],
+          "max_abs_endpoint_difference": 6.661338147750939e-15
+        },
+        "nominal_95": {
+          "valid": 2000,
+          "interval": [
+            -2.5255699160960035,
+            2.396616999148431
+          ],
+          "max_abs_endpoint_difference": 7.105427357601002e-15
+        }
+      },
+      "H3_1_free_minus_equal_B_cost": {
+        "nominal_98_75": {
+          "valid": 2000,
+          "interval": [
+            -77.0815729889187,
+            154.1866571652525
+          ],
+          "max_abs_endpoint_difference": 7.389644451905042e-13
+        },
+        "nominal_95": {
+          "valid": 2000,
+          "interval": [
+            -45.32167102830829,
+            82.66807141388915
+          ],
+          "max_abs_endpoint_difference": 4.192202140984591e-13
+        }
+      },
+      "H3_2_local_A_chi_B_cost_rank_correlation": {
+        "nominal_98_75": {
+          "valid": 2000,
+          "interval": [
+            -0.7333333333333332,
+            0.8303030303030302
+          ],
+          "max_abs_endpoint_difference": 0.0
+        },
+        "nominal_95": {
+          "valid": 2000,
+          "interval": [
+            -0.6242424242424242,
+            0.6969696969696969
+          ],
+          "max_abs_endpoint_difference": 0.0
+        }
+      },
+      "H3_3_equal_B_cost_d64_minus_d16": {
+        "nominal_98_75": {
+          "valid": 2000,
+          "interval": [
+            -717.4230295425866,
+            372.4633269984228
+          ],
+          "max_abs_endpoint_difference": 1.1368683772161603e-13
+        },
+        "nominal_95": {
+          "valid": 2000,
+          "interval": [
+            -573.118922546847,
+            249.26474593038273
+          ],
+          "max_abs_endpoint_difference": 1.1368683772161603e-13
+        }
+      }
+    }
+  }
+}

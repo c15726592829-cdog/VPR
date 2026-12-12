@@ -1,0 +1,96 @@
+{
+  "scope": "Independent cross-check of completed receipts and sanitized metadata",
+  "run_id": "geometry-e001-g32-001",
+  "execution_commit": "f3b5b0ca616becf4457626e619c7dceda1265d8f",
+  "independently_recomputed_primary_bootstrap_intervals": 24,
+  "bootstrap_max_abs_endpoint_error": 9.663381206337363e-13,
+  "replayed_positions": 277653,
+  "scalar_replay_baseline_positions": 96,
+  "production_score": [
+    {
+      "physical_index": 4,
+      "paths": 384,
+      "actual_primal_and_pullbacks": {
+        "ad_primals": 138594,
+        "pullbacks": 138594
+      },
+      "actual_directions": 64,
+      "cpu_projection_endpoints": 768,
+      "cpu_projection_max_abs_error": 1.249000902703301e-16,
+      "direction_binding_sha256": "f8236a1c81977498a7e425ce25f624a98149588b423e294d6b499f9778c2da97",
+      "score_receipt_sha256": "45810069eb95a2d9be72976b6bfb7450c6dadca0784f62744a2347581b6d66e0",
+      "resource": {
+        "gpu": "NVIDIA H20-3e",
+        "physical_index": 4,
+        "driver": "595.71.05",
+        "initial_free_bytes": 149767651328,
+        "minimum_checked_free_bytes": 141116899328,
+        "total_bytes": 150111977472,
+        "peak_allocated_bytes": 7383603712,
+        "peak_reserved_bytes": 8518631424,
+        "host_peak_rss_bytes": 11848884224
+      },
+      "phase_seconds": {
+        "vjp_primal_and_record": 9422.991585582495,
+        "vjp_reverse": 434.6019954942167,
+        "64_direction_projection": 314.95534022152424,
+        "independent_cpu_projection": 396.6166624426842
+      }
+    },
+    {
+      "physical_index": 3,
+      "paths": 384,
+      "actual_primal_and_pullbacks": {
+        "ad_primals": 139059,
+        "pullbacks": 139059
+      },
+      "actual_directions": 64,
+      "cpu_projection_endpoints": 768,
+      "cpu_projection_max_abs_error": 1.6263032587282567e-16,
+      "direction_binding_sha256": "f8236a1c81977498a7e425ce25f624a98149588b423e294d6b499f9778c2da97",
+      "score_receipt_sha256": "ffa4f82ab89dd6b363c726f0314e313bda5863ca45576f6c04a1323e339d49a7",
+      "resource": {
+        "gpu": "NVIDIA H20-3e",
+        "physical_index": 3,
+        "driver": "595.71.05",
+        "initial_free_bytes": 149765750784,
+        "minimum_checked_free_bytes": 141114998784,
+        "total_bytes": 150111977472,
+        "peak_allocated_bytes": 7383603712,
+        "peak_reserved_bytes": 8518631424,
+        "host_peak_rss_bytes": 11821600768
+      },
+      "phase_seconds": {
+        "vjp_primal_and_record": 9483.787712462246,
+        "vjp_reverse": 443.8362621255219,
+        "64_direction_projection": 317.7163420431316,
+        "independent_cpu_projection": 394.65305991470814
+      }
+    }
+  ],
+  "cpu_analysis_wall_seconds": 125.48997244983912,
+  "dual_label_paths": 768,
+  "both_correct": 298,
+  "label_disagreement": 135,
+  "labels": {
+    "V0": {
+      "answer_unparseable": 30,
+      "correct": 433,
+      "incorrect": 158,
+      "answer_missing": 147
+    },
+    "V1": {
+      "answer_missing": 287,
+      "correct": 298,
+      "incorrect": 141,
+      "answer_unparseable": 42
+    }
+  },
+  "human_calibration": "PENDING",
+  "blind_review_candidates": 65,
+  "scheduler_sha256": {
+    "launch-geometry-q.py": "82531e3e1e36f1eda6c2fea44db370b10e26b1cf211e006b88d0a3b35f9e88fa",
+    "launch-geometry-g32.py": "3f21662522f57535a274ba9cf89e5e68217e2abf38f4daf05a9793d95f136ed8",
+    "prepare_geometry.py": "f0791a9423b3c1d36842dc58024cbea6182572c7ab21e5c594cf2100c4ae6bf3"
+  }
+}
