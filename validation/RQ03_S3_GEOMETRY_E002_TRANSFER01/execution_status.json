@@ -1,0 +1,24 @@
+{
+  "run": "geometry-e002-transfer01-001",
+  "status": "EXECUTED_PENDING_REVIEW",
+  "scope": "POST_HOC_EXPLORATORY_CPU_DIAGNOSTIC",
+  "observed": 12,
+  "swaps": 512,
+  "swapped_cells": 6144,
+  "matrix_entries": 1728,
+  "status_counts": {
+    "OK": 6156
+  },
+  "max_base_scaled_error": 3.435120327229546e-15,
+  "max_identity_scaled_error": 9.014806620943948e-16,
+  "cpu_seconds": 4.203125,
+  "wall_seconds": 4.944076200015843,
+  "bytes_before_status": 2597618,
+  "model_forwards": 0,
+  "new_tokens": 0,
+  "gpu_jobs": 0,
+  "backprop": 0,
+  "updates": 0,
+  "human": "PENDING",
+  "scientific_review": "PENDING"
+}

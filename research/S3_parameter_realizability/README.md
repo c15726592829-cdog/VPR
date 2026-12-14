@@ -11,6 +11,7 @@ G32 使用固定 FP32 单路径参考核和 64 个嵌套参数方向。12 个固
 | 哪些研究结论可以引用 | [G32 固定结果](https://github.com/c15726592829-cdog/VPR/blob/930c2aba2fa638ab4b2daf4b25e5fb5892a029c0/validation/RQ03_S3_GEOMETRY_E001_EXEC01/geometry-e001-g32-001/final/SCIENTIFIC_RESULTS.md) · [CALDIAG01 固定报告](https://github.com/c15726592829-cdog/VPR/blob/b1286b19e7866984bae87520311a77d6e1fda40e/validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/SCIENTIFIC_DECISION_REPORT.md) |
 | 如何复核平均成本变化来自哪里 | [事后分解、算法和核查记录](../../validation/RQ03_S3_G32_REVIEW/README.md) |
 | 直接优化题内信号能否在另一批路径缩短同题推理 | [E002 冻结方案](GEOMETRY_E002/PROTOCOL.md) · [数学推导](GEOMETRY_E002/THEORY.md) · [跨批结果与限制](../../validation/RQ03_S3_GEOMETRY_E002/REPORT.md) |
+| 题内目标跨批失配与哪些信号和划分有关 | [TRANSFER01 方法](GEOMETRY_E002_TRANSFER01/PROTOCOL.md) · [贡献矩阵与交换诊断](../../validation/RQ03_S3_GEOMETRY_E002_TRANSFER01/REPORT.md) · [技术复核](../../validation/RQ03_S3_GEOMETRY_E002_TRANSFER01/TECHNICAL_REVIEW.md) |
 
 E002 使用上述 G32，按六种目标与约束组合重拟合。V0 的 18 个 B 批同题点估计均为负，四项主要区间跨零。共享投影可以重新耦合正交信号，其实际迁移和风险效果仍无定论。此次事后探索待独立审核。
 

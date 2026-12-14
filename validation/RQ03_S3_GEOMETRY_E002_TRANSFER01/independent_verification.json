@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "methods": "independent KKT, translated differences, raw permutation second moments",
+  "cells": 6156,
+  "pairs": 1728,
+  "prefixes": 144,
+  "cross_labels": 24,
+  "masks": 512,
+  "permutation_checks": 24,
+  "summary_series": 224,
+  "max_scaled_errors": {
+    "cells": 1.2973467112519651e-14,
+    "pair_support": 9.504215436070232e-16,
+    "fixed_v": 4.58940634889333e-15,
+    "matrix": 2.2526018000519524e-15,
+    "margins": 2.2526018000519524e-15,
+    "label_swap": 1.3114347357679715e-15,
+    "permutation": 1.6347038345199598e-15,
+    "summary": 4.2765995005646006e-15
+  },
+  "cpu_seconds": 1.828125
+}

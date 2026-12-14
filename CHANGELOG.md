@@ -1,5 +1,11 @@
 # VPR 变更记录
 
+## 2026-12-14 · S3 E002 跨批方向诊断
+
+- 从 [PR #30 固定归档](https://github.com/c15726592829-cdog/VPR/commit/1f7c103f27a5d212d01488341d78878d18d06303) 复算原有结果，再冻结 [TRANSFER01](research/S3_parameter_realizability/GEOMETRY_E002_TRANSFER01/PROTOCOL.md)。
+- 新增范数和方向分解、12 × 12 题对贡献、标签替换、条件置换精确矩和 512 次成对交换。独立方程复算 6,156 个格，相关测试 206 项通过，保留 4 条历史警告。
+- [事后诊断报告](validation/RQ03_S3_GEOMETRY_E002_TRANSFER01/REPORT.md)保留原划分和全部负结果。未接触受限文本或更新模型，真人校准和外部科学审核仍待完成。
+
 ## 2026-12-14 · S3 E002 同题成本和成功构成
 
 - 在 [PR #29 基线](https://github.com/c15726592829-cdog/VPR/commit/ac4f221f01dcddfd19b1334c74a29103ededc443) 上单独冻结 [E002 分析](research/S3_parameter_realizability/GEOMETRY_E002/PROTOCOL.md)。保留 G32 原始资料与结论。

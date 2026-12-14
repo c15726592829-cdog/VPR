@@ -1,0 +1,52 @@
+{
+  "task": "VPR-S3-GEOMETRY-E002-TRANSFER01",
+  "run": "geometry-e002-transfer01-001",
+  "scope": "POST_HOC_EXPLORATORY_CPU_DIAGNOSTIC",
+  "base": "1f7c103f27a5d212d01488341d78878d18d06303",
+  "reference": "7ec5fffaac20fa7a04e115b4cd59e7939196644b",
+  "data_commit": "930c2aba2fa638ab4b2daf4b25e5fb5892a029c0",
+  "data_path": "validation/RQ03_S3_GEOMETRY_E001_EXEC01/geometry-e001-g32-001/final/labeled_score_dataset.json",
+  "data_sha256": "d79e27565aaaeba1c1bcf30079703c3872c9d2e6b985590a753150bbe224ab6a",
+  "base_manifest_sha256": "2e0c7b7698009e35a953911a881a0afe87f636fdd5a48a9afdebf061b353a348",
+  "points_sha256": "2481a47e84e78b85058002a36f43ab2384a62efcba63f2a1463dc3f13f82480f",
+  "fixed_prefixes": 12,
+  "G": 32,
+  "original_pairs": 384,
+  "dimensions": [
+    16,
+    32,
+    64
+  ],
+  "labels": [
+    "V0",
+    "V1"
+  ],
+  "directions": [
+    "D3",
+    "D1"
+  ],
+  "delta": 0.01,
+  "rank_cutoff": 1e-10,
+  "degenerate": 1e-10,
+  "check": 1e-8,
+  "paired_swaps": 512,
+  "seed": 20261214,
+  "stream": 301,
+  "zero_sign_threshold": 0,
+  "quantiles": [
+    0.025,
+    0.5,
+    0.975
+  ],
+  "limits": {
+    "threads": 8,
+    "cpu_seconds": 86400,
+    "extra_bytes": 1073741824,
+    "model": 0,
+    "gpu": 0,
+    "backprop": 0,
+    "updates": 0
+  },
+  "human": "PENDING",
+  "external_scientific_review": "PENDING"
+}
