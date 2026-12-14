@@ -1,0 +1,9 @@
+{
+  "tested": 36,
+  "scaled_residual": {
+    "fit": 1.8719518729892092e-13,
+    "B": 3.965984285965097e-15,
+    "D0_archive": 3.513375760106898e-15
+  },
+  "method": "T001 active-set enumeration and B unordered pairs"
+}

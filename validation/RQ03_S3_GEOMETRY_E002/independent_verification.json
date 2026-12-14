@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "inputs_sha256": "d79e27565aaaeba1c1bcf30079703c3872c9d2e6b985590a753150bbe224ab6a",
+  "method": "Cholesky + equality least squares + BVLS, independent order statistics",
+  "bootstrap": {
+    "cells": 72000,
+    "max_scaled_error": 3.8278012598363246e-14
+  },
+  "nested": {
+    "cells": 10944,
+    "max_scaled_error": 2.877552312394364e-14
+  },
+  "paired_checks": 16000,
+  "paired_interval_checks": 8,
+  "max_paired_scaled_error": 9.598955064237338e-15,
+  "cpu_seconds": 13.4375
+}

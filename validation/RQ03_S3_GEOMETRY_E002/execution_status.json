@@ -1,0 +1,15 @@
+{
+  "run": "geometry-e002-001",
+  "status": "EXECUTED_PENDING_REVIEW",
+  "observed_point_cells": 36,
+  "sensitivity_cells": 72,
+  "bootstrap_repeats": 2000,
+  "bootstrap_rows": 72000,
+  "paired_rows": 4000,
+  "nested_rows": 10944,
+  "cpu_seconds": 25.328125,
+  "wall_seconds": 25.994053600006737,
+  "payload_bytes_before_status": 17525163,
+  "human": "PENDING",
+  "scientific_review": "PENDING"
+}
