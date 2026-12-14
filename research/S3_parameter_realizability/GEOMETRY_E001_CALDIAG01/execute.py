@@ -8,7 +8,7 @@ import time
 from datetime import datetime, timezone
 from common import HERE, SRC, OUT, PUBLIC, read, save, require, sys, digest, BASE, FREEZE
 
-stages = {"inventory", "restricted", "geometry_diag", "subsets", "resampling", "checks"}
+stages = {"inventory", "restricted", "geometry_diag", "subsets", "resampling", "checks", "mechanisms"}
 stage, commit = sys.argv[1:]
 require(stage in stages and len(commit) == 40, "STAGE_OR_ID")
 require(os.environ.get("CUDA_VISIBLE_DEVICES") == "", "CPU_ONLY")
