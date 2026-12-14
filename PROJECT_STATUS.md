@@ -8,6 +8,7 @@
 | [CALDIAG01 归档快照](https://github.com/c15726592829-cdog/VPR/blob/b1286b19e7866984bae87520311a77d6e1fda40e/validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/execution_status.json) | CPU 已执行，归档时自身审核为 PENDING，后续科研交接报告 CONDITIONAL_PASS | 事后探索。真人双审 0/65，原判 0/130，仲裁需求未知 |
 | [跨版本校验和成本复核](validation/RQ03_S3_G32_REVIEW/README.md) | 复查两个固定提交和六组已有方向，新增代码待独立审核 | 同题成本改进和成功构成贡献反号。没有新模型实验或真人标签 |
 | [E002 同题压缩与成功构成](validation/RQ03_S3_GEOMETRY_E002/README.md) | `geometry-e002-001` · EXECUTED_PENDING_REVIEW，CPU 复用 G32，独立数值实现复算通过 | 事后探索。H3.4 给出耦合存在性例证，H3.5、H3.6 四项名义区间均跨零。真人双审仍为 0/65 |
+| [E002 跨批诊断](validation/RQ03_S3_GEOMETRY_E002_TRANSFER01/README.md) | `geometry-e002-transfer01-001` · EXECUTED_PENDING_REVIEW，复算 6,156 格 | V0 D3 原划分 −0.424。512 次同题同设备交换后 310 正、202 负。原划分中的题间负贡献随划分变化，不能据此确认总体负迁移 |
 
 优先解决真人校准与独立样本的预测稳定性。继续保留 S2 实用性门槛未达、PRE01 回放失败、PRE02 批形状失败和 EXEC02 有限差分单档超限。G64/G128、模型更新与训练没有在本轮启动。
 

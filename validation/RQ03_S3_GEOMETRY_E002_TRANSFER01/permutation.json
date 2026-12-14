@@ -1,0 +1,242 @@
+{
+  "V0/D3/16": {
+    "prefix": {
+      "observed": -0.1284710780157038,
+      "mean": 7.107654399262385e-17,
+      "sd": 0.4807910115920109,
+      "standardized": -0.2672077366635999,
+      "no_success": 1,
+      "singleton": 1,
+      "at_least_two": 10
+    },
+    "prefix_device": {
+      "observed": -0.1284710780157038,
+      "mean": -0.026433037903099345,
+      "sd": 0.5267437733970018,
+      "standardized": -0.19371475329372206,
+      "no_success": 3,
+      "singleton": 1,
+      "at_least_two": 20
+    }
+  },
+  "V0/D1/16": {
+    "prefix": {
+      "observed": -0.12696695427323615,
+      "mean": 6.988903632958412e-17,
+      "sd": 0.4807155030257438,
+      "standardized": -0.2641207813646001,
+      "no_success": 1,
+      "singleton": 1,
+      "at_least_two": 10
+    },
+    "prefix_device": {
+      "observed": -0.12696695427323615,
+      "mean": -0.026163589275351222,
+      "sd": 0.5270579246976498,
+      "standardized": -0.19125671064657918,
+      "no_success": 3,
+      "singleton": 1,
+      "at_least_two": 20
+    }
+  },
+  "V1/D3/16": {
+    "prefix": {
+      "observed": -0.09718093977358595,
+      "mean": -4.010742987969545e-17,
+      "sd": 0.5033414212853978,
+      "standardized": -0.19307161235690096,
+      "no_success": 1,
+      "singleton": 1,
+      "at_least_two": 10
+    },
+    "prefix_device": {
+      "observed": -0.09718093977358595,
+      "mean": -0.08568498992083,
+      "sd": 0.5387281317513897,
+      "standardized": -0.021339056149495945,
+      "no_success": 3,
+      "singleton": 1,
+      "at_least_two": 20
+    }
+  },
+  "V1/D1/16": {
+    "prefix": {
+      "observed": 0.10974249313666946,
+      "mean": -7.019435348954706e-17,
+      "sd": 0.5442192448780988,
+      "standardized": 0.20165125391927488,
+      "no_success": 1,
+      "singleton": 1,
+      "at_least_two": 10
+    },
+    "prefix_device": {
+      "observed": 0.10974249313666946,
+      "mean": -0.05994150791320502,
+      "sd": 0.6063635378769486,
+      "standardized": 0.2798387278430139,
+      "no_success": 3,
+      "singleton": 1,
+      "at_least_two": 20
+    }
+  },
+  "V0/D3/32": {
+    "prefix": {
+      "observed": -0.24279571874651687,
+      "mean": 1.4033555176165224e-16,
+      "sd": 0.3794155494433859,
+      "standardized": -0.6399203171897032,
+      "no_success": 1,
+      "singleton": 1,
+      "at_least_two": 10
+    },
+    "prefix_device": {
+      "observed": -0.24279571874651687,
+      "mean": 0.1265009752473529,
+      "sd": 0.37086828531293903,
+      "standardized": -0.9957624003418272,
+      "no_success": 3,
+      "singleton": 1,
+      "at_least_two": 20
+    }
+  },
+  "V0/D1/32": {
+    "prefix": {
+      "observed": -0.20198249395702356,
+      "mean": 1.6523437252844847e-16,
+      "sd": 0.3796824923232815,
+      "standardized": -0.5319773706738242,
+      "no_success": 1,
+      "singleton": 1,
+      "at_least_two": 10
+    },
+    "prefix_device": {
+      "observed": -0.20198249395702356,
+      "mean": 0.12567808605266553,
+      "sd": 0.36340356057898654,
+      "standardized": -0.9016438349906354,
+      "no_success": 3,
+      "singleton": 1,
+      "at_least_two": 20
+    }
+  },
+  "V1/D3/32": {
+    "prefix": {
+      "observed": -0.20339893230089545,
+      "mean": -1.215523590067832e-16,
+      "sd": 0.43841119308509235,
+      "standardized": -0.46394557326326546,
+      "no_success": 1,
+      "singleton": 1,
+      "at_least_two": 10
+    },
+    "prefix_device": {
+      "observed": -0.20339893230089545,
+      "mean": -0.06282244846358138,
+      "sd": 0.4313295024210326,
+      "standardized": -0.32591437183931254,
+      "no_success": 3,
+      "singleton": 1,
+      "at_least_two": 20
+    }
+  },
+  "V1/D1/32": {
+    "prefix": {
+      "observed": -0.21880988398250795,
+      "mean": -1.2285048457655443e-16,
+      "sd": 0.43062703583884154,
+      "standardized": -0.5081192441999753,
+      "no_success": 1,
+      "singleton": 1,
+      "at_least_two": 10
+    },
+    "prefix_device": {
+      "observed": -0.21880988398250795,
+      "mean": -0.07060418465691502,
+      "sd": 0.4162846886478631,
+      "standardized": -0.3560200587895288,
+      "no_success": 3,
+      "singleton": 1,
+      "at_least_two": 20
+    }
+  },
+  "V0/D3/64": {
+    "prefix": {
+      "observed": -0.8998063046625833,
+      "mean": 1.1738575498994103e-16,
+      "sd": 0.38470248582414807,
+      "standardized": -2.3389667023724283,
+      "no_success": 1,
+      "singleton": 1,
+      "at_least_two": 10
+    },
+    "prefix_device": {
+      "observed": -0.8998063046625833,
+      "mean": -0.12090149518678481,
+      "sd": 0.38012013346246265,
+      "standardized": -2.0491016941956226,
+      "no_success": 3,
+      "singleton": 1,
+      "at_least_two": 20
+    }
+  },
+  "V0/D1/64": {
+    "prefix": {
+      "observed": -0.7601393223905066,
+      "mean": 1.189367765199961e-16,
+      "sd": 0.3798319725694783,
+      "standardized": -2.001251546172731,
+      "no_success": 1,
+      "singleton": 1,
+      "at_least_two": 10
+    },
+    "prefix_device": {
+      "observed": -0.7601393223905066,
+      "mean": -0.12666728057080337,
+      "sd": 0.3616531348062685,
+      "standardized": -1.751601136152307,
+      "no_success": 3,
+      "singleton": 1,
+      "at_least_two": 20
+    }
+  },
+  "V1/D3/64": {
+    "prefix": {
+      "observed": -0.7939741529111837,
+      "mean": -3.39504041686748e-17,
+      "sd": 0.43825431029130235,
+      "standardized": -1.8116744873163682,
+      "no_success": 1,
+      "singleton": 1,
+      "at_least_two": 10
+    },
+    "prefix_device": {
+      "observed": -0.7939741529111837,
+      "mean": -0.171193579104227,
+      "sd": 0.4390437144478185,
+      "standardized": -1.4184933147038046,
+      "no_success": 3,
+      "singleton": 1,
+      "at_least_two": 20
+    }
+  },
+  "V1/D1/64": {
+    "prefix": {
+      "observed": -0.7733557417266347,
+      "mean": -2.4096898648289674e-17,
+      "sd": 0.41312188634815245,
+      "standardized": -1.8719795955688012,
+      "no_success": 1,
+      "singleton": 1,
+      "at_least_two": 10
+    },
+    "prefix_device": {
+      "observed": -0.7733557417266347,
+      "mean": -0.2109316072996631,
+      "sd": 0.38750329765307256,
+      "standardized": -1.451404769542126,
+      "no_success": 3,
+      "singleton": 1,
+      "at_least_two": 20
+    }
+  }
+}

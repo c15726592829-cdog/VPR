@@ -1,0 +1,1737 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VPR · 跨批方向诊断</title><style>body{max-width:1280px;margin:24px auto;padding:0 14px;font:16px/1.7 system-ui;color:#193349;background:#eaf0ef}section{display:none;margin:16px 0;overflow:auto}svg{display:block;width:100%;min-width:890px;height:auto}label{display:inline-block;padding:6px 12px;border-radius:6px;cursor:pointer}input:checked+label{background:#193349;color:white}</style><body>
+<input id="i0" type="radio" name="panel" checked><label for="i0">V0 总体等值</label>
+<input id="i1" type="radio" name="panel"><label for="i1">V0 自由</label>
+<input id="i2" type="radio" name="panel"><label for="i2">V1 总体等值</label>
+<input id="i3" type="radio" name="panel"><label for="i3">V1 自由</label>
+<style>#i0:checked~#s0{display:block}#i1:checked~#s1{display:block}#i2:checked~#s2{display:block}#i3:checked~#s3{display:block}</style>
+<section id="s0"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 816" width="1280" height="816" role="img">
+<title>V0 · D3 · 题间分解与 512 次交换</title>
+<rect width="1280" height="816" rx="18" fill="#fbfaf6"/>
+<g font-family="Segoe UI,Microsoft YaHei,Noto Sans CJK SC,sans-serif" fill="#172c3c">
+<text x="40" y="44" text-anchor="start" font-size="16" font-weight="600" fill="#526976">VPR   /   S3     +     E002  TRANSFER01</text>
+<text x="1236" y="44" text-anchor="end" font-size="18" font-weight="600" fill="#526976">V0     ·     D3     ·     G32</text>
+<text x="40" y="92" text-anchor="start" font-size="31" font-weight="700" fill="#172c3c">哪些题的拟合信号影响了另一批的同题成本？</text>
+<line x1="40" y1="117" x2="1236" y2="117" stroke-width="1" stroke="#d2d9db"/>
+<text x="40" y="154" text-anchor="start" font-size="19" font-weight="600" fill="#172c3c">A 批来源 ↓      B 批评价对象 →</text>
+<text x="644" y="155" text-anchor="middle" font-size="15" font-weight="400" fill="#526976">行和</text>
+<text x="103" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X00</text>
+<text x="39" y="220" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X00</text>
+<text x="644" y="220" text-anchor="middle" font-size="15" font-weight="650" fill="#00746b">+0.037</text>
+<g><title>A X00 → B X00   -0.005181</title><rect x="83" y="194" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.1571" stroke="#344754" stroke-width="1.6"/>
+</g>
+<g><title>A X00 → B X01   +0.022779</title><rect x="126" y="194" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3293" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X00 → B X02   +0.027262</title><rect x="169" y="194" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3603" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X00 → B X03   -0.045388</title><rect x="212" y="194" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.4649" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X00 → B X04   -0.004887</title><rect x="255" y="194" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.1525" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X00 → B X05   +0.023179</title><rect x="298" y="194" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3322" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X00 → B X06   +0.017563</title><rect x="341" y="194" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2892" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X00 → B X07   +0.003854</title><rect x="384" y="194" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1355" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X00 → B X08   -0.024243</title><rect x="427" y="194" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.3398" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X00 → B X09   +0.000000 （支持不足）</title><rect x="470" y="194" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="214" x2="495" y2="214" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X00 → B X10   +0.021775</title><rect x="513" y="194" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3220" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X00 → B X11   +0.000000 （支持不足）</title><rect x="556" y="194" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="214" x2="581" y2="214" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="146" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X01</text>
+<text x="39" y="263" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X01</text>
+<text x="644" y="263" text-anchor="middle" font-size="15" font-weight="650" fill="#00746b">+0.099</text>
+<g><title>A X01 → B X00   -0.010967</title><rect x="83" y="237" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.2285" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X01   +0.009649</title><rect x="126" y="237" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2144" stroke="#344754" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X02   +0.034593</title><rect x="169" y="237" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.4059" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X03   +0.013131</title><rect x="212" y="237" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2501" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X04   -0.002306</title><rect x="255" y="237" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.1048" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X05   +0.016512</title><rect x="298" y="237" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2804" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X06   +0.003785</title><rect x="341" y="237" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1343" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X07   +0.001198</title><rect x="384" y="237" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.0755" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X08   +0.014770</title><rect x="427" y="237" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2652" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X09   +0.000000 （支持不足）</title><rect x="470" y="237" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="257" x2="495" y2="257" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X01 → B X10   +0.018858</title><rect x="513" y="237" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2997" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X11   +0.000000 （支持不足）</title><rect x="556" y="237" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="257" x2="581" y2="257" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="189" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X02</text>
+<text x="39" y="306" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X02</text>
+<text x="644" y="306" text-anchor="middle" font-size="15" font-weight="650" fill="#00746b">+0.016</text>
+<g><title>A X02 → B X00   +0.037256</title><rect x="83" y="280" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.4212" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X02 → B X01   -0.001166</title><rect x="126" y="280" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.0745" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X02 → B X02   +0.022357</title><rect x="169" y="280" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3263" stroke="#344754" stroke-width="1.6"/>
+</g>
+<g><title>A X02 → B X03   +0.004456</title><rect x="212" y="280" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1457" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X02 → B X04   +0.011354</title><rect x="255" y="280" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2325" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X02 → B X05   +0.003930</title><rect x="298" y="280" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1368" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X02 → B X06   +0.001794</title><rect x="341" y="280" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.0924" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X02 → B X07   +0.002398</title><rect x="384" y="280" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1069" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X02 → B X08   -0.007134</title><rect x="427" y="280" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.1843" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X02 → B X09   +0.000000 （支持不足）</title><rect x="470" y="280" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="300" x2="495" y2="300" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X02 → B X10   -0.059428</title><rect x="513" y="280" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.5320" stroke="none" stroke-width="1.6"/>
+<text x="533" y="305" text-anchor="middle" font-size="14" font-weight="600" fill="#172c3c">-.06</text>
+</g>
+<g><title>A X02 → B X11   +0.000000 （支持不足）</title><rect x="556" y="280" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="300" x2="581" y2="300" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="232" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X03</text>
+<text x="39" y="349" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X03</text>
+<text x="644" y="349" text-anchor="middle" font-size="15" font-weight="650" fill="#b84020">-0.119</text>
+<g><title>A X03 → B X00   -0.041646</title><rect x="83" y="323" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.4453" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X03 → B X01   +0.007708</title><rect x="126" y="323" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1916" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X03 → B X02   -0.017563</title><rect x="169" y="323" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.2892" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X03 → B X03   +0.004355</title><rect x="212" y="323" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1440" stroke="#344754" stroke-width="1.6"/>
+</g>
+<g><title>A X03 → B X04   -0.027599</title><rect x="255" y="323" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.3625" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X03 → B X05   -0.036936</title><rect x="298" y="323" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.4194" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X03 → B X06   -0.028158</title><rect x="341" y="323" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.3662" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X03 → B X07   +0.000586</title><rect x="384" y="323" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.0528" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X03 → B X08   +0.036380</title><rect x="427" y="323" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.4162" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X03 → B X09   +0.000000 （支持不足）</title><rect x="470" y="323" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="343" x2="495" y2="343" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X03 → B X10   -0.016068</title><rect x="513" y="323" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.2766" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X03 → B X11   +0.000000 （支持不足）</title><rect x="556" y="323" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="343" x2="581" y2="343" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="275" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X04</text>
+<text x="39" y="392" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X04</text>
+<text x="644" y="392" text-anchor="middle" font-size="15" font-weight="650" fill="#00746b">+0.007</text>
+<g><title>A X04 → B X00   +0.067827</title><rect x="83" y="366" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.5683" stroke="none" stroke-width="1.6"/>
+<text x="103" y="391" text-anchor="middle" font-size="14" font-weight="600" fill="#172c3c">.07</text>
+</g>
+<g><title>A X04 → B X01   -0.000958</title><rect x="126" y="366" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.0675" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X04 → B X02   -0.017135</title><rect x="169" y="366" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.2856" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X04 → B X03   -0.040886</title><rect x="212" y="366" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.4412" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X04 → B X04   +0.001656</title><rect x="255" y="366" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.0888" stroke="#344754" stroke-width="1.6"/>
+</g>
+<g><title>A X04 → B X05   +0.001373</title><rect x="298" y="366" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.0808" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X04 → B X06   +0.012353</title><rect x="341" y="366" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2425" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X04 → B X07   +0.006703</title><rect x="384" y="366" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1787" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X04 → B X08   +0.004067</title><rect x="427" y="366" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1392" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X04 → B X09   +0.000000 （支持不足）</title><rect x="470" y="366" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="386" x2="495" y2="386" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X04 → B X10   -0.028040</title><rect x="513" y="366" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.3654" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X04 → B X11   +0.000000 （支持不足）</title><rect x="556" y="366" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="386" x2="581" y2="386" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="318" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X05</text>
+<text x="39" y="435" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X05</text>
+<text x="644" y="435" text-anchor="middle" font-size="15" font-weight="650" fill="#00746b">+0.137</text>
+<g><title>A X05 → B X00   +0.012947</title><rect x="83" y="409" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2483" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X01   +0.010200</title><rect x="126" y="409" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2204" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X02   +0.015207</title><rect x="169" y="409" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2691" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X03   +0.005791</title><rect x="212" y="409" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1661" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X04   +0.002694</title><rect x="255" y="409" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1133" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X05   +0.047565</title><rect x="298" y="409" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.4759" stroke="#344754" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X06   +0.002087</title><rect x="341" y="409" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.0997" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X07   -0.001414</title><rect x="384" y="409" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.0821" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X08   +0.027200</title><rect x="427" y="409" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3599" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X09   +0.000000 （支持不足）</title><rect x="470" y="409" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="429" x2="495" y2="429" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X05 → B X10   +0.014643</title><rect x="513" y="409" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2641" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X11   +0.000000 （支持不足）</title><rect x="556" y="409" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="429" x2="581" y2="429" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="361" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X06</text>
+<text x="39" y="478" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X06</text>
+<text x="644" y="478" text-anchor="middle" font-size="15" font-weight="650" fill="#00746b">+0.007</text>
+<g><title>A X06 → B X00   -0.014242</title><rect x="83" y="452" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.2604" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X01   -0.003735</title><rect x="126" y="452" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.1334" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X02   +0.013050</title><rect x="169" y="452" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2493" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X03   +0.000701</title><rect x="212" y="452" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.0578" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X04   +0.009772</title><rect x="255" y="452" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2157" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X05   +0.024474</title><rect x="298" y="452" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3414" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X06   -0.011912</title><rect x="341" y="452" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.2382" stroke="#344754" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X07   +0.002724</title><rect x="384" y="452" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1139" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X08   -0.004697</title><rect x="427" y="452" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.1496" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X09   +0.000000 （支持不足）</title><rect x="470" y="452" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="472" x2="495" y2="472" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X06 → B X10   -0.009168</title><rect x="513" y="452" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.2089" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X11   +0.000000 （支持不足）</title><rect x="556" y="452" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="472" x2="581" y2="472" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="404" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X07</text>
+<text x="39" y="521" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X07</text>
+<text x="644" y="521" text-anchor="middle" font-size="15" font-weight="650" fill="#b84020">-0.064</text>
+<g><title>A X07 → B X00   +0.050282</title><rect x="83" y="495" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.4893" stroke="none" stroke-width="1.6"/>
+<text x="103" y="520" text-anchor="middle" font-size="14" font-weight="600" fill="#172c3c">.05</text>
+</g>
+<g><title>A X07 → B X01   -0.006671</title><rect x="126" y="495" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.1782" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X07 → B X02   -0.045712</title><rect x="169" y="495" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.4666" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X07 → B X03   -0.021562</title><rect x="212" y="495" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.3204" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X07 → B X04   -0.026645</title><rect x="255" y="495" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.3562" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X07 → B X05   -0.012346</title><rect x="298" y="495" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.2425" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X07 → B X06   +0.024084</title><rect x="341" y="495" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3387" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X07 → B X07   +0.018192</title><rect x="384" y="495" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2943" stroke="#344754" stroke-width="1.6"/>
+</g>
+<g><title>A X07 → B X08   +0.011284</title><rect x="427" y="495" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2318" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X07 → B X09   +0.000000 （支持不足）</title><rect x="470" y="495" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="515" x2="495" y2="515" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X07 → B X10   -0.054457</title><rect x="513" y="495" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.5092" stroke="none" stroke-width="1.6"/>
+<text x="533" y="520" text-anchor="middle" font-size="14" font-weight="600" fill="#172c3c">-.05</text>
+</g>
+<g><title>A X07 → B X11   +0.000000 （支持不足）</title><rect x="556" y="495" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="515" x2="581" y2="515" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="447" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X08</text>
+<text x="39" y="564" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X08</text>
+<text x="644" y="564" text-anchor="middle" font-size="15" font-weight="650" fill="#00746b">+0.009</text>
+<g><title>A X08 → B X00   -0.043507</title><rect x="83" y="538" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.4552" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X08 → B X01   -0.010436</title><rect x="126" y="538" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.2229" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X08 → B X02   -0.028062</title><rect x="169" y="538" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.3656" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X08 → B X03   +0.024904</title><rect x="212" y="538" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3444" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X08 → B X04   -0.019963</title><rect x="255" y="538" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.3083" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X08 → B X05   +0.014123</title><rect x="298" y="538" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2593" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X08 → B X06   +0.016583</title><rect x="341" y="538" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2810" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X08 → B X07   -0.008282</title><rect x="384" y="538" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.1986" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X08 → B X08   -0.028601</title><rect x="427" y="538" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.3690" stroke="#344754" stroke-width="1.6"/>
+</g>
+<g><title>A X08 → B X09   +0.000000 （支持不足）</title><rect x="470" y="538" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="558" x2="495" y2="558" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X08 → B X10   +0.092384</title><rect x="513" y="538" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.6633" stroke="none" stroke-width="1.6"/>
+<text x="533" y="563" text-anchor="middle" font-size="14" font-weight="600" fill="white">.09</text>
+</g>
+<g><title>A X08 → B X11   +0.000000 （支持不足）</title><rect x="556" y="538" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="558" x2="581" y2="558" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="490" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X09</text>
+<text x="39" y="607" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X09</text>
+<text x="644" y="607" text-anchor="middle" font-size="15" font-weight="650" fill="#00746b">+0.000</text>
+<g><title>A X09 → B X00   +0.000000 （支持不足）</title><rect x="83" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="98" y1="601" x2="108" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X01   +0.000000 （支持不足）</title><rect x="126" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="141" y1="601" x2="151" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X02   +0.000000 （支持不足）</title><rect x="169" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="184" y1="601" x2="194" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X03   +0.000000 （支持不足）</title><rect x="212" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="227" y1="601" x2="237" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X04   +0.000000 （支持不足）</title><rect x="255" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="270" y1="601" x2="280" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X05   +0.000000 （支持不足）</title><rect x="298" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="313" y1="601" x2="323" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X06   +0.000000 （支持不足）</title><rect x="341" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="356" y1="601" x2="366" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X07   +0.000000 （支持不足）</title><rect x="384" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="399" y1="601" x2="409" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X08   +0.000000 （支持不足）</title><rect x="427" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="442" y1="601" x2="452" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X09   +0.000000 （支持不足）</title><rect x="470" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="#344754" stroke-width="1.6"/>
+<line x1="485" y1="601" x2="495" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X10   +0.000000 （支持不足）</title><rect x="513" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="528" y1="601" x2="538" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X11   +0.000000 （支持不足）</title><rect x="556" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="601" x2="581" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="533" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X10</text>
+<text x="39" y="650" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X10</text>
+<text x="644" y="650" text-anchor="middle" font-size="15" font-weight="650" fill="#b84020">-0.553</text>
+<g><title>A X10 → B X00   -0.010297</title><rect x="83" y="624" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.2214" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X10 → B X01   +0.003058</title><rect x="126" y="624" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1207" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X10 → B X02   +0.019051</title><rect x="169" y="624" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3012" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X10 → B X03   +0.033485</title><rect x="212" y="624" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3993" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X10 → B X04   -0.093776</title><rect x="255" y="624" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.6682" stroke="none" stroke-width="1.6"/>
+<text x="275" y="649" text-anchor="middle" font-size="14" font-weight="600" fill="white">-.09</text>
+</g>
+<g><title>A X10 → B X05   -0.201981</title><rect x="298" y="624" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.9807" stroke="none" stroke-width="1.6"/>
+<text x="318" y="649" text-anchor="middle" font-size="14" font-weight="600" fill="white">-.20</text>
+</g>
+<g><title>A X10 → B X06   -0.076396</title><rect x="341" y="624" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.6032" stroke="none" stroke-width="1.6"/>
+<text x="361" y="649" text-anchor="middle" font-size="14" font-weight="600" fill="#172c3c">-.08</text>
+</g>
+<g><title>A X10 → B X07   -0.022961</title><rect x="384" y="624" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.3307" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X10 → B X08   -0.122566</title><rect x="427" y="624" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.7640" stroke="none" stroke-width="1.6"/>
+<text x="447" y="649" text-anchor="middle" font-size="14" font-weight="600" fill="white">-.12</text>
+</g>
+<g><title>A X10 → B X09   +0.000000 （支持不足）</title><rect x="470" y="624" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="644" x2="495" y2="644" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X10 → B X10   -0.080561</title><rect x="513" y="624" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.6194" stroke="#344754" stroke-width="1.6"/>
+<text x="533" y="649" text-anchor="middle" font-size="14" font-weight="600" fill="#172c3c">-.08</text>
+</g>
+<g><title>A X10 → B X11   +0.000000 （支持不足）</title><rect x="556" y="624" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="644" x2="581" y2="644" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="576" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X11</text>
+<text x="39" y="693" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X11</text>
+<text x="644" y="693" text-anchor="middle" font-size="15" font-weight="650" fill="#00746b">+0.000</text>
+<g><title>A X11 → B X00   +0.000000 （支持不足）</title><rect x="83" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="98" y1="687" x2="108" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X01   +0.000000 （支持不足）</title><rect x="126" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="141" y1="687" x2="151" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X02   +0.000000 （支持不足）</title><rect x="169" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="184" y1="687" x2="194" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X03   +0.000000 （支持不足）</title><rect x="212" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="227" y1="687" x2="237" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X04   +0.000000 （支持不足）</title><rect x="255" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="270" y1="687" x2="280" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X05   +0.000000 （支持不足）</title><rect x="298" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="313" y1="687" x2="323" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X06   +0.000000 （支持不足）</title><rect x="341" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="356" y1="687" x2="366" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X07   +0.000000 （支持不足）</title><rect x="384" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="399" y1="687" x2="409" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X08   +0.000000 （支持不足）</title><rect x="427" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="442" y1="687" x2="452" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X09   +0.000000 （支持不足）</title><rect x="470" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="687" x2="495" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X10   +0.000000 （支持不足）</title><rect x="513" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="528" y1="687" x2="538" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X11   +0.000000 （支持不足）</title><rect x="556" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="#344754" stroke-width="1.6"/>
+<line x1="571" y1="687" x2="581" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="40" y="735" text-anchor="start" font-size="16" font-weight="400" fill="#526976">16 / 32 / 64 维等权平均，行和保留原有缩放。</text>
+<text x="40" y="772" text-anchor="start" font-size="16" font-weight="600" fill="#b84020">■ 负贡献</text>
+<text x="154" y="772" text-anchor="start" font-size="16" font-weight="600" fill="#00746b">■ 正贡献</text>
+<text x="272" y="772" text-anchor="start" font-size="16" font-weight="400" fill="#172c3c">□ 同一题</text>
+<text x="390" y="772" text-anchor="start" font-size="16" font-weight="400" fill="#526976">─ 成功不足两条</text>
+<line x1="698" y1="141" x2="698" y2="779" stroke-width="1" stroke="#d2d9db"/>
+<text x="732" y="155" text-anchor="start" font-size="20" font-weight="600" fill="#172c3c">原分批的同题成本下降率</text>
+<text x="732" y="213" text-anchor="start" font-size="31" font-weight="650" fill="#b84020">-0.022</text>
+<text x="732" y="245" text-anchor="start" font-size="16" font-weight="400" fill="#526976">同题来源</text>
+<text x="905" y="213" text-anchor="start" font-size="31" font-weight="650" fill="#b84020">-0.401</text>
+<text x="905" y="245" text-anchor="start" font-size="16" font-weight="400" fill="#526976">跨题来源</text>
+<text x="1085" y="213" text-anchor="start" font-size="31" font-weight="650" fill="#b84020">-0.424</text>
+<text x="1085" y="245" text-anchor="start" font-size="16" font-weight="400" fill="#526976">合计</text>
+<line x1="732" y1="277" x2="1236" y2="277" stroke-width="1" stroke="#d2d9db"/>
+<text x="732" y="318" text-anchor="start" font-size="20" font-weight="600" fill="#172c3c">同一批路径，512 次重新分配</text>
+<text x="732" y="350" text-anchor="start" font-size="16" font-weight="400" fill="#526976">线段为 2.5% 至 97.5% 分位，圆点为原读数。</text>
+<line x1="828" y1="380" x2="828" y2="637" stroke-width="1.5" stroke="#d5dddc"/>
+<text x="828" y="663" text-anchor="middle" font-size="16" font-weight="400" fill="#526976">-2</text>
+<line x1="929" y1="380" x2="929" y2="637" stroke-width="1.5" stroke="#d5dddc"/>
+<text x="929" y="663" text-anchor="middle" font-size="16" font-weight="400" fill="#526976">-1</text>
+<line x1="1030" y1="380" x2="1030" y2="637" stroke-width="1.5" stroke="#879298"/>
+<text x="1030" y="663" text-anchor="middle" font-size="16" font-weight="400" fill="#526976">0</text>
+<line x1="1131" y1="380" x2="1131" y2="637" stroke-width="1.5" stroke="#d5dddc"/>
+<text x="1131" y="663" text-anchor="middle" font-size="16" font-weight="400" fill="#526976">1</text>
+<text x="733" y="412" text-anchor="start" font-size="16" font-weight="600" fill="#172c3c">16 维</text>
+<line x1="948.3824262355155" y1="407" x2="1117.0283932219745" y2="407" stroke-width="8" stroke="#b7c6ce"/>
+<line x1="1040.5126911681027" y1="395" x2="1040.5126911681027" y2="419" stroke-width="3" stroke="#22384b"/>
+<circle r="8" cx="1017.0244211204139" cy="407" fill="#b84020" stroke="white" stroke-width="2"><title>原值 -0.1285，中位数 +0.1041，分位 [-0.8081, +0.8617]</title></circle>
+<text x="733" y="479" text-anchor="start" font-size="16" font-weight="600" fill="#172c3c">32 维</text>
+<line x1="964.1275300787588" y1="474" x2="1144.4080187542909" y2="474" stroke-width="8" stroke="#b7c6ce"/>
+<line x1="1056.8928524623263" y1="462" x2="1056.8928524623263" y2="486" stroke-width="3" stroke="#22384b"/>
+<circle r="8" cx="1005.4776324066017" cy="474" fill="#b84020" stroke="white" stroke-width="2"><title>原值 -0.2428，中位数 +0.2663，分位 [-0.6522, +1.1328]</title></circle>
+<text x="733" y="546" text-anchor="start" font-size="16" font-weight="600" fill="#172c3c">64 维</text>
+<line x1="889.0013013375034" y1="541" x2="1125.040549927934" y2="541" stroke-width="8" stroke="#b7c6ce"/>
+<line x1="1020.1341411300003" y1="529" x2="1020.1341411300003" y2="553" stroke-width="3" stroke="#22384b"/>
+<circle r="8" cx="939.1195632290791" cy="541" fill="#b84020" stroke="white" stroke-width="2"><title>原值 -0.8998，中位数 -0.0977，分位 [-1.3960, +0.9410]</title></circle>
+<text x="733" y="613" text-anchor="start" font-size="16" font-weight="600" fill="#172c3c">等权</text>
+<line x1="949.9208185843364" y1="608" x2="1114.1845614725823" y2="608" stroke-width="8" stroke="#b7c6ce"/>
+<line x1="1040.2134124543998" y1="596" x2="1040.2134124543998" y2="620" stroke-width="3" stroke="#22384b"/>
+<circle r="8" cx="987.2072055853649" cy="608" fill="#b84020" stroke="white" stroke-width="2"><title>原值 -0.4237，中位数 +0.1011，分位 [-0.7929, +0.8335]</title></circle>
+<text x="732" y="705" text-anchor="start" font-size="18" font-weight="600" fill="#172c3c">等权读数为正 310 次，为负 202 次。</text>
+<text x="732" y="741" text-anchor="start" font-size="16" font-weight="400" fill="#526976">短竖线为中位数。交换共用 768 条路径。</text>
+<text x="732" y="773" text-anchor="start" font-size="16" font-weight="400" fill="#526976">事后探索 · 局部导数 · 未更新模型</text>
+</g></svg></section>
+<section id="s1"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 816" width="1280" height="816" role="img">
+<title>V0 · D1 · 题间分解与 512 次交换</title>
+<rect width="1280" height="816" rx="18" fill="#fbfaf6"/>
+<g font-family="Segoe UI,Microsoft YaHei,Noto Sans CJK SC,sans-serif" fill="#172c3c">
+<text x="40" y="44" text-anchor="start" font-size="16" font-weight="600" fill="#526976">VPR   /   S3     +     E002  TRANSFER01</text>
+<text x="1236" y="44" text-anchor="end" font-size="18" font-weight="600" fill="#526976">V0     ·     D1     ·     G32</text>
+<text x="40" y="92" text-anchor="start" font-size="31" font-weight="700" fill="#172c3c">哪些题的拟合信号影响了另一批的同题成本？</text>
+<line x1="40" y1="117" x2="1236" y2="117" stroke-width="1" stroke="#d2d9db"/>
+<text x="40" y="154" text-anchor="start" font-size="19" font-weight="600" fill="#172c3c">A 批来源 ↓      B 批评价对象 →</text>
+<text x="644" y="155" text-anchor="middle" font-size="15" font-weight="400" fill="#526976">行和</text>
+<text x="103" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X00</text>
+<text x="39" y="220" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X00</text>
+<text x="644" y="220" text-anchor="middle" font-size="15" font-weight="650" fill="#00746b">+0.041</text>
+<g><title>A X00 → B X00   -0.002972</title><rect x="83" y="194" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.1190" stroke="#344754" stroke-width="1.6"/>
+</g>
+<g><title>A X00 → B X01   +0.023973</title><rect x="126" y="194" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3379" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X00 → B X02   +0.022685</title><rect x="169" y="194" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3287" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X00 → B X03   -0.044628</title><rect x="212" y="194" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.4610" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X00 → B X04   -0.005923</title><rect x="255" y="194" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.1679" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X00 → B X05   +0.023274</title><rect x="298" y="194" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3329" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X00 → B X06   +0.015800</title><rect x="341" y="194" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2743" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X00 → B X07   +0.003168</title><rect x="384" y="194" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1228" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X00 → B X08   -0.020749</title><rect x="427" y="194" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.3143" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X00 → B X09   +0.000000 （支持不足）</title><rect x="470" y="194" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="214" x2="495" y2="214" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X00 → B X10   +0.026524</title><rect x="513" y="194" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3554" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X00 → B X11   +0.000000 （支持不足）</title><rect x="556" y="194" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="214" x2="581" y2="214" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="146" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X01</text>
+<text x="39" y="263" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X01</text>
+<text x="644" y="263" text-anchor="middle" font-size="15" font-weight="650" fill="#00746b">+0.102</text>
+<g><title>A X01 → B X00   -0.004064</title><rect x="83" y="237" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.1391" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X01   +0.010896</title><rect x="126" y="237" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2278" stroke="#344754" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X02   +0.029683</title><rect x="169" y="237" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3760" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X03   +0.008725</title><rect x="212" y="237" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2038" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X04   -0.005936</title><rect x="255" y="237" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.1681" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X05   +0.020158</title><rect x="298" y="237" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3098" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X06   +0.002180</title><rect x="341" y="237" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1019" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X07   +0.001533</title><rect x="384" y="237" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.0854" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X08   +0.018089</title><rect x="427" y="237" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2935" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X09   +0.000000 （支持不足）</title><rect x="470" y="237" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="257" x2="495" y2="257" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X01 → B X10   +0.020539</title><rect x="513" y="237" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3127" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X11   +0.000000 （支持不足）</title><rect x="556" y="237" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="257" x2="581" y2="257" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="189" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X02</text>
+<text x="39" y="306" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X02</text>
+<text x="644" y="306" text-anchor="middle" font-size="15" font-weight="650" fill="#00746b">+0.020</text>
+<g><title>A X02 → B X00   +0.040287</title><rect x="83" y="280" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.4380" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X02 → B X01   -0.000322</title><rect x="126" y="280" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.0392" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X02 → B X02   +0.020434</title><rect x="169" y="280" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3119" stroke="#344754" stroke-width="1.6"/>
+</g>
+<g><title>A X02 → B X03   +0.002441</title><rect x="212" y="280" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1078" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X02 → B X04   +0.009473</title><rect x="255" y="280" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2124" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X02 → B X05   +0.005739</title><rect x="298" y="280" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1653" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X02 → B X06   +0.000654</title><rect x="341" y="280" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.0558" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X02 → B X07   +0.002576</title><rect x="384" y="280" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1108" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X02 → B X08   -0.005531</title><rect x="427" y="280" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.1623" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X02 → B X09   +0.000000 （支持不足）</title><rect x="470" y="280" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="300" x2="495" y2="300" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X02 → B X10   -0.055820</title><rect x="513" y="280" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.5156" stroke="none" stroke-width="1.6"/>
+<text x="533" y="305" text-anchor="middle" font-size="14" font-weight="600" fill="#172c3c">-.06</text>
+</g>
+<g><title>A X02 → B X11   +0.000000 （支持不足）</title><rect x="556" y="280" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="300" x2="581" y2="300" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="232" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X03</text>
+<text x="39" y="349" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X03</text>
+<text x="644" y="349" text-anchor="middle" font-size="15" font-weight="650" fill="#b84020">-0.117</text>
+<g><title>A X03 → B X00   -0.041388</title><rect x="83" y="323" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.4439" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X03 → B X01   +0.007796</title><rect x="126" y="323" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1927" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X03 → B X02   -0.016954</title><rect x="169" y="323" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.2841" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X03 → B X03   +0.004548</title><rect x="212" y="323" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1472" stroke="#344754" stroke-width="1.6"/>
+</g>
+<g><title>A X03 → B X04   -0.027151</title><rect x="255" y="323" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.3596" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X03 → B X05   -0.036895</title><rect x="298" y="323" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.4192" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X03 → B X06   -0.027888</title><rect x="341" y="323" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.3644" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X03 → B X07   +0.000531</title><rect x="384" y="323" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.0503" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X03 → B X08   +0.035888</title><rect x="427" y="323" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.4134" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X03 → B X09   +0.000000 （支持不足）</title><rect x="470" y="323" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="343" x2="495" y2="343" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X03 → B X10   -0.015012</title><rect x="513" y="323" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.2674" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X03 → B X11   +0.000000 （支持不足）</title><rect x="556" y="323" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="343" x2="581" y2="343" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="275" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X04</text>
+<text x="39" y="392" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X04</text>
+<text x="644" y="392" text-anchor="middle" font-size="15" font-weight="650" fill="#00746b">+0.009</text>
+<g><title>A X04 → B X00   +0.062538</title><rect x="83" y="366" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.5457" stroke="none" stroke-width="1.6"/>
+<text x="103" y="391" text-anchor="middle" font-size="14" font-weight="600" fill="#172c3c">.06</text>
+</g>
+<g><title>A X04 → B X01   -0.001257</title><rect x="126" y="366" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.0774" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X04 → B X02   -0.013794</title><rect x="169" y="366" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.2563" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X04 → B X03   -0.036357</title><rect x="212" y="366" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.4161" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X04 → B X04   +0.004491</title><rect x="255" y="366" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1462" stroke="#344754" stroke-width="1.6"/>
+</g>
+<g><title>A X04 → B X05   -0.002306</title><rect x="298" y="366" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.1048" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X04 → B X06   +0.012298</title><rect x="341" y="366" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2420" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X04 → B X07   +0.006070</title><rect x="384" y="366" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1700" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X04 → B X08   +0.001693</title><rect x="427" y="366" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.0898" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X04 → B X09   +0.000000 （支持不足）</title><rect x="470" y="366" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="386" x2="495" y2="386" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X04 → B X10   -0.024619</title><rect x="513" y="366" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.3424" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X04 → B X11   +0.000000 （支持不足）</title><rect x="556" y="366" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="386" x2="581" y2="386" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="318" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X05</text>
+<text x="39" y="435" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X05</text>
+<text x="644" y="435" text-anchor="middle" font-size="15" font-weight="650" fill="#00746b">+0.137</text>
+<g><title>A X05 → B X00   +0.015207</title><rect x="83" y="409" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2691" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X01   +0.010977</title><rect x="126" y="409" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2286" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X02   +0.012082</title><rect x="169" y="409" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2399" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X03   +0.004716</title><rect x="212" y="409" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1499" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X04   +0.001216</title><rect x="255" y="409" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.0761" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X05   +0.048031</title><rect x="298" y="409" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.4782" stroke="#344754" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X06   +0.001081</title><rect x="341" y="409" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.0718" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X07   -0.001563</title><rect x="384" y="409" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.0863" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X08   +0.029090</title><rect x="427" y="409" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3722" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X09   +0.000000 （支持不足）</title><rect x="470" y="409" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="429" x2="495" y2="429" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X05 → B X10   +0.016377</title><rect x="513" y="409" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2793" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X11   +0.000000 （支持不足）</title><rect x="556" y="409" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="429" x2="581" y2="429" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="361" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X06</text>
+<text x="39" y="478" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X06</text>
+<text x="644" y="478" text-anchor="middle" font-size="15" font-weight="650" fill="#00746b">+0.010</text>
+<g><title>A X06 → B X00   -0.012971</title><rect x="83" y="452" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.2485" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X01   -0.003339</title><rect x="126" y="452" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.1261" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X02   +0.013258</title><rect x="169" y="452" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2513" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X03   +0.000194</title><rect x="212" y="452" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.0304" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X04   +0.009282</title><rect x="255" y="452" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2102" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X05   +0.024413</title><rect x="298" y="452" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3410" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X06   -0.012377</title><rect x="341" y="452" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.2428" stroke="#344754" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X07   +0.002759</title><rect x="384" y="452" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1146" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X08   -0.004701</title><rect x="427" y="452" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.1496" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X09   +0.000000 （支持不足）</title><rect x="470" y="452" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="472" x2="495" y2="472" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X06 → B X10   -0.006864</title><rect x="513" y="452" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.1808" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X11   +0.000000 （支持不足）</title><rect x="556" y="452" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="472" x2="581" y2="472" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="404" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X07</text>
+<text x="39" y="521" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X07</text>
+<text x="644" y="521" text-anchor="middle" font-size="15" font-weight="650" fill="#b84020">-0.057</text>
+<g><title>A X07 → B X00   +0.054872</title><rect x="83" y="495" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.5112" stroke="none" stroke-width="1.6"/>
+<text x="103" y="520" text-anchor="middle" font-size="14" font-weight="600" fill="#172c3c">.05</text>
+</g>
+<g><title>A X07 → B X01   -0.005578</title><rect x="126" y="495" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.1630" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X07 → B X02   -0.047035</title><rect x="169" y="495" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.4733" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X07 → B X03   -0.024011</title><rect x="212" y="495" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.3381" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X07 → B X04   -0.028676</title><rect x="255" y="495" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.3695" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X07 → B X05   -0.009734</title><rect x="298" y="495" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.2153" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X07 → B X06   +0.022430</title><rect x="341" y="495" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3268" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X07 → B X07   +0.018318</title><rect x="384" y="495" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2953" stroke="#344754" stroke-width="1.6"/>
+</g>
+<g><title>A X07 → B X08   +0.012811</title><rect x="427" y="495" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2470" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X07 → B X09   +0.000000 （支持不足）</title><rect x="470" y="495" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="515" x2="495" y2="515" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X07 → B X10   -0.050757</title><rect x="513" y="495" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.4916" stroke="none" stroke-width="1.6"/>
+<text x="533" y="520" text-anchor="middle" font-size="14" font-weight="600" fill="#172c3c">-.05</text>
+</g>
+<g><title>A X07 → B X11   +0.000000 （支持不足）</title><rect x="556" y="495" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="515" x2="581" y2="515" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="447" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X08</text>
+<text x="39" y="564" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X08</text>
+<text x="644" y="564" text-anchor="middle" font-size="15" font-weight="650" fill="#00746b">+0.020</text>
+<g><title>A X08 → B X00   -0.031520</title><rect x="83" y="538" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.3874" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X08 → B X01   -0.007038</title><rect x="126" y="538" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.1831" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X08 → B X02   -0.035820</title><rect x="169" y="538" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.4130" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X08 → B X03   +0.018192</title><rect x="212" y="538" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2943" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X08 → B X04   -0.025745</title><rect x="255" y="538" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.3501" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X08 → B X05   +0.019787</title><rect x="298" y="538" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3070" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X08 → B X06   +0.012721</title><rect x="341" y="538" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2461" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X08 → B X07   -0.007919</title><rect x="384" y="538" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.1942" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X08 → B X08   -0.021493</title><rect x="427" y="538" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.3199" stroke="#344754" stroke-width="1.6"/>
+</g>
+<g><title>A X08 → B X09   +0.000000 （支持不足）</title><rect x="470" y="538" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="558" x2="495" y2="558" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X08 → B X10   +0.098491</title><rect x="513" y="538" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.6848" stroke="none" stroke-width="1.6"/>
+<text x="533" y="563" text-anchor="middle" font-size="14" font-weight="600" fill="white">.10</text>
+</g>
+<g><title>A X08 → B X11   +0.000000 （支持不足）</title><rect x="556" y="538" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="558" x2="581" y2="558" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="490" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X09</text>
+<text x="39" y="607" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X09</text>
+<text x="644" y="607" text-anchor="middle" font-size="15" font-weight="650" fill="#00746b">+0.000</text>
+<g><title>A X09 → B X00   +0.000000 （支持不足）</title><rect x="83" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="98" y1="601" x2="108" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X01   +0.000000 （支持不足）</title><rect x="126" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="141" y1="601" x2="151" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X02   +0.000000 （支持不足）</title><rect x="169" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="184" y1="601" x2="194" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X03   +0.000000 （支持不足）</title><rect x="212" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="227" y1="601" x2="237" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X04   +0.000000 （支持不足）</title><rect x="255" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="270" y1="601" x2="280" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X05   +0.000000 （支持不足）</title><rect x="298" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="313" y1="601" x2="323" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X06   +0.000000 （支持不足）</title><rect x="341" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="356" y1="601" x2="366" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X07   +0.000000 （支持不足）</title><rect x="384" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="399" y1="601" x2="409" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X08   +0.000000 （支持不足）</title><rect x="427" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="442" y1="601" x2="452" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X09   +0.000000 （支持不足）</title><rect x="470" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="#344754" stroke-width="1.6"/>
+<line x1="485" y1="601" x2="495" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X10   +0.000000 （支持不足）</title><rect x="513" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="528" y1="601" x2="538" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X11   +0.000000 （支持不足）</title><rect x="556" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="601" x2="581" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="533" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X10</text>
+<text x="39" y="650" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X10</text>
+<text x="644" y="650" text-anchor="middle" font-size="15" font-weight="650" fill="#b84020">-0.527</text>
+<g><title>A X10 → B X00   -0.008877</title><rect x="83" y="624" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.2056" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X10 → B X01   +0.004687</title><rect x="126" y="624" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1494" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X10 → B X02   +0.023588</title><rect x="169" y="624" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3351" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X10 → B X03   +0.035005</title><rect x="212" y="624" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.4083" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X10 → B X04   -0.091933</title><rect x="255" y="624" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.6616" stroke="none" stroke-width="1.6"/>
+<text x="275" y="649" text-anchor="middle" font-size="14" font-weight="600" fill="white">-.09</text>
+</g>
+<g><title>A X10 → B X05   -0.201093</title><rect x="298" y="624" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.9786" stroke="none" stroke-width="1.6"/>
+<text x="318" y="649" text-anchor="middle" font-size="14" font-weight="600" fill="white">-.20</text>
+</g>
+<g><title>A X10 → B X06   -0.078545</title><rect x="341" y="624" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.6116" stroke="none" stroke-width="1.6"/>
+<text x="361" y="649" text-anchor="middle" font-size="14" font-weight="600" fill="#172c3c">-.08</text>
+</g>
+<g><title>A X10 → B X07   -0.022648</title><rect x="384" y="624" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.3284" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X10 → B X08   -0.123348</title><rect x="427" y="624" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.7664" stroke="none" stroke-width="1.6"/>
+<text x="447" y="649" text-anchor="middle" font-size="14" font-weight="600" fill="white">-.12</text>
+</g>
+<g><title>A X10 → B X09   +0.000000 （支持不足）</title><rect x="470" y="624" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="644" x2="495" y2="644" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X10 → B X10   -0.064154</title><rect x="513" y="624" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.5527" stroke="#344754" stroke-width="1.6"/>
+<text x="533" y="649" text-anchor="middle" font-size="14" font-weight="600" fill="#172c3c">-.06</text>
+</g>
+<g><title>A X10 → B X11   +0.000000 （支持不足）</title><rect x="556" y="624" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="644" x2="581" y2="644" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="576" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X11</text>
+<text x="39" y="693" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X11</text>
+<text x="644" y="693" text-anchor="middle" font-size="15" font-weight="650" fill="#00746b">+0.000</text>
+<g><title>A X11 → B X00   +0.000000 （支持不足）</title><rect x="83" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="98" y1="687" x2="108" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X01   +0.000000 （支持不足）</title><rect x="126" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="141" y1="687" x2="151" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X02   +0.000000 （支持不足）</title><rect x="169" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="184" y1="687" x2="194" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X03   +0.000000 （支持不足）</title><rect x="212" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="227" y1="687" x2="237" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X04   +0.000000 （支持不足）</title><rect x="255" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="270" y1="687" x2="280" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X05   +0.000000 （支持不足）</title><rect x="298" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="313" y1="687" x2="323" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X06   +0.000000 （支持不足）</title><rect x="341" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="356" y1="687" x2="366" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X07   +0.000000 （支持不足）</title><rect x="384" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="399" y1="687" x2="409" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X08   +0.000000 （支持不足）</title><rect x="427" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="442" y1="687" x2="452" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X09   +0.000000 （支持不足）</title><rect x="470" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="687" x2="495" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X10   +0.000000 （支持不足）</title><rect x="513" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="528" y1="687" x2="538" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X11   +0.000000 （支持不足）</title><rect x="556" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="#344754" stroke-width="1.6"/>
+<line x1="571" y1="687" x2="581" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="40" y="735" text-anchor="start" font-size="16" font-weight="400" fill="#526976">16 / 32 / 64 维等权平均，行和保留原有缩放。</text>
+<text x="40" y="772" text-anchor="start" font-size="16" font-weight="600" fill="#b84020">■ 负贡献</text>
+<text x="154" y="772" text-anchor="start" font-size="16" font-weight="600" fill="#00746b">■ 正贡献</text>
+<text x="272" y="772" text-anchor="start" font-size="16" font-weight="400" fill="#172c3c">□ 同一题</text>
+<text x="390" y="772" text-anchor="start" font-size="16" font-weight="400" fill="#526976">─ 成功不足两条</text>
+<line x1="698" y1="141" x2="698" y2="779" stroke-width="1" stroke="#d2d9db"/>
+<text x="732" y="155" text-anchor="start" font-size="20" font-weight="600" fill="#172c3c">原分批的同题成本下降率</text>
+<text x="732" y="213" text-anchor="start" font-size="31" font-weight="650" fill="#00746b">+0.006</text>
+<text x="732" y="245" text-anchor="start" font-size="16" font-weight="400" fill="#526976">同题来源</text>
+<text x="905" y="213" text-anchor="start" font-size="31" font-weight="650" fill="#b84020">-0.369</text>
+<text x="905" y="245" text-anchor="start" font-size="16" font-weight="400" fill="#526976">跨题来源</text>
+<text x="1085" y="213" text-anchor="start" font-size="31" font-weight="650" fill="#b84020">-0.363</text>
+<text x="1085" y="245" text-anchor="start" font-size="16" font-weight="400" fill="#526976">合计</text>
+<line x1="732" y1="277" x2="1236" y2="277" stroke-width="1" stroke="#d2d9db"/>
+<text x="732" y="318" text-anchor="start" font-size="20" font-weight="600" fill="#172c3c">同一批路径，512 次重新分配</text>
+<text x="732" y="350" text-anchor="start" font-size="16" font-weight="400" fill="#526976">线段为 2.5% 至 97.5% 分位，圆点为原读数。</text>
+<line x1="828" y1="380" x2="828" y2="637" stroke-width="1.5" stroke="#d5dddc"/>
+<text x="828" y="663" text-anchor="middle" font-size="16" font-weight="400" fill="#526976">-2</text>
+<line x1="929" y1="380" x2="929" y2="637" stroke-width="1.5" stroke="#d5dddc"/>
+<text x="929" y="663" text-anchor="middle" font-size="16" font-weight="400" fill="#526976">-1</text>
+<line x1="1030" y1="380" x2="1030" y2="637" stroke-width="1.5" stroke="#879298"/>
+<text x="1030" y="663" text-anchor="middle" font-size="16" font-weight="400" fill="#526976">0</text>
+<line x1="1131" y1="380" x2="1131" y2="637" stroke-width="1.5" stroke="#d5dddc"/>
+<text x="1131" y="663" text-anchor="middle" font-size="16" font-weight="400" fill="#526976">1</text>
+<text x="733" y="412" text-anchor="start" font-size="16" font-weight="600" fill="#172c3c">16 维</text>
+<line x1="951.4302389138331" y1="407" x2="1110.5378069376684" y2="407" stroke-width="8" stroke="#b7c6ce"/>
+<line x1="1033.3534869134562" y1="395" x2="1033.3534869134562" y2="419" stroke-width="3" stroke="#22384b"/>
+<circle r="8" cx="1017.1763376184032" cy="407" fill="#b84020" stroke="white" stroke-width="2"><title>原值 -0.1270，中位数 +0.0332，分位 [-0.7779, +0.7974]</title></circle>
+<text x="733" y="479" text-anchor="start" font-size="16" font-weight="600" fill="#172c3c">32 维</text>
+<line x1="974.8672463301049" y1="474" x2="1152.3475487971693" y2="474" stroke-width="8" stroke="#b7c6ce"/>
+<line x1="1061.4293088917086" y1="462" x2="1061.4293088917086" y2="486" stroke-width="3" stroke="#22384b"/>
+<circle r="8" cx="1009.5997681103406" cy="474" fill="#b84020" stroke="white" stroke-width="2"><title>原值 -0.2020，中位数 +0.3112，分位 [-0.5459, +1.2114]</title></circle>
+<text x="733" y="546" text-anchor="start" font-size="16" font-weight="600" fill="#172c3c">64 维</text>
+<line x1="896.1265643929962" y1="541" x2="1125.4493364655332" y2="541" stroke-width="8" stroke="#b7c6ce"/>
+<line x1="1031.0549752946317" y1="529" x2="1031.0549752946317" y2="553" stroke-width="3" stroke="#22384b"/>
+<circle r="8" cx="953.2259284385589" cy="541" fill="#b84020" stroke="white" stroke-width="2"><title>原值 -0.7601，中位数 +0.0104，分位 [-1.3255, +0.9450]</title></circle>
+<text x="733" y="613" text-anchor="start" font-size="16" font-weight="600" fill="#172c3c">等权</text>
+<line x1="956.5719470990695" y1="608" x2="1118.147636480364" y2="608" stroke-width="8" stroke="#b7c6ce"/>
+<line x1="1042.4979683894924" y1="596" x2="1042.4979683894924" y2="620" stroke-width="3" stroke="#22384b"/>
+<circle r="8" cx="993.3340113891009" cy="608" fill="#b84020" stroke="white" stroke-width="2"><title>原值 -0.3630，中位数 +0.1237，分位 [-0.7270, +0.8727]</title></circle>
+<text x="732" y="705" text-anchor="start" font-size="18" font-weight="600" fill="#172c3c">等权读数为正 329 次，为负 183 次。</text>
+<text x="732" y="741" text-anchor="start" font-size="16" font-weight="400" fill="#526976">短竖线为中位数。交换共用 768 条路径。</text>
+<text x="732" y="773" text-anchor="start" font-size="16" font-weight="400" fill="#526976">事后探索 · 局部导数 · 未更新模型</text>
+</g></svg></section>
+<section id="s2"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 816" width="1280" height="816" role="img">
+<title>V1 · D3 · 题间分解与 512 次交换</title>
+<rect width="1280" height="816" rx="18" fill="#fbfaf6"/>
+<g font-family="Segoe UI,Microsoft YaHei,Noto Sans CJK SC,sans-serif" fill="#172c3c">
+<text x="40" y="44" text-anchor="start" font-size="16" font-weight="600" fill="#526976">VPR   /   S3     +     E002  TRANSFER01</text>
+<text x="1236" y="44" text-anchor="end" font-size="18" font-weight="600" fill="#526976">V1     ·     D3     ·     G32</text>
+<text x="40" y="92" text-anchor="start" font-size="31" font-weight="700" fill="#172c3c">哪些题的拟合信号影响了另一批的同题成本？</text>
+<line x1="40" y1="117" x2="1236" y2="117" stroke-width="1" stroke="#d2d9db"/>
+<text x="40" y="154" text-anchor="start" font-size="19" font-weight="600" fill="#172c3c">A 批来源 ↓      B 批评价对象 →</text>
+<text x="644" y="155" text-anchor="middle" font-size="15" font-weight="400" fill="#526976">行和</text>
+<text x="103" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X00</text>
+<text x="39" y="220" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X00</text>
+<text x="644" y="220" text-anchor="middle" font-size="15" font-weight="650" fill="#00746b">+0.129</text>
+<g><title>A X00 → B X00   +0.003315</title><rect x="83" y="194" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1256" stroke="#344754" stroke-width="1.6"/>
+</g>
+<g><title>A X00 → B X01   +0.007514</title><rect x="126" y="194" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1892" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X00 → B X02   +0.013899</title><rect x="169" y="194" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2573" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X00 → B X03   -0.031272</title><rect x="212" y="194" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.3859" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X00 → B X04   -0.000386</title><rect x="255" y="194" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.0429" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X00 → B X05   +0.035818</title><rect x="298" y="194" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.4130" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X00 → B X06   +0.011830</title><rect x="341" y="194" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2373" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X00 → B X07   +0.010333</title><rect x="384" y="194" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2218" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X00 → B X08   -0.005214</title><rect x="427" y="194" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.1576" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X00 → B X09   +0.000000 （支持不足）</title><rect x="470" y="194" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="214" x2="495" y2="214" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X00 → B X10   +0.082790</title><rect x="513" y="194" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.6279" stroke="none" stroke-width="1.6"/>
+<text x="533" y="219" text-anchor="middle" font-size="14" font-weight="600" fill="#172c3c">.08</text>
+</g>
+<g><title>A X00 → B X11   +0.000000 （支持不足）</title><rect x="556" y="194" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="214" x2="581" y2="214" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="146" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X01</text>
+<text x="39" y="263" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X01</text>
+<text x="644" y="263" text-anchor="middle" font-size="15" font-weight="650" fill="#00746b">+0.114</text>
+<g><title>A X01 → B X00   +0.007145</title><rect x="83" y="237" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1845" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X01   +0.026081</title><rect x="126" y="237" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3524" stroke="#344754" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X02   +0.007528</title><rect x="169" y="237" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1893" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X03   +0.008187</title><rect x="212" y="237" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1975" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X04   -0.005743</title><rect x="255" y="237" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.1654" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X05   +0.000099</title><rect x="298" y="237" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.0217" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X06   +0.006189</title><rect x="341" y="237" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1717" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X07   +0.000607</title><rect x="384" y="237" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.0538" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X08   +0.022683</title><rect x="427" y="237" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3287" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X09   +0.000000 （支持不足）</title><rect x="470" y="237" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="257" x2="495" y2="257" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X01 → B X10   +0.041311</title><rect x="513" y="237" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.4435" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X11   +0.000000 （支持不足）</title><rect x="556" y="237" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="257" x2="581" y2="257" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="189" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X02</text>
+<text x="39" y="306" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X02</text>
+<text x="644" y="306" text-anchor="middle" font-size="15" font-weight="650" fill="#b84020">-0.002</text>
+<g><title>A X02 → B X00   +0.000499</title><rect x="83" y="280" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.0488" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X02 → B X01   +0.011166</title><rect x="126" y="280" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2306" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X02 → B X02   +0.008989</title><rect x="169" y="280" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2069" stroke="#344754" stroke-width="1.6"/>
+</g>
+<g><title>A X02 → B X03   +0.023840</title><rect x="212" y="280" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3369" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X02 → B X04   +0.006834</title><rect x="255" y="280" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1804" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X02 → B X05   -0.001208</title><rect x="298" y="280" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.0759" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X02 → B X06   +0.001608</title><rect x="341" y="280" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.0875" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X02 → B X07   +0.000630</title><rect x="384" y="280" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.0548" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X02 → B X08   -0.002170</title><rect x="427" y="280" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.1017" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X02 → B X09   +0.000000 （支持不足）</title><rect x="470" y="280" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="300" x2="495" y2="300" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X02 → B X10   -0.051885</title><rect x="513" y="280" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.4971" stroke="none" stroke-width="1.6"/>
+<text x="533" y="305" text-anchor="middle" font-size="14" font-weight="600" fill="#172c3c">-.05</text>
+</g>
+<g><title>A X02 → B X11   +0.000000 （支持不足）</title><rect x="556" y="280" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="300" x2="581" y2="300" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="232" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X03</text>
+<text x="39" y="349" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X03</text>
+<text x="644" y="349" text-anchor="middle" font-size="15" font-weight="650" fill="#b84020">-0.068</text>
+<g><title>A X03 → B X00   +0.004532</title><rect x="83" y="323" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1469" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X03 → B X01   -0.010613</title><rect x="126" y="323" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.2248" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X03 → B X02   -0.047488</title><rect x="169" y="323" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.4755" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X03 → B X03   +0.037400</title><rect x="212" y="323" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.4220" stroke="#344754" stroke-width="1.6"/>
+</g>
+<g><title>A X03 → B X04   -0.040907</title><rect x="255" y="323" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.4414" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X03 → B X05   +0.006976</title><rect x="298" y="323" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1823" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X03 → B X06   -0.015994</title><rect x="341" y="323" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.2760" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X03 → B X07   +0.008207</title><rect x="384" y="323" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1977" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X03 → B X08   +0.060262</title><rect x="427" y="323" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.5357" stroke="none" stroke-width="1.6"/>
+<text x="447" y="348" text-anchor="middle" font-size="14" font-weight="600" fill="#172c3c">.06</text>
+</g>
+<g><title>A X03 → B X09   +0.000000 （支持不足）</title><rect x="470" y="323" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="343" x2="495" y2="343" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X03 → B X10   -0.069894</title><rect x="513" y="323" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.5769" stroke="none" stroke-width="1.6"/>
+<text x="533" y="348" text-anchor="middle" font-size="14" font-weight="600" fill="#172c3c">-.07</text>
+</g>
+<g><title>A X03 → B X11   +0.000000 （支持不足）</title><rect x="556" y="323" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="343" x2="581" y2="343" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="275" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X04</text>
+<text x="39" y="392" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X04</text>
+<text x="644" y="392" text-anchor="middle" font-size="15" font-weight="650" fill="#b84020">-0.044</text>
+<g><title>A X04 → B X00   +0.007927</title><rect x="83" y="366" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1943" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X04 → B X01   -0.002708</title><rect x="126" y="366" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.1136" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X04 → B X02   +0.003945</title><rect x="169" y="366" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1371" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X04 → B X03   -0.026744</title><rect x="212" y="366" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.3569" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X04 → B X04   -0.000506</title><rect x="255" y="366" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.0491" stroke="#344754" stroke-width="1.6"/>
+</g>
+<g><title>A X04 → B X05   -0.000151</title><rect x="298" y="366" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.0268" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X04 → B X06   +0.025434</title><rect x="341" y="366" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3480" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X04 → B X07   +0.008786</title><rect x="384" y="366" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2045" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X04 → B X08   +0.000203</title><rect x="427" y="366" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.0311" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X04 → B X09   +0.000000 （支持不足）</title><rect x="470" y="366" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="386" x2="495" y2="386" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X04 → B X10   -0.060308</title><rect x="513" y="366" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.5359" stroke="none" stroke-width="1.6"/>
+<text x="533" y="391" text-anchor="middle" font-size="14" font-weight="600" fill="#172c3c">-.06</text>
+</g>
+<g><title>A X04 → B X11   +0.000000 （支持不足）</title><rect x="556" y="366" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="386" x2="581" y2="386" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="318" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X05</text>
+<text x="39" y="435" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X05</text>
+<text x="644" y="435" text-anchor="middle" font-size="15" font-weight="650" fill="#00746b">+0.134</text>
+<g><title>A X05 → B X00   +0.009828</title><rect x="83" y="409" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2163" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X01   +0.020512</title><rect x="126" y="409" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3125" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X02   +0.001963</title><rect x="169" y="409" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.0967" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X03   +0.008540</title><rect x="212" y="409" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2017" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X04   +0.014157</title><rect x="255" y="409" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2596" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X05   +0.023540</title><rect x="298" y="409" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3348" stroke="#344754" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X06   -0.006667</title><rect x="341" y="409" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.1782" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X07   +0.001607</title><rect x="384" y="409" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.0875" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X08   +0.030500</title><rect x="427" y="409" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3811" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X09   +0.000000 （支持不足）</title><rect x="470" y="409" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="429" x2="495" y2="429" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X05 → B X10   +0.030362</title><rect x="513" y="409" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3802" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X11   +0.000000 （支持不足）</title><rect x="556" y="409" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="429" x2="581" y2="429" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="361" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X06</text>
+<text x="39" y="478" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X06</text>
+<text x="644" y="478" text-anchor="middle" font-size="15" font-weight="650" fill="#b84020">-0.025</text>
+<g><title>A X06 → B X00   +0.004120</title><rect x="83" y="452" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1401" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X01   -0.006153</title><rect x="126" y="452" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.1712" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X02   -0.002323</title><rect x="169" y="452" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.1052" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X03   +0.007468</title><rect x="212" y="452" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1886" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X04   -0.001100</title><rect x="255" y="452" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.0724" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X05   +0.009087</title><rect x="298" y="452" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2080" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X06   -0.020439</title><rect x="341" y="452" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.3120" stroke="#344754" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X07   +0.004423</title><rect x="384" y="452" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1451" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X08   -0.000090</title><rect x="427" y="452" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.0207" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X09   +0.000000 （支持不足）</title><rect x="470" y="452" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="472" x2="495" y2="472" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X06 → B X10   -0.019924</title><rect x="513" y="452" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.3080" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X11   +0.000000 （支持不足）</title><rect x="556" y="452" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="472" x2="581" y2="472" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="404" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X07</text>
+<text x="39" y="521" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X07</text>
+<text x="644" y="521" text-anchor="middle" font-size="15" font-weight="650" fill="#b84020">-0.064</text>
+<g><title>A X07 → B X00   +0.001270</title><rect x="83" y="495" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.0778" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X07 → B X01   +0.005660</title><rect x="126" y="495" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1642" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X07 → B X02   -0.017865</title><rect x="169" y="495" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.2917" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X07 → B X03   -0.022536</title><rect x="212" y="495" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.3276" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X07 → B X04   -0.020229</title><rect x="255" y="495" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.3104" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X07 → B X05   +0.006882</title><rect x="298" y="495" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1810" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X07 → B X06   +0.028849</title><rect x="341" y="495" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3706" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X07 → B X07   +0.026581</title><rect x="384" y="495" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3558" stroke="#344754" stroke-width="1.6"/>
+</g>
+<g><title>A X07 → B X08   -0.000964</title><rect x="427" y="495" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.0678" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X07 → B X09   +0.000000 （支持不足）</title><rect x="470" y="495" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="515" x2="495" y2="515" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X07 → B X10   -0.071164</title><rect x="513" y="495" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.5821" stroke="none" stroke-width="1.6"/>
+<text x="533" y="520" text-anchor="middle" font-size="14" font-weight="600" fill="#172c3c">-.07</text>
+</g>
+<g><title>A X07 → B X11   +0.000000 （支持不足）</title><rect x="556" y="495" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="515" x2="581" y2="515" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="447" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X08</text>
+<text x="39" y="564" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X08</text>
+<text x="644" y="564" text-anchor="middle" font-size="15" font-weight="650" fill="#00746b">+0.186</text>
+<g><title>A X08 → B X00   -0.000769</title><rect x="83" y="538" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.0605" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X08 → B X01   +0.001204</title><rect x="126" y="538" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.0757" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X08 → B X02   +0.015278</title><rect x="169" y="538" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2697" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X08 → B X03   -0.009914</title><rect x="212" y="538" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.2173" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X08 → B X04   +0.007695</title><rect x="255" y="538" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1914" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X08 → B X05   +0.029802</title><rect x="298" y="538" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3767" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X08 → B X06   +0.012393</title><rect x="341" y="538" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2429" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X08 → B X07   -0.004183</title><rect x="384" y="538" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.1411" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X08 → B X08   -0.022923</title><rect x="427" y="538" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.3304" stroke="#344754" stroke-width="1.6"/>
+</g>
+<g><title>A X08 → B X09   +0.000000 （支持不足）</title><rect x="470" y="538" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="558" x2="495" y2="558" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X08 → B X10   +0.156985</title><rect x="513" y="538" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.8646" stroke="none" stroke-width="1.6"/>
+<text x="533" y="563" text-anchor="middle" font-size="14" font-weight="600" fill="white">.16</text>
+</g>
+<g><title>A X08 → B X11   +0.000000 （支持不足）</title><rect x="556" y="538" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="558" x2="581" y2="558" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="490" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X09</text>
+<text x="39" y="607" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X09</text>
+<text x="644" y="607" text-anchor="middle" font-size="15" font-weight="650" fill="#00746b">+0.000</text>
+<g><title>A X09 → B X00   +0.000000 （支持不足）</title><rect x="83" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="98" y1="601" x2="108" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X01   +0.000000 （支持不足）</title><rect x="126" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="141" y1="601" x2="151" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X02   +0.000000 （支持不足）</title><rect x="169" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="184" y1="601" x2="194" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X03   +0.000000 （支持不足）</title><rect x="212" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="227" y1="601" x2="237" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X04   +0.000000 （支持不足）</title><rect x="255" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="270" y1="601" x2="280" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X05   +0.000000 （支持不足）</title><rect x="298" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="313" y1="601" x2="323" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X06   +0.000000 （支持不足）</title><rect x="341" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="356" y1="601" x2="366" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X07   +0.000000 （支持不足）</title><rect x="384" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="399" y1="601" x2="409" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X08   +0.000000 （支持不足）</title><rect x="427" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="442" y1="601" x2="452" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X09   +0.000000 （支持不足）</title><rect x="470" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="#344754" stroke-width="1.6"/>
+<line x1="485" y1="601" x2="495" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X10   +0.000000 （支持不足）</title><rect x="513" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="528" y1="601" x2="538" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X11   +0.000000 （支持不足）</title><rect x="556" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="601" x2="581" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="533" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X10</text>
+<text x="39" y="650" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X10</text>
+<text x="644" y="650" text-anchor="middle" font-size="15" font-weight="650" fill="#b84020">-0.726</text>
+<g><title>A X10 → B X00   -0.105059</title><rect x="83" y="624" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.7073" stroke="none" stroke-width="1.6"/>
+<text x="103" y="649" text-anchor="middle" font-size="14" font-weight="600" fill="white">-.11</text>
+</g>
+<g><title>A X10 → B X01   -0.103643</title><rect x="126" y="624" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.7025" stroke="none" stroke-width="1.6"/>
+<text x="146" y="649" text-anchor="middle" font-size="14" font-weight="600" fill="white">-.10</text>
+</g>
+<g><title>A X10 → B X02   -0.008024</title><rect x="169" y="624" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.1955" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X10 → B X03   -0.053812</title><rect x="212" y="624" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.5062" stroke="none" stroke-width="1.6"/>
+<text x="232" y="649" text-anchor="middle" font-size="14" font-weight="600" fill="#172c3c">-.05</text>
+</g>
+<g><title>A X10 → B X04   -0.048335</title><rect x="255" y="624" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.4798" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X10 → B X05   -0.036435</title><rect x="298" y="624" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.4165" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X10 → B X06   -0.035061</title><rect x="341" y="624" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.4086" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X10 → B X07   -0.028496</title><rect x="384" y="624" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.3684" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X10 → B X08   -0.147812</title><rect x="427" y="624" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.8390" stroke="none" stroke-width="1.6"/>
+<text x="447" y="649" text-anchor="middle" font-size="14" font-weight="600" fill="white">-.15</text>
+</g>
+<g><title>A X10 → B X09   +0.000000 （支持不足）</title><rect x="470" y="624" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="644" x2="495" y2="644" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X10 → B X10   -0.159016</title><rect x="513" y="624" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.8702" stroke="#344754" stroke-width="1.6"/>
+<text x="533" y="649" text-anchor="middle" font-size="14" font-weight="600" fill="white">-.16</text>
+</g>
+<g><title>A X10 → B X11   +0.000000 （支持不足）</title><rect x="556" y="624" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="644" x2="581" y2="644" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="576" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X11</text>
+<text x="39" y="693" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X11</text>
+<text x="644" y="693" text-anchor="middle" font-size="15" font-weight="650" fill="#00746b">+0.000</text>
+<g><title>A X11 → B X00   +0.000000 （支持不足）</title><rect x="83" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="98" y1="687" x2="108" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X01   +0.000000 （支持不足）</title><rect x="126" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="141" y1="687" x2="151" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X02   +0.000000 （支持不足）</title><rect x="169" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="184" y1="687" x2="194" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X03   +0.000000 （支持不足）</title><rect x="212" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="227" y1="687" x2="237" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X04   +0.000000 （支持不足）</title><rect x="255" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="270" y1="687" x2="280" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X05   +0.000000 （支持不足）</title><rect x="298" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="313" y1="687" x2="323" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X06   +0.000000 （支持不足）</title><rect x="341" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="356" y1="687" x2="366" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X07   +0.000000 （支持不足）</title><rect x="384" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="399" y1="687" x2="409" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X08   +0.000000 （支持不足）</title><rect x="427" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="442" y1="687" x2="452" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X09   +0.000000 （支持不足）</title><rect x="470" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="687" x2="495" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X10   +0.000000 （支持不足）</title><rect x="513" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="528" y1="687" x2="538" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X11   +0.000000 （支持不足）</title><rect x="556" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="#344754" stroke-width="1.6"/>
+<line x1="571" y1="687" x2="581" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="40" y="735" text-anchor="start" font-size="16" font-weight="400" fill="#526976">16 / 32 / 64 维等权平均，行和保留原有缩放。</text>
+<text x="40" y="772" text-anchor="start" font-size="16" font-weight="600" fill="#b84020">■ 负贡献</text>
+<text x="154" y="772" text-anchor="start" font-size="16" font-weight="600" fill="#00746b">■ 正贡献</text>
+<text x="272" y="772" text-anchor="start" font-size="16" font-weight="400" fill="#172c3c">□ 同一题</text>
+<text x="390" y="772" text-anchor="start" font-size="16" font-weight="400" fill="#526976">─ 成功不足两条</text>
+<line x1="698" y1="141" x2="698" y2="779" stroke-width="1" stroke="#d2d9db"/>
+<text x="732" y="155" text-anchor="start" font-size="20" font-weight="600" fill="#172c3c">原分批的同题成本下降率</text>
+<text x="732" y="213" text-anchor="start" font-size="31" font-weight="650" fill="#b84020">-0.077</text>
+<text x="732" y="245" text-anchor="start" font-size="16" font-weight="400" fill="#526976">同题来源</text>
+<text x="905" y="213" text-anchor="start" font-size="31" font-weight="650" fill="#b84020">-0.288</text>
+<text x="905" y="245" text-anchor="start" font-size="16" font-weight="400" fill="#526976">跨题来源</text>
+<text x="1085" y="213" text-anchor="start" font-size="31" font-weight="650" fill="#b84020">-0.365</text>
+<text x="1085" y="245" text-anchor="start" font-size="16" font-weight="400" fill="#526976">合计</text>
+<line x1="732" y1="277" x2="1236" y2="277" stroke-width="1" stroke="#d2d9db"/>
+<text x="732" y="318" text-anchor="start" font-size="20" font-weight="600" fill="#172c3c">同一批路径，512 次重新分配</text>
+<text x="732" y="350" text-anchor="start" font-size="16" font-weight="400" fill="#526976">线段为 2.5% 至 97.5% 分位，圆点为原读数。</text>
+<line x1="828" y1="380" x2="828" y2="637" stroke-width="1.5" stroke="#d5dddc"/>
+<text x="828" y="663" text-anchor="middle" font-size="16" font-weight="400" fill="#526976">-2</text>
+<line x1="929" y1="380" x2="929" y2="637" stroke-width="1.5" stroke="#d5dddc"/>
+<text x="929" y="663" text-anchor="middle" font-size="16" font-weight="400" fill="#526976">-1</text>
+<line x1="1030" y1="380" x2="1030" y2="637" stroke-width="1.5" stroke="#879298"/>
+<text x="1030" y="663" text-anchor="middle" font-size="16" font-weight="400" fill="#526976">0</text>
+<line x1="1131" y1="380" x2="1131" y2="637" stroke-width="1.5" stroke="#d5dddc"/>
+<text x="1131" y="663" text-anchor="middle" font-size="16" font-weight="400" fill="#526976">1</text>
+<text x="733" y="412" text-anchor="start" font-size="16" font-weight="600" fill="#172c3c">16 维</text>
+<line x1="927.2526539183486" y1="407" x2="1143.4236876299776" y2="407" stroke-width="8" stroke="#b7c6ce"/>
+<line x1="1037.6836833914913" y1="395" x2="1037.6836833914913" y2="419" stroke-width="3" stroke="#22384b"/>
+<circle r="8" cx="1020.1847250828678" cy="407" fill="#b84020" stroke="white" stroke-width="2"><title>原值 -0.0972，中位数 +0.0761，分位 [-1.0173, +1.1230]</title></circle>
+<text x="733" y="479" text-anchor="start" font-size="16" font-weight="600" fill="#172c3c">32 维</text>
+<line x1="938.1873048811972" y1="474" x2="1156.02555993192" y2="474" stroke-width="8" stroke="#b7c6ce"/>
+<line x1="1055.4967735641621" y1="462" x2="1055.4967735641621" y2="486" stroke-width="3" stroke="#22384b"/>
+<circle r="8" cx="1009.4567078376095" cy="474" fill="#b84020" stroke="white" stroke-width="2"><title>原值 -0.2034，中位数 +0.2524，分位 [-0.9090, +1.2478]</title></circle>
+<text x="733" y="546" text-anchor="start" font-size="16" font-weight="600" fill="#172c3c">64 维</text>
+<line x1="820.4694352728842" y1="541" x2="1132.0648220187754" y2="541" stroke-width="8" stroke="#b7c6ce"/>
+<line x1="1007.2766815059432" y1="529" x2="1007.2766815059432" y2="553" stroke-width="3" stroke="#22384b"/>
+<circle r="8" cx="949.8086105559704" cy="541" fill="#b84020" stroke="white" stroke-width="2"><title>原值 -0.7940，中位数 -0.2250，分位 [-2.0746, +1.0105]</title></circle>
+<text x="733" y="613" text-anchor="start" font-size="16" font-weight="600" fill="#172c3c">等权</text>
+<line x1="922.8614821781796" y1="608" x2="1123.437170986514" y2="608" stroke-width="8" stroke="#b7c6ce"/>
+<line x1="1031.572161161291" y1="596" x2="1031.572161161291" y2="620" stroke-width="3" stroke="#22384b"/>
+<circle r="8" cx="993.1500144921492" cy="608" fill="#b84020" stroke="white" stroke-width="2"><title>原值 -0.3649，中位数 +0.0156，分位 [-1.0608, +0.9251]</title></circle>
+<text x="732" y="705" text-anchor="start" font-size="18" font-weight="600" fill="#172c3c">等权读数为正 262 次，为负 250 次。</text>
+<text x="732" y="741" text-anchor="start" font-size="16" font-weight="400" fill="#526976">短竖线为中位数。交换共用 768 条路径。</text>
+<text x="732" y="773" text-anchor="start" font-size="16" font-weight="400" fill="#526976">事后探索 · 局部导数 · 未更新模型</text>
+</g></svg></section>
+<section id="s3"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 816" width="1280" height="816" role="img">
+<title>V1 · D1 · 题间分解与 512 次交换</title>
+<rect width="1280" height="816" rx="18" fill="#fbfaf6"/>
+<g font-family="Segoe UI,Microsoft YaHei,Noto Sans CJK SC,sans-serif" fill="#172c3c">
+<text x="40" y="44" text-anchor="start" font-size="16" font-weight="600" fill="#526976">VPR   /   S3     +     E002  TRANSFER01</text>
+<text x="1236" y="44" text-anchor="end" font-size="18" font-weight="600" fill="#526976">V1     ·     D1     ·     G32</text>
+<text x="40" y="92" text-anchor="start" font-size="31" font-weight="700" fill="#172c3c">哪些题的拟合信号影响了另一批的同题成本？</text>
+<line x1="40" y1="117" x2="1236" y2="117" stroke-width="1" stroke="#d2d9db"/>
+<text x="40" y="154" text-anchor="start" font-size="19" font-weight="600" fill="#172c3c">A 批来源 ↓      B 批评价对象 →</text>
+<text x="644" y="155" text-anchor="middle" font-size="15" font-weight="400" fill="#526976">行和</text>
+<text x="103" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X00</text>
+<text x="39" y="220" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X00</text>
+<text x="644" y="220" text-anchor="middle" font-size="15" font-weight="650" fill="#00746b">+0.136</text>
+<g><title>A X00 → B X00   -0.000929</title><rect x="83" y="194" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.0665" stroke="#344754" stroke-width="1.6"/>
+</g>
+<g><title>A X00 → B X01   +0.008181</title><rect x="126" y="194" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1974" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X00 → B X02   +0.013526</title><rect x="169" y="194" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2538" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X00 → B X03   -0.027440</title><rect x="212" y="194" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.3615" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X00 → B X04   +0.005183</title><rect x="255" y="194" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1571" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X00 → B X05   +0.030412</title><rect x="298" y="194" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3805" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X00 → B X06   +0.006716</title><rect x="341" y="194" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1788" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X00 → B X07   +0.007107</title><rect x="384" y="194" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1840" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X00 → B X08   -0.002352</title><rect x="427" y="194" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.1058" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X00 → B X09   +0.000000 （支持不足）</title><rect x="470" y="194" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="214" x2="495" y2="214" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X00 → B X10   +0.095867</title><rect x="513" y="194" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.6757" stroke="none" stroke-width="1.6"/>
+<text x="533" y="219" text-anchor="middle" font-size="14" font-weight="600" fill="white">.10</text>
+</g>
+<g><title>A X00 → B X11   +0.000000 （支持不足）</title><rect x="556" y="194" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="214" x2="581" y2="214" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="146" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X01</text>
+<text x="39" y="263" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X01</text>
+<text x="644" y="263" text-anchor="middle" font-size="15" font-weight="650" fill="#00746b">+0.101</text>
+<g><title>A X01 → B X00   +0.010664</title><rect x="83" y="237" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2253" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X01   +0.024681</title><rect x="126" y="237" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3428" stroke="#344754" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X02   +0.007939</title><rect x="169" y="237" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1944" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X03   -0.000002</title><rect x="212" y="237" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.0032" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X04   -0.007739</title><rect x="255" y="237" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.1920" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X05   +0.001530</title><rect x="298" y="237" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.0853" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X06   +0.002178</title><rect x="341" y="237" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1019" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X07   +0.002073</title><rect x="384" y="237" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.0994" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X08   +0.025460</title><rect x="427" y="237" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3482" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X09   +0.000000 （支持不足）</title><rect x="470" y="237" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="257" x2="495" y2="257" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X01 → B X10   +0.034305</title><rect x="513" y="237" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.4042" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X01 → B X11   +0.000000 （支持不足）</title><rect x="556" y="237" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="257" x2="581" y2="257" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="189" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X02</text>
+<text x="39" y="306" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X02</text>
+<text x="644" y="306" text-anchor="middle" font-size="15" font-weight="650" fill="#b84020">-0.002</text>
+<g><title>A X02 → B X00   +0.001256</title><rect x="83" y="280" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.0773" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X02 → B X01   +0.010683</title><rect x="126" y="280" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2255" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X02 → B X02   +0.009147</title><rect x="169" y="280" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2087" stroke="#344754" stroke-width="1.6"/>
+</g>
+<g><title>A X02 → B X03   +0.021248</title><rect x="212" y="280" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3181" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X02 → B X04   +0.006531</title><rect x="255" y="280" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1763" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X02 → B X05   -0.001302</title><rect x="298" y="280" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.0787" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X02 → B X06   -0.000062</title><rect x="341" y="280" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.0172" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X02 → B X07   +0.000669</title><rect x="384" y="280" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.0564" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X02 → B X08   -0.000737</title><rect x="427" y="280" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.0593" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X02 → B X09   +0.000000 （支持不足）</title><rect x="470" y="280" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="300" x2="495" y2="300" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X02 → B X10   -0.049687</title><rect x="513" y="280" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.4864" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X02 → B X11   +0.000000 （支持不足）</title><rect x="556" y="280" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="300" x2="581" y2="300" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="232" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X03</text>
+<text x="39" y="349" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X03</text>
+<text x="644" y="349" text-anchor="middle" font-size="15" font-weight="650" fill="#b84020">-0.046</text>
+<g><title>A X03 → B X00   +0.003637</title><rect x="83" y="323" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1316" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X03 → B X01   -0.010385</title><rect x="126" y="323" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.2224" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X03 → B X02   -0.044388</title><rect x="169" y="323" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.4598" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X03 → B X03   +0.043326</title><rect x="212" y="323" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.4542" stroke="#344754" stroke-width="1.6"/>
+</g>
+<g><title>A X03 → B X04   -0.040073</title><rect x="255" y="323" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.4368" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X03 → B X05   +0.006248</title><rect x="298" y="323" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1725" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X03 → B X06   -0.011077</title><rect x="341" y="323" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.2297" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X03 → B X07   +0.007256</title><rect x="384" y="323" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1859" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X03 → B X08   +0.056028</title><rect x="427" y="323" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.5165" stroke="none" stroke-width="1.6"/>
+<text x="447" y="348" text-anchor="middle" font-size="14" font-weight="600" fill="#172c3c">.06</text>
+</g>
+<g><title>A X03 → B X09   +0.000000 （支持不足）</title><rect x="470" y="323" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="343" x2="495" y2="343" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X03 → B X10   -0.056851</title><rect x="513" y="323" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.5203" stroke="none" stroke-width="1.6"/>
+<text x="533" y="348" text-anchor="middle" font-size="14" font-weight="600" fill="#172c3c">-.06</text>
+</g>
+<g><title>A X03 → B X11   +0.000000 （支持不足）</title><rect x="556" y="323" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="343" x2="581" y2="343" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="275" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X04</text>
+<text x="39" y="392" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X04</text>
+<text x="644" y="392" text-anchor="middle" font-size="15" font-weight="650" fill="#b84020">-0.030</text>
+<g><title>A X04 → B X00   +0.006135</title><rect x="83" y="366" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1709" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X04 → B X01   -0.002300</title><rect x="126" y="366" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.1046" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X04 → B X02   +0.004598</title><rect x="169" y="366" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1480" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X04 → B X03   -0.021920</title><rect x="212" y="366" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.3231" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X04 → B X04   +0.001199</title><rect x="255" y="366" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.0756" stroke="#344754" stroke-width="1.6"/>
+</g>
+<g><title>A X04 → B X05   -0.001838</title><rect x="298" y="366" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.0935" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X04 → B X06   +0.025087</title><rect x="341" y="366" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3456" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X04 → B X07   +0.007240</title><rect x="384" y="366" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1857" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X04 → B X08   +0.000119</title><rect x="427" y="366" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.0238" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X04 → B X09   +0.000000 （支持不足）</title><rect x="470" y="366" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="386" x2="495" y2="386" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X04 → B X10   -0.048433</title><rect x="513" y="366" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.4802" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X04 → B X11   +0.000000 （支持不足）</title><rect x="556" y="366" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="386" x2="581" y2="386" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="318" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X05</text>
+<text x="39" y="435" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X05</text>
+<text x="644" y="435" text-anchor="middle" font-size="15" font-weight="650" fill="#00746b">+0.122</text>
+<g><title>A X05 → B X00   +0.012389</title><rect x="83" y="409" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2429" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X01   +0.019479</title><rect x="126" y="409" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3046" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X02   +0.002350</title><rect x="169" y="409" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1058" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X03   +0.000823</title><rect x="212" y="409" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.0626" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X04   +0.012680</title><rect x="255" y="409" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2457" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X05   +0.023509</title><rect x="298" y="409" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3346" stroke="#344754" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X06   -0.011149</title><rect x="341" y="409" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.2304" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X07   +0.002506</title><rect x="384" y="409" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1092" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X08   +0.033565</title><rect x="427" y="409" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3998" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X09   +0.000000 （支持不足）</title><rect x="470" y="409" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="429" x2="495" y2="429" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X05 → B X10   +0.025905</title><rect x="513" y="409" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3512" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X05 → B X11   +0.000000 （支持不足）</title><rect x="556" y="409" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="429" x2="581" y2="429" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="361" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X06</text>
+<text x="39" y="478" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X06</text>
+<text x="644" y="478" text-anchor="middle" font-size="15" font-weight="650" fill="#b84020">-0.022</text>
+<g><title>A X06 → B X00   +0.003731</title><rect x="83" y="452" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1333" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X01   -0.006021</title><rect x="126" y="452" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.1693" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X02   -0.002064</title><rect x="169" y="452" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.0991" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X03   +0.007358</title><rect x="212" y="452" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1872" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X04   -0.000447</title><rect x="255" y="452" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.0461" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X05   +0.008151</title><rect x="298" y="452" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1970" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X06   -0.021022</title><rect x="341" y="452" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.3164" stroke="#344754" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X07   +0.003905</title><rect x="384" y="452" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1364" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X08   +0.000583</title><rect x="427" y="452" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.0527" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X09   +0.000000 （支持不足）</title><rect x="470" y="452" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="472" x2="495" y2="472" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X06 → B X10   -0.016444</title><rect x="513" y="452" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.2798" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X06 → B X11   +0.000000 （支持不足）</title><rect x="556" y="452" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="472" x2="581" y2="472" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="404" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X07</text>
+<text x="39" y="521" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X07</text>
+<text x="644" y="521" text-anchor="middle" font-size="15" font-weight="650" fill="#b84020">-0.074</text>
+<g><title>A X07 → B X00   +0.005978</title><rect x="83" y="495" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1687" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X07 → B X01   +0.004618</title><rect x="126" y="495" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1483" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X07 → B X02   -0.016486</title><rect x="169" y="495" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.2802" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X07 → B X03   -0.031462</title><rect x="212" y="495" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.3871" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X07 → B X04   -0.022547</title><rect x="255" y="495" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.3277" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X07 → B X05   +0.008547</title><rect x="298" y="495" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2017" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X07 → B X06   +0.023637</title><rect x="341" y="495" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3355" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X07 → B X07   +0.027784</title><rect x="384" y="495" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3637" stroke="#344754" stroke-width="1.6"/>
+</g>
+<g><title>A X07 → B X08   +0.003137</title><rect x="427" y="495" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1222" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X07 → B X09   +0.000000 （支持不足）</title><rect x="470" y="495" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="515" x2="495" y2="515" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X07 → B X10   -0.077057</title><rect x="513" y="495" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.6058" stroke="none" stroke-width="1.6"/>
+<text x="533" y="520" text-anchor="middle" font-size="14" font-weight="600" fill="#172c3c">-.08</text>
+</g>
+<g><title>A X07 → B X11   +0.000000 （支持不足）</title><rect x="556" y="495" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="515" x2="581" y2="515" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="447" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X08</text>
+<text x="39" y="564" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X08</text>
+<text x="644" y="564" text-anchor="middle" font-size="15" font-weight="650" fill="#00746b">+0.170</text>
+<g><title>A X08 → B X00   +0.003605</title><rect x="83" y="538" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1310" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X08 → B X01   +0.000312</title><rect x="126" y="538" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.0385" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X08 → B X02   +0.015642</title><rect x="169" y="538" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2729" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X08 → B X03   -0.017871</title><rect x="212" y="538" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.2917" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X08 → B X04   +0.004480</title><rect x="255" y="538" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.1461" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X08 → B X05   +0.030997</title><rect x="298" y="538" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.3842" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X08 → B X06   +0.008681</title><rect x="341" y="538" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.2033" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X08 → B X07   -0.002139</title><rect x="384" y="538" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.1009" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X08 → B X08   -0.019026</title><rect x="427" y="538" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.3010" stroke="#344754" stroke-width="1.6"/>
+</g>
+<g><title>A X08 → B X09   +0.000000 （支持不足）</title><rect x="470" y="538" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="558" x2="495" y2="558" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X08 → B X10   +0.144897</title><rect x="513" y="538" width="40" height="40" rx="3" fill="#00746b" fill-opacity="0.8307" stroke="none" stroke-width="1.6"/>
+<text x="533" y="563" text-anchor="middle" font-size="14" font-weight="600" fill="white">.14</text>
+</g>
+<g><title>A X08 → B X11   +0.000000 （支持不足）</title><rect x="556" y="538" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="558" x2="581" y2="558" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="490" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X09</text>
+<text x="39" y="607" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X09</text>
+<text x="644" y="607" text-anchor="middle" font-size="15" font-weight="650" fill="#00746b">+0.000</text>
+<g><title>A X09 → B X00   +0.000000 （支持不足）</title><rect x="83" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="98" y1="601" x2="108" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X01   +0.000000 （支持不足）</title><rect x="126" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="141" y1="601" x2="151" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X02   +0.000000 （支持不足）</title><rect x="169" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="184" y1="601" x2="194" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X03   +0.000000 （支持不足）</title><rect x="212" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="227" y1="601" x2="237" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X04   +0.000000 （支持不足）</title><rect x="255" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="270" y1="601" x2="280" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X05   +0.000000 （支持不足）</title><rect x="298" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="313" y1="601" x2="323" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X06   +0.000000 （支持不足）</title><rect x="341" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="356" y1="601" x2="366" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X07   +0.000000 （支持不足）</title><rect x="384" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="399" y1="601" x2="409" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X08   +0.000000 （支持不足）</title><rect x="427" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="442" y1="601" x2="452" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X09   +0.000000 （支持不足）</title><rect x="470" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="#344754" stroke-width="1.6"/>
+<line x1="485" y1="601" x2="495" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X10   +0.000000 （支持不足）</title><rect x="513" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="528" y1="601" x2="538" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X09 → B X11   +0.000000 （支持不足）</title><rect x="556" y="581" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="601" x2="581" y2="601" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="533" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X10</text>
+<text x="39" y="650" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X10</text>
+<text x="644" y="650" text-anchor="middle" font-size="15" font-weight="650" fill="#b84020">-0.648</text>
+<g><title>A X10 → B X00   -0.108334</title><rect x="83" y="624" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.7182" stroke="none" stroke-width="1.6"/>
+<text x="103" y="649" text-anchor="middle" font-size="14" font-weight="600" fill="white">-.11</text>
+</g>
+<g><title>A X10 → B X01   -0.100966</title><rect x="126" y="624" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.6934" stroke="none" stroke-width="1.6"/>
+<text x="146" y="649" text-anchor="middle" font-size="14" font-weight="600" fill="white">-.10</text>
+</g>
+<g><title>A X10 → B X02   -0.003931</title><rect x="169" y="624" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.1368" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X10 → B X03   -0.038784</title><rect x="212" y="624" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.4298" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X10 → B X04   -0.038775</title><rect x="255" y="624" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.4297" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X10 → B X05   -0.045060</title><rect x="298" y="624" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.4632" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X10 → B X06   -0.038948</title><rect x="341" y="624" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.4307" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X10 → B X07   -0.034174</title><rect x="384" y="624" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.4034" stroke="none" stroke-width="1.6"/>
+</g>
+<g><title>A X10 → B X08   -0.140279</title><rect x="427" y="624" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.8173" stroke="none" stroke-width="1.6"/>
+<text x="447" y="649" text-anchor="middle" font-size="14" font-weight="600" fill="white">-.14</text>
+</g>
+<g><title>A X10 → B X09   +0.000000 （支持不足）</title><rect x="470" y="624" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="644" x2="495" y2="644" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X10 → B X10   -0.099115</title><rect x="513" y="624" width="40" height="40" rx="3" fill="#b84020" fill-opacity="0.6870" stroke="#344754" stroke-width="1.6"/>
+<text x="533" y="649" text-anchor="middle" font-size="14" font-weight="600" fill="white">-.10</text>
+</g>
+<g><title>A X10 → B X11   +0.000000 （支持不足）</title><rect x="556" y="624" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="571" y1="644" x2="581" y2="644" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="576" y="188" text-anchor="middle" font-size="14" font-weight="400" fill="#526976">X11</text>
+<text x="39" y="693" text-anchor="start" font-size="15" font-weight="400" fill="#526976">X11</text>
+<text x="644" y="693" text-anchor="middle" font-size="15" font-weight="650" fill="#00746b">+0.000</text>
+<g><title>A X11 → B X00   +0.000000 （支持不足）</title><rect x="83" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="98" y1="687" x2="108" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X01   +0.000000 （支持不足）</title><rect x="126" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="141" y1="687" x2="151" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X02   +0.000000 （支持不足）</title><rect x="169" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="184" y1="687" x2="194" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X03   +0.000000 （支持不足）</title><rect x="212" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="227" y1="687" x2="237" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X04   +0.000000 （支持不足）</title><rect x="255" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="270" y1="687" x2="280" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X05   +0.000000 （支持不足）</title><rect x="298" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="313" y1="687" x2="323" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X06   +0.000000 （支持不足）</title><rect x="341" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="356" y1="687" x2="366" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X07   +0.000000 （支持不足）</title><rect x="384" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="399" y1="687" x2="409" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X08   +0.000000 （支持不足）</title><rect x="427" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="442" y1="687" x2="452" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X09   +0.000000 （支持不足）</title><rect x="470" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="485" y1="687" x2="495" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X10   +0.000000 （支持不足）</title><rect x="513" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="none" stroke-width="1.6"/>
+<line x1="528" y1="687" x2="538" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<g><title>A X11 → B X11   +0.000000 （支持不足）</title><rect x="556" y="667" width="40" height="40" rx="3" fill="#e6e8e6" fill-opacity="1.0000" stroke="#344754" stroke-width="1.6"/>
+<line x1="571" y1="687" x2="581" y2="687" stroke-width="1.4" stroke="#889698"/>
+</g>
+<text x="40" y="735" text-anchor="start" font-size="16" font-weight="400" fill="#526976">16 / 32 / 64 维等权平均，行和保留原有缩放。</text>
+<text x="40" y="772" text-anchor="start" font-size="16" font-weight="600" fill="#b84020">■ 负贡献</text>
+<text x="154" y="772" text-anchor="start" font-size="16" font-weight="600" fill="#00746b">■ 正贡献</text>
+<text x="272" y="772" text-anchor="start" font-size="16" font-weight="400" fill="#172c3c">□ 同一题</text>
+<text x="390" y="772" text-anchor="start" font-size="16" font-weight="400" fill="#526976">─ 成功不足两条</text>
+<line x1="698" y1="141" x2="698" y2="779" stroke-width="1" stroke="#d2d9db"/>
+<text x="732" y="155" text-anchor="start" font-size="20" font-weight="600" fill="#172c3c">原分批的同题成本下降率</text>
+<text x="732" y="213" text-anchor="start" font-size="31" font-weight="650" fill="#b84020">-0.010</text>
+<text x="732" y="245" text-anchor="start" font-size="16" font-weight="400" fill="#526976">同题来源</text>
+<text x="905" y="213" text-anchor="start" font-size="31" font-weight="650" fill="#b84020">-0.284</text>
+<text x="905" y="245" text-anchor="start" font-size="16" font-weight="400" fill="#526976">跨题来源</text>
+<text x="1085" y="213" text-anchor="start" font-size="31" font-weight="650" fill="#b84020">-0.294</text>
+<text x="1085" y="245" text-anchor="start" font-size="16" font-weight="400" fill="#526976">合计</text>
+<line x1="732" y1="277" x2="1236" y2="277" stroke-width="1" stroke="#d2d9db"/>
+<text x="732" y="318" text-anchor="start" font-size="20" font-weight="600" fill="#172c3c">同一批路径，512 次重新分配</text>
+<text x="732" y="350" text-anchor="start" font-size="16" font-weight="400" fill="#526976">线段为 2.5% 至 97.5% 分位，圆点为原读数。</text>
+<line x1="828" y1="380" x2="828" y2="637" stroke-width="1.5" stroke="#d5dddc"/>
+<text x="828" y="663" text-anchor="middle" font-size="16" font-weight="400" fill="#526976">-2</text>
+<line x1="929" y1="380" x2="929" y2="637" stroke-width="1.5" stroke="#d5dddc"/>
+<text x="929" y="663" text-anchor="middle" font-size="16" font-weight="400" fill="#526976">-1</text>
+<line x1="1030" y1="380" x2="1030" y2="637" stroke-width="1.5" stroke="#879298"/>
+<text x="1030" y="663" text-anchor="middle" font-size="16" font-weight="400" fill="#526976">0</text>
+<line x1="1131" y1="380" x2="1131" y2="637" stroke-width="1.5" stroke="#d5dddc"/>
+<text x="1131" y="663" text-anchor="middle" font-size="16" font-weight="400" fill="#526976">1</text>
+<text x="733" y="412" text-anchor="start" font-size="16" font-weight="600" fill="#172c3c">16 维</text>
+<line x1="936.9718501825347" y1="407" x2="1132.6213598508598" y2="407" stroke-width="8" stroke="#b7c6ce"/>
+<line x1="1033.408180113783" y1="395" x2="1033.408180113783" y2="419" stroke-width="3" stroke="#22384b"/>
+<circle r="8" cx="1041.0839918068036" cy="407" fill="#00746b" stroke="white" stroke-width="2"><title>原值 +0.1097，中位数 +0.0337，分位 [-0.9211, +1.0161]</title></circle>
+<text x="733" y="479" text-anchor="start" font-size="16" font-weight="600" fill="#172c3c">32 维</text>
+<line x1="937.8033585767919" y1="474" x2="1148.7695403226699" y2="474" stroke-width="8" stroke="#b7c6ce"/>
+<line x1="1049.137047450487" y1="462" x2="1049.137047450487" y2="486" stroke-width="3" stroke="#22384b"/>
+<circle r="8" cx="1007.9002017177667" cy="474" fill="#b84020" stroke="white" stroke-width="2"><title>原值 -0.2188，中位数 +0.1895，分位 [-0.9128, +1.1759]</title></circle>
+<text x="733" y="546" text-anchor="start" font-size="16" font-weight="600" fill="#172c3c">64 维</text>
+<line x1="830.6741925448549" y1="541" x2="1126.7087830261958" y2="541" stroke-width="8" stroke="#b7c6ce"/>
+<line x1="1014.1668992867241" y1="529" x2="1014.1668992867241" y2="553" stroke-width="3" stroke="#22384b"/>
+<circle r="8" cx="951.89107008561" cy="541" fill="#b84020" stroke="white" stroke-width="2"><title>原值 -0.7734，中位数 -0.1568，分位 [-1.9735, +0.9575]</title></circle>
+<text x="733" y="613" text-anchor="start" font-size="16" font-weight="600" fill="#172c3c">等权</text>
+<line x1="925.1229849246482" y1="608" x2="1120.3823377255424" y2="608" stroke-width="8" stroke="#b7c6ce"/>
+<line x1="1028.26134019764" y1="596" x2="1028.26134019764" y2="620" stroke-width="3" stroke="#22384b"/>
+<circle r="8" cx="1000.2917545367268" cy="608" fill="#b84020" stroke="white" stroke-width="2"><title>原值 -0.2941，中位数 -0.0172，分位 [-1.0384, +0.8949]</title></circle>
+<text x="732" y="705" text-anchor="start" font-size="18" font-weight="600" fill="#172c3c">等权读数为正 250 次，为负 262 次。</text>
+<text x="732" y="741" text-anchor="start" font-size="16" font-weight="400" fill="#526976">短竖线为中位数。交换共用 768 条路径。</text>
+<text x="732" y="773" text-anchor="start" font-size="16" font-weight="400" fill="#526976">事后探索 · 局部导数 · 未更新模型</text>
+</g></svg></section>
+<p>选择标签与方向，悬停查看矩阵单元或原分批读数。色深按贡献绝对值的平方根变化，四张图使用相同标尺。灰格在聚合时按经验零贡献处理。换分范围只描述固定数据池的敏感性。</p></body></html>
