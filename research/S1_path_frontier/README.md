@@ -1,5 +1,9 @@
 # S1 · 理想推理路径及压缩前沿
 
+RQ01 E001 已完成。运行 `e001-g128-001` 的 [23,040 条续写与科学结果](https://github.com/c15726592829-cdog/VPR/blob/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001/SCIENTIFIC_RESULTS.md)及[批准协议](https://github.com/c15726592829-cdog/VPR/blob/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001/APPROVED_PROTOCOL.md)是本阶段正式入口。结果限定在自动验证的路径分布。参数空间研究见 [S3](../S3_parameter_realizability/README.md)。
+
+## 准备阶段历史记录
+
 当前课题 VPR-RQ01 研究正确性约束下的推理可压缩性。S1-T01 独立理论复核、E001 协议草案、实现及 CPU 核验已提交待验收。正式模型实验为 0。
 
 | 记录 | 内容 |

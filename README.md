@@ -10,6 +10,28 @@ VPR 是研究大语言模型推理效率的长期科研项目。项目结合变�
 
 CFVO（Correctness-First Variational Optimization）是 VPR 当前的候选算法。现有工作已建立基础数学模型并完成理想路径空间中的主要推导。已有结论依赖各自的假设，实际模型的可实现性、有限采样与离散更新仍需要分别验证。
 
+## 当前研究进度
+
+截至 2026-12-14，研究推进到 **S3 参数空间变分可实现性（Variational Parameter Realizability）**。核心问题是，理想路径分布中的压缩收益有多少能通过共享模型参数实现，能否在独立样本中维持正确性。
+
+| 阶段 | 可复核的结论 | 原始证据 |
+| --- | --- | --- |
+| S1 路径空间 | RQ01 E001 已完成 23,040 条续写，得到自动判定下的经验压缩前沿 | [E001 探索性结果](https://github.com/c15726592829-cdog/VPR/blob/cca4b3d4490db06f652747087695192dc728d8bb/validation/RQ01_E001/SCIENTIFIC_RESULTS.md) |
+| S2 有限采样 | 置信集证书的理论研究完成，两项实用性门槛未达到 | [S2 收尾判断](https://github.com/c15726592829-cdog/VPR/blob/b1286b19e7866984bae87520311a77d6e1fda40e/validation/RQ02_T003/S2_FINAL_SUMMARY.md) |
+| S3 真实模型几何 | 768 条固定参考路径完成采样、回放和 Score 测量。四项主检验区间均跨零，H3.1–H3.3 无定论 | [G32 正式结果](https://github.com/c15726592829-cdog/VPR/blob/930c2aba2fa638ab4b2daf4b25e5fb5892a029c0/validation/RQ03_S3_GEOMETRY_E001_EXEC01/geometry-e001-g32-001/final/SCIENTIFIC_RESULTS.md) |
+| S3 校准与复核 | CPU 事后诊断已完成，真人双审 0/65。当前不能从自动判定推断真实正确率 | [CALDIAG01 科研决策](https://github.com/c15726592829-cdog/VPR/blob/b1286b19e7866984bae87520311a77d6e1fda40e/validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/SCIENTIFIC_DECISION_REPORT.md) |
+
+### 从已有数据检查 S3
+
+在包含上述提交历史的本分支根目录，用 Python 3.10+ 运行。第一条只依赖标准库和 Git，第二条另需 NumPy。均无需模型或服务器权限。
+
+```bash
+python -B scripts/verify_s3.py --check-current
+python -B -m scripts.recheck_s3_costs
+```
+
+[复核报告与命令](validation/RQ03_S3_G32_REVIEW/README.md)区分同题成本变化和成功样本构成变化，并列出已核验的文件、统计口径和局限。所有新增分解均为事后探索。未执行实际参数更新，尚不能确认训练收益。
+
 ## 研究入口
 
 | 文档 | 用途 |
@@ -22,4 +44,4 @@ CFVO（Correctness-First Variational Optimization）是 VPR 当前的候选算�
 | [experiments/](experiments/README.md) | 实验编号、协议冻结、运行与复现记录 |
 | [papers/](papers/README.md) | 独立科学贡献与正式论文计划的审查条件 |
 
-VPR 的正式实验编号从 `E001` 开始。历史 EL-GRPO 资料归入 [archive/](archive/README.md)。当前 [VPR-RQ01](research/S1_path_frontier/README.md) 正在进行 S1 的实验准备验收，E001 协议待冻结。
+历史 EL-GRPO 资料归入 [archive/](archive/README.md)。引用实验时请给出阶段、Run ID 和归档提交。S1 的 `e001-g128-001` 与 S3 的 `geometry-e001-g32-001` 使用不同的参考概率模型，不能合并为同一批样本。

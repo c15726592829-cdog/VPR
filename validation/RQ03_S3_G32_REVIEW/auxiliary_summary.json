@@ -1,0 +1,64 @@
+{
+  "scope": "PRIOR_AUXILIARY_AGGREGATES_ONLY",
+  "source_commit": "b1286b19e7866984bae87520311a77d6e1fda40e",
+  "method": "literally parsed scalar compared with benchmark value",
+  "human": "PENDING",
+  "verdict_rows_written": 0,
+  "selected": 65,
+  "strata": 18,
+  "automatic_groups": {
+    "00": {
+      "n": 28,
+      "comparison_equal_value": 0,
+      "comparison_different_value": 14,
+      "comparison_no_literal": 14,
+      "comparison_outside_grammar": 0,
+      "missing_empty_candidates_with_tail": 1,
+      "unparseable_null_and_equal_candidate": 0
+    },
+    "01": {
+      "n": 0,
+      "comparison_equal_value": 0,
+      "comparison_different_value": 0,
+      "comparison_no_literal": 0,
+      "comparison_outside_grammar": 0,
+      "missing_empty_candidates_with_tail": 0,
+      "unparseable_null_and_equal_candidate": 0
+    },
+    "10": {
+      "n": 18,
+      "comparison_equal_value": 18,
+      "comparison_different_value": 0,
+      "comparison_no_literal": 0,
+      "comparison_outside_grammar": 0,
+      "missing_empty_candidates_with_tail": 15,
+      "unparseable_null_and_equal_candidate": 3
+    },
+    "11": {
+      "n": 19,
+      "comparison_equal_value": 18,
+      "comparison_different_value": 0,
+      "comparison_no_literal": 0,
+      "comparison_outside_grammar": 1,
+      "missing_empty_candidates_with_tail": 0,
+      "unparseable_null_and_equal_candidate": 0
+    }
+  },
+  "readback": {
+    "no_literal": 14,
+    "different_value": 14,
+    "equal_value": 36,
+    "matching_in_disagreement": 18,
+    "outside_grammar": 1
+  },
+  "without_comma_support": {
+    "no_literal": 14,
+    "different_value": 13,
+    "outside_grammar": 2,
+    "equal_value": 36
+  },
+  "aggregate_receipts_sha256": {
+    "server_checks.json": "146926fc84503499c7a1c8b02b8bc0ecce24253909451a0e9bfda36e649ab75d",
+    "readback.json": "d9d63118707cbaddde8e099dba89317917de8f0814ce6874f3e7a445c1ab41b4"
+  }
+}

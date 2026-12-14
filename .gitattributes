@@ -59,3 +59,13 @@
 /tests/test_s3_geometry_e001.py text eol=lf
 /tests/test_s3_geometry_e001_exec01.py text eol=lf
 /validation/RQ03_S3_GEOMETRY_E001_EXEC01/** text eol=lf
+
+# Keep snapshots and new CPU-only review evidence portable on Windows.
+/validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/** text eol=lf
+/validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/*.gz -text
+/research/S3_parameter_realizability/GEOMETRY_E001_CALDIAG01/** text eol=lf
+/validation/RQ03_S3_G32_REVIEW/** text eol=lf
+/scripts/verify_s3.py text eol=lf
+/scripts/recheck_s3_costs.py text eol=lf
+/tests/test_s3_review.py text eol=lf
+/pytest.ini text eol=lf
