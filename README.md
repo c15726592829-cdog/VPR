@@ -20,6 +20,7 @@ CFVO（Correctness-First Variational Optimization）是 VPR 当前的候选算�
 | S2 有限采样 | 置信集证书的理论研究完成，两项实用性门槛未达到 | [S2 收尾判断](https://github.com/c15726592829-cdog/VPR/blob/b1286b19e7866984bae87520311a77d6e1fda40e/validation/RQ02_T003/S2_FINAL_SUMMARY.md) |
 | S3 真实模型几何 | 768 条固定参考路径完成采样、回放和 Score 测量。四项主检验区间均跨零，H3.1–H3.3 无定论 | [G32 正式结果](https://github.com/c15726592829-cdog/VPR/blob/930c2aba2fa638ab4b2daf4b25e5fb5892a029c0/validation/RQ03_S3_GEOMETRY_E001_EXEC01/geometry-e001-g32-001/final/SCIENTIFIC_RESULTS.md) |
 | S3 校准与复核 | CPU 事后诊断已完成，真人双审 0/65。当前不能从自动判定推断真实正确率 | [CALDIAG01 科研决策](https://github.com/c15726592829-cdog/VPR/blob/b1286b19e7866984bae87520311a77d6e1fda40e/validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/SCIENTIFIC_DECISION_REPORT.md) |
+| S3 同题压缩与成功构成 | E002 已执行，待审核。同题目标相对混合目标的 B 批读数提高 0.388，自身仍为 −0.424。四项主要区间均跨零 | [E002 事后探索](validation/RQ03_S3_GEOMETRY_E002/REPORT.md) |
 
 ### 从已有数据检查 S3
 
