@@ -1,0 +1,208 @@
+{
+  "task": "VPR-S3-GEOMETRY-E002",
+  "run": "geometry-e002-001",
+  "status": "EXECUTED_PENDING_REVIEW",
+  "scope": "POST_HOC_EXPLORATORY",
+  "baseline": "ac4f221f01dcddfd19b1334c74a29103ededc443",
+  "protocol_commit": "945d34a875bc7c4bf00486384aaf05d2bc358787",
+  "execution_commit": "7ec5fffaac20fa7a04e115b4cd59e7939196644b",
+  "verification_commit": "a6920e8d6bd385566067239bc5a4d84a5395c0f7",
+  "numerical_archive_commit": "3d907e4e89adb72f7474baaaf297a6ced3041080",
+  "input_commit": "930c2aba2fa638ab4b2daf4b25e5fb5892a029c0",
+  "input_sha256": "d79e27565aaaeba1c1bcf30079703c3872c9d2e6b985590a753150bbe224ab6a",
+  "algorithm": "SHA-256 over Git blob contents, including compressed bytes. All changes from baseline except this index. Pin the PR archive commit separately.",
+  "count": 38,
+  "bytes": 18066207,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 3398,
+      "sha256": "ed972b22a6ed899963cb98559df8920d2b10dec821160d73728f6dbff04dde19"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 4062,
+      "sha256": "0b36617a88db1074eaccf8647759a7f458ee996fa56bd720a2389219d4ede039"
+    },
+    {
+      "path": "PROJECT_STATUS.md",
+      "bytes": 14828,
+      "sha256": "32df8c6a64cceab373b8f8823399a4c9a001c1a81694fc912d1ed5bab9112eff"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4101,
+      "sha256": "27a66523ecd8e9ea9a2418aa96d8b5d91fed26fd21095bca43eb054faabc5dc3"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E002/PROTOCOL.md",
+      "bytes": 6504,
+      "sha256": "2c0e631ed5c988c539d686e402e369951ec6aa1b06e6273b102f34b85ce6e7cb"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E002/THEORY.md",
+      "bytes": 4644,
+      "sha256": "2d299e2c065e761b1f46e22e39251dbf747d8d3f28a57ec0450206ce2d71f1ab"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E002/analysis.py",
+      "bytes": 9106,
+      "sha256": "d3271dcc93c26ab26f799e513421180b07b1d9f586b427187b60027b8e77c8d9"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E002/audit.py",
+      "bytes": 5417,
+      "sha256": "96419f2586b542ab3954aadb5613b54561016ce93112bc41ab248d42efca25b6"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E002/check_archive.py",
+      "bytes": 2491,
+      "sha256": "c7f80855319d9f19bac7e6e0d0e8d78ebb961450f128d402f7ac6e4a2a680287"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E002/design.json",
+      "bytes": 1623,
+      "sha256": "72814d65f339976f2db8685840c31c6a95399fd7512b54dbc913eb575acc710f"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E002/export_tables.py",
+      "bytes": 3736,
+      "sha256": "cbe3d95e6b7f28e78213c71b0bf092c572577eb00c84cc8ffc4e86b083c31347"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E002/geometry.py",
+      "bytes": 9037,
+      "sha256": "ffefdebc86e84ffb7bd4ce8424448ea115971472ac82161bb1834fcc0c2843b9"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E002/run.py",
+      "bytes": 5840,
+      "sha256": "28eaef7e078fe7a6e67d597c9c3a24cc14855b14f6cd2b9dd3aaea09d67d5f3e"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E002/verify_results.py",
+      "bytes": 7143,
+      "sha256": "3ee91dbd27709945eee52db013d1d181f6cb63704782c3952f1409d720678481"
+    },
+    {
+      "path": "research/S3_parameter_realizability/README.md",
+      "bytes": 5477,
+      "sha256": "578648b779579f3d45237ef4d38d59511523b2a4713d14cfdbde928714dcd106"
+    },
+    {
+      "path": "tests/test_s3_geometry_e002.py",
+      "bytes": 3578,
+      "sha256": "adb2962c1652316d9e8a73c718db7f8ce0e48b5ba92ad98234c3246f4492e3ff"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002/LIMITATIONS.md",
+      "bytes": 2349,
+      "sha256": "e63bb0d1273f9f5da79a426a0c90eb7c44ea99f1700d7829c4e315b407e26dff"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002/README.md",
+      "bytes": 2881,
+      "sha256": "87121709f7b383beee7a4ff8296549b27be83ab88de0431fefaa8a636166c46b"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002/REPORT.md",
+      "bytes": 8498,
+      "sha256": "69f93c694b7afa0d57835c50186679684f7e466fc25638a65f37e4f0efffab0d"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002/REPRODUCE.md",
+      "bytes": 5135,
+      "sha256": "52ad9174b70432be7ac06ad38fae3496c82a895d529de3e47d71605b4470c834"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002/bootstrap.csv.gz",
+      "bytes": 11815410,
+      "sha256": "fe5154ecf4837c2b0242b9a100dbb78cf7db8c890bc70ceb766c9893724efd74"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002/bootstrap_summary.json",
+      "bytes": 255779,
+      "sha256": "b353fd5eb55b64c76065d476dffbb86c4ed8135a04bd211d39f38549c38f7b28"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002/exact.json",
+      "bytes": 208,
+      "sha256": "24dded5468eddb00dc222f15fb6fc03f656d0c0afc377344b7a8f538c54da5bf"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002/execution_status.json",
+      "bytes": 397,
+      "sha256": "67408b5feeed1f58da62a97b4c0f2f301f7baf83494a404cf5a5045241c27493"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002/independent_verification.json",
+      "bytes": 505,
+      "sha256": "cb09f3648ab12f199a8206f4ce611beeede857c7b99db210b585f5f5401c73a5"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002/input_checks.json",
+      "bytes": 791,
+      "sha256": "3ce1ded2248efe94d6c514fde7604c8017c7b989f6c18f53a82f4ab8a38490fb"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002/math_check.log",
+      "bytes": 400,
+      "sha256": "cf74d37b4b487aed0f99dd634f717d2b7a9706e539cb007423810600db60b03a"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002/nested.csv.gz",
+      "bytes": 1893877,
+      "sha256": "cc9e4e7a2ec79091589d78cffbd47de03f9e5d7bf5cbed2602e8f7d83013194f"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002/nested_summary.json",
+      "bytes": 848218,
+      "sha256": "986be14d3a30199ae370b375a7e065faff5888896d23d00bf51ea0903bc5632d"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002/paired.csv.gz",
+      "bytes": 1220897,
+      "sha256": "3439cb7ce083b0f0fdff6dcce4f4d66d20ff6449b2d9021131b35eb83f964aea"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002/paired_intervals.csv",
+      "bytes": 6570,
+      "sha256": "d51b6b9c809b2e349088d803a7317c7fa76ca1304a29f4fe63e2010471ca5674"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002/point_summary.csv",
+      "bytes": 60353,
+      "sha256": "4506c3ac00b0b3fa8a7b60fcc92c839265e656cc9388a1b43556c169060e0bcc"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002/point_verification.json",
+      "bytes": 219,
+      "sha256": "70d3ed2c5d31424e373bcc0d74cffff2cc5de26ef997375ec076687a203b9c36"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002/points.json",
+      "bytes": 1488982,
+      "sha256": "2481a47e84e78b85058002a36f43ab2384a62efcba63f2a1463dc3f13f82480f"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002/prefix_summary.csv",
+      "bytes": 360877,
+      "sha256": "5fadc3d512a2ae4d778c7ddf0c62bd2c8185f8435bea2774d907d1b1253bf293"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002/provenance.json",
+      "bytes": 782,
+      "sha256": "d9f3ba0dbea265625c0a8c134867a6427b04f1b12ee2ce41b084b9074a7a1dd4"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002/pytest.log",
+      "bytes": 1380,
+      "sha256": "58942f79d145d49f3a37778f84d39f330757828252ba8ffdc60973a1004da401"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002/run.log",
+      "bytes": 714,
+      "sha256": "17a2367a21bcbd72398981812d999929099933c2d2fcd58eaeb9e330a28eabe3"
+    }
+  ]
+}

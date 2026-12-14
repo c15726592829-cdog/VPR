@@ -1,5 +1,11 @@
 # VPR 变更记录
 
+## 2026-12-14 · S3 E002 同题成本和成功构成
+
+- 在 [PR #29 基线](https://github.com/c15726592829-cdog/VPR/commit/ac4f221f01dcddfd19b1334c74a29103ededc443) 上单独冻结 [E002 分析](research/S3_parameter_realizability/GEOMETRY_E002/PROTOCOL.md)。保留 G32 原始资料与结论。
+- 归档精确例证、六方向投影、逐题明细、2,000 次配对重抽和嵌套子集。独立数值实现复算 82,944 个重抽与嵌套格。相关 CPU 测试 196 项通过，4 条警告。
+- [本轮报告](validation/RQ03_S3_GEOMETRY_E002/REPORT.md)保留全部跨零结果。未采样、训练或更新模型。真人双审和科学审核待完成。
+
 ## 2026-12-14 · S3 证据和复现入口
 
 - 在 README 和项目状态中分开记录 G32、CALDIAG01、后续科研交接与真人校准，并保留早期记录。

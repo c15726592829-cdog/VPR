@@ -1,0 +1,23 @@
+{
+  "run": "geometry-e002-001",
+  "execution_commit": "7ec5fffaac20fa7a04e115b4cd59e7939196644b",
+  "protocol_commit": "945d34a875bc7c4bf00486384aaf05d2bc358787",
+  "baseline": "ac4f221f01dcddfd19b1334c74a29103ededc443",
+  "input_sha256": "d79e27565aaaeba1c1bcf30079703c3872c9d2e6b985590a753150bbe224ab6a",
+  "protocol_sha256": "2c0e631ed5c988c539d686e402e369951ec6aa1b06e6273b102f34b85ce6e7cb",
+  "design_sha256": "72814d65f339976f2db8685840c31c6a95399fd7512b54dbc913eb575acc710f",
+  "python": "3.12.16",
+  "os": "Windows",
+  "machine": "AMD64",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "human": "PENDING",
+  "scope": "POST_HOC_EXPLORATORY",
+  "cpu_processes": 1,
+  "numeric_threads": 1,
+  "gpu_jobs": 0,
+  "model_forward": 0,
+  "generated": 0,
+  "backprop": 0,
+  "updates": 0
+}

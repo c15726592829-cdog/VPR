@@ -1,0 +1,36 @@
+{
+  "g32_commit": "930c2aba2fa638ab4b2daf4b25e5fb5892a029c0",
+  "caldiag_commit": "b1286b19e7866984bae87520311a77d6e1fda40e",
+  "g32_files": 20,
+  "caldiag_files": 46,
+  "cpu_receipts": 7,
+  "paths": 768,
+  "tokens": 277653,
+  "score_components": 49152,
+  "label_pairs": {
+    "00": 335,
+    "01": 0,
+    "10": 135,
+    "11": 298
+  },
+  "terminations": {
+    "eos": 690,
+    "length": 78
+  },
+  "result_index_links": 2304,
+  "human": {
+    "eligible": 65,
+    "strata": 18,
+    "paired": 0,
+    "status": "HUMAN_PENDING"
+  },
+  "subsample_cells": 94224,
+  "original_adjusted_intervals_containing_zero": {
+    "V0_primary": 4,
+    "V1_sensitivity": 4,
+    "V0_device_stratified": 4
+  },
+  "nominal_per_comparison": 0.9875,
+  "target_family": 0.95,
+  "review_at_caldiag_snapshot": "PENDING"
+}

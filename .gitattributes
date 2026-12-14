@@ -69,3 +69,8 @@
 /scripts/recheck_s3_costs.py text eol=lf
 /tests/test_s3_review.py text eol=lf
 /pytest.ini text eol=lf
+
+/research/S3_parameter_realizability/GEOMETRY_E002/** text eol=lf
+/validation/RQ03_S3_GEOMETRY_E002/** text eol=lf
+/validation/RQ03_S3_GEOMETRY_E002/*.gz -text
+/tests/test_s3_geometry_e002.py text eol=lf
