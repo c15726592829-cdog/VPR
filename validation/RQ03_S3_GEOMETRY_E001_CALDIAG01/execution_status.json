@@ -1,0 +1,105 @@
+{
+  "task": "VPR-S3-GEOMETRY-E001-CALDIAG01",
+  "run_id": "caldiag01-001",
+  "base_run": "geometry-e001-g32-001",
+  "base_commit": "930c2aba2fa638ab4b2daf4b25e5fb5892a029c0",
+  "review_id": "VPR-S3-GEOMETRY-E001-G32-REVIEW01",
+  "base_review_status": "CONDITIONAL_PASS",
+  "pi_approval": "APPROVED",
+  "approval_date": "2026-12-14",
+  "scope": "CPU_ONLY + HUMAN_REVIEW",
+  "status": "CPU_EXECUTED_HUMAN_PENDING_REVIEW_REQUESTED",
+  "analysis": "POST_HOC_EXPLORATORY",
+  "independent_scientific_review": "PENDING",
+  "frozen_G32_H3": "INCONCLUSIVE",
+  "original_adjusted_intervals_cross_zero": true,
+  "design_commit": "8c08e1fb8a8819542232efcdb71be9ad15eab106",
+  "stages": [
+    {
+      "stage": "inventory",
+      "source_commit": "989c454881f31f3233c3fb692693c6158f9b0417",
+      "status": "PASS",
+      "cpu_seconds": 8.038955000000001
+    },
+    {
+      "stage": "resampling",
+      "source_commit": "7fd1e87867938b9b4b6862a66cbdc3e1a02ec663",
+      "status": "PASS",
+      "cpu_seconds": 122.90630399999999
+    },
+    {
+      "stage": "restricted",
+      "source_commit": "4677f781f5209463171a04820bf28dced73bb826",
+      "status": "PASS",
+      "cpu_seconds": 6.60755
+    },
+    {
+      "stage": "subsets",
+      "source_commit": "bda01448e0f1de364a3d8a5c8b93e4f5110ab6e9",
+      "status": "PASS",
+      "cpu_seconds": 31.731574000000002
+    },
+    {
+      "stage": "geometry_diag",
+      "source_commit": "3f81ac7f7f01b969d8199de0548920fe7aad38a7",
+      "status": "PASS",
+      "cpu_seconds": 0.773932
+    },
+    {
+      "stage": "checks",
+      "source_commit": "fc23ff9a38a38479b8b754f4d45098675f8048d6",
+      "status": "PASS",
+      "cpu_seconds": 9.961346
+    },
+    {
+      "stage": "mechanisms",
+      "source_commit": "f2b774cf57c5d6ab7175e76176ddf902aed071fa",
+      "status": "PASS",
+      "cpu_seconds": 0.84504
+    }
+  ],
+  "human": {
+    "status": "HUMAN_PENDING",
+    "adjudication": "PENDING",
+    "original_candidates": 65,
+    "independent_reviews_received": 0,
+    "completed_pairs": 0,
+    "third_person_disputes": null,
+    "assigned": 0,
+    "blocker": "No confirmed independent human reviewer assignments or sealed human returns.",
+    "prior": {
+      "PRE01": {
+        "n": 56,
+        "status": "PENDING"
+      },
+      "E001": {
+        "n": 192,
+        "status": "PENDING"
+      }
+    }
+  },
+  "limits": {
+    "cpu_threads": 8,
+    "cpu_hours": 24,
+    "added_disk_bytes": 1073741824
+  },
+  "resource": {
+    "cpu_measurement": "processes and children, server stages only",
+    "cpu_seconds": 180.864701,
+    "max_concurrent_stage_processes": 2,
+    "logical_cpu_limit_per_process": 2,
+    "blas_threads_per_process": 1,
+    "server_work_bytes_including_transfer_bundle": 29267157,
+    "workstation_checkout_and_export_bytes_at_transfer": 178414230,
+    "new_gpu_jobs": 0,
+    "model_forwards": 0,
+    "new_tokens": 0,
+    "backwards": 0,
+    "parameter_perturbations": 0,
+    "train_steps": 0,
+    "weight_updates": 0
+  },
+  "extension_G64_G128": "NOT_RUN",
+  "historical_evidence": "UNMODIFIED",
+  "merge": "NOT_AUTHORIZED"
+}

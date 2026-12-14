@@ -1,5 +1,7 @@
 # VPR 项目状态
 
+2026-12-14，G32 独立审核为 CONDITIONAL_PASS。CALDIAG01 已完成事后 CPU 诊断并等待独立复查，真人校准 HUMAN_PENDING（双审 0/65）。三组各 2,000 次 Bootstrap 与归档一致，原四项主要区间均跨零。98.75% 是单项名义水平，族目标为 95%。135 项分歧均在终答提取阶段出现，自动标签优劣待真人判断。未扩样、未执行新模型计算。[科研决策](validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/SCIENTIFIC_DECISION_REPORT.md) · [证据索引](validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/PROTOCOL.md)
+
 GEOMETRY-E001-EXEC01 运行 geometry-e001-g32-001 已到达 EXECUTED_PENDING_REVIEW。封账采样 768/768 条，已生成 277653 个认证 token，独立回放 768/768 条，生产 Score 768/768 条。人工校准保持 PENDING。[实际执行归档](validation/RQ03_S3_GEOMETRY_E001_EXEC01/geometry-e001-g32-001/final/EXECUTION_REPORT.md)
 
 2026-12-11，GEOMETRY-E001-EXEC01 已获负责人六项条件执行授权。运行 geometry-e001-g32-001 的两张 H20 已通过 Q，独立复算已归档。已冻结 G32 的 768 条路径、资源计划及公开种子承诺，此提交为生成前快照。人工校准仍为 PENDING。[正式运行证据](validation/RQ03_S3_GEOMETRY_E001_EXEC01/geometry-e001-g32-001/README.md)
