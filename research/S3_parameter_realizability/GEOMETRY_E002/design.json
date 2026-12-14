@@ -1,0 +1,84 @@
+{
+  "task": "VPR-S3-GEOMETRY-E002",
+  "run": "geometry-e002-001",
+  "status": "FROZEN_POST_HOC_EXPLORATORY",
+  "baseline": "ac4f221f01dcddfd19b1334c74a29103ededc443",
+  "original_archive": "930c2aba2fa638ab4b2daf4b25e5fb5892a029c0",
+  "source_run": "geometry-e001-g32-001",
+  "table_sha256": "d79e27565aaaeba1c1bcf30079703c3872c9d2e6b985590a753150bbe224ab6a",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "reference": "FP32_EAGER_B1_UNPADDED_NO_CACHE_TF32_DISABLED",
+  "dimensions": [
+    16,
+    32,
+    64
+  ],
+  "directions": {
+    "D0": [
+      "total",
+      "mixture_equal"
+    ],
+    "D1": [
+      "within",
+      "free"
+    ],
+    "D2": [
+      "composition",
+      "mixture_equal"
+    ],
+    "D3": [
+      "within",
+      "mixture_equal"
+    ],
+    "D4": [
+      "within",
+      "prefix_equal"
+    ],
+    "D5": [
+      "within",
+      "prefix_one_sided"
+    ]
+  },
+  "labels": [
+    "V0",
+    "V1"
+  ],
+  "primary": "V0",
+  "prefixes": 12,
+  "per_batch": 32,
+  "local_KL_A": 0.01,
+  "metric": "raw",
+  "damping": 0,
+  "rcond": 1e-10,
+  "zero_tol": 1e-10,
+  "kkt": 1e-8,
+  "comparison_tol": 1e-8,
+  "bootstrap": 2000,
+  "seed": 20261214,
+  "nested_A": [
+    8,
+    16,
+    24,
+    32
+  ],
+  "permutations": 100,
+  "primary_family": [
+    "W3-W0",
+    "W3",
+    "L4-L3",
+    "L5-L3"
+  ],
+  "family_alpha": 0.05,
+  "min_valid_fraction": 0.9,
+  "low_success_cutoff": 0.25,
+  "resources": {
+    "cpu_threads_max": 8,
+    "cpu_hours_max": 24,
+    "additional_bytes_max": 1073741824,
+    "gpu_jobs": 0,
+    "model_calls": 0,
+    "updates": 0
+  },
+  "human": "PENDING"
+}
