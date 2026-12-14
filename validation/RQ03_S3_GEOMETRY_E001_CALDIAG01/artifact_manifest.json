@@ -1,0 +1,250 @@
+{
+  "task": "VPR-S3-GEOMETRY-E001-CALDIAG01",
+  "run_id": "caldiag01-001",
+  "base_commit": "930c2aba2fa638ab4b2daf4b25e5fb5892a029c0",
+  "design_commit": "8c08e1fb8a8819542232efcdb71be9ad15eab106",
+  "source_commits": {
+    "inventory": "989c454881f31f3233c3fb692693c6158f9b0417",
+    "resampling": "7fd1e87867938b9b4b6862a66cbdc3e1a02ec663",
+    "restricted": "4677f781f5209463171a04820bf28dced73bb826",
+    "subsets": "bda01448e0f1de364a3d8a5c8b93e4f5110ab6e9",
+    "geometry_diag": "3f81ac7f7f01b969d8199de0548920fe7aad38a7",
+    "checks": "fc23ff9a38a38479b8b754f4d45098675f8048d6",
+    "mechanisms": "f2b774cf57c5d6ab7175e76176ddf902aed071fa"
+  },
+  "scope": "POST_HOC_EXPLORATORY",
+  "human": "HUMAN_PENDING",
+  "hash_method": "SHA-256 of Git blob contents. Manifest excluded and pinned by archive commit.",
+  "files": [
+    {
+      "path": "PROJECT_STATUS.md",
+      "bytes": 13159,
+      "sha256": "5b161155d7d65cee99b541c691f2e5a4e5098a9d6161cf5f053d922d5f56a8f8"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E001_CALDIAG01/checks.py",
+      "bytes": 11565,
+      "sha256": "acf24a3f8290e47840cd32e542ac0cb21a71af1061f68d39d703a6dab034be1b"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E001_CALDIAG01/common.py",
+      "bytes": 3603,
+      "sha256": "a129ab36098824516496fab5355bc7549e76d7c200507b04d26bf2b724e6ff8b"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E001_CALDIAG01/ERROR_TAXONOMY.md",
+      "bytes": 2357,
+      "sha256": "93eb55bbc5463eb79153c65758622a8ddb688d5c6a10a4bda495a127e67f8df7"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E001_CALDIAG01/execute.py",
+      "bytes": 2623,
+      "sha256": "5053bde885a2ba167daee78c234ca125ae915db57521bfd733a721df05779e51"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E001_CALDIAG01/geometry_diag.py",
+      "bytes": 9861,
+      "sha256": "00fc04642c39a457cbe98ef527c5ba9bfe371cb1b375586f5413671aa7fb99f8"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E001_CALDIAG01/inventory.py",
+      "bytes": 5804,
+      "sha256": "49991361552fd0c3941a14d2c023ab8ca1d7a6814cb54385cb3b65528fcac83d"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E001_CALDIAG01/mechanisms.py",
+      "bytes": 4545,
+      "sha256": "9b4588bbd4ff516891e3960685b6421f6acfb59dff21f357cc58eb6b0e9803e2"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E001_CALDIAG01/PROTOCOL.md",
+      "bytes": 5001,
+      "sha256": "00deb669f12a715b8de8ad85e02e774a4cdfccb6d4f1c00a99c41e9c2aaac08d"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E001_CALDIAG01/resampling.py",
+      "bytes": 4246,
+      "sha256": "b81e24fec3c43d6f7b5ae9d55b799d4b0d800ea9feda3441fedc15c4676aa374"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E001_CALDIAG01/restricted.py",
+      "bytes": 11023,
+      "sha256": "e5e54d9577db0632a76a69aa1a8ddeccd14b2c00e686daa2ae32d191f305d80d"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E001_CALDIAG01/subsets.py",
+      "bytes": 6373,
+      "sha256": "fba3f02cc0b1f4397f3db923934db49f2c204242f797ae6a6f7920ccc26b319f"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E001_CALDIAG01/verify_archive.py",
+      "bytes": 3381,
+      "sha256": "ef1736dfcab51e60102a462af67d767cf616116e1e6b52a2f9320275557c57c8"
+    },
+    {
+      "path": "research/S3_parameter_realizability/README.md",
+      "bytes": 3299,
+      "sha256": "c2a9d28090a056a93e526429fbf1adf2b983c7db76ab6be42d2576b7763b90b5"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/APPROVAL_CHECKLIST.md",
+      "bytes": 1353,
+      "sha256": "8dc44367cabcd4f45f9a245f071e9024f5e4bf576ee439eff7e898f28a0d2241"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/bootstrap_audit.json",
+      "bytes": 68213,
+      "sha256": "5763e7b9e5bee047236326df39ffe8ebe00a60e56d8b3c85efb7b01729a1ffa3"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/BOOTSTRAP_INTERPRETATION_ERRATUM.md",
+      "bytes": 3282,
+      "sha256": "711180d24716d37121a89386d12e19db609958e276e3b30796ce5842ab66d362"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/execution_status.json",
+      "bytes": 3066,
+      "sha256": "4fea7e921d47e7bd121b1cebcc83dbde60eccc52ea3b39cd7db7fadc562cceed"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/FINITE_SAMPLE_DIAGNOSTICS.md",
+      "bytes": 6692,
+      "sha256": "3df004f8d0454aaaf5d8da6450df7a45fa2bdb5323f8df539282c700e4820b5a"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/finite_sample_summary.json",
+      "bytes": 450984,
+      "sha256": "9efd4a5fd65919a1b3574fb9176fa2bded6a8785d17177fb462c79caa421926a"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/FROZEN_G32_INVENTORY.json",
+      "bytes": 6045,
+      "sha256": "cabe02bac374681da09488832f1474840bb1c0e65b17e12b8867a718bc8fa252"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/HUMAN_CALIBRATION_REPORT.md",
+      "bytes": 2645,
+      "sha256": "13047a3b5b342feeeae10ed1adb9cd244d6e3b12993b7e44a527597c3db4ab9c"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/HUMAN_REVIEW_STATUS.md",
+      "bytes": 2010,
+      "sha256": "97f6e0891e18f062bfcca780518ba891ab948cadd90ca4a894ffe7fc573ebfab"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/independent_verification.json",
+      "bytes": 6042,
+      "sha256": "3fff2e8e31d8a08788f837bd8169819adcf6783b5cc18bf4a95dc2d77c4f97b6"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/INDEPENDENT_VERIFICATION.md",
+      "bytes": 3030,
+      "sha256": "517977365d69717b7c5e77895acaa8d32b4abec6e01fd2f13274e7f87d0f3eb5"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/label_geometry.json",
+      "bytes": 811408,
+      "sha256": "31bab5783a6b1c29803cd0bb57faa8630c9f74024aaa488a93d77eabb48c2201"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/LABEL_GEOMETRY_SENSITIVITY.md",
+      "bytes": 3267,
+      "sha256": "a0fb9e9ee85da94efbec4981e56d93fa67ae314db80148a8e31d34dc2ba56da3"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/LIMITATIONS.md",
+      "bytes": 1782,
+      "sha256": "f46b4141196c392d3ea65a1d6b5568f0bd6d41854ba0749af4380c4a0e91b830"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/mechanism_checks.json",
+      "bytes": 2201,
+      "sha256": "72e168402b049146772b3a4d378dc10c4378e754506b79096f75231fdb4f1e04"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/numerical_results.json",
+      "bytes": 63515,
+      "sha256": "c8134b48c7cf0193bc8f46b65ec12916f6d7798fd76dcbda63e8fca6745eae17"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/PREDICTIVE_ERROR_REPORT.md",
+      "bytes": 6124,
+      "sha256": "3e447795753fdb4345c0bf50c0ec584b45be128d2a60b472a799e7a16a9daceb"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/predictive_errors.json",
+      "bytes": 75147,
+      "sha256": "17a1dec39d07e73edd6fd20b6c0e5e3ee0694d43a9f2ca6d19c886e1e568a003"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/PROTOCOL.md",
+      "bytes": 1921,
+      "sha256": "6109c6a187ef46829969838523270785c5c9e1ef1ea51f58ac28f8b990a3f063"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/reproduction_commands.md",
+      "bytes": 4012,
+      "sha256": "4159ba1545aaf44da1c63f1262d41ffc75d18209ad3aba654698cb127c8549be"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/resource_checks_fc23ff9a38.json",
+      "bytes": 750,
+      "sha256": "3f9f3c0c2c3dba5948e14fba8f18d64c71d2ccdb29794b1b09c29991aba60116"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/resource_geometry_diag_3f81ac7f7f.json",
+      "bytes": 757,
+      "sha256": "045753d281838c14e1e481de4ce96026d379271d592b854456a1ff47348bd950"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/resource_inventory_989c454881.json",
+      "bytes": 761,
+      "sha256": "f4afc62e27d2a4a569a0212b0e7138399e7deb6e9bbaf9ede6e14c28b2302617"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/resource_mechanisms_f2b774cf57.json",
+      "bytes": 753,
+      "sha256": "e6be482fc78b532556ef701495b0b7ce5f24252b544c3f9fe3c99c8408633343"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/resource_resampling_7fd1e87867.json",
+      "bytes": 764,
+      "sha256": "93d0dc491f857f4d3783e240abc37e67e3e57954567ac9ef32b5d2969548852a"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/resource_restricted_4677f781f5.json",
+      "bytes": 752,
+      "sha256": "b915defd9105c76f20a74a0c99e4dcb28ea7a8f55a20e3f8b06eb4fcfb20d82d"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/resource_subsets_bda01448e0.json",
+      "bytes": 761,
+      "sha256": "5d9525db9a71e78bf2cfe684a5fd35565040e549091ff77c23abff9b70dedc04"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/SCIENTIFIC_DECISION_REPORT.md",
+      "bytes": 4093,
+      "sha256": "befc8039a1f8045966ce6eb7dd7d11a60a638053a0266ba121958290e5491ba4"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/SCORE_MEAN_DIAGNOSTICS.md",
+      "bytes": 4209,
+      "sha256": "8d32c590a41986c86965d760a274a9b9666aacc6f24a82e94b110f6a8f31ef09"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/subsample_cells.csv.gz",
+      "bytes": 6744893,
+      "sha256": "77da42f2680f00a7cc29d2500612ceed8c1d899c8fdaf4f9c85c04c2c539b0b5"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/verifier_audit.json",
+      "bytes": 12129,
+      "sha256": "22b23390520c78654c90824ee7ed1308993fe59346e13fee70ad224c37e3dc34"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/VERIFIER_DISAGREEMENT_REPORT.md",
+      "bytes": 2872,
+      "sha256": "166233ccc9ab7e768aa1a3d32ba84cdf9cef2934ef82474f1b5afe6e5cfb6636"
+    }
+  ]
+}
