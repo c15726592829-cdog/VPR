@@ -1,5 +1,22 @@
 # S3 · 参数空间可实现性
 
+## 当前研究入口
+
+G32 使用固定 FP32 单路径参考核和 64 个嵌套参数方向。12 个固定前缀各有 A、B 两批，每批 32 条。A 拟合，B 独立评价。四项主检验未能确定效应符号。真人双审 0/65。
+
+| 要核对的问题 | 入口 |
+| --- | --- |
+| 如何定义混合目标、题均目标及可实现率 | [局部几何](GEOMETRY_E001/THEORY.md) · [H3 原假设](GEOMETRY_E001/HYPOTHESES.md) · [统计补件](GEOMETRY_E001/EXEC01_STATISTICAL_ADDENDUM.md) |
+| 如何生成、回放、提取 Score 及统计 | [生产](GEOMETRY_E001/production.py) · [路径](GEOMETRY_E001/path_pipeline.py) · [几何](GEOMETRY_E001/geometry.py) · [分析](GEOMETRY_E001/analysis.py) |
+| 哪些研究结论可以引用 | [G32 固定结果](https://github.com/c15726592829-cdog/VPR/blob/930c2aba2fa638ab4b2daf4b25e5fb5892a029c0/validation/RQ03_S3_GEOMETRY_E001_EXEC01/geometry-e001-g32-001/final/SCIENTIFIC_RESULTS.md) · [CALDIAG01 固定报告](https://github.com/c15726592829-cdog/VPR/blob/b1286b19e7866984bae87520311a77d6e1fda40e/validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/SCIENTIFIC_DECISION_REPORT.md) |
+| 如何复核平均成本变化来自哪里 | [事后分解、算法和核查记录](../../validation/RQ03_S3_G32_REVIEW/README.md) |
+
+统计口径按[区间更正](https://github.com/c15726592829-cdog/VPR/blob/b1286b19e7866984bae87520311a77d6e1fda40e/validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/BOOTSTRAP_INTERPRETATION_ERRATUM.md)解释。98.75% 为调整后单项名义水平，四项族目标为 95%。有限样本覆盖未获保证。
+
+## 历史任务记录
+
+以下准备状态保留各自时点的审批范围和停止结论。
+
 [GEOMETRY-E001-CALDIAG01](GEOMETRY_E001_CALDIAG01/PROTOCOL.md) 以 G32 固定证据执行 CPU 事后诊断。原审核 CONDITIONAL_PASS，H3.1–H3.3 仍无定论。65 条原候选已核验，真人判定 PENDING。保留原实验与历史失败。[诊断与决策](../../validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/SCIENTIFIC_DECISION_REPORT.md) · [统计术语更正](../../validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/BOOTSTRAP_INTERPRETATION_ERRATUM.md)
 
 部分理论完成。结合 S1 的目标分布和 S2 的统计条件，复核参数化模型的可实现性、投影误差与适用范围。为 S4 明确参数更新可检验的条件。

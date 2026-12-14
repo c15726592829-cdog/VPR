@@ -1,5 +1,19 @@
 # VPR 项目状态
 
+## 2026-12-14 · S3 当前结论
+
+| 对象 | 执行与审核 | 科学范围 |
+| --- | --- | --- |
+| [G32 正式归档](https://github.com/c15726592829-cdog/VPR/tree/930c2aba2fa638ab4b2daf4b25e5fb5892a029c0/validation/RQ03_S3_GEOMETRY_E001_EXEC01/geometry-e001-g32-001/final) | Q/A/B/C/D/S 已执行，独立审核 CONDITIONAL_PASS | 四项主要比较均跨零，H3.1–H3.3 维持 INCONCLUSIVE |
+| [CALDIAG01 归档快照](https://github.com/c15726592829-cdog/VPR/blob/b1286b19e7866984bae87520311a77d6e1fda40e/validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/execution_status.json) | CPU 已执行，归档时自身审核为 PENDING，后续科研交接报告 CONDITIONAL_PASS | 事后探索。真人双审 0/65，原判 0/130，仲裁需求未知 |
+| [跨版本校验和成本复核](validation/RQ03_S3_G32_REVIEW/README.md) | 复查两个固定提交和六组已有方向，新增代码待独立审核 | 同题成本改进和成功构成贡献反号。没有新模型实验或真人标签 |
+
+优先解决真人校准与独立样本的预测稳定性。继续保留 S2 实用性门槛未达、PRE01 回放失败、PRE02 批形状失败和 EXEC02 有限差分单档超限。G64/G128、模型更新与训练没有在本轮启动。
+
+## 历史交接与执行快照
+
+下列条目按各自记录时点保留。“待审批”“未执行”等状态只适用于对应快照。
+
 2026-12-14，G32 独立审核为 CONDITIONAL_PASS。CALDIAG01 已完成事后 CPU 诊断并等待独立复查，真人校准 HUMAN_PENDING（双审 0/65）。三组各 2,000 次 Bootstrap 与归档一致，原四项主要区间均跨零。98.75% 是单项名义水平，族目标为 95%。135 项分歧均在终答提取阶段出现，自动标签优劣待真人判断。未扩样、未执行新模型计算。[科研决策](validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/SCIENTIFIC_DECISION_REPORT.md) · [证据索引](validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/PROTOCOL.md)
 
 GEOMETRY-E001-EXEC01 运行 geometry-e001-g32-001 已到达 EXECUTED_PENDING_REVIEW。封账采样 768/768 条，已生成 277653 个认证 token，独立回放 768/768 条，生产 Score 768/768 条。人工校准保持 PENDING。[实际执行归档](validation/RQ03_S3_GEOMETRY_E001_EXEC01/geometry-e001-g32-001/final/EXECUTION_REPORT.md)

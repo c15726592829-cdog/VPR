@@ -1,0 +1,104 @@
+{
+  "scope": "S3 post-hoc arithmetic and repository audit",
+  "basis": {
+    "g32": "930c2aba2fa638ab4b2daf4b25e5fb5892a029c0",
+    "caldiag01": "b1286b19e7866984bae87520311a77d6e1fda40e",
+    "code": "06b1132b8cfb62fce49290a5471492044fc2e447"
+  },
+  "archived_with": "git blobs, LF, relative to repository root, excluding this manifest",
+  "human": "PENDING",
+  "scientific_review": "PENDING",
+  "new_model_calls": 0,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 3193,
+      "sha256": "d05fb395e2c1f8a581434334219888b9935d7ff413b20f44be8f384298ca37e5"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 3401,
+      "sha256": "c58fe2c927b888145cd8379f8cd610cb21cbbc8b508c22a6b232f8751b4d50c6"
+    },
+    {
+      "path": "PROJECT_STATUS.md",
+      "bytes": 14528,
+      "sha256": "d07386d0ef9a127b9c9aa52fe74c6717bb33334c9b6c4435d7b7ff873d305454"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3857,
+      "sha256": "0033e65492e01b795f5f4bf5e29234d836c25396149421ef5927125cffeddfe8"
+    },
+    {
+      "path": "pytest.ini",
+      "bytes": 28,
+      "sha256": "b5e0142e3f507601e08f203fcd1706ded42cdbd8bff64249d8ed4a8a928faa21"
+    },
+    {
+      "path": "research/S1_path_frontier/README.md",
+      "bytes": 1743,
+      "sha256": "e20eba55878a0855864bc559dfa915c2adfb74db4e67e734c434516a10ea9122"
+    },
+    {
+      "path": "research/S3_parameter_realizability/README.md",
+      "bytes": 4970,
+      "sha256": "0055dffbb01acdbd5e510252550420c31cb3b2a944a705e1da08f0ae904eaf15"
+    },
+    {
+      "path": "scripts/recheck_s3_costs.py",
+      "bytes": 8350,
+      "sha256": "135d4c8f0929c664f60b3a0d4943ef0b474e90836fd48ca22c41a2672355dec8"
+    },
+    {
+      "path": "scripts/verify_s3.py",
+      "bytes": 13020,
+      "sha256": "b6c9f92831049978f699910dcea19c00844ef4769218946bc6a29ce8edd7970a"
+    },
+    {
+      "path": "tests/test_s3_review.py",
+      "bytes": 8226,
+      "sha256": "180f2133127306576373b3b8f611ac0e63734a30557dfdd730b5768ba2977574"
+    },
+    {
+      "path": "validation/RQ03_S3_G32_REVIEW/README.md",
+      "bytes": 7894,
+      "sha256": "0045e45c4d496e977ed0fb7f31671bbd3f0241c27e3624dea0deeac5b1b8bc8c"
+    },
+    {
+      "path": "validation/RQ03_S3_G32_REVIEW/REPRODUCE.md",
+      "bytes": 4550,
+      "sha256": "b036998e6e426feb0e291f3b5e496e50b1433e9ada162c42dcd0c43845bf1338"
+    },
+    {
+      "path": "validation/RQ03_S3_G32_REVIEW/auxiliary_summary.json",
+      "bytes": 1907,
+      "sha256": "70c14cfcaed720a5d8e4b3aa8a77e57e90c0cfb9b39968468cafd5fbe2acfd09"
+    },
+    {
+      "path": "validation/RQ03_S3_G32_REVIEW/decomposition.json",
+      "bytes": 11612,
+      "sha256": "f20395f44916d94b5781fadedd6643c58d2cbba8ef250c14d65e964475020910"
+    },
+    {
+      "path": "validation/RQ03_S3_G32_REVIEW/math_check.log",
+      "bytes": 400,
+      "sha256": "cf74d37b4b487aed0f99dd634f717d2b7a9706e539cb007423810600db60b03a"
+    },
+    {
+      "path": "validation/RQ03_S3_G32_REVIEW/pytest.log",
+      "bytes": 1380,
+      "sha256": "29185cc100c0a7cb23f873620d38a0f66351cdf009736cb0fd0b641218f0ec10"
+    },
+    {
+      "path": "validation/RQ03_S3_G32_REVIEW/recheck.json",
+      "bytes": 8041,
+      "sha256": "a9de6b0f9730ffc670215e35717d7aacfc8160df1049737023891077da3d9810"
+    },
+    {
+      "path": "validation/RQ03_S3_G32_REVIEW/verification.json",
+      "bytes": 791,
+      "sha256": "12b0fb7325d89ccb0ba90c48a3b3418e5b5b1d5f923806fbce48ec1b5ded59e7"
+    }
+  ]
+}
