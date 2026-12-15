@@ -1,0 +1,38 @@
+{
+  "run": "e002-stability01-001",
+  "status": "EXECUTED_PENDING_REVIEW",
+  "scope": "POST_HOC_MATCHED_METRIC_STABILITY",
+  "scientific_review": "PENDING",
+  "human_calibration": "NOT_PLANNED",
+  "matrix_cases": 8,
+  "real": {
+    "planned": 25152,
+    "observed": 576,
+    "swaps": 24576,
+    "prefix": 3456,
+    "left_right": 192,
+    "support": 1032,
+    "anchors": 6288,
+    "max_anchor_error": 2.6151277667485982e-12,
+    "status": {
+      "FULL12": {
+        "OK": 0,
+        "NOT_ESTIMABLE": 12576,
+        "ZERO_FIT": 0
+      },
+      "TEN": {
+        "OK": 12396,
+        "NOT_ESTIMABLE": 180,
+        "ZERO_FIT": 0
+      }
+    }
+  },
+  "cpu_seconds": 4.171875,
+  "wall_seconds": 5.387443599989638,
+  "gpu_jobs": 0,
+  "model_forward": 0,
+  "generated_tokens": 0,
+  "backprop": 0,
+  "training": 0,
+  "updates": 0
+}

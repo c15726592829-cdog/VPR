@@ -1,0 +1,131 @@
+{
+  "execution_commit": "bd5a4aade8a30d96b7f098ae40a022d821f24f1a",
+  "protocol_commit": "26e872f4887b798fe1c05d4c39124a3694220b46",
+  "config": {
+    "task": "VPR-S3-E002-STABILITY01",
+    "run": "e002-stability01-001",
+    "date": "2026-12-15",
+    "base": "d114a5c79a6e301110e5827eaea2ffca89ee024c",
+    "source_pr": 32,
+    "mode": "CPU_ONLY",
+    "human_calibration": "NOT_PLANNED",
+    "scope": "POST_HOC_MATCHED_METRIC_STABILITY",
+    "source_run": "geometry-e001-g32-001",
+    "input": "930c2aba2fa638ab4b2daf4b25e5fb5892a029c0",
+    "path": "validation/RQ03_S3_GEOMETRY_E001_EXEC01/geometry-e001-g32-001/final/labeled_score_dataset.json",
+    "sha256": "d79e27565aaaeba1c1bcf30079703c3872c9d2e6b985590a753150bbe224ab6a",
+    "prior": "validation/RQ03_S3_GEOMETRY_E002_TRANSFER01",
+    "prior_hashes": {
+      "masks.csv": "e5b0a4a139d7a3cbb51499247b963f8ef328a00a10a07c63594e946bf66bb6e9",
+      "summary.json": "af55c6cbc0b3e8d9ae1253a89cf8e61339803df77b2d0c1e3951ecd6e37c12c4",
+      "artifact_manifest.json": "5d3009f68b33c58d8e6810af0b9e1922ebc7e7bdd84b332c6d342d1946adc1ca"
+    },
+    "model": "Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "reference": "FP32 eager B1 unpadded no cache TF32 off",
+    "dtype": "float64",
+    "real": {
+      "dimensions": [
+        16,
+        32,
+        64
+      ],
+      "labels": [
+        "V0",
+        "V1"
+      ],
+      "prefixes": 12,
+      "ten": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ],
+      "G": 24,
+      "folds": 4,
+      "blocks": [
+        "C",
+        "LEFT",
+        "RIGHT"
+      ],
+      "arms": [
+        "EQ",
+        "RIDGE",
+        "CUT",
+        "DIAG"
+      ],
+      "ridge": 0.25,
+      "cut": 0.25,
+      "diagonal_mix": 0.25,
+      "masks": 128,
+      "delta": 0.01,
+      "rtol": 1e-10
+    },
+    "audit_scaled_tolerance": 1e-08,
+    "limits": {
+      "max_cpu_threads": 8,
+      "cpu_seconds": 86400,
+      "new_bytes": 1073741824,
+      "numeric_threads": 1,
+      "new_gpu_jobs": 0,
+      "model_forward": 0,
+      "generated_tokens": 0,
+      "backprop": 0,
+      "updates": 0
+    },
+    "signal": "validation/RQ03_S3_GEOMETRY_E002_SIGNAL01",
+    "signal_hashes": {
+      "observed.csv": "b370baf5129edb8541b05ea954bdfb8d8fd502201c842d4d247bb4329f260cd1",
+      "exchanges.csv.gz": "7dd22c9546204e7ec40304183366bf3ec0ab17cf65f76c2882f51aa37bb7b13d",
+      "artifact_manifest.json": "00bfed754130bccd0430d8eaf8b1289fce5cb91cc2398eeb1045e5d2f45384aa"
+    },
+    "control": {
+      "F_C": [
+        1,
+        0.04,
+        1
+      ],
+      "g": [
+        0,
+        0,
+        1
+      ],
+      "a": [
+        1,
+        0.2,
+        1
+      ],
+      "b": [
+        1,
+        0.2,
+        1
+      ],
+      "F_B": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0.04,
+          1
+        ]
+      ]
+    },
+    "new_randomness": false
+  },
+  "protocol_sha256": "b815c88da8e8ffb3da8c30e4a11ba5576a518f83f447e362d403595bf9f92a77",
+  "design_sha256": "2eb6715552fd6f6d1ae10e7c0e61f08078f2706a1684c725f39a43f0bd7e60ae",
+  "python": "3.12.16",
+  "numpy": "2.2.6",
+  "system": "Windows",
+  "arch": "AMD64",
+  "numeric_threads": 1
+}

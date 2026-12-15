@@ -1,0 +1,13 @@
+local_normalization 5.55111512e-16
+root_H 4.44089210e-16
+leaf_measure 3.33066907e-16
+root_success_mass 4.44089210e-16
+amplitude_derivative 2.21501040e-10
+single_constraint 9.08103712e-16
+KKT 1.16573418e-14
+cost_identity 2.84217094e-13
+multi_constraint 1.64105283e-14
+multi_KKT 8.43769499e-15
+multi_cost_identity 1.02318154e-12
+finite_difference_p 2.22044605e-11
+finite_difference_cost 4.71788297e-09

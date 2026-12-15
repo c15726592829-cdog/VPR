@@ -1,5 +1,10 @@
 # VPR 变更记录
 
+## 2026-12-15 · VPR-S3-E002-STABILITY01
+
+- 从 #32 固定提交[冻结四种同样本度量对照](research/S3_parameter_realizability/GEOMETRY_E002_STABILITY01/PROTOCOL.md)。CPU 复用既有 G32，不新增模型计算或真人校准。
+- [独立数值核查与报告](validation/RQ03_S3_GEOMETRY_E002_STABILITY01/REPORT.md)记录完整分母、负结果、16 维无截断时的平局更正及原始记录。238 项相关测试通过，保留开发时的手算预期错误和 4 条既有警告。科研审核待定。
+
 ## 2026-12-15 · VPR-S3-E002-SIGNAL01
 
 - 按负责人决定，后续实验以自动验证为准，不安排真人校准。保留历史状态与独立科研审核。

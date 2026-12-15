@@ -2,6 +2,8 @@
 
 ## 当前研究入口
 
+2026-12-15 · [STABILITY01 冻结对照](GEOMETRY_E002_STABILITY01/PROTOCOL.md) · [约束与尺度](GEOMETRY_E002_STABILITY01/THEORY.md) · [结果和独立复算](../../validation/RQ03_S3_GEOMETRY_E002_STABILITY01/README.md)。按相同原始度量匹配局部二次量后，稳定尺度与保持正向同题迁移仍需分别检验。全 12 题目标不可估，固定 10 题结果仅作事后诊断。
+
 G32 使用固定 FP32 单路径参考核和 64 个嵌套参数方向。12 个固定前缀各有 A、B 两批，每批 32 条。A 拟合，B 独立评价。四项主检验未能确定效应符号。历史真人双审 0/65，后续不再安排真人校准。
 
 2026-12-15 · [SIGNAL01 冻结设计](GEOMETRY_E002_SIGNAL01/PROTOCOL.md) · [分解与适用条件](GEOMETRY_E002_SIGNAL01/THEORY.md) · [结果与限制](../../validation/RQ03_S3_GEOMETRY_E002_SIGNAL01/REPORT.md)。12 题的等权题内信号缺少支持，固定 10 题的跨批信号尚无稳定正向证据。CPU 诊断已执行，待科研审核。
