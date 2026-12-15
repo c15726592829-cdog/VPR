@@ -1,0 +1,52 @@
+{
+  "status": "PASS_WITH_EXPLICIT_TIE_CORRECTION",
+  "protocol": "26e872f4887b798fe1c05d4c39124a3694220b46",
+  "execution": "bd5a4aade8a30d96b7f098ae40a022d821f24f1a",
+  "matrix_controls": 8,
+  "verified": {
+    "support": 1032,
+    "cells": 25152,
+    "FULL12_missing": 12576,
+    "left_right": 192,
+    "valid": 12396,
+    "prefix": 3456,
+    "TEN_missing": 180,
+    "exchange_groups": 96
+  },
+  "max_scaled_error": {
+    "control vector": 2.4055574372535668e-17,
+    "control": 2.4781763942525814e-17,
+    "KKT constraints": 3.5802759928057563e-13,
+    "matched scale": 6.870191984066563e-18,
+    "equality": 1.8995222061946038e-16,
+    "paired readouts": 3.011804450470086e-12,
+    "individual T": 3.9277455377363814e-13,
+    "individual risks": 1.756805576575498e-13,
+    "algebraic tie": 0.0,
+    "half cosine": 3.903190825735373e-15,
+    "allocation summary": 3.818461160079195e-15
+  },
+  "algebraic_ties": 253,
+  "max_tie_abs_diff": {
+    "diff_D": 8.673617379884035e-18,
+    "diff_L": 5.204170427930421e-18,
+    "diff_T": 8.881784197001252e-16
+  },
+  "raw_flags_changed": {
+    "H1": 74,
+    "T_improves": 110,
+    "T_positive": 0,
+    "L_ok": 88,
+    "H2": 11
+  },
+  "tie_scope": [
+    [
+      "TEN",
+      16,
+      0,
+      "C",
+      "CUT"
+    ]
+  ],
+  "external_science_review": "PENDING"
+}

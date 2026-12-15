@@ -1,0 +1,16 @@
+............F.............................                               [100%]
+================================== FAILURES ===================================
+_______________________ test_w_center_and_all_path_cost _______________________
+tests\test_e002_stability.py:76: in test_w_center_and_all_path_cost
+    np.testing.assert_allclose([dp[0],harm[0],cost[0],mass[0],kl[0]], [1,0,7/3,-1,7/3])
+E   AssertionError:
+E   Not equal to tolerance rtol=1e-07, atol=0
+E
+E   Mismatched elements: 1 / 5 (20%)
+E   Max absolute difference among violations: 2.
+E   Max relative difference among violations: 2.
+E    ACTUAL: array([1.      , 0.      , 2.333333, 1.      , 2.333333])
+E    DESIRED: array([ 1.      ,  0.      ,  2.333333, -1.      ,  2.333333])
+=========================== short test summary info ===========================
+FAILED tests/test_e002_stability.py::test_w_center_and_all_path_cost - Assert...
+1 failed, 41 passed in 0.65s
