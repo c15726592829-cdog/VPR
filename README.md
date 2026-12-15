@@ -12,7 +12,7 @@ CFVO（Correctness-First Variational Optimization）是 VPR 当前的候选算�
 
 ## 当前研究进度
 
-截至 2026-12-14，研究推进到 **S3 参数空间变分可实现性（Variational Parameter Realizability）**。核心问题是，理想路径分布中的压缩收益有多少能通过共享模型参数实现，能否在独立样本中维持正确性。
+截至 2026-12-15，研究推进到 **S3 参数空间变分可实现性（Variational Parameter Realizability）**。核心问题是，理想路径分布中的压缩收益有多少能通过共享模型参数实现，能否在独立样本中维持指定自动验证器的通过率。后续不再安排真人正确性校准，保留独立科研审核。
 
 | 阶段 | 可复核的结论 | 原始证据 |
 | --- | --- | --- |
@@ -22,6 +22,7 @@ CFVO（Correctness-First Variational Optimization）是 VPR 当前的候选算�
 | S3 校准与复核 | CPU 事后诊断已完成，真人双审 0/65。当前不能从自动判定推断真实正确率 | [CALDIAG01 科研决策](https://github.com/c15726592829-cdog/VPR/blob/b1286b19e7866984bae87520311a77d6e1fda40e/validation/RQ03_S3_GEOMETRY_E001_CALDIAG01/SCIENTIFIC_DECISION_REPORT.md) |
 | S3 同题压缩与成功构成 | E002 已执行，待审核。同题目标相对混合目标的 B 批读数提高 0.388，自身仍为 −0.424。四项主要区间均跨零 | [E002 事后探索](validation/RQ03_S3_GEOMETRY_E002/REPORT.md) |
 | S3 方向迁移诊断 | 在原划分中，其他题的信号贡献 −0.401。同题同设备交换后，评价读数正负都有。复用原样本，待审核 | [TRANSFER01 报告和图表](validation/RQ03_S3_GEOMETRY_E002_TRANSFER01/REPORT.md) |
+| S3 信号与噪声 | 已知真值的控制表明零信号时也可有较大拟合能量。真实 12 题目标不可估，10 题次要结果待审核 | [SIGNAL01 报告和图表](validation/RQ03_S3_GEOMETRY_E002_SIGNAL01/REPORT.md) |
 
 ### 从已有数据检查 S3
 

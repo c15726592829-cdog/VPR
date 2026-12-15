@@ -1,0 +1,213 @@
+{
+  "task": "VPR-S3-E002-SIGNAL01",
+  "run": "e002-signal01-001",
+  "scope": "EXACT_AND_SIMULATED_CONTROLS_WITH_POST_HOC_G32",
+  "status": "EXECUTED_PENDING_REVIEW",
+  "base": "3a556ae294f5110a604fc8b0ebca1496ccbf41e6",
+  "freeze": "8d5e1f455a83e9e99859af2d7e75432a63e96e9f",
+  "execution": "8f276d2fe6306cf0e80dc277925dad4a56337804",
+  "verification": "e6fc168a236179825a7fd96104e09dd42816d7b9",
+  "numerical_archive": "0d20c65a8dcdac7a94b573562990623b695fc0ae",
+  "input_commit": "930c2aba2fa638ab4b2daf4b25e5fb5892a029c0",
+  "input_sha256": "d79e27565aaaeba1c1bcf30079703c3872c9d2e6b985590a753150bbe224ab6a",
+  "algorithm": "SHA-256 of Git blob contents for the complete delta from PR 31 excluding this inventory. The archive commit is recorded in the PR.",
+  "count": 39,
+  "bytes": 9990228,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 3859,
+      "sha256": "bd3fb374b7f79e6f545b87c49172db1fcbc7dc94facb0934acd1c617ed86507b"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 5328,
+      "sha256": "3fce2ed427c3634a8843bbd5088bb9aa8c5955b8991cd432f651250cd437eed4"
+    },
+    {
+      "path": "PROJECT_STATUS.md",
+      "bytes": 15816,
+      "sha256": "861681022a9d3ac222337ebe800e97f13127abcc2bdf9469e5cea75a7c02cb3c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4679,
+      "sha256": "816b9b525b6fe9564ff2bc967b45371b80dc4f9cb8cb28a5537b034f1cc872f6"
+    },
+    {
+      "path": "research/README.md",
+      "bytes": 2069,
+      "sha256": "34e00b39f89513a6c7621dfc2dc9e9aa8851f95c70a2cc16bbc192f6ff95c0c3"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E002_SIGNAL01/PROTOCOL.md",
+      "bytes": 6137,
+      "sha256": "2fc990bda371c31c8928e1ef3e0b27d95e83cba4ce3581d595a788df00cef5b4"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E002_SIGNAL01/THEORY.md",
+      "bytes": 5671,
+      "sha256": "5098e961e43cfaed8fa67739481b1c668986b679b8dc732acf6e380a4f521b4f"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E002_SIGNAL01/check_archive.py",
+      "bytes": 2375,
+      "sha256": "b7e0bf948a8e0af16169820df6ddb0a1be539f9b4902dd78459c13dfefe703ab"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E002_SIGNAL01/common.py",
+      "bytes": 1471,
+      "sha256": "7bdb86abeaddfac83863a6e967ac6589919a3d6c7d02ea1e0d9a8d8af71628aa"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E002_SIGNAL01/design.json",
+      "bytes": 2993,
+      "sha256": "19c5c052dd1db2439868502c9d461e03d9460ad4349630b704d9262139571224"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E002_SIGNAL01/figures.py",
+      "bytes": 5412,
+      "sha256": "51d16549f48b76c96715b56050e4d6e61073bc5252f0b1f7d64d46a0e42403fd"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E002_SIGNAL01/real.py",
+      "bytes": 10907,
+      "sha256": "f234dcdfdc12805a73d9495a04a7ba351e155c3e87a5994f654d8885c3912d13"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E002_SIGNAL01/run.py",
+      "bytes": 3332,
+      "sha256": "8d7829d194f8051dbb573feaf03b1f29b7096fda26187d941b53280d3b2ddc4c"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E002_SIGNAL01/synthetic.py",
+      "bytes": 5573,
+      "sha256": "fd7eb54a6540c569e6b162f156e58e1abcf53b58e42fe02c9a77134a2525571d"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E002_SIGNAL01/verify.py",
+      "bytes": 11620,
+      "sha256": "07a6732924e356dc288be489809f0182c2f948d36545c72a4abaf451e546c771"
+    },
+    {
+      "path": "research/S3_parameter_realizability/README.md",
+      "bytes": 6174,
+      "sha256": "c35f6c6bb40259d96f7e899a98975104114a5a6466eaa465f808a0f295e8256c"
+    },
+    {
+      "path": "tests/test_e002_signal.py",
+      "bytes": 3921,
+      "sha256": "675d25a654fc8a261cd598bcb3a21f7c90bac4ca413c9bd2c879ef9d6fd5780d"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_SIGNAL01/README.md",
+      "bytes": 3687,
+      "sha256": "824722efab122b24c144458749976411fee95ffed2ae2a797d830cea16a0bdf1"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_SIGNAL01/REPORT.md",
+      "bytes": 8240,
+      "sha256": "bc99c771d95b51a175446020fcca0eb23c450d8585cb5a525b850592905de11d"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_SIGNAL01/REPRODUCE.md",
+      "bytes": 4906,
+      "sha256": "d26808f1e6f936292a9af0d98fae4999141f49599c22e7da4898c2644eb450d1"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_SIGNAL01/exact.json",
+      "bytes": 1990,
+      "sha256": "c543928e250d7cf6361364045d2ef308b7a41025a902e11949b23497f9510e45"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_SIGNAL01/exchange_summary.json",
+      "bytes": 309227,
+      "sha256": "cc31e207cf0f25e2e51f45087c14c0987a4bf26352d9432f988e9b7f0e1afa99"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_SIGNAL01/exchanges.csv.gz",
+      "bytes": 1477987,
+      "sha256": "7dd22c9546204e7ec40304183366bf3ec0ab17cf65f76c2882f51aa37bb7b13d"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_SIGNAL01/execution_status.json",
+      "bytes": 1251,
+      "sha256": "1741c039e779e3350fce2305fba685d2a7b72bd08375e913102312ebaafce707"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_SIGNAL01/explore.html",
+      "bytes": 19014,
+      "sha256": "267bfc190386106ce21b8ad1f744e17832e892c677ce976b962f11a7378f84ef"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_SIGNAL01/historical_w.csv",
+      "bytes": 91093,
+      "sha256": "90c5ec9906cec03cd3765ab1354bef91f138ea15b3263fd4e5985e822aa054dc"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_SIGNAL01/independent_verification.json",
+      "bytes": 605,
+      "sha256": "84d72849aa5b2dd9a705695110f155aa887602cd9ba3c96e84173c31bb507182"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_SIGNAL01/math_check.log",
+      "bytes": 400,
+      "sha256": "cf74d37b4b487aed0f99dd634f717d2b7a9706e539cb007423810600db60b03a"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_SIGNAL01/observed.csv",
+      "bytes": 364556,
+      "sha256": "b370baf5129edb8541b05ea954bdfb8d8fd502201c842d4d247bb4329f260cd1"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_SIGNAL01/prefix.csv",
+      "bytes": 978001,
+      "sha256": "0bf26a1d70768f9bd84632da21d01d651ef162f715597d78f679228139cea1af"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_SIGNAL01/provenance.json",
+      "bytes": 3768,
+      "sha256": "00790f0f2a47d59e381c052011685f8292c718140965616b003acac1ef64e823"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_SIGNAL01/pytest.log",
+      "bytes": 1461,
+      "sha256": "543275d555338ea116be4574928bae46ffc01079013a1f0eaa47bf0bbc9306e2"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_SIGNAL01/run.log",
+      "bytes": 1110,
+      "sha256": "5c77d87ab54fa35198c06b6eafa59fe1f2bf6271b916db56d9f12543049bdf2e"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_SIGNAL01/signal.svg",
+      "bytes": 9068,
+      "sha256": "f2f828885d1e5e93d111a11789e35c4d431c4a15d81fe2115e232084dc8c6966"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_SIGNAL01/source_checks.json",
+      "bytes": 791,
+      "sha256": "12b0fb7325d89ccb0ba90c48a3b3418e5b5b1d5f923806fbce48ec1b5ded59e7"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_SIGNAL01/support.csv",
+      "bytes": 81014,
+      "sha256": "1d87b1c2e7c4ec439a38686d36ccb8c7b0cade0fe8128dc0ef56d3580be466a6"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_SIGNAL01/synthetic_summary.csv",
+      "bytes": 34797,
+      "sha256": "a777e6188f6ca4d228aa2905f5971ce563aa80fe7d83c09056bf8841547824b1"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_SIGNAL01/synthetic_summary.json",
+      "bytes": 177492,
+      "sha256": "f6f18266462cbc9f67b8bdd3b1e0ce11dfc60c6f96f808e0e72fd84bbc83fffe"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_SIGNAL01/synthetic_trials.npz",
+      "bytes": 6322433,
+      "sha256": "131a14abe357b98ab65fb345e3d6b74a69709cf9c36594755664934adad572b6"
+    }
+  ]
+}
