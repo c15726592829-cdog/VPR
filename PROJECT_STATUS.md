@@ -12,8 +12,9 @@
 | [E002 同题压缩与成功构成](validation/RQ03_S3_GEOMETRY_E002/README.md) | `geometry-e002-001` · EXECUTED_PENDING_REVIEW，CPU 复用 G32，独立数值实现复算通过 | 事后探索。H3.4 给出耦合存在性例证，H3.5、H3.6 四项名义区间均跨零。真人双审仍为 0/65 |
 | [E002 跨批诊断](validation/RQ03_S3_GEOMETRY_E002_TRANSFER01/README.md) | `geometry-e002-transfer01-001` · EXECUTED_PENDING_REVIEW，复算 6,156 格 | V0 D3 原划分 −0.424。512 次同题同设备交换后 310 正、202 负。原划分中的题间负贡献随划分变化，不能据此确认总体负迁移 |
 | [SIGNAL01 信号与噪声](validation/RQ03_S3_GEOMETRY_E002_SIGNAL01/README.md) | `e002-signal01-001` · EXECUTED_PENDING_REVIEW，100 个合成格与 19,746 个历史数据格，未安排真人校准 | 12 题主目标不可估。固定 10 题的次要读数受标签与划分影响。64 维 B 的局部 KL 二次量对度量估计样本敏感 |
+| [STABILITY01 度量稳定性](validation/RQ03_S3_GEOMETRY_E002_STABILITY01/README.md) | `e002-stability01-001` · EXECUTED_PENDING_REVIEW，复核 25,152 格及 253 个代数相等配对 | 12 题目标仍不可估。固定 10 题、V0、64 维下，三种方法均在四折降低尺度偏差，联合满足同题收益和风险条件各为 0、1、0 折 |
 
-优先评审有限样本的信号与度量稳定性。继续保留 S2 实用性门槛未达、PRE01 回放失败、PRE02 批形状失败和 EXEC02 有限差分单档超限。真实 G64/G128、模型更新与训练没有在本轮启动。
+优先独立评审度量尺度、方向一致性和同题成本迁移三者的差异。继续保留 S2 实用性门槛未达、PRE01 回放失败、PRE02 批形状失败和 EXEC02 有限差分单档超限。真实 G64/G128、模型更新与训练没有在本轮启动。
 
 ## 历史交接与执行快照
 

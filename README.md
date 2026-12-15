@@ -23,6 +23,7 @@ CFVO（Correctness-First Variational Optimization）是 VPR 当前的候选算�
 | S3 同题压缩与成功构成 | E002 已执行，待审核。同题目标相对混合目标的 B 批读数提高 0.388，自身仍为 −0.424。四项主要区间均跨零 | [E002 事后探索](validation/RQ03_S3_GEOMETRY_E002/REPORT.md) |
 | S3 方向迁移诊断 | 在原划分中，其他题的信号贡献 −0.401。同题同设备交换后，评价读数正负都有。复用原样本，待审核 | [TRANSFER01 报告和图表](validation/RQ03_S3_GEOMETRY_E002_TRANSFER01/REPORT.md) |
 | S3 信号与噪声 | 已知真值的控制表明零信号时也可有较大拟合能量。真实 12 题目标不可估，10 题次要结果待审核 | [SIGNAL01 报告和图表](validation/RQ03_S3_GEOMETRY_E002_SIGNAL01/REPORT.md) |
+| S3 度量稳定性 | 固定 10 题、V0、64 维的三种正则化均缩小局部尺度偏差，未见稳定的同题正收益。复用已有 G32，待审核 | [STABILITY01 报告和图表](validation/RQ03_S3_GEOMETRY_E002_STABILITY01/REPORT.md) |
 
 ### 从已有数据检查 S3
 
