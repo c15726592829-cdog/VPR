@@ -1,0 +1,55 @@
+{
+  "run": "e002-signal01-001",
+  "scope": "EXACT_AND_SIMULATED_CONTROLS_WITH_POST_HOC_G32",
+  "status": "EXECUTED_PENDING_REVIEW",
+  "scientific_review": "PENDING",
+  "human_calibration": "NOT_PLANNED",
+  "synthetic": {
+    "cells": 100,
+    "replicate_cells": 204800,
+    "valid": 178448,
+    "max_identity_error": 1.6138510086664723e-15,
+    "flags": {
+      "OK": 480,
+      "CHECK": 0,
+      "LOW_SUPPORT": 20
+    }
+  },
+  "real": {
+    "observed": 1314,
+    "exchanges": 18432,
+    "prefix_rows": 7914,
+    "support_rows": 1050,
+    "prior_D3": 3078,
+    "prior_max_error": 4.633600350203799e-16,
+    "max_identity_error": 1.2031908935167355e-13,
+    "status": {
+      "FULL12": {
+        "OK": 0,
+        "NOT_ESTIMABLE": 9654,
+        "ZERO_FIT": 0
+      },
+      "TEN": {
+        "OK": 9447,
+        "NOT_ESTIMABLE": 207,
+        "ZERO_FIT": 0
+      },
+      "AVAILABLE": {
+        "OK": 438,
+        "NOT_ESTIMABLE": 0,
+        "ZERO_FIT": 0
+      }
+    }
+  },
+  "cpu_seconds": 6.234375,
+  "synthetic_cpu_seconds": 1.953125,
+  "real_cpu_seconds": 3.84375,
+  "wall_seconds": 7.21668829995906,
+  "bytes_before_status": 9842358,
+  "gpu_jobs": 0,
+  "model_forward": 0,
+  "generated_tokens": 0,
+  "backprop": 0,
+  "training": 0,
+  "updates": 0
+}
