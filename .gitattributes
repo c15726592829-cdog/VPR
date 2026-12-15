@@ -78,3 +78,8 @@
 /research/S3_parameter_realizability/GEOMETRY_E002_TRANSFER01/** text eol=lf
 /validation/RQ03_S3_GEOMETRY_E002_TRANSFER01/** text eol=lf
 /tests/test_e002_transfer.py text eol=lf
+
+/research/S3_parameter_realizability/GEOMETRY_E002_SIGNAL01/** text eol=lf
+/validation/RQ03_S3_GEOMETRY_E002_SIGNAL01/** text eol=lf
+/validation/RQ03_S3_GEOMETRY_E002_SIGNAL01/*.gz -text
+/tests/test_e002_signal.py text eol=lf
