@@ -1,0 +1,114 @@
+{
+  "states": 128,
+  "score_dim": 64,
+  "F": "I",
+  "moments": [
+    {
+      "case": "null_signal",
+      "x": 0,
+      "p": 0.5,
+      "mean": 128.0,
+      "var": 16.0,
+      "gradient_first": 0.0,
+      "other_norm": 0.0
+    },
+    {
+      "case": "null_signal",
+      "x": 1,
+      "p": 0.5,
+      "mean": 128.0,
+      "var": 16.0,
+      "gradient_first": 0.0,
+      "other_norm": 0.0
+    },
+    {
+      "case": "aligned",
+      "x": 0,
+      "p": 0.5,
+      "mean": 128.0,
+      "var": 20.0,
+      "gradient_first": 2.0,
+      "other_norm": 0.0
+    },
+    {
+      "case": "aligned",
+      "x": 1,
+      "p": 0.5,
+      "mean": 128.0,
+      "var": 20.0,
+      "gradient_first": 2.0,
+      "other_norm": 0.0
+    },
+    {
+      "case": "cancel",
+      "x": 0,
+      "p": 0.5,
+      "mean": 128.0,
+      "var": 20.0,
+      "gradient_first": 2.0,
+      "other_norm": 0.0
+    },
+    {
+      "case": "cancel",
+      "x": 1,
+      "p": 0.5,
+      "mean": 128.0,
+      "var": 20.0,
+      "gradient_first": -2.0,
+      "other_norm": 0.0
+    },
+    {
+      "case": "sparse",
+      "x": 0,
+      "p": 0.5,
+      "mean": 128.0,
+      "var": 20.0,
+      "gradient_first": 2.0,
+      "other_norm": 0.0
+    },
+    {
+      "case": "sparse",
+      "x": 1,
+      "p": 0.0625,
+      "mean": 128.0,
+      "var": 20.0,
+      "gradient_first": 2.0,
+      "other_norm": 0.0
+    },
+    {
+      "case": "high_variance",
+      "x": 0,
+      "p": 0.5,
+      "mean": 128.0,
+      "var": 20.0,
+      "gradient_first": 2.0,
+      "other_norm": 0.0
+    },
+    {
+      "case": "high_variance",
+      "x": 1,
+      "p": 0.5,
+      "mean": 128.0,
+      "var": 1604.0,
+      "gradient_first": 2.0,
+      "other_norm": 0.0
+    }
+  ],
+  "small": {
+    "2": {
+      "outcomes": 64,
+      "mean": "2",
+      "variance_trace": "40"
+    },
+    "3": {
+      "outcomes": 512,
+      "mean": "2",
+      "variance_trace": "58/3"
+    },
+    "4": {
+      "outcomes": 4096,
+      "mean": "2",
+      "variance_trace": "38/3"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "method": "histograms, rational references, translated covariances, KKT",
+  "synthetic": {
+    "replicate_cells": 204800,
+    "valid": 178448,
+    "summary_cells": 100
+  },
+  "real": {
+    "cells": 19746,
+    "valid": 9885,
+    "prefixes": 7914,
+    "summary_groups": 144
+  },
+  "max_scaled_errors": {
+    "trials": 1.5336391160861026e-12,
+    "exact": 2.1608293983192997e-16,
+    "simulation": 1.2140112147885115e-13,
+    "support": 0.0,
+    "real": 1.8139869374614806e-12,
+    "prefix": 2.6694443351408616e-12,
+    "resplit": 5.87169507216456e-16
+  },
+  "cpu_seconds": 4.21875
+}

@@ -1,5 +1,11 @@
 # VPR 变更记录
 
+## 2026-12-15 · VPR-S3-E002-SIGNAL01
+
+- 按负责人决定，后续实验以自动验证为准，不安排真人校准。保留历史状态与独立科研审核。
+- 从 #31 建立[信号分解与合成参考](research/S3_parameter_realizability/GEOMETRY_E002_SIGNAL01/THEORY.md)，用互不重叠的度量折与两批信号复核 G32。归档原口径对照、固定 12 题和 10 题目标及所有缺失记录。
+- [证据与复核入口](validation/RQ03_S3_GEOMETRY_E002_SIGNAL01/README.md)。222 项 CPU 测试通过，保留 4 条警告。未启动模型计算。
+
 ## 2026-12-14 · S3 E002 跨批方向诊断
 
 - 从 [PR #30 固定归档](https://github.com/c15726592829-cdog/VPR/commit/1f7c103f27a5d212d01488341d78878d18d06303) 复算原有结果，再冻结 [TRANSFER01](research/S3_parameter_realizability/GEOMETRY_E002_TRANSFER01/PROTOCOL.md)。
