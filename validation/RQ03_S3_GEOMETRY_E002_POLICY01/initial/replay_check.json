@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "comparison": "Same seeds, same implementation. Status excludes wall and CPU seconds.",
+  "sha256": {
+    "contrasts.csv": "69434baba4bf14150ce57f89600b557659ca6f37224ee83ae0c9741f38deea46",
+    "evaluations.csv.gz": "782c706f716e9706f75f5b05a4c54078303fc068cf6a0092e9a21df61cb36317",
+    "oracle.csv": "a9359f57d2bf4c40ddb65f8a661bc8c4e0f00143e6740b9c266de323521d8820",
+    "policies.csv.gz": "95a679633419a2d531596fefd0ff9c7da739cee34b34fb2b998d911ab6260245",
+    "provenance.json": "ac0833d8f8ad3ca416811d62c31d40ccd9e05acf4c844adb93d54bf5da0c5b46",
+    "receipts.csv": "1e1642f527abcb5811e02c1a04f505aaefd0360209d6b660818f704b67744444",
+    "seed_summary.csv.gz": "7c9f98303fc2d35089ac86b4a1a8a32dc08b9a38a624d31be646a8865a66c38e",
+    "summary.csv": "c81b1187e366cf8faba33180f47480c3273d34fbf86ab31ce4e888097b58c524",
+    "training.csv.gz": "69aaa55fd581bff0caa0d83fdd467c1487a5b6a6c8df313a221afd7828a4f2f7"
+  }
+}
