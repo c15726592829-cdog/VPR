@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "scientific_review": "PENDING",
+  "scope": "synthetic-only CPU reimplementation",
+  "protocol": "6d5ae0b434d5893334126731ca4b0a962f7aefb2",
+  "execution": "f07c475c9be9d26eedbcf76dd1315ca0f81f3dd6",
+  "repetitions": 64,
+  "source_outcomes": 1638400,
+  "rows": {
+    "source_counts.csv.gz": 3840,
+    "oracle.csv": 90,
+    "forecasts.csv.gz": 19200,
+    "prediction_error.csv": 15,
+    "decisions.csv.gz": 157440,
+    "seed_summary.csv.gz": 7104,
+    "summary.csv": 111,
+    "comparisons.csv": 51,
+    "budget_grid.csv": 162,
+    "budget_switches.csv": 189
+  },
+  "fields_checked": {
+    "source": 34560,
+    "predictions": 192000,
+    "error": 90,
+    "oracle": 1080,
+    "decisions": 2676480,
+    "seeds": 92352,
+    "summary": 1554,
+    "bootstrap": 408,
+    "budgets": 1296,
+    "edges": 945
+  },
+  "total_fields": 3000765,
+  "tolerance": 1e-08,
+  "max_scaled_difference": {
+    "error": 2.205696604828443e-17,
+    "oracle": 0.0,
+    "decisions": 0.0,
+    "seeds": 0.0,
+    "summary": 4.909528953116507e-14,
+    "bootstrap": 2.0464154672250493e-16,
+    "budgets": 4.467651469280189e-15
+  }
+}
+CPU seconds 2.140625

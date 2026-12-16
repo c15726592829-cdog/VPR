@@ -1,0 +1,13 @@
+..............F......................................................... [ 75%]
+........................                                                 [100%]
+================================== FAILURES ===================================
+_________ test_hiding_state_cannot_switch_and_flip_preserves_outcomes _________
+tests\test_e002_conditional.py:76: in test_hiding_state_cannot_switch_and_flip_preserves_outcomes
+    assert decide(scores,"FULL",800,0,20)[0].tolist()==[[2,1]]
+E   assert [[0, 1]] == [[2, 1]]
+E
+E     At index 0 diff: [0, 1] != [2, 1]
+E     Use -v to get more diff
+=========================== short test summary info ===========================
+FAILED tests/test_e002_conditional.py::test_hiding_state_cannot_switch_and_flip_preserves_outcomes
+1 failed, 95 passed in 0.85s
