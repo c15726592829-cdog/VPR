@@ -1,6 +1,6 @@
 # VPR 项目状态
 
-## 2026-12-15 · S3 当前结论
+## 2026-12-16 · S3 当前结论
 
 研究负责人决定从 SIGNAL01 起不再安排真人正确性校准，也不将校准列为后续实验前置条件。按固定 V0 的自动通过率和 CAL01-V1.0 敏感性分别报告。此前 56 条与 65 条记录保留历史状态，未补写裁决。科研方法、代码及统计证据仍需独立审核。
 
@@ -13,8 +13,9 @@
 | [E002 跨批诊断](validation/RQ03_S3_GEOMETRY_E002_TRANSFER01/README.md) | `geometry-e002-transfer01-001` · EXECUTED_PENDING_REVIEW，复算 6,156 格 | V0 D3 原划分 −0.424。512 次同题同设备交换后 310 正、202 负。原划分中的题间负贡献随划分变化，不能据此确认总体负迁移 |
 | [SIGNAL01 信号与噪声](validation/RQ03_S3_GEOMETRY_E002_SIGNAL01/README.md) | `e002-signal01-001` · EXECUTED_PENDING_REVIEW，100 个合成格与 19,746 个历史数据格，未安排真人校准 | 12 题主目标不可估。固定 10 题的次要读数受标签与划分影响。64 维 B 的局部 KL 二次量对度量估计样本敏感 |
 | [STABILITY01 度量稳定性](validation/RQ03_S3_GEOMETRY_E002_STABILITY01/README.md) | `e002-stability01-001` · EXECUTED_PENDING_REVIEW，复核 25,152 格及 253 个代数相等配对 | 12 题目标仍不可估。固定 10 题、V0、64 维下，三种方法均在四折降低尺度偏差，联合满足同题收益和风险条件各为 0、1、0 折 |
+| [GENERALIZATION01 跨题信号](validation/RQ03_S3_GEOMETRY_E002_GENERALIZATION01/README.md) | `e002-generalization01-001` · EXECUTED_PENDING_REVIEW，复核 1,728 个整题划分、10,368 条方向记录及 6,912 个题对 | FULL12 条件成本仍不可估。TEN 的主口径联合条件达到 1/4 折。REPEAT 的一项双向正向观察对口径、尺度和个别题敏感 |
 
-优先独立评审度量尺度、方向一致性和同题成本迁移三者的差异。继续保留 S2 实用性门槛未达、PRE01 回放失败、PRE02 批形状失败和 EXEC02 有限差分单档超限。真实 G64/G128、模型更新与训练没有在本轮启动。
+优先审核跨批重现能否迁移到整题留出的评价集，区分条件成本、全路径成本和失败风险。继续保留 S2 实用性门槛未达、PRE01 回放失败、PRE02 批形状失败和 EXEC02 有限差分单档超限。真实 G64/G128、模型更新与训练没有在本轮启动。
 
 ## 历史交接与执行快照
 

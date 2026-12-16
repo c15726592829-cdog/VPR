@@ -1,5 +1,10 @@
 # VPR 变更记录
 
+## 2026-12-16 · VPR-S3-E002-GENERALIZATION01
+
+- 从 #33 [冻结按题隔离、跨数据集与同题对照](research/S3_parameter_realizability/GEOMETRY_E002_GENERALIZATION01/PROTOCOL.md)，复用脱敏历史 G32，不增加模型计算或真人校准。
+- [研究报告和证据](validation/RQ03_S3_GEOMETRY_E002_GENERALIZATION01/README.md)包含来源权重、整题留出结果、题对余弦、共同支持、双向迁移和事后逐题贡献。独立数值复算完成，255 项 CPU 测试通过，保留 4 条历史警告。科研审核待定。
+
 ## 2026-12-15 · VPR-S3-E002-STABILITY01
 
 - 从 #32 固定提交[冻结四种同样本度量对照](research/S3_parameter_realizability/GEOMETRY_E002_STABILITY01/PROTOCOL.md)。CPU 复用既有 G32，不新增模型计算或真人校准。
