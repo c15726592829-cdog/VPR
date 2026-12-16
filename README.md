@@ -12,7 +12,7 @@ CFVO（Correctness-First Variational Optimization）是 VPR 当前的候选算�
 
 ## 当前研究进度
 
-截至 2026-12-15，研究推进到 **S3 参数空间变分可实现性（Variational Parameter Realizability）**。核心问题是，理想路径分布中的压缩收益有多少能通过共享模型参数实现，能否在独立样本中维持指定自动验证器的通过率。后续不再安排真人正确性校准，保留独立科研审核。
+截至 2026-12-16，研究推进到 **S3 参数空间变分可实现性（Variational Parameter Realizability）**。核心问题是，如何从完整推理轨迹中提取能跨样本重现、跨题共享的变分信号，以及共享参数能否据此降低求解成本并维持指定自动验证器的通过率。后续不再安排真人正确性校准，保留独立科研审核。
 
 | 阶段 | 可复核的结论 | 原始证据 |
 | --- | --- | --- |
@@ -24,6 +24,7 @@ CFVO（Correctness-First Variational Optimization）是 VPR 当前的候选算�
 | S3 方向迁移诊断 | 在原划分中，其他题的信号贡献 −0.401。同题同设备交换后，评价读数正负都有。复用原样本，待审核 | [TRANSFER01 报告和图表](validation/RQ03_S3_GEOMETRY_E002_TRANSFER01/REPORT.md) |
 | S3 信号与噪声 | 已知真值的控制表明零信号时也可有较大拟合能量。真实 12 题目标不可估，10 题次要结果待审核 | [SIGNAL01 报告和图表](validation/RQ03_S3_GEOMETRY_E002_SIGNAL01/REPORT.md) |
 | S3 度量稳定性 | 固定 10 题、V0、64 维的三种正则化均缩小局部尺度偏差，未见稳定的同题正收益。复用已有 G32，待审核 | [STABILITY01 报告和图表](validation/RQ03_S3_GEOMETRY_E002_STABILITY01/REPORT.md) |
+| S3 跨题迁移 | 在 G32 留出整题后，固定 10 题的共享筛选法只有 1/4 折满足联合条件。全 12 题条件目标不可估，待审核 | [GENERALIZATION01 报告和矩阵](validation/RQ03_S3_GEOMETRY_E002_GENERALIZATION01/REPORT.md) |
 
 ### 从已有数据检查 S3
 
