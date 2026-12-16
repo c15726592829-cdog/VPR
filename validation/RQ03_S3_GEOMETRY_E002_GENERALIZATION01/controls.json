@@ -1,0 +1,170 @@
+[
+  {
+    "case": "strong_opposition",
+    "values": {
+      "A_ONLY": -0.1414213562373095,
+      "B_ONLY": -0.1414213562373095,
+      "MEAN": -0.1414213562373095,
+      "UNIT": 0.1414213562373095,
+      "REPEAT": 0.1414213562373095,
+      "SHARED": 0.1414213562373095
+    },
+    "weights": {
+      "0": {
+        "r": 1.0,
+        "h": 0.3333333333333333,
+        "UNIT": 1.0,
+        "REPEAT": 1.0,
+        "SHARED": 0.3333333333333333
+      },
+      "1": {
+        "r": 1.0,
+        "h": 0.3333333333333333,
+        "UNIT": 1.0,
+        "REPEAT": 1.0,
+        "SHARED": 0.3333333333333333
+      },
+      "2": {
+        "r": 1.0,
+        "h": 0.3333333333333333,
+        "UNIT": 1.0,
+        "REPEAT": 1.0,
+        "SHARED": 0.3333333333333333
+      },
+      "3": {
+        "r": 1.0,
+        "h": -1.0,
+        "UNIT": 1.0,
+        "REPEAT": 1.0,
+        "SHARED": 0.0
+      }
+    },
+    "states": {
+      "A_ONLY": "OK",
+      "B_ONLY": "OK",
+      "MEAN": "OK",
+      "UNIT": "OK",
+      "REPEAT": "OK",
+      "SHARED": "OK"
+    }
+  },
+  {
+    "case": "batch_flip",
+    "values": {
+      "A_ONLY": 0.1414213562373095,
+      "B_ONLY": -0.1414213562373095,
+      "MEAN": 0.1414213562373095,
+      "UNIT": null,
+      "REPEAT": 0.1414213562373095,
+      "SHARED": null
+    },
+    "weights": {
+      "0": {
+        "r": 1.0,
+        "h": 0.0,
+        "UNIT": 1.0,
+        "REPEAT": 1.0,
+        "SHARED": 0.0
+      },
+      "1": {
+        "r": -1.0,
+        "h": 0.0,
+        "UNIT": 1.0,
+        "REPEAT": 0.0,
+        "SHARED": 0.0
+      }
+    },
+    "states": {
+      "A_ONLY": "OK",
+      "B_ONLY": "OK",
+      "MEAN": "OK",
+      "UNIT": "ZERO_DIRECTION",
+      "REPEAT": "OK",
+      "SHARED": "NO_WEIGHT"
+    }
+  },
+  {
+    "case": "mutual_opposition",
+    "values": {
+      "A_ONLY": null,
+      "B_ONLY": null,
+      "MEAN": null,
+      "UNIT": null,
+      "REPEAT": null,
+      "SHARED": null
+    },
+    "weights": {
+      "0": {
+        "r": 1.0,
+        "h": -1.0,
+        "UNIT": 1.0,
+        "REPEAT": 1.0,
+        "SHARED": 0.0
+      },
+      "1": {
+        "r": 1.0,
+        "h": -1.0,
+        "UNIT": 1.0,
+        "REPEAT": 1.0,
+        "SHARED": 0.0
+      }
+    },
+    "states": {
+      "A_ONLY": "ZERO_DIRECTION",
+      "B_ONLY": "ZERO_DIRECTION",
+      "MEAN": "ZERO_DIRECTION",
+      "UNIT": "ZERO_DIRECTION",
+      "REPEAT": "ZERO_DIRECTION",
+      "SHARED": "NO_WEIGHT"
+    }
+  },
+  {
+    "case": "reversed_target",
+    "values": {
+      "A_ONLY": 0.1414213562373095,
+      "B_ONLY": 0.1414213562373095,
+      "MEAN": 0.1414213562373095,
+      "UNIT": -0.1414213562373095,
+      "REPEAT": -0.1414213562373095,
+      "SHARED": -0.1414213562373095
+    },
+    "weights": {
+      "0": {
+        "r": 1.0,
+        "h": 0.3333333333333333,
+        "UNIT": 1.0,
+        "REPEAT": 1.0,
+        "SHARED": 0.3333333333333333
+      },
+      "1": {
+        "r": 1.0,
+        "h": 0.3333333333333333,
+        "UNIT": 1.0,
+        "REPEAT": 1.0,
+        "SHARED": 0.3333333333333333
+      },
+      "2": {
+        "r": 1.0,
+        "h": 0.3333333333333333,
+        "UNIT": 1.0,
+        "REPEAT": 1.0,
+        "SHARED": 0.3333333333333333
+      },
+      "3": {
+        "r": 1.0,
+        "h": -1.0,
+        "UNIT": 1.0,
+        "REPEAT": 1.0,
+        "SHARED": 0.0
+      }
+    },
+    "states": {
+      "A_ONLY": "OK",
+      "B_ONLY": "OK",
+      "MEAN": "OK",
+      "UNIT": "OK",
+      "REPEAT": "OK",
+      "SHARED": "OK"
+    }
+  }
+]

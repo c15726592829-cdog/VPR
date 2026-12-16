@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "freeze": "2281644654934331f38573dc385ef4eeaf75929c",
+  "execution": "50c0ab59884fc44a5f944eb4d6977e193fa501d8",
+  "analytic_cases": 4,
+  "counts": {
+    "splits": 1728,
+    "source_weights": 12672,
+    "holdouts": 10368,
+    "question_pairs": 6912,
+    "other_identity": 2880,
+    "relations": 288,
+    "summary": 5184
+  },
+  "signs": {
+    "MIXED": 3994,
+    "BOTH_POS": 2319,
+    "NO_DIRECTION": 237,
+    "BOTH_NEG": 2118,
+    "NOT_ESTIMABLE": 1700
+  },
+  "tolerance": 1e-08,
+  "max_scaled_error": {
+    "splits": 2.289972679968501e-13,
+    "source_weights": 9.23840159524928e-14,
+    "holdouts": 1.897671890765963e-12,
+    "question_pairs": 8.645802148681547e-14,
+    "relations": 1.1564926578217322e-14,
+    "summary": 6.47647992391748e-13
+  },
+  "scientific_review": "PENDING"
+}
