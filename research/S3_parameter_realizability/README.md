@@ -2,7 +2,7 @@
 
 ## 当前研究入口
 
-2026-12-16 · [CONDITIONAL01 研究动机](GEOMETRY_E002_CONDITIONAL01/RESEARCH_DIRECTION.md) · [四组受控实验](GEOMETRY_E002_CONDITIONAL01/PROTOCOL.md)。检验一种共享规则能否在面对相反需求、约束变化与中途观察时改变选择。先公开冻结，再执行。
+2026-12-16 · [CONDITIONAL01 研究动机](GEOMETRY_E002_CONDITIONAL01/RESEARCH_DIRECTION.md) · [四组受控实验](GEOMETRY_E002_CONDITIONAL01/PROTOCOL.md) · [信息价值推导](GEOMETRY_E002_CONDITIONAL01/THEORY.md) · [结果及审计](../../validation/RQ03_S3_GEOMETRY_E002_CONDITIONAL01/README.md)。合成系统可用同一套概率模型配合已知约束改变路线。交互表示、状态可见性和估计误差均影响选择。真实模型迁移仍未验证，待独立科研审核。
 
 2026-12-16 · [SEPARATION01 分解与整题留出](GEOMETRY_E002_SEPARATION01/PROTOCOL.md) · [交叉能量、精确重分和负向控制](GEOMETRY_E002_SEPARATION01/THEORY.md) · [合成与历史数据结果](../../validation/RQ03_S3_GEOMETRY_E002_SEPARATION01/REPORT.md)。用同题跨批、异题对齐及零向量预测分别检查可重复性、共享与幅度。固定 10 题上低维同题方向较常指向降本，留出整题后的统一方向缺乏稳定证据。全 12 题条件成本仍不可估，待科研审核。
 

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1110" height="747" viewBox="0 0 1110 747" role="img" aria-labelledby="title desc">
+<title id="title">可行最优命中率与状态敏感性</title>
+<desc id="desc">合成留出题。完整模型各设置的命中率随样本量上升。中途状态错配会使策略失效。</desc>
+<g font-family="Segoe UI,Microsoft YaHei,Noto Sans CJK SC,sans-serif">
+<rect x="0" y="0" width="1110" height="747" fill="#f2f6f6" rx="4"/>
+<text x="45" y="43" font-size="16" fill="#00695f" font-weight="700" text-anchor="start">VPR   /   S3   /   CONDITIONAL01      ·      合成系统</text>
+<text x="45" y="92" font-size="32" fill="#112f42" font-weight="700" text-anchor="start">同一套决策规则，能否选对不同的推理路线？</text>
+<rect x="36" y="120" width="1038" height="268" fill="white" rx="12"/>
+<text x="59" y="159" font-size="22" fill="#112f42" font-weight="700" text-anchor="start">满足成功率要求且成本最低的比例</text>
+<text x="1040" y="158" font-size="16" fill="#506474" font-weight="500" text-anchor="end">FULL    ·    每个来源题 × 状态 × 动作的尝试次数 m</text>
+<text x="315" y="201" font-size="16" fill="#506474" font-weight="600" text-anchor="start">m = 4</text>
+<text x="60" y="238" font-size="18" fill="#112f42" font-weight="600" text-anchor="start">C1   同一最优路线</text>
+<rect x="315" y="223" width="150" height="16" fill="#e6edee" rx="4"/>
+<rect x="315" y="223" width="86.01562499999999" height="16" fill="#506474" rx="4"/>
+<text x="475" y="238" font-size="18" fill="#112f42" font-weight="600" text-anchor="start">57.3%</text>
+<text x="60" y="279" font-size="18" fill="#112f42" font-weight="600" text-anchor="start">C2   相反需求</text>
+<rect x="315" y="264" width="150" height="16" fill="#e6edee" rx="4"/>
+<rect x="315" y="264" width="61.875" height="16" fill="#506474" rx="4"/>
+<text x="475" y="279" font-size="18" fill="#112f42" font-weight="600" text-anchor="start">41.2%</text>
+<text x="60" y="320" font-size="18" fill="#112f42" font-weight="600" text-anchor="start">C3   改变资源约束</text>
+<rect x="315" y="305" width="150" height="16" fill="#e6edee" rx="4"/>
+<rect x="315" y="305" width="97.81250000000001" height="16" fill="#506474" rx="4"/>
+<text x="475" y="320" font-size="18" fill="#112f42" font-weight="600" text-anchor="start">65.2%</text>
+<text x="60" y="361" font-size="18" fill="#112f42" font-weight="600" text-anchor="start">C4   中途观察状态</text>
+<rect x="315" y="346" width="150" height="16" fill="#e6edee" rx="4"/>
+<rect x="315" y="346" width="73.359375" height="16" fill="#506474" rx="4"/>
+<text x="475" y="361" font-size="18" fill="#112f42" font-weight="600" text-anchor="start">48.9%</text>
+<text x="564" y="201" font-size="16" fill="#506474" font-weight="600" text-anchor="start">m = 32</text>
+<rect x="564" y="223" width="150" height="16" fill="#e6edee" rx="4"/>
+<rect x="564" y="223" width="121.87499999999994" height="16" fill="#325aa6" rx="4"/>
+<text x="724" y="238" font-size="18" fill="#112f42" font-weight="600" text-anchor="start">81.2%</text>
+<rect x="564" y="264" width="150" height="16" fill="#e6edee" rx="4"/>
+<rect x="564" y="264" width="120.93749999999997" height="16" fill="#325aa6" rx="4"/>
+<text x="724" y="279" font-size="18" fill="#112f42" font-weight="600" text-anchor="start">80.6%</text>
+<rect x="564" y="305" width="150" height="16" fill="#e6edee" rx="4"/>
+<rect x="564" y="305" width="129.2968749999999" height="16" fill="#325aa6" rx="4"/>
+<text x="724" y="320" font-size="18" fill="#112f42" font-weight="600" text-anchor="start">86.2%</text>
+<rect x="564" y="346" width="150" height="16" fill="#e6edee" rx="4"/>
+<rect x="564" y="346" width="112.26562499999999" height="16" fill="#325aa6" rx="4"/>
+<text x="724" y="361" font-size="18" fill="#112f42" font-weight="600" text-anchor="start">74.8%</text>
+<text x="813" y="201" font-size="16" fill="#506474" font-weight="600" text-anchor="start">m = 256</text>
+<rect x="813" y="223" width="150" height="16" fill="#e6edee" rx="4"/>
+<rect x="813" y="223" width="140.85937499999994" height="16" fill="#00695f" rx="4"/>
+<text x="973" y="238" font-size="18" fill="#112f42" font-weight="600" text-anchor="start">93.9%</text>
+<rect x="813" y="264" width="150" height="16" fill="#e6edee" rx="4"/>
+<rect x="813" y="264" width="142.03124999999994" height="16" fill="#00695f" rx="4"/>
+<text x="973" y="279" font-size="18" fill="#112f42" font-weight="600" text-anchor="start">94.7%</text>
+<rect x="813" y="305" width="150" height="16" fill="#e6edee" rx="4"/>
+<rect x="813" y="305" width="143.28124999999997" height="16" fill="#00695f" rx="4"/>
+<text x="973" y="320" font-size="18" fill="#112f42" font-weight="600" text-anchor="start">95.5%</text>
+<rect x="813" y="346" width="150" height="16" fill="#e6edee" rx="4"/>
+<rect x="813" y="346" width="139.92187499999994" height="16" fill="#00695f" rx="4"/>
+<text x="973" y="361" font-size="18" fill="#112f42" font-weight="600" text-anchor="start">93.3%</text>
+<rect x="36" y="405" width="1038" height="254" fill="white" rx="12"/>
+<text x="59" y="445" font-size="22" fill="#112f42" font-weight="700" text-anchor="start">C4    /    相同的题目，改变状态信息或预留余量</text>
+<text x="1040" y="445" font-size="16" fill="#506474" font-weight="500" text-anchor="end">m = 256    ·    640 次评价</text>
+<text x="60" y="488" font-size="17" fill="#506474" font-weight="600" text-anchor="start">策略</text>
+<text x="336" y="488" font-size="17" fill="#506474" font-weight="600" text-anchor="start">可行且最优</text>
+<text x="635" y="488" font-size="17" fill="#506474" font-weight="600" text-anchor="start">达到成功率下限</text>
+<text x="945" y="488" font-size="17" fill="#506474" font-weight="600" text-anchor="start">平均成本</text>
+<text x="60" y="531" font-size="18" fill="#112f42" font-weight="600" text-anchor="start">观察真实状态</text>
+<rect x="336" y="516" width="163" height="16" fill="#e6edee" rx="4"/>
+<rect x="336" y="516" width="152.04843749999995" height="16" fill="#00695f" rx="4"/>
+<text x="511" y="531" font-size="18" fill="#112f42" font-weight="600" text-anchor="start">93.3%</text>
+<rect x="635" y="516" width="163" height="16" fill="#e6edee" rx="4"/>
+<rect x="635" y="516" width="159.68906249999998" height="16" fill="#325aa6" rx="4"/>
+<text x="810" y="531" font-size="18" fill="#112f42" font-weight="600" text-anchor="start">98.0%</text>
+<text x="945" y="531" font-size="18" fill="#112f42" font-weight="600" text-anchor="start">1.674</text>
+<text x="60" y="578" font-size="18" fill="#112f42" font-weight="600" text-anchor="start">颠倒状态</text>
+<rect x="336" y="563" width="163" height="16" fill="#e6edee" rx="4"/>
+<text x="511" y="578" font-size="18" fill="#a74326" font-weight="600" text-anchor="start">0.0%</text>
+<rect x="635" y="563" width="163" height="16" fill="#e6edee" rx="4"/>
+<text x="810" y="578" font-size="18" fill="#a74326" font-weight="600" text-anchor="start">0.0%</text>
+<text x="945" y="578" font-size="18" fill="#112f42" font-weight="600" text-anchor="start">1.674</text>
+<text x="60" y="625" font-size="18" fill="#112f42" font-weight="600" text-anchor="start">额外留出 2 个百分点</text>
+<rect x="336" y="610" width="163" height="16" fill="#e6edee" rx="4"/>
+<rect x="336" y="610" width="84.81093750000001" height="16" fill="#00695f" rx="4"/>
+<text x="511" y="625" font-size="18" fill="#112f42" font-weight="600" text-anchor="start">52.0%</text>
+<rect x="635" y="610" width="163" height="16" fill="#e6edee" rx="4"/>
+<rect x="635" y="610" width="163.0" height="16" fill="#325aa6" rx="4"/>
+<text x="810" y="625" font-size="18" fill="#112f42" font-weight="600" text-anchor="start">100.0%</text>
+<text x="945" y="625" font-size="18" fill="#112f42" font-weight="600" text-anchor="start">1.990</text>
+<text x="45" y="698" font-size="17" fill="#112f42" font-weight="500" text-anchor="start">留出 10 个问题特征，每种条件重复 64 次。学习器估计成功概率，约束求解器由研究者提供。</text>
+<text x="45" y="726" font-size="16" fill="#506474" font-weight="500" text-anchor="start">图中是有限系统的策略命中率。真实大模型的答题准确率、训练收益和泛化尚未验证。</text>
+</g></svg>

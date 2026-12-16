@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>VPR · 不同约束下的路线选择</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1120px;padding:32px 4%;font:16px/1.6 system-ui,sans-serif;background:#f2f6f6;color:#112f42;font-variant-numeric:tabular-nums}
+h1{font-size:clamp(25px,4vw,37px);letter-spacing:.01em;line-height:1.3;margin:8px 0}h2{font-size:19px;margin:0 0 10px}
+header>strong,.teal{color:#00695f}p{margin:.5em 0 .9em}.sub,small{color:#506474}
+section,article{border:1px solid #d9e3e4;border-radius:14px;background:white;padding:19px 22px;margin:14px 0}
+.controls{display:flex;gap:17px;flex-wrap:wrap}label{color:#43596a;font-size:14px;font-weight:650;flex:1 0 auto}select{font:inherit;color:#112f42;display:block;padding:.52em;background:#f6fafa;border:1px solid #a0b7b9;border-radius:7px;width:100%;margin-top:6px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.grid article{margin:0}
+.big{display:block;font-size:27px;color:#00695f;font-weight:700;margin:4px 0}
+.line{display:grid;grid-template-columns:1fr 1.2fr 44px;align-items:center;gap:10px;font-size:15px;min-height:33px}
+.track{background:#e5edee;border-radius:4px}.fill{height:10px;background:#00695f;border-radius:4px}
+table{border-collapse:collapse;white-space:nowrap;width:100%;text-align:right;font-size:15px}td,th{padding:7px 10px;border-bottom:1px solid #e4eaec}td:first-child,th:first-child{text-align:left}
+.active{background:#e6f5ef;color:#00695f;font-weight:700}.scroll{overflow:auto}details{margin:15px 0}summary{cursor:pointer}
+@media(max-width:750px){.grid{grid-template-columns:1fr}section,article{padding:16px}.controls{gap:10px}}
+</style>
+<header><strong>VPR　/　CONDITIONAL01　·　合成实验</strong>
+<h1>同一道题，何时应该换一条路线？</h1>
+<p class="sub">选择一个留出问题和约束条件，对照理论最优路线与 64 次独立拟合的实际选择。所有数字均来自已归档记录。</p></header>
+<section class="controls">
+<label>对照实验<select id="condition">
+<option value="C1">C1 同一最优路线</option><option value="C2">C2 相反需求</option><option value="C3">C3 资源变化</option><option selected value="C4">C4 中途观察</option></select></label>
+<label>问题特征 x<select id="feature"></select></label>
+<label>成功率下限<select id="rho"></select></label>
+<label>工具上限<select id="cap"></select></label>
+<label>每格尝试 m<select id="volume"><option>4</option><option>32</option><option selected>256</option></select></label>
+</section>
+<div class="grid" aria-live="polite">
+<article><h2>精确可行最优策略</h2><span class="big" id="best"></span>
+<p id="limits"></p><small id="states"></small></article>
+<article><label>查看策略<select id="model"></select></label><span class="big" id="hits"></span><div id="choices"></div><small id="errors"></small></article>
+</div>
+<section><h2>同一条件下的所有方法</h2>
+<div class="scroll"><table><thead><tr><th>使用信息或策略</th><th>可行最优命中</th><th>达到下限</th><th>未达标次数</th><th>平均成本</th></tr></thead><tbody id="results"></tbody></table></div>
+<p class="sub">未达到成功率下限的策略即使更便宜也不算命中。每行分母均为 64。这里衡量路线选择，不能解读为语言模型答题准确率。</p></section>
+<details open><summary>如何看懂路线</summary><p>直接作答 D 成本 1。方法一 L 和方法二 R 成本 2。工具核验 V 成本 3，需一次工具许可。内部核验 H 成本 5。箭头两侧分别对应观察到负、正状态时会选择的动作。每条轨迹只执行其中一项。</p>
+<p>可以将 C3 的 x 设为 +0.5，依次提高成功率下限，再开放一次工具许可。也可以在 C4 比较正常观察和颠倒状态，查看成本一样时结果会有多大差异。</p>
+<p>本实验将成功概率估计交给小型统计模型，成本、约束和穷举程序已知。改变控件只会查表，不会重新训练或发出网络请求。</p></details>
+<script>
+"use strict";
+const db={{DATA}};
+const node=id=>document.getElementById(id);
+const models={FULL:"问题与状态交互",ADD:"问题与状态相加",STATIC:"只看问题",STATE:"只看状态",KERNEL:"同状态核回归",PAD:"额外余量 2 个百分点",FIXED:"固定约束",LEFT:"始终方法一",SAFE:"始终内部核验",FLIP:"颠倒观察状态"};
+const names={D:"直接",L:"方法一",R:"方法二",V:"工具",H:"内部核验"};
+const route=code=>[...code].map(x=>names[x]).join(" ↔ ");
+const pct=n=>(100*n/64).toFixed(1)+"%";
+function options(id,values,format,selected){
+ const el=node(id);el.replaceChildren();
+ for(const val of values)el.add(new Option(format(val),val,false,String(val)===String(selected)));
+ el.disabled=values.length===1;
+}
+options("feature",[-9,-7,-5,-3,-1,1,3,5,7,9],i=>(i>0?"+":"")+String(i/10),5);
+function setup(){
+ const c=node("condition").value;
+ const floors={C1:[795],C2:[800],C3:[740,850,950],C4:[800]};
+ options("rho",floors[c],q=>(q/10)+"%",850);
+ options("cap",c==="C3"?[0,1]:[0],b=>b+" 次",0);
+ options("model",Object.keys(models).filter(k=>k!=="FLIP"||c==="C4"),k=>models[k]+" · "+k,"FULL");
+ render();
+}
+function render(){
+ const code=["condition","feature","rho","cap"].map(id=>node(id).value).join("_");
+ const item=db[code],cells=item.cells[node("volume").value],method=node("model").value;
+ node("best").textContent=route(item.oracle);
+ node("limits").textContent="真实成功率 "+item.chance.toFixed(2)+"%　·　平均成本 "+item.cost;
+ node("states").textContent=item.blind?"负、正状态各占一半。若看不到状态，允许随机混合时最低可行成本为 2.15。":"本条件只出现"+(item.states==="1"?"正":"负")+"状态。";
+ const [hit,ok,cost,fallback,bars]=cells[method];
+ node("hits").textContent=hit+" / 64 次命中最优";
+ node("errors").textContent="未达标 "+(64-ok)+" 次　·　回退 "+fallback+" 次";
+ node("choices").innerHTML=Object.entries(bars).sort((a,b)=>b[1]-a[1]).map(([name,n])=>
+ '<div class="line"><span>'+route(name)+'</span><div class="track"><div class="fill" style="width:'+pct(n)+'"></div></div><span>'+n+' 次</span></div>').join("");
+ node("results").innerHTML=Object.keys(models).filter(k=>cells[k]).map(k=>{
+ const [win,valid,c]=cells[k];
+ return '<tr class="'+(method===k?'active':'')+'"><td>'+models[k]+' · '+k+'</td><td>'+pct(win)+'</td><td>'+pct(valid)+'</td><td>'+(64-valid)+'</td><td>'+(c/64).toFixed(3)+'</td></tr>';
+ }).join("");
+}
+for(const s of document.querySelectorAll("select"))s.addEventListener("change",s.id==="condition"?setup:render);
+setup();
+</script>
+</html>

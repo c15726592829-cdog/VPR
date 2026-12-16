@@ -1,5 +1,10 @@
 # VPR 变更记录
 
+## 2026-12-16 · VPR-S3-E002-CONDITIONAL01
+
+- 先发布[受约束推理决策的研究方向](research/S3_parameter_realizability/GEOMETRY_E002_CONDITIONAL01/RESEARCH_DIRECTION.md)与 C1–C4 协议，后执行小型合成实验。基于 1,638,400 个模拟终局拟合概率模型，保留全部工具限制、可靠性缺口与回退。
+- [完整证据](validation/RQ03_S3_GEOMETRY_E002_CONDITIONAL01/README.md)覆盖 90 个留出条件、157,440 项决策和独立复算。保留执行前一次错误的测试预期及更正日志。CPU 回归 292 项通过，保留 4 条历史警告。未启动真实模型实验，待独立科研审核。
+
 ## 2026-12-16 · VPR-S3-E002-SEPARATION01
 
 - 从 #34 [登记分解、精确重分、已知真值和整题留出预测](research/S3_parameter_realizability/GEOMETRY_E002_SEPARATION01/PROTOCOL.md)。编程与执行前勘误正反向分母，共 2,304 组、4,608 条记录。
