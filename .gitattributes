@@ -94,3 +94,8 @@
 /validation/RQ03_S3_GEOMETRY_E002_GENERALIZATION01/** text eol=lf
 /validation/RQ03_S3_GEOMETRY_E002_GENERALIZATION01/*.gz -text
 /tests/test_e002_generalization.py text eol=lf
+
+/research/S3_parameter_realizability/GEOMETRY_E002_SEPARATION01/** text eol=lf
+/validation/RQ03_S3_GEOMETRY_E002_SEPARATION01/** text eol=lf
+/validation/RQ03_S3_GEOMETRY_E002_SEPARATION01/*.gz -text
+/tests/test_e002_separation.py text eol=lf
