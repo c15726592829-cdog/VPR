@@ -1,0 +1,31 @@
+{
+  "run": "e002-policy01-001",
+  "status": "EXECUTED_PENDING_REVIEW",
+  "scope": "SYNTHETIC_DIRECT_POLICY_ONLY",
+  "scientific_review": "PENDING",
+  "synthetic_episodes": 17694720,
+  "sampled_probes": 1871900,
+  "rows": {
+    "training.csv.gz": 24576,
+    "receipts.csv": 48,
+    "oracle.csv": 100,
+    "policies.csv.gz": 100800,
+    "evaluations.csv.gz": 48000,
+    "seed_summary.csv.gz": 1920,
+    "summary.csv": 480,
+    "contrasts.csv": 84
+  },
+  "cpu_seconds": 9.84375,
+  "wall_seconds": 10.34076739999,
+  "human_calibration": "NOT_PLANNED",
+  "gpu_jobs": 0,
+  "llm_generation": 0,
+  "llm_training": 0,
+  "llm_updates": 0,
+  "training_commit": "4ed8f6bf90ee97dc8029b8aed23ec5d9cd2986a3",
+  "mask_correction_commit": "6c3085aa0c3c4108641725ce516fd6d295baf1a7",
+  "first_export_commit": "09301cd9cabe997e059a20a0444a5dca14a699d0",
+  "pre_correction_issue": "MASK60 was encoded as 65",
+  "correction_cpu_seconds": 2.453125,
+  "additional_episodes": 0
+}

@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "scope": "Separate probability and value audit plus initial update inputs",
+  "independent_optimizer_reimplementation": false,
+  "scientific_review": "PENDING",
+  "execution": "4ed8f6bf90ee97dc8029b8aed23ec5d9cd2986a3",
+  "protocol": "aab49fc0d2b849fa36ab158673d73886fd7ba1a2",
+  "rows": {
+    "training.csv.gz": 24576,
+    "receipts.csv": 48,
+    "oracle.csv": 100,
+    "policies.csv.gz": 100800,
+    "evaluations.csv.gz": 48000,
+    "seed_summary.csv.gz": 1920,
+    "summary.csv": 480,
+    "contrasts.csv": 84
+  },
+  "initial_batches": 48,
+  "probes": 1871900,
+  "tests_checked": {
+    "receipt": 192,
+    "first_step": 384,
+    "training": 196608,
+    "history": 907200,
+    "oracle": 900,
+    "evaluation": 960000,
+    "per_seed": 36480,
+    "summary": 6720,
+    "paired": 756
+  },
+  "max_scaled_error": {
+    "training": 1.3259472808448276e-16,
+    "initial": 2.220446049250313e-16,
+    "oracle": 6.503180790915865e-17,
+    "evaluation": 5.38062926521525e-16,
+    "per_seed": 2.7680788978404897e-16,
+    "summary": 4.114355914787363e-15,
+    "paired": 9.917229169090657e-17
+  },
+  "tolerance": 1e-08,
+  "contrasts": {
+    "NULL": "POSITIVE",
+    "LINEAR": "INCONCLUSIVE",
+    "DEPTH": "NEGATIVE",
+    "MASK60": "POSITIVE"
+  }
+}
+CPU seconds 2.234375
