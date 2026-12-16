@@ -2,6 +2,8 @@
 
 ## 2026-12-16 · S3 当前结论
 
+[CONDITIONAL01 已执行](validation/RQ03_S3_GEOMETRY_E002_CONDITIONAL01/REPORT.md) · `e002-conditional01-001` · EXECUTED_PENDING_REVIEW。先[上传冻结协议](https://github.com/c15726592829-cdog/VPR/tree/6d5ae0b434d5893334126731ca4b0a962f7aefb2/research/S3_parameter_realizability/GEOMETRY_E002_CONDITIONAL01)，再运行合成决策实验。m=256 的四项预登记对比均为正。C4 观察中间状态后有 597/640 项命中可行最优，13 项未达标。学习器估计成功概率，约束规划由程序给定。未验证真实 LLM 的迁移、更新或训练收益。
+
 研究负责人决定从 SIGNAL01 起不再安排真人正确性校准，也不将校准列为后续实验前置条件。按固定 V0 的自动通过率和 CAL01-V1.0 敏感性分别报告。此前 56 条与 65 条记录保留历史状态，未补写裁决。科研方法、代码及统计证据仍需独立审核。
 
 | 对象 | 执行与审核 | 科学范围 |

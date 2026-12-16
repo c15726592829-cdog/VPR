@@ -1,0 +1,27 @@
+{
+  "run": "e002-conditional01-001",
+  "status": "EXECUTED_PENDING_REVIEW",
+  "scope": "SYNTHETIC_CONTROL_ONLY",
+  "scientific_review": "PENDING",
+  "synthetic_outcomes": 1638400,
+  "rows": {
+    "source_counts.csv.gz": 3840,
+    "oracle.csv": 90,
+    "forecasts.csv.gz": 19200,
+    "prediction_error.csv": 15,
+    "decisions.csv.gz": 157440,
+    "seed_summary.csv.gz": 7104,
+    "summary.csv": 111,
+    "comparisons.csv": 51,
+    "budget_grid.csv": 162,
+    "budget_switches.csv": 189
+  },
+  "cpu_seconds": 2.234375,
+  "wall_seconds": 2.8855467999819666,
+  "human_calibration": "NOT_PLANNED",
+  "gpu_jobs": 0,
+  "llm_forward": 0,
+  "llm_backprop": 0,
+  "new_llm_tokens": 0,
+  "llm_updates": 0
+}

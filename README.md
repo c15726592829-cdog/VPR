@@ -12,6 +12,8 @@ CFVO（Correctness-First Variational Optimization）是 VPR 当前的候选算�
 
 ## 当前研究进度
 
+**当前研究问题**　[学习受约束的推理决策规则](research/S3_parameter_realizability/GEOMETRY_E002_CONDITIONAL01/RESEARCH_DIRECTION.md)。借鉴最速降线，在完整推理路径上定义成本和求解要求。检验同一个决策机制能否随问题、可用资源与中间状态改变路线。[C1–C4 实验设计](research/S3_parameter_realizability/GEOMETRY_E002_CONDITIONAL01/PROTOCOL.md)从可精确求解的小系统开始。
+
 截至 2026-12-16，研究推进到 **S3 参数空间变分可实现性（Variational Parameter Realizability）**。核心问题是，如何从完整推理轨迹中提取能跨样本重现、跨题共享的变分信号，以及共享参数能否据此降低求解成本并维持指定自动验证器的通过率。后续不再安排真人正确性校准，保留独立科研审核。
 
 | 阶段 | 可复核的结论 | 原始证据 |
@@ -26,6 +28,7 @@ CFVO（Correctness-First Variational Optimization）是 VPR 当前的候选算�
 | S3 度量稳定性 | 固定 10 题、V0、64 维的三种正则化均缩小局部尺度偏差，未见稳定的同题正收益。复用已有 G32，待审核 | [STABILITY01 报告和图表](validation/RQ03_S3_GEOMETRY_E002_STABILITY01/REPORT.md) |
 | S3 跨题迁移 | 在 G32 留出整题后，固定 10 题的共享筛选法只有 1/4 折满足联合条件。全 12 题条件目标不可估，待审核 | [GENERALIZATION01 报告和矩阵](validation/RQ03_S3_GEOMETRY_E002_GENERALIZATION01/REPORT.md) |
 | S3 信号分离 | 10 题上同题方向较常指向降本。留题迁移缺乏稳定证据，4 种原幅度预测的题均误差均高于零预测。12 题主目标不可估，待审核 | [SEPARATION01 报告和图表](validation/RQ03_S3_GEOMETRY_E002_SEPARATION01/REPORT.md) |
+| S3 条件决策 | 在可精确求解的合成系统中，学习成功概率后按已知约束选路线。四种情形均有未达标记录。没有新增大模型计算，待审核 | [CONDITIONAL01 结果](validation/RQ03_S3_GEOMETRY_E002_CONDITIONAL01/REPORT.md) · [交互页](validation/RQ03_S3_GEOMETRY_E002_CONDITIONAL01/explore.html) |
 
 ### 从已有数据检查 S3
 
