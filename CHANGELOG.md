@@ -1,5 +1,10 @@
 # VPR 变更记录
 
+## 2026-12-16 · VPR-S3-E002-SEPARATION01
+
+- 从 #34 [登记分解、精确重分、已知真值和整题留出预测](research/S3_parameter_realizability/GEOMETRY_E002_SEPARATION01/PROTOCOL.md)。编程与执行前勘误正反向分母，共 2,304 组、4,608 条记录。
+- [数值证据和报告](validation/RQ03_S3_GEOMETRY_E002_SEPARATION01/README.md)保留不可估项、负结果与逐题差异。CPU 独立实现核对通过，273 项测试通过，保留 4 条历史警告。无新增模型计算、训练或真人校准，待独立科研审核。
+
 ## 2026-12-16 · VPR-S3-E002-GENERALIZATION01
 
 - 从 #33 [冻结按题隔离、跨数据集与同题对照](research/S3_parameter_realizability/GEOMETRY_E002_GENERALIZATION01/PROTOCOL.md)，复用脱敏历史 G32，不增加模型计算或真人校准。

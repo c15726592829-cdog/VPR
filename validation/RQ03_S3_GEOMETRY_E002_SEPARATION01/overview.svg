@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1110 750" width="1110" height="750" role="img" aria-labelledby="title desc">
+<title id="title">同一题的方向比留出整题的方向更常指向降本，但幅度预测仍不可靠</title>
+<desc id="desc">固定十题的局部读数。异题内积随分批改变符号。四种方法的未缩放向量均未优于零预测。</desc>
+<rect width="1110" height="750" fill="#f4f6f5"/>
+<g font-family="Segoe UI,Microsoft YaHei,Noto Sans CJK SC,sans-serif">
+<text x="42" y="41" font-size="16" fill="#006e68" text-anchor="start" font-weight="650">VPR    /    E002   ·   SEPARATION01                                    G32    /    10 题可估子集</text>
+<text x="42" y="91" font-size="32" fill="#142e3d" text-anchor="start" font-weight="700">本题信息常能提示降本方向，跨题共享仍缺乏稳定证据</text>
+<rect x="36" y="119" width="1038" height="244" rx="12" fill="#ffffff"/>
+<text x="59" y="157" font-size="22" fill="#142e3d" text-anchor="start" font-weight="700">异题平均内积 P</text>
+<text x="59" y="186" font-size="17" fill="#4c6572" text-anchor="start" font-weight="400">V0 · 64 维 · EQ</text>
+<text x="59" y="226" font-size="16" fill="#4c6572" text-anchor="start" font-weight="400">每折左侧为负，右侧为正</text>
+<text x="59" y="257" font-size="17" fill="#ae4831" text-anchor="start" font-weight="400">01    原批次      ●</text>
+<text x="59" y="284" font-size="17" fill="#006e68" text-anchor="start" font-weight="400">02    重分均值   ◆</text>
+<text x="59" y="326" font-size="20" fill="#142e3d" text-anchor="start" font-weight="650">2 / 4 折改变符号</text>
+<rect x="387.0" y="155" width="1.4" height="177" rx="0" fill="#dce4e6"/>
+<text x="387.0" y="349" font-size="14" fill="#4c6572" text-anchor="middle" font-weight="400">-800</text>
+<rect x="493.0" y="155" width="1.4" height="177" rx="0" fill="#dce4e6"/>
+<text x="493.0" y="349" font-size="14" fill="#4c6572" text-anchor="middle" font-weight="400">-600</text>
+<rect x="599.0" y="155" width="1.4" height="177" rx="0" fill="#dce4e6"/>
+<text x="599.0" y="349" font-size="14" fill="#4c6572" text-anchor="middle" font-weight="400">-400</text>
+<rect x="705.0" y="155" width="1.4" height="177" rx="0" fill="#dce4e6"/>
+<text x="705.0" y="349" font-size="14" fill="#4c6572" text-anchor="middle" font-weight="400">-200</text>
+<rect x="811.0" y="155" width="1.4" height="177" rx="0" fill="#7f979f"/>
+<text x="811.0" y="349" font-size="14" fill="#4c6572" text-anchor="middle" font-weight="400">0</text>
+<rect x="917.0" y="155" width="1.4" height="177" rx="0" fill="#dce4e6"/>
+<text x="917.0" y="349" font-size="14" fill="#4c6572" text-anchor="middle" font-weight="400">200</text>
+<text x="322" y="178" font-size="16" fill="#4c6572" text-anchor="start" font-weight="600">折 0</text>
+<rect x="777.3914808213104" y="171" width="60.87620807893211" height="2" rx="0" fill="#b3c3cc"/>
+<circle cx="777.3914808213104" cy="172" r="6" fill="#ae4831"/>
+<path d="M 838.2676889002425 165 l 7 7 -7 7 -7 -7 Z" fill="#006e68"/>
+<text x="765.3914808213104" y="178" font-size="16" fill="#ae4831" text-anchor="end" font-weight="600">-63.4</text>
+<text x="850.2676889002425" y="178" font-size="16" fill="#006e68" text-anchor="start" font-weight="600">+51.4</text>
+<text x="322" y="222" font-size="16" fill="#4c6572" text-anchor="start" font-weight="600">折 1</text>
+<rect x="500.48731073507093" y="215" width="264.4756243702721" height="2" rx="0" fill="#b3c3cc"/>
+<circle cx="500.48731073507093" cy="216" r="6" fill="#ae4831"/>
+<path d="M 764.962935105343 209 l 7 7 -7 7 -7 -7 Z" fill="#006e68"/>
+<text x="488.48731073507093" y="222" font-size="16" fill="#ae4831" text-anchor="end" font-weight="600">-585.9</text>
+<text x="776.962935105343" y="222" font-size="16" fill="#006e68" text-anchor="start" font-weight="600">-86.9</text>
+<text x="322" y="266" font-size="16" fill="#4c6572" text-anchor="start" font-weight="600">折 2</text>
+<rect x="820.8630940198033" y="259" width="129.0339522505932" height="2" rx="0" fill="#b3c3cc"/>
+<circle cx="820.8630940198033" cy="260" r="6" fill="#ae4831"/>
+<path d="M 949.8970462703965 253 l 7 7 -7 7 -7 -7 Z" fill="#006e68"/>
+<text x="808.8630940198033" y="266" font-size="16" fill="#ae4831" text-anchor="end" font-weight="600">+18.6</text>
+<text x="961.8970462703965" y="266" font-size="16" fill="#006e68" text-anchor="start" font-weight="600">+262.1</text>
+<text x="322" y="310" font-size="16" fill="#4c6572" text-anchor="start" font-weight="600">折 3</text>
+<rect x="437.90908546508757" y="303" width="443.7974914028469" height="2" rx="0" fill="#b3c3cc"/>
+<circle cx="437.90908546508757" cy="304" r="6" fill="#ae4831"/>
+<path d="M 881.7065768679345 297 l 7 7 -7 7 -7 -7 Z" fill="#006e68"/>
+<text x="425.90908546508757" y="310" font-size="16" fill="#ae4831" text-anchor="end" font-weight="600">-703.9</text>
+<text x="893.7065768679345" y="310" font-size="16" fill="#006e68" text-anchor="start" font-weight="600">+133.4</text>
+<rect x="36" y="379" width="1038" height="281" rx="12" fill="#ffffff"/>
+<text x="59" y="415" font-size="22" fill="#142e3d" text-anchor="start" font-weight="700">平均条件降本导数 T 为正的设置数</text>
+<text x="1039" y="414" font-size="16" fill="#4c6572" text-anchor="end" font-weight="400">每维 16 组   ·   4 折 × 2 标签 × 2 度量</text>
+<text x="60" y="455" font-size="17" fill="#4c6572" text-anchor="start" font-weight="600">预测来源</text>
+<text x="285" y="455" font-size="17" fill="#4c6572" text-anchor="start" font-weight="600">16 维</text>
+<text x="482" y="455" font-size="17" fill="#4c6572" text-anchor="start" font-weight="600">32 维</text>
+<text x="679" y="455" font-size="17" fill="#4c6572" text-anchor="start" font-weight="600">64 维</text>
+<text x="957" y="455" font-size="17" fill="#4c6572" text-anchor="start" font-weight="600">J &gt; 0</text>
+<text x="60" y="494" font-size="17" fill="#3b5e96" text-anchor="start" font-weight="600">跨题均值  GLOBAL</text>
+<rect x="285" y="480" width="108" height="14" rx="4" fill="#e6ecf0"/>
+<rect x="285" y="480" width="54.0" height="14" rx="4" fill="#3b5e96"/>
+<text x="405" y="494" font-size="19" fill="#3b5e96" text-anchor="start" font-weight="650">8</text>
+<rect x="482" y="480" width="108" height="14" rx="4" fill="#e6ecf0"/>
+<text x="602" y="494" font-size="19" fill="#3b5e96" text-anchor="start" font-weight="650">0</text>
+<rect x="679" y="480" width="108" height="14" rx="4" fill="#e6ecf0"/>
+<rect x="679" y="480" width="20.25" height="14" rx="4" fill="#3b5e96"/>
+<text x="799" y="494" font-size="19" fill="#3b5e96" text-anchor="start" font-weight="650">3</text>
+<text x="957" y="494" font-size="18" fill="#ae4831" text-anchor="start" font-weight="650">0 / 48</text>
+<text x="60" y="537" font-size="17" fill="#3b5e96" text-anchor="start" font-weight="600">同集均值  DOMAIN</text>
+<rect x="285" y="523" width="108" height="14" rx="4" fill="#e6ecf0"/>
+<rect x="285" y="523" width="27.0" height="14" rx="4" fill="#3b5e96"/>
+<text x="405" y="537" font-size="19" fill="#3b5e96" text-anchor="start" font-weight="650">4</text>
+<rect x="482" y="523" width="108" height="14" rx="4" fill="#e6ecf0"/>
+<rect x="482" y="523" width="33.75" height="14" rx="4" fill="#3b5e96"/>
+<text x="602" y="537" font-size="19" fill="#3b5e96" text-anchor="start" font-weight="650">5</text>
+<rect x="679" y="523" width="108" height="14" rx="4" fill="#e6ecf0"/>
+<rect x="679" y="523" width="33.75" height="14" rx="4" fill="#3b5e96"/>
+<text x="799" y="537" font-size="19" fill="#3b5e96" text-anchor="start" font-weight="650">5</text>
+<text x="957" y="537" font-size="18" fill="#ae4831" text-anchor="start" font-weight="650">0 / 48</text>
+<text x="60" y="580" font-size="17" fill="#006e68" text-anchor="start" font-weight="600">各半混合  HALF</text>
+<rect x="285" y="566" width="108" height="14" rx="4" fill="#e6ecf0"/>
+<rect x="285" y="566" width="94.5" height="14" rx="4" fill="#006e68"/>
+<text x="405" y="580" font-size="19" fill="#006e68" text-anchor="start" font-weight="650">14</text>
+<rect x="482" y="566" width="108" height="14" rx="4" fill="#e6ecf0"/>
+<rect x="482" y="566" width="108.0" height="14" rx="4" fill="#006e68"/>
+<text x="602" y="580" font-size="19" fill="#006e68" text-anchor="start" font-weight="650">16</text>
+<rect x="679" y="566" width="108" height="14" rx="4" fill="#e6ecf0"/>
+<rect x="679" y="566" width="40.5" height="14" rx="4" fill="#006e68"/>
+<text x="799" y="580" font-size="19" fill="#006e68" text-anchor="start" font-weight="650">6</text>
+<text x="957" y="580" font-size="18" fill="#ae4831" text-anchor="start" font-weight="650">0 / 48</text>
+<text x="60" y="623" font-size="17" fill="#006e68" text-anchor="start" font-weight="600">本题跨批  SELF</text>
+<rect x="285" y="609" width="108" height="14" rx="4" fill="#e6ecf0"/>
+<rect x="285" y="609" width="108.0" height="14" rx="4" fill="#006e68"/>
+<text x="405" y="623" font-size="19" fill="#006e68" text-anchor="start" font-weight="650">16</text>
+<rect x="482" y="609" width="108" height="14" rx="4" fill="#e6ecf0"/>
+<rect x="482" y="609" width="108.0" height="14" rx="4" fill="#006e68"/>
+<text x="602" y="623" font-size="19" fill="#006e68" text-anchor="start" font-weight="650">16</text>
+<rect x="679" y="609" width="108" height="14" rx="4" fill="#e6ecf0"/>
+<rect x="679" y="609" width="60.75" height="14" rx="4" fill="#006e68"/>
+<text x="799" y="623" font-size="19" fill="#006e68" text-anchor="start" font-weight="650">9</text>
+<text x="957" y="623" font-size="18" fill="#ae4831" text-anchor="start" font-weight="650">0 / 48</text>
+<text x="43" y="697" font-size="17" fill="#142e3d" text-anchor="start" font-weight="500">J 衡量原幅度向量相对零预测的误差下降。后两种方法使用本题路径。</text>
+<text x="43" y="726" font-size="16" fill="#4c6572" text-anchor="start" font-weight="400">设置间重复使用历史路径。自动标签，局部导数。全 12 题的条件成本不可估。</text>
+</g></svg>

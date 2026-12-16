@@ -14,8 +14,9 @@
 | [SIGNAL01 信号与噪声](validation/RQ03_S3_GEOMETRY_E002_SIGNAL01/README.md) | `e002-signal01-001` · EXECUTED_PENDING_REVIEW，100 个合成格与 19,746 个历史数据格，未安排真人校准 | 12 题主目标不可估。固定 10 题的次要读数受标签与划分影响。64 维 B 的局部 KL 二次量对度量估计样本敏感 |
 | [STABILITY01 度量稳定性](validation/RQ03_S3_GEOMETRY_E002_STABILITY01/README.md) | `e002-stability01-001` · EXECUTED_PENDING_REVIEW，复核 25,152 格及 253 个代数相等配对 | 12 题目标仍不可估。固定 10 题、V0、64 维下，三种方法均在四折降低尺度偏差，联合满足同题收益和风险条件各为 0、1、0 折 |
 | [GENERALIZATION01 跨题信号](validation/RQ03_S3_GEOMETRY_E002_GENERALIZATION01/README.md) | `e002-generalization01-001` · EXECUTED_PENDING_REVIEW，复核 1,728 个整题划分、10,368 条方向记录及 6,912 个题对 | FULL12 条件成本仍不可估。TEN 的主口径联合条件达到 1/4 折。REPEAT 的一项双向正向观察对口径、尺度和个别题敏感 |
+| [SEPARATION01 信号分离](validation/RQ03_S3_GEOMETRY_E002_SEPARATION01/README.md) | `e002-separation01-001` · EXECUTED_PENDING_REVIEW。24,576 次小型模拟、216 条分解、4,608 条正反向预测已独立数值复算 | 12 题条件目标仍不可估。10 题的 108 项单批噪声估计均超过同题跨批内积绝对值。低维同题方向有降本迹象，留题共享与未缩放预测未见稳定收益 |
 
-优先审核跨批重现能否迁移到整题留出的评价集，区分条件成本、全路径成本和失败风险。继续保留 S2 实用性门槛未达、PRE01 回放失败、PRE02 批形状失败和 EXEC02 有限差分单档超限。真实 G64/G128、模型更新与训练没有在本轮启动。
+优先审核有限题集均值与留题迁移的区别、两批独立性、单题噪声集中及原幅度预测误差。继续区分条件成本、全路径成本和失败风险，保留 S2 实用性门槛未达、PRE01 回放失败、PRE02 批形状失败和 EXEC02 有限差分单档超限。真实 G64/G128、模型更新与训练没有在本轮启动。
 
 ## 历史交接与执行快照
 

@@ -1,0 +1,274 @@
+{
+  "scope": "post_hoc_readout_TEN_only",
+  "positive": {
+    "GLOBAL": {
+      "all": {
+        "cells": 48,
+        "J": 0,
+        "T": 11,
+        "Tstar": 11,
+        "inner": 7,
+        "s": 28,
+        "U": 24,
+        "L": 48,
+        "delta_J": 0,
+        "delta_T": 0,
+        "T_positive_s_nonnegative": 8
+      },
+      "16": {
+        "cells": 16,
+        "J": 0,
+        "T": 8,
+        "Tstar": 8,
+        "inner": 6,
+        "s": 16,
+        "U": 10,
+        "L": 16,
+        "delta_J": 0,
+        "delta_T": 0,
+        "T_positive_s_nonnegative": 8
+      },
+      "32": {
+        "cells": 16,
+        "J": 0,
+        "T": 0,
+        "Tstar": 0,
+        "inner": 0,
+        "s": 7,
+        "U": 10,
+        "L": 16,
+        "delta_J": 0,
+        "delta_T": 0,
+        "T_positive_s_nonnegative": 0
+      },
+      "64": {
+        "cells": 16,
+        "J": 0,
+        "T": 3,
+        "Tstar": 3,
+        "inner": 1,
+        "s": 5,
+        "U": 4,
+        "L": 16,
+        "delta_J": 0,
+        "delta_T": 0,
+        "T_positive_s_nonnegative": 0
+      }
+    },
+    "DOMAIN": {
+      "all": {
+        "cells": 48,
+        "J": 0,
+        "T": 14,
+        "Tstar": 18,
+        "inner": 14,
+        "s": 26,
+        "U": 33,
+        "L": 48,
+        "delta_J": 0,
+        "delta_T": 29,
+        "T_positive_s_nonnegative": 6
+      },
+      "16": {
+        "cells": 16,
+        "J": 0,
+        "T": 4,
+        "Tstar": 4,
+        "inner": 4,
+        "s": 16,
+        "U": 10,
+        "L": 16,
+        "delta_J": 0,
+        "delta_T": 4,
+        "T_positive_s_nonnegative": 4
+      },
+      "32": {
+        "cells": 16,
+        "J": 0,
+        "T": 5,
+        "Tstar": 6,
+        "inner": 4,
+        "s": 5,
+        "U": 11,
+        "L": 16,
+        "delta_J": 0,
+        "delta_T": 13,
+        "T_positive_s_nonnegative": 2
+      },
+      "64": {
+        "cells": 16,
+        "J": 0,
+        "T": 5,
+        "Tstar": 8,
+        "inner": 6,
+        "s": 5,
+        "U": 12,
+        "L": 16,
+        "delta_J": 0,
+        "delta_T": 12,
+        "T_positive_s_nonnegative": 0
+      }
+    },
+    "HALF": {
+      "all": {
+        "cells": 48,
+        "J": 0,
+        "T": 36,
+        "Tstar": 36,
+        "inner": 26,
+        "s": 16,
+        "U": 45,
+        "L": 48,
+        "delta_J": 0,
+        "delta_T": 43,
+        "T_positive_s_nonnegative": 13
+      },
+      "16": {
+        "cells": 16,
+        "J": 0,
+        "T": 14,
+        "Tstar": 14,
+        "inner": 11,
+        "s": 9,
+        "U": 16,
+        "L": 16,
+        "delta_J": 0,
+        "delta_T": 14,
+        "T_positive_s_nonnegative": 7
+      },
+      "32": {
+        "cells": 16,
+        "J": 0,
+        "T": 16,
+        "Tstar": 16,
+        "inner": 13,
+        "s": 4,
+        "U": 16,
+        "L": 16,
+        "delta_J": 0,
+        "delta_T": 16,
+        "T_positive_s_nonnegative": 4
+      },
+      "64": {
+        "cells": 16,
+        "J": 0,
+        "T": 6,
+        "Tstar": 6,
+        "inner": 2,
+        "s": 3,
+        "U": 13,
+        "L": 16,
+        "delta_J": 0,
+        "delta_T": 13,
+        "T_positive_s_nonnegative": 2
+      }
+    },
+    "SELF": {
+      "all": {
+        "cells": 48,
+        "J": 0,
+        "T": 41,
+        "Tstar": 40,
+        "inner": 33,
+        "s": 16,
+        "U": 47,
+        "L": 48,
+        "delta_J": 0,
+        "delta_T": 45,
+        "T_positive_s_nonnegative": 12
+      },
+      "16": {
+        "cells": 16,
+        "J": 0,
+        "T": 16,
+        "Tstar": 16,
+        "inner": 15,
+        "s": 4,
+        "U": 16,
+        "L": 16,
+        "delta_J": 0,
+        "delta_T": 13,
+        "T_positive_s_nonnegative": 4
+      },
+      "32": {
+        "cells": 16,
+        "J": 0,
+        "T": 16,
+        "Tstar": 16,
+        "inner": 15,
+        "s": 5,
+        "U": 16,
+        "L": 16,
+        "delta_J": 0,
+        "delta_T": 16,
+        "T_positive_s_nonnegative": 5
+      },
+      "64": {
+        "cells": 16,
+        "J": 0,
+        "T": 9,
+        "Tstar": 8,
+        "inner": 3,
+        "s": 7,
+        "U": 15,
+        "L": 16,
+        "delta_J": 0,
+        "delta_T": 16,
+        "T_positive_s_nonnegative": 3
+      }
+    }
+  },
+  "main_noise": [
+    {
+      "fold": "0",
+      "allocation": "OBS",
+      "max_contributor": "X10",
+      "fraction_N": 0.701010748907752
+    },
+    {
+      "fold": "0",
+      "allocation": "EXACT",
+      "max_contributor": "X10",
+      "fraction_N": 0.6719737594571501
+    },
+    {
+      "fold": "1",
+      "allocation": "OBS",
+      "max_contributor": "X10",
+      "fraction_N": 0.7878416403793977
+    },
+    {
+      "fold": "1",
+      "allocation": "EXACT",
+      "max_contributor": "X10",
+      "fraction_N": 0.6458509829642953
+    },
+    {
+      "fold": "2",
+      "allocation": "OBS",
+      "max_contributor": "X10",
+      "fraction_N": 0.7352846983322034
+    },
+    {
+      "fold": "2",
+      "allocation": "EXACT",
+      "max_contributor": "X10",
+      "fraction_N": 0.6681010224264904
+    },
+    {
+      "fold": "3",
+      "allocation": "OBS",
+      "max_contributor": "X10",
+      "fraction_N": 0.5990427864673612
+    },
+    {
+      "fold": "3",
+      "allocation": "EXACT",
+      "max_contributor": "X10",
+      "fraction_N": 0.5892255076024926
+    }
+  ],
+  "N_gt_abs_D": 108,
+  "positive_P": 32,
+  "panel_size": 108
+}
