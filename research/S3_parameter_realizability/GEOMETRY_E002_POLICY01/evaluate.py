@@ -41,6 +41,12 @@ def evaluate(i,l,b,pi):
                 below=int(success<.70-1e-12))
 
 
+def mask60(rows,values):
+    """Reindex actual FULL rows at price 60, without encoding a second price constant."""
+    index = {(i,b,t,u,v):n for n,(i,l,b,t,u,v) in enumerate(rows) if l==60}
+    return values[[index[i,b,t,u,v] for i,l,b,t,u,v in rows]]
+
+
 def evaluate_all(cfg,snapshots):
     grid = list(product(cfg["target"],cfg["prices"]+cfg["unseen_prices"],cfg["budgets"]))
     refs = [oracle(*cell) for cell in grid]
@@ -51,9 +57,9 @@ def evaluate_all(cfg,snapshots):
             xx = x.copy()
             if arm=="FLIP":
                 xx[:,4:6] *= -1
-            if arm=="MASK60":
-                xx[:,1] = -.1
             pp,_ = forward(theta,xx,may)
+            if arm=="MASK60":
+                pp = mask60(rows,pp)
             require(np.isfinite(pp).all() and np.allclose(pp.sum(1),1,atol=1e-14,rtol=0)
                     and not pp[~may,2].any(),"probability")
             key = dict(arm=arm,rep=r,step=k)

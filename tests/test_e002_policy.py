@@ -6,7 +6,29 @@ import pytest
 from research.S3_parameter_realizability.GEOMETRY_E002_POLICY01.actor import (
     ascent,catalogue,forward,gradient,histories,initialize)
 from research.S3_parameter_realizability.GEOMETRY_E002_POLICY01.train import center,trajectory,sample
-from research.S3_parameter_realizability.GEOMETRY_E002_POLICY01.evaluate import evaluate,oracle
+from research.S3_parameter_realizability.GEOMETRY_E002_POLICY01.evaluate import evaluate,oracle,mask60,evaluate_all
+
+
+def test_mask60_uses_actual_reference_price_for_every_state():
+    grid = list(itertools.product([-9,3],[20,60,120],[1,2]))
+    rows,x,_,_ = catalogue(grid)
+    masked = mask60(rows,x)
+    np.testing.assert_array_equal(masked[:,1],np.full(len(rows),-.2))
+    np.testing.assert_array_equal(masked[:,[0,2,3,4,5]],x[:,[0,2,3,4,5]])
+    with pytest.raises(KeyError):
+        mask60(rows[:4],x[:4])
+
+
+def test_mask60_matches_full_but_pays_real_price():
+    cfg = dict(target=[-7,9],prices=[20,60,120],unseen_prices=[40,90],budgets=[1,2])
+    _,_,values = evaluate_all(cfg,{("FULL",0,0):initialize(9)})
+    full = {(r["i"],r["b"],r["mode"]):r for r in values if r["arm"]=="FULL" and r["l"]==60}
+    for r in values:
+        if r["arm"]=="MASK60":
+            other = full[r["i"],r["b"],r["mode"]]
+            for k in ("first","second","success","left"):
+                assert r[k]==other[k]
+            assert r["cost"]==pytest.approx(other["queries"]*r["l"]/1000)
 
 
 def test_observation_and_cap():
