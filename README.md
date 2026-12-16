@@ -25,6 +25,7 @@ CFVO（Correctness-First Variational Optimization）是 VPR 当前的候选算�
 | S3 信号与噪声 | 已知真值的控制表明零信号时也可有较大拟合能量。真实 12 题目标不可估，10 题次要结果待审核 | [SIGNAL01 报告和图表](validation/RQ03_S3_GEOMETRY_E002_SIGNAL01/REPORT.md) |
 | S3 度量稳定性 | 固定 10 题、V0、64 维的三种正则化均缩小局部尺度偏差，未见稳定的同题正收益。复用已有 G32，待审核 | [STABILITY01 报告和图表](validation/RQ03_S3_GEOMETRY_E002_STABILITY01/REPORT.md) |
 | S3 跨题迁移 | 在 G32 留出整题后，固定 10 题的共享筛选法只有 1/4 折满足联合条件。全 12 题条件目标不可估，待审核 | [GENERALIZATION01 报告和矩阵](validation/RQ03_S3_GEOMETRY_E002_GENERALIZATION01/REPORT.md) |
+| S3 信号分离 | 10 题上同题方向较常指向降本。留题迁移缺乏稳定证据，4 种原幅度预测的题均误差均高于零预测。12 题主目标不可估，待审核 | [SEPARATION01 报告和图表](validation/RQ03_S3_GEOMETRY_E002_SEPARATION01/REPORT.md) |
 
 ### 从已有数据检查 S3
 

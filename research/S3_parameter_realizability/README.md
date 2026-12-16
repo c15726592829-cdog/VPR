@@ -2,6 +2,8 @@
 
 ## 当前研究入口
 
+2026-12-16 · [SEPARATION01 分解与整题留出](GEOMETRY_E002_SEPARATION01/PROTOCOL.md) · [交叉能量、精确重分和负向控制](GEOMETRY_E002_SEPARATION01/THEORY.md) · [合成与历史数据结果](../../validation/RQ03_S3_GEOMETRY_E002_SEPARATION01/REPORT.md)。用同题跨批、异题对齐及零向量预测分别检查可重复性、共享与幅度。固定 10 题上低维同题方向较常指向降本，留出整题后的统一方向缺乏稳定证据。全 12 题条件成本仍不可估，待科研审核。
+
 2026-12-16 · [GENERALIZATION01 留整题设计](GEOMETRY_E002_GENERALIZATION01/PROTOCOL.md) · [完整续写与可迁移方向](GEOMETRY_E002_GENERALIZATION01/THEORY.md) · [成本、通过率和题对矩阵](../../validation/RQ03_S3_GEOMETRY_E002_GENERALIZATION01/REPORT.md)。仅从来源题提取方向和度量。主比较未见稳定正向迁移，保留敏感性分析中的正向组合与方向缺失。待独立科研复查。
 
 2026-12-15 · [STABILITY01 冻结对照](GEOMETRY_E002_STABILITY01/PROTOCOL.md) · [约束与尺度](GEOMETRY_E002_STABILITY01/THEORY.md) · [结果和独立复算](../../validation/RQ03_S3_GEOMETRY_E002_STABILITY01/README.md)。按相同原始度量匹配局部二次量后，稳定尺度与保持正向同题迁移仍需分别检验。全 12 题目标不可估，固定 10 题结果仅作事后诊断。

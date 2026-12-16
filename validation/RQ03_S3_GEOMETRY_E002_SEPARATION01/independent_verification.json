@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "scope": "Independent CPU reimplementation on the same archived observations",
+  "review": "PENDING",
+  "base": "5eac820618fe5fb52d7c52664f6d78718663fb17",
+  "freeze": "1d0bc4ab8f8772c1f4b749af79dbfffdb29be176",
+  "execution": "a6fbd86f5e359eb57f9fafe301e2020813f1166a",
+  "run": "e002-separation01-001",
+  "input_rows": 768,
+  "score_components": 49152,
+  "prediction_anchors": 1152,
+  "enumerated_splits": 162,
+  "checked_rows": {
+    "trials.csv.gz": 24576,
+    "simulation.csv": 192,
+    "components.csv": 216,
+    "support.csv": 648,
+    "by_question.csv": 1080,
+    "cross.csv.gz": 10800,
+    "predictions.csv.gz": 4608,
+    "prediction_summary.csv": 384
+  },
+  "unavailable_components": 108,
+  "prediction_status": {
+    "OK": 3840,
+    "NO_TARGET": 384,
+    "NO_PREDICTOR": 384
+  },
+  "tolerance": 1e-08,
+  "scaled_max_error": {
+    "enumeration": 3.48630781564535e-16,
+    "trials": 2.1316282072803006e-14,
+    "MC": 1.4210854715202004e-14,
+    "support": 0.0,
+    "components": 5.8779125172544e-13,
+    "pair": 5.531702632117541e-12,
+    "question": 5.531702632117541e-12,
+    "prior": 7.470972208111778e-14,
+    "prediction": 2.9052493011796237e-12,
+    "prediction_summary": 1.8434270146667743e-13
+  },
+  "numeric_checks": {
+    "enumeration": 60,
+    "trials": 196608,
+    "MC": 1920,
+    "support": 1944,
+    "components": 1080,
+    "pair": 10800,
+    "question": 8640,
+    "prior": 7680,
+    "prediction": 52608,
+    "prediction_summary": 10752
+  }
+}

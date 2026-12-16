@@ -1,0 +1,38 @@
+{
+  "run": "e002-separation01-001",
+  "status": "EXECUTED_PENDING_REVIEW",
+  "scope": "SYNTHETIC_AND_POST_HOC_G32",
+  "scientific_review": "PENDING",
+  "human_calibration": "NOT_PLANNED",
+  "enumeration_cases": 5,
+  "results": {
+    "records": {
+      "trials.csv.gz": 24576,
+      "simulation.csv": 192,
+      "components.csv": 216,
+      "support.csv": 648,
+      "by_question.csv": 1080,
+      "cross.csv.gz": 10800,
+      "predictions.csv.gz": 4608,
+      "prediction_summary.csv": 384
+    },
+    "simulation_flags": 0,
+    "prior_records": 1152,
+    "max_prior_error": 1.326634865699347e-15,
+    "component_missing": 108,
+    "predictions": {
+      "OK": 3840,
+      "NO_PREDICTOR": 384,
+      "ZERO_DIRECTION": 0,
+      "NO_TARGET": 384
+    }
+  },
+  "cpu_seconds": 3.171875,
+  "wall_seconds": 3.9097858000313863,
+  "gpu_jobs": 0,
+  "model_forward": 0,
+  "generated_tokens": 0,
+  "backprop": 0,
+  "training": 0,
+  "updates": 0
+}
