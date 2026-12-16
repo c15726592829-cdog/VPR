@@ -2,7 +2,7 @@
 
 ## 2026-12-16 · S3 当前结论
 
-[POLICY01](research/S3_parameter_realizability/GEOMETRY_E002_POLICY01/PROTOCOL.md) · PROTOCOL_FROZEN / NOT_RUN。研究负责人同意从有限反馈拟合推进到合成策略训练。保持 G32 及 CONDITIONAL01 的证据与适用范围。
+[POLICY01 已执行](validation/RQ03_S3_GEOMETRY_E002_POLICY01/REPORT.md) · `e002-policy01-001` · EXECUTED_PENDING_REVIEW。[协议](https://github.com/c15726592829-cdog/VPR/tree/aab49fc0d2b849fa36ab158673d73886fd7ba1a2/research/S3_parameter_realizability/GEOMETRY_E002_POLICY01)先于训练推送。小型合成策略在留出题上对终局信号和实际价格有正向响应。相对线性基准未决，双次额度下落后于真值最优固定深度。平均净回报 0.706246，16 次训练中有 8 次几乎不取证。[首次固定价格错误](validation/RQ03_S3_GEOMETRY_E002_POLICY01/initial/STOP.md)已隔离，用原概率离线修正并独立复算。未运行真实 LLM 或更改历史研究结论。
 
 [CONDITIONAL01 已执行](validation/RQ03_S3_GEOMETRY_E002_CONDITIONAL01/REPORT.md) · `e002-conditional01-001` · EXECUTED_PENDING_REVIEW。先[上传冻结协议](https://github.com/c15726592829-cdog/VPR/tree/6d5ae0b434d5893334126731ca4b0a962f7aefb2/research/S3_parameter_realizability/GEOMETRY_E002_CONDITIONAL01)，再运行合成决策实验。m=256 的四项预登记对比均为正。C4 观察中间状态后有 597/640 项命中可行最优，13 项未达标。学习器估计成功概率，约束规划由程序给定。未验证真实 LLM 的迁移、更新或训练收益。
 

@@ -2,7 +2,7 @@
 
 ## 当前研究入口
 
-2026-12-16 · [POLICY01 付费取证与终局反馈](GEOMETRY_E002_POLICY01/PROTOCOL.md)。检查小型策略能否从终局成败与实际探查费用学习取证、停止和选路。真值规划仅用于评价。
+2026-12-16 · [POLICY01 付费取证与终局反馈](GEOMETRY_E002_POLICY01/PROTOCOL.md) · [推导与事后分解](GEOMETRY_E002_POLICY01/THEORY.md) · [结果与纠错说明](../../validation/RQ03_S3_GEOMETRY_E002_POLICY01/REPORT.md)。小型合成策略从终局信号和真实价格获得部分净收益。16 次训练中有 8 次几乎不主动探查，双次额度下低于最优固定深度基准。独立科研审核待完成。
 
 2026-12-16 · [CONDITIONAL01 研究动机](GEOMETRY_E002_CONDITIONAL01/RESEARCH_DIRECTION.md) · [四组受控实验](GEOMETRY_E002_CONDITIONAL01/PROTOCOL.md) · [信息价值推导](GEOMETRY_E002_CONDITIONAL01/THEORY.md) · [结果及审计](../../validation/RQ03_S3_GEOMETRY_E002_CONDITIONAL01/README.md)。合成系统可用同一套概率模型配合已知约束改变路线。交互表示、状态可见性和估计误差均影响选择。真实模型迁移仍未验证，待独立科研审核。
 
