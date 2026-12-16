@@ -2,6 +2,8 @@
 
 ## 当前研究入口
 
+2026-12-16 · [CONDITIONAL01 研究动机](GEOMETRY_E002_CONDITIONAL01/RESEARCH_DIRECTION.md) · [四组受控实验](GEOMETRY_E002_CONDITIONAL01/PROTOCOL.md)。检验一种共享规则能否在面对相反需求、约束变化与中途观察时改变选择。先公开冻结，再执行。
+
 2026-12-16 · [SEPARATION01 分解与整题留出](GEOMETRY_E002_SEPARATION01/PROTOCOL.md) · [交叉能量、精确重分和负向控制](GEOMETRY_E002_SEPARATION01/THEORY.md) · [合成与历史数据结果](../../validation/RQ03_S3_GEOMETRY_E002_SEPARATION01/REPORT.md)。用同题跨批、异题对齐及零向量预测分别检查可重复性、共享与幅度。固定 10 题上低维同题方向较常指向降本，留出整题后的统一方向缺乏稳定证据。全 12 题条件成本仍不可估，待科研审核。
 
 2026-12-16 · [GENERALIZATION01 留整题设计](GEOMETRY_E002_GENERALIZATION01/PROTOCOL.md) · [完整续写与可迁移方向](GEOMETRY_E002_GENERALIZATION01/THEORY.md) · [成本、通过率和题对矩阵](../../validation/RQ03_S3_GEOMETRY_E002_GENERALIZATION01/REPORT.md)。仅从来源题提取方向和度量。主比较未见稳定正向迁移，保留敏感性分析中的正向组合与方向缺失。待独立科研复查。

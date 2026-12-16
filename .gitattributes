@@ -99,3 +99,8 @@
 /validation/RQ03_S3_GEOMETRY_E002_SEPARATION01/** text eol=lf
 /validation/RQ03_S3_GEOMETRY_E002_SEPARATION01/*.gz -text
 /tests/test_e002_separation.py text eol=lf
+
+/research/S3_parameter_realizability/GEOMETRY_E002_CONDITIONAL01/** text eol=lf
+/validation/RQ03_S3_GEOMETRY_E002_CONDITIONAL01/** text eol=lf
+/validation/RQ03_S3_GEOMETRY_E002_CONDITIONAL01/*.gz -text
+/tests/test_e002_conditional.py text eol=lf

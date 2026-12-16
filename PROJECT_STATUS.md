@@ -2,6 +2,8 @@
 
 ## 2026-12-16 · S3 当前结论
 
+[CONDITIONAL01](research/S3_parameter_realizability/GEOMETRY_E002_CONDITIONAL01/PROTOCOL.md) · PROTOCOL_FROZEN / NOT_RUN。研究负责人同意先更新 GitHub，再在小型可解合成系统中检验条件化决策规则。实验将学习的成功率模型与显式约束求解分开评价。不得由合成结果推论实际 LLM 行为。
+
 研究负责人决定从 SIGNAL01 起不再安排真人正确性校准，也不将校准列为后续实验前置条件。按固定 V0 的自动通过率和 CAL01-V1.0 敏感性分别报告。此前 56 条与 65 条记录保留历史状态，未补写裁决。科研方法、代码及统计证据仍需独立审核。
 
 | 对象 | 执行与审核 | 科学范围 |
