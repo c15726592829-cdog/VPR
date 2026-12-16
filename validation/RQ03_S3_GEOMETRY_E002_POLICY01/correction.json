@@ -1,0 +1,28 @@
+{
+  "source": "09301cd9cabe997e059a20a0444a5dca14a699d0",
+  "correction": "6c3085aa0c3c4108641725ce516fd6d295baf1a7",
+  "status": "CORRECTED_PENDING_CHECK",
+  "method": "lookup recorded FULL history probabilities at l=60",
+  "scope": {
+    "evaluations.csv.gz": {
+      "in_scope": 9600,
+      "unchanged_outside": 38400,
+      "initial_sha256": "782c706f716e9706f75f5b05a4c54078303fc068cf6a0092e9a21df61cb36317"
+    },
+    "seed_summary.csv.gz": {
+      "in_scope": 384,
+      "unchanged_outside": 1536,
+      "initial_sha256": "7c9f98303fc2d35089ac86b4a1a8a32dc08b9a38a624d31be646a8865a66c38e"
+    },
+    "summary.csv": {
+      "in_scope": 96,
+      "unchanged_outside": 384,
+      "initial_sha256": "c81b1187e366cf8faba33180f47480c3273d34fbf86ab31ce4e888097b58c524"
+    },
+    "contrasts.csv": {
+      "in_scope": 12,
+      "unchanged_outside": 72,
+      "initial_sha256": "69434baba4bf14150ce57f89600b557659ca6f37224ee83ae0c9741f38deea46"
+    }
+  }
+}

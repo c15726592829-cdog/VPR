@@ -1,0 +1,25 @@
+{
+  "run": "e002-policy01-001",
+  "status": "EXECUTED_PENDING_REVIEW",
+  "scope": "SYNTHETIC_DIRECT_POLICY_ONLY",
+  "scientific_review": "PENDING",
+  "synthetic_episodes": 17694720,
+  "sampled_probes": 1871900,
+  "rows": {
+    "training.csv.gz": 24576,
+    "receipts.csv": 48,
+    "oracle.csv": 100,
+    "policies.csv.gz": 100800,
+    "evaluations.csv.gz": 48000,
+    "seed_summary.csv.gz": 1920,
+    "summary.csv": 480,
+    "contrasts.csv": 84
+  },
+  "cpu_seconds": 9.84375,
+  "wall_seconds": 10.34076739999,
+  "human_calibration": "NOT_PLANNED",
+  "gpu_jobs": 0,
+  "llm_generation": 0,
+  "llm_training": 0,
+  "llm_updates": 0
+}

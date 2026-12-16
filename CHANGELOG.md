@@ -1,5 +1,10 @@
 # VPR 变更记录
 
+## 2026-12-16 · VPR-S3-E002-POLICY01
+
+- [预登记](research/S3_parameter_realizability/GEOMETRY_E002_POLICY01/PROTOCOL.md)后用 3 个训练臂、16 个配对重复学习合成环境中的取证、停步和选路。终局信号和价格两项正向，线性对比未决，双次额度下的固定深度对比为负。
+- [隔离首次错误](validation/RQ03_S3_GEOMETRY_E002_POLICY01/initial/STOP.md)，利用原动作概率修正固定价格输入，保留原始输出与失败日志。[审核证据](validation/RQ03_S3_GEOMETRY_E002_POLICY01/README.md)包含 48,000 行逐格评价、独立复算、事后分解与离线交互页。修正后 CPU 回归 311 项通过，保留历史 4 条警告。未训练真实语言模型，待独立审核。
+
 ## 2026-12-16 · VPR-S3-E002-CONDITIONAL01
 
 - 先发布[受约束推理决策的研究方向](research/S3_parameter_realizability/GEOMETRY_E002_CONDITIONAL01/RESEARCH_DIRECTION.md)与 C1–C4 协议，后执行小型合成实验。基于 1,638,400 个模拟终局拟合概率模型，保留全部工具限制、可靠性缺口与回退。

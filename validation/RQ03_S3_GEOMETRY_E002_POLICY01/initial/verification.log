@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "research/S3_parameter_realizability/GEOMETRY_E002_POLICY01/verify.py", line 296, in <module>
+    report = json.dumps(verify(Path(sys.argv[1])),indent=2,allow_nan=False)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "research/S3_parameter_realizability/GEOMETRY_E002_POLICY01/verify.py", line 282, in verify
+    groups = scores(root,policy,optima(root))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "research/S3_parameter_realizability/GEOMETRY_E002_POLICY01/verify.py", line 228, in scores
+    check("evaluation",next(it),arm=arm,rep=r,step=k,mode=mode,i=i,l=l,b=b,**dict(zip(FIELDS,vals)))
+  File "research/S3_parameter_realizability/GEOMETRY_E002_POLICY01/verify.py", line 47, in check
+    must(row[k]==str(val),(section,k,row[k],val))
+  File "research/S3_parameter_realizability/GEOMETRY_E002_POLICY01/verify.py", line 37, in must
+    raise ValueError(tag)
+ValueError: ('evaluation', 'first', '1.0', 1)
