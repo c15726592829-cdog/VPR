@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "scientific_review": "PENDING",
+  "protocol": "891e295e6fcdb88462839f81f968c2be63710e5d",
+  "execution": "dd955f633d15aeb8bd2de32d98afbc064a9850a8",
+  "independent_optimizer_reimplementation": false,
+  "initial_batches": 96,
+  "training_queries": 7280438,
+  "valuation_queries": 7774083,
+  "rows": {
+    "receipts.csv": 96,
+    "training.csv.gz": 49152,
+    "interventions.csv.gz": 14400,
+    "policies.csv.gz": 67200,
+    "decisions.csv.gz": 24000,
+    "deployments.csv.gz": 19200,
+    "effects.csv.gz": 9600,
+    "calibration.csv": 36,
+    "contrasts.csv": 14,
+    "replicates.csv": 384,
+    "summary.csv": 12,
+    "risk.csv": 360
+  },
+  "checked": {
+    "streams": 384,
+    "initial_batch": 576,
+    "training": 294912,
+    "interventions": 46080,
+    "deployment": 249600,
+    "effect": 57600,
+    "decision": 336000,
+    "replicates": 5760,
+    "summary": 192,
+    "bootstrap": 588,
+    "risk": 3240,
+    "calibration": 576
+  },
+  "total": 995508,
+  "max_scaled_error": {
+    "training": 1.3516411527394535e-16,
+    "interventions": 5.4686580140083134e-17,
+    "deployment": 3.6054611769168893e-16,
+    "effect": 3.3306584121282785e-16,
+    "decision": 8.044735272003653e-16,
+    "replicates": 1.306166051937247e-16,
+    "summary": 1.3011919449878507e-16,
+    "bootstrap": 1.1204726407665193e-15,
+    "risk": 1.4122239491922056e-16,
+    "calibration": 1.4016728429564699e-15
+  },
+  "tolerance": 1e-08,
+  "primary": {
+    "success": 0.008074950362063942,
+    "success_lower": 0.005005375549943567,
+    "cost": 0.0045765355282319465,
+    "cost_upper": 0.006497512988338052,
+    "verdict": "NOT_MET"
+  }
+}

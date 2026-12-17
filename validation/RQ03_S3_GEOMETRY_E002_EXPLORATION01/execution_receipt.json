@@ -1,0 +1,105 @@
+{
+  "run": "e002-exploration01-001",
+  "status": "EXECUTED_PENDING_VERIFICATION",
+  "execution": "dd955f633d15aeb8bd2de32d98afbc064a9850a8",
+  "freeze": "891e295e6fcdb88462839f81f968c2be63710e5d",
+  "samples": 35389440,
+  "valuation": 8847360,
+  "rows": {
+    "training.csv.gz": 49152,
+    "receipts.csv": 96,
+    "interventions.csv.gz": 14400,
+    "policies.csv.gz": 67200,
+    "deployments.csv.gz": 19200,
+    "decisions.csv.gz": 24000,
+    "effects.csv.gz": 9600,
+    "replicates.csv": 384,
+    "summary.csv": 12,
+    "contrasts.csv": 14,
+    "calibration.csv": 36,
+    "risk.csv": 360
+  },
+  "synthetic_queries": 7280438,
+  "valuation_queries": 7774083,
+  "clocks": {
+    "BASE-8": {
+      "cpu": 3.015625,
+      "wall": 3.9952514999895357,
+      "bytes": 2521
+    },
+    "BASE-16": {
+      "cpu": 5.875,
+      "wall": 6.912669099983759,
+      "bytes": 2521
+    },
+    "BASE-24": {
+      "cpu": 8.78125,
+      "wall": 9.833358399977442,
+      "bytes": 2521
+    },
+    "BASE-32": {
+      "cpu": 11.578125,
+      "wall": 12.654306199983694,
+      "bytes": 2521
+    },
+    "EARLY-8": {
+      "cpu": 14.34375,
+      "wall": 15.587947599997278,
+      "bytes": 2521
+    },
+    "EARLY-16": {
+      "cpu": 17.015625,
+      "wall": 18.31467709998833,
+      "bytes": 2521
+    },
+    "EARLY-24": {
+      "cpu": 19.9375,
+      "wall": 21.316785499977414,
+      "bytes": 2521
+    },
+    "EARLY-32": {
+      "cpu": 22.703125,
+      "wall": 24.140184099960607,
+      "bytes": 2521
+    },
+    "SPREAD-8": {
+      "cpu": 25.6875,
+      "wall": 27.16366649995325,
+      "bytes": 2521
+    },
+    "SPREAD-16": {
+      "cpu": 28.515625,
+      "wall": 30.012349499971606,
+      "bytes": 2521
+    },
+    "SPREAD-24": {
+      "cpu": 31.375,
+      "wall": 32.90868799999589,
+      "bytes": 2521
+    },
+    "SPREAD-32": {
+      "cpu": 34.375,
+      "wall": 36.00951189995976,
+      "bytes": 2521
+    },
+    "locked": {
+      "cpu": 35.15625,
+      "wall": 36.815638899977785,
+      "bytes": 1317554
+    },
+    "enumerated": {
+      "cpu": 35.984375,
+      "wall": 37.68747299996903,
+      "bytes": 1317554
+    },
+    "exported": {
+      "cpu": 38.9375,
+      "wall": 40.696108200005256,
+      "bytes": 5949621
+    }
+  },
+  "primary": "NOT_MET",
+  "hardware_gpu_jobs": 0,
+  "llm_requests": 0,
+  "human_calibration": "NOT_PLANNED"
+}
