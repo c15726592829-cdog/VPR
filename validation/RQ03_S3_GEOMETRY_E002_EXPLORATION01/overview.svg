@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="604" viewBox="0 0 1080 604">
+<title>同一策略切换停步规则后的成功率与取证费用</title>
+<rect width="1080" height="604" fill="#f2f6f8"/>
+<g font-family="Segoe UI,Microsoft YaHei,sans-serif" fill="#122b44">
+<text x="40" y="41" fill="#006b60" font-size="16" font-weight="650" text-anchor="start">VPR    /    EXPLORATION01     ·     32 次配对训练     ×     60 个留出条件</text>
+<text x="40" y="91" fill="#122b44" font-size="32" font-weight="700" text-anchor="start">价值函数让模型答对更多题，也让它更常付费取证</text>
+<rect x="32" y="121" width="1016" height="347" rx="15" fill="white"/>
+<rect x="42" y="259" width="996" height="91" rx="9" fill="#edf5f4"/>
+<text x="62" y="161" fill="#46647b" font-size="18" font-weight="650" text-anchor="start">探索安排</text>
+<text x="246" y="161" fill="#006b60" font-size="18" font-weight="650" text-anchor="start">终局成功率</text>
+<text x="676" y="161" fill="#a64514" font-size="18" font-weight="650" text-anchor="start">每条路径平均费用</text>
+<text x="62" y="223" fill="#214669" font-size="20" font-weight="650" text-anchor="start">常规</text>
+<path d="M246 218h316" stroke="#d2dde4" stroke-width="3"/>
+<path d="M309.5296706625594 218H434.10842443333206" stroke="#006b60" stroke-width="4"/>
+<circle cx="309.5296706625594" cy="218" r="6" stroke="#214669" stroke-width="3" fill="white"/>
+<text x="309.5296706625594" y="245" fill="#214669" font-size="16" font-weight="650" text-anchor="middle">71.402%</text>
+<circle cx="434.10842443333206" cy="218" r="6" stroke="#006b60" stroke-width="3" fill="#006b60"/>
+<text x="434.10842443333206" y="205" fill="#006b60" font-size="16" font-weight="650" text-anchor="middle">72.191%</text>
+<path d="M676 218h316" stroke="#d2dde4" stroke-width="3"/>
+<path d="M730.5143284836831 218H876.2156249999999" stroke="#a64514" stroke-width="4"/>
+<circle cx="730.5143284836831" cy="218" r="6" stroke="#214669" stroke-width="3" fill="white"/>
+<text x="730.5143284836831" y="245" fill="#214669" font-size="16" font-weight="650" text-anchor="middle">0.006725</text>
+<circle cx="876.2156249999999" cy="218" r="6" stroke="#a64514" stroke-width="3" fill="#a64514"/>
+<text x="876.2156249999999" y="205" fill="#a64514" font-size="16" font-weight="650" text-anchor="middle">0.011336</text>
+<text x="62" y="310" fill="#214669" font-size="20" font-weight="650" text-anchor="start">早期集中</text>
+<text x="62" y="334" fill="#006b60" font-size="14" font-weight="600" text-anchor="start">主比较</text>
+<path d="M246 305h316" stroke="#d2dde4" stroke-width="3"/>
+<path d="M334.97954854488853 305H462.56376426550264" stroke="#006b60" stroke-width="4"/>
+<circle cx="334.97954854488853" cy="305" r="6" stroke="#214669" stroke-width="3" fill="white"/>
+<text x="334.97954854488853" y="332" fill="#214669" font-size="16" font-weight="650" text-anchor="middle">71.563%</text>
+<circle cx="462.56376426550264" cy="305" r="6" stroke="#006b60" stroke-width="3" fill="#006b60"/>
+<text x="462.56376426550264" y="292" fill="#006b60" font-size="16" font-weight="650" text-anchor="middle">72.371%</text>
+<path d="M676 305h316" stroke="#d2dde4" stroke-width="3"/>
+<path d="M760.2346023078705 305H904.8531250000001" stroke="#a64514" stroke-width="4"/>
+<circle cx="760.2346023078705" cy="305" r="6" stroke="#214669" stroke-width="3" fill="white"/>
+<text x="760.2346023078705" y="332" fill="#214669" font-size="16" font-weight="650" text-anchor="middle">0.007666</text>
+<circle cx="904.8531250000001" cy="305" r="6" stroke="#a64514" stroke-width="3" fill="#a64514"/>
+<text x="904.8531250000001" y="292" fill="#a64514" font-size="16" font-weight="650" text-anchor="middle">0.012242</text>
+<text x="62" y="397" fill="#214669" font-size="20" font-weight="650" text-anchor="start">全程分散</text>
+<path d="M246 392h316" stroke="#d2dde4" stroke-width="3"/>
+<path d="M346.4645377929323 392H501.8540860208909" stroke="#006b60" stroke-width="4"/>
+<circle cx="346.4645377929323" cy="392" r="6" stroke="#214669" stroke-width="3" fill="white"/>
+<text x="346.4645377929323" y="419" fill="#214669" font-size="16" font-weight="650" text-anchor="middle">71.636%</text>
+<circle cx="501.8540860208909" cy="392" r="6" stroke="#006b60" stroke-width="3" fill="#006b60"/>
+<text x="501.8540860208909" y="379" fill="#006b60" font-size="16" font-weight="650" text-anchor="middle">72.619%</text>
+<path d="M676 392h316" stroke="#d2dde4" stroke-width="3"/>
+<path d="M762.9968421230734 392H940.7322916666667" stroke="#a64514" stroke-width="4"/>
+<circle cx="762.9968421230734" cy="392" r="6" stroke="#214669" stroke-width="3" fill="white"/>
+<text x="762.9968421230734" y="419" fill="#214669" font-size="16" font-weight="650" text-anchor="middle">0.007753</text>
+<circle cx="940.7322916666667" cy="392" r="6" stroke="#a64514" stroke-width="3" fill="#a64514"/>
+<text x="940.7322916666667" y="379" fill="#a64514" font-size="16" font-weight="650" text-anchor="middle">0.013378</text>
+<text x="62" y="450" fill="#46647b" font-size="15" font-weight="500" text-anchor="start">空心为自主策略，实心为价值控制。每条横线在同一训练安排下比较两种停步方式。</text>
+<text x="42" y="516" fill="#214669" font-size="21" font-weight="700" text-anchor="start">主比较     成功率 +0.807 个百分点      费用 +59.7%</text>
+<text x="1016" y="516" fill="#a64514" font-size="20" font-weight="700" text-anchor="end">未达到降本标准</text>
+<text x="42" y="556" fill="#46647b" font-size="16" font-weight="500" text-anchor="start">合成条件下的精确期望。费用为每次单价乘以探查次数，含失败路径，不含价值函数计算开销。</text>
+<text x="42" y="581" fill="#46647b" font-size="14" font-weight="500" text-anchor="start">横线连接两个均值，区间与逐题差异见报告。</text>
+</g></svg>

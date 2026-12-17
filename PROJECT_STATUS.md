@@ -2,7 +2,7 @@
 
 ## 2026-12-17 · S3 当前结论
 
-[EXPLORATION01](research/S3_parameter_realizability/GEOMETRY_E002_EXPLORATION01/PROTOCOL.md) · PROTOCOL_FROZEN / NOT_RUN。比较同一模型的自主策略和显式估值控制停步。负责人确认以平均成功率不降、平均费用严格下降为联合标准。
+[EXPLORATION01 已执行](validation/RQ03_S3_GEOMETRY_E002_EXPLORATION01/REPORT.md) · `e002-exploration01-001` · EXECUTED_PENDING_REVIEW。[预登记](research/S3_parameter_realizability/GEOMETRY_E002_EXPLORATION01/PROTOCOL.md)的唯一主比较未达标（NOT_MET）。早期集中探索组中，价值函数控制停步相对自主策略的成功率提高 0.8075 个百分点，平均探查费用增加 59.70%。同一模型不同停步方式的选择与费用均已归档。保留 22/60 个条件下的成功率下降。仅限小型合成机制，待独立科研审核。
 
 [POLICY01 已执行](validation/RQ03_S3_GEOMETRY_E002_POLICY01/REPORT.md) · `e002-policy01-001` · EXECUTED_PENDING_REVIEW。[协议](https://github.com/c15726592829-cdog/VPR/tree/aab49fc0d2b849fa36ab158673d73886fd7ba1a2/research/S3_parameter_realizability/GEOMETRY_E002_POLICY01)先于训练推送。小型合成策略在留出题上对终局信号和实际价格有正向响应。相对线性基准未决，双次额度下落后于真值最优固定深度。平均净回报 0.706246，16 次训练中有 8 次几乎不取证。[首次固定价格错误](validation/RQ03_S3_GEOMETRY_E002_POLICY01/initial/STOP.md)已隔离，用原概率离线修正并独立复算。未运行真实 LLM 或更改历史研究结论。
 

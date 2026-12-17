@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>EXPLORATION01 · 继续推理值多少？</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f6f8;color:#142e48;font:16px/1.55 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1100px,94%);margin:30px auto}header{color:#006b60;font-weight:700;font-size:14px;letter-spacing:1px}h1{font-size:clamp(26px,4vw,38px);margin:7px 0}h2{font-size:19px;margin:0 0 8px}p{margin:6px 0 12px;color:#47637a}
+section,form,article{background:white;border-radius:12px;border:1px solid #dbe5e9;padding:18px 22px}
+form,.cards{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin:16px 0}
+.cards{grid-template-columns:repeat(3,1fr)}
+label,h3{font-size:14px;font-weight:600;color:#405870;margin:0}select{display:block;width:100%;margin-top:5px;background:#f7fafc;border:1px solid #aec2cf;border-radius:6px;padding:10px;color:#142e48;font-size:15px}
+strong{display:block;font-size:26px;margin:7px 0;color:#006b60}small{font-size:14px;color:#47637a}section{margin:14px 0;overflow-x:auto}
+table{border-collapse:collapse;width:100%;white-space:nowrap;text-align:right}th,td{padding:10px 12px;border-bottom:1px solid #e2eaef}th{font-size:14px;color:#405870;background:#f7fafc}th:first-child,td:first-child{text-align:left}
+.bad{color:#a64514}.note{font-size:14px}footer{margin:20px 0;color:#49617b;font-size:14px}
+@media(max-width:770px){form{grid-template-columns:repeat(2,1fr)}.cards{grid-template-columns:1fr}section,form,article{padding:13px}th,td{font-size:13px;padding:9px}}
+</style>
+<main>
+<header>VPR &nbsp; / &nbsp; EXPLORATION01 &nbsp; · &nbsp; 合成实验离线观察页</header>
+<h1>继续一步，能换回多少收益？</h1>
+<p>选定相同题目、价格和上限，对照原自主策略与价值函数控制停步的表现。净回报等于成功率减去平均探查费用。</p>
+<form>
+<label>训练探索安排<select id="arm"><option value="EARLY">早期集中</option><option value="BASE">常规</option><option value="SPREAD">全程分散</option></select></label>
+<label>留出题特征<select id="x"></select></label>
+<label>单次价格<select id="price"></select></label>
+<label>最多探查<select id="b"><option value="2">两次</option><option value="1">一次</option></select></label>
+<label>训练重复<select id="r"><option value="all">32 次均值</option></select></label>
+</form>
+<div id="cards" class="cards" aria-live="polite"></div>
+<section>
+<h2>第一步到终局</h2>
+<table><thead><tr><th>谁决定停步</th><th>首次探查</th><th>第二次探查</th><th>成功率</th><th>费用</th><th>净回报</th></tr></thead><tbody id="deploy"></tbody></table>
+<p class="note">第二次探查是整条路径上查两次的概率。失败路径也要计费。费用不含估值计算开销。</p>
+</section>
+<section>
+<h2>每个决策时点 · 可见信息相同时会怎么选？</h2>
+<p class="note">继续相对现在作答的预计净收益为正时，价值策略继续。核验值由独立枚举得到，按价值策略完成后续步骤，扣除新增费用。</p>
+<table><thead><tr><th>当前信息</th><th>预测净收益</th><th>核验净收益</th><th>自主继续率</th><th>价值继续率</th><th>正负判对率</th></tr></thead><tbody id="history"></tbody></table>
+<p class="note">即使某个分支未实际到达，也保留该处的决策。均值模式分别平均每次预测和每次决策，不能用预测均值的正负反推继续率。</p>
+</section>
+<section>
+<h2>相同期望费用下，依据首条线索安排第二步有用吗？</h2>
+<p id="timing"></p>
+</section>
+<footer>此处展示的单个题格不能替代主比较。主比较只使用早期集中探索组，在已见价格的 60 个留出条件上等权平均。所有数字来自归档表，无实时训练。显示值经过舍入。</footer>
+</main>
+<script>
+"use strict";
+const samples={{TABLE}};
+const el=k=>document.getElementById(k);
+for(let i=-9;i<=9;i+=2)el('x').add(new Option((i>0?'+':'')+(i/10),i,false,i===9));
+for(let l of [20,40,60,90,120])el('price').add(new Option((l/1000).toFixed(3)+([40,90].includes(l)?' · 未见':''),l,false,l===60));
+for(let r=0;r<32;r++)el('r').add(new Option('重复 '+r,r));
+const pct=x=>(100*x).toFixed(2)+'%';
+const num=x=>x.toFixed(6);
+const delta=(x,pp=false)=>((x>0?'+':'')+(pp?(x*100).toFixed(3)+' 个百分点':num(x)));
+const tr=values=>'<tr>'+values.map(x=>'<td>'+x+'</td>').join('')+'</tr>';
+function show(){
+ const rows=samples[['arm','price','b','x'].map(k=>el(k).value).join('_')];
+ const part=el('r').value==='all'?rows:[rows[+el('r').value]];
+ const avg=fn=>part.reduce((v,r)=>v+fn(r),0)/part.length;
+ const m=k=>avg(r=>r[k]);
+ el('cards').innerHTML=['成功率变化','费用变化','净回报变化'].map((s,i)=>{
+  const j=[0,1,4][i],d=m(j+6)-m(j),fmt=i?num:pct;
+  return '<article><h3>'+s+'</h3><strong class="'+((i===1?d>0:d<0)?'bad':'')+'">'+delta(d,!i)+'</strong><small>'+fmt(m(j))+' → '+fmt(m(j+6))+'</small></article>';
+ }).join('');
+ el('deploy').innerHTML=[0,6].map(i=>tr([i?'价值函数':'自主策略',pct(m(i+2)),pct(m(i+3)),pct(m(i)),num(m(i+1)),num(m(i+4))])).join('');
+ el('history').innerHTML=['尚未取证','首条为负','首条为空','首条为正'].slice(0,rows[0].length===16?1:4).map((h,n)=>{
+   const j=12+n*4;
+   return tr([h,delta(m(j)),delta(m(j+1)),pct(m(j+2)),pct(m(j+3)),pct(avg(r=>+(r[j+3]===(r[j+1]>0?1:0))))]);
+ }).join('');
+ el('timing').textContent=el('b').value==='1'?'此条件最多探查一次，没有第二步。':'与各自不区分首条线索、平均费用相同的对照相比，自主策略成功率变化 '+delta(m(5),true)+'，价值策略成功率变化 '+delta(m(11),true)+'。两种策略自身的费用可以不同。';
+}
+document.querySelectorAll('select').forEach(e=>e.addEventListener('change',show));
+show();
+</script>
+</html>

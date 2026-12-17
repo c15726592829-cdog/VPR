@@ -2,6 +2,8 @@
 
 ## 当前研究入口
 
+2026-12-17 · [EXPLORATION01 探索与显式价值](GEOMETRY_E002_EXPLORATION01/PROTOCOL.md) · [推导](GEOMETRY_E002_EXPLORATION01/THEORY.md) · [六种组合及未达标证据](../../validation/RQ03_S3_GEOMETRY_E002_EXPLORATION01/REPORT.md)。三种训练安排下，按估值决定停步均提高了合成题的平均成功率和探查费用。主比较未满足降本要求，待独立审核。
+
 2026-12-16 · [POLICY01 付费取证与终局反馈](GEOMETRY_E002_POLICY01/PROTOCOL.md) · [推导与事后分解](GEOMETRY_E002_POLICY01/THEORY.md) · [结果与纠错说明](../../validation/RQ03_S3_GEOMETRY_E002_POLICY01/REPORT.md)。小型合成策略从终局信号和真实价格获得部分净收益。16 次训练中有 8 次几乎不主动探查，双次额度下低于最优固定深度基准。独立科研审核待完成。
 
 2026-12-16 · [CONDITIONAL01 研究动机](GEOMETRY_E002_CONDITIONAL01/RESEARCH_DIRECTION.md) · [四组受控实验](GEOMETRY_E002_CONDITIONAL01/PROTOCOL.md) · [信息价值推导](GEOMETRY_E002_CONDITIONAL01/THEORY.md) · [结果及审计](../../validation/RQ03_S3_GEOMETRY_E002_CONDITIONAL01/README.md)。合成系统可用同一套概率模型配合已知约束改变路线。交互表示、状态可见性和估计误差均影响选择。真实模型迁移仍未验证，待独立科研审核。
