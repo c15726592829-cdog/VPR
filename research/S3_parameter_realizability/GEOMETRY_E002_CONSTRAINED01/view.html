@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VPR · 谁省了费用，谁损失了成功率</title>
+<style>
+*{box-sizing:border-box}body{background:#f2f6f6;color:#132f47;margin:0;font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}main{max-width:1120px;margin:auto;padding:30px 22px}header,.flex,.metrics{display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:space-between}header{color:#0b7166;font-size:14px;font-weight:700;letter-spacing:1px}
+h1{font-size:clamp(24px,3vw,35px);margin:16px 0 2px}p{color:#516578;margin:4px 0 18px}.metrics{margin-bottom:20px;gap:10px}.metrics div{background:white;border-radius:12px;padding:14px 20px;flex:1 1 200px}b{display:block;font-size:25px}small{font-size:13px;color:#546978}select{font:inherit;background:white;color:#173753;border:1px solid #b5c9d3;border-radius:7px;padding:7px 12px;cursor:pointer}label{font-size:14px}section{background:white;border:1px solid #dfe9ea;padding:18px;border-radius:14px}
+.scroll{max-height:570px;overflow:auto;margin:12px -4px 6px}table{width:100%;border-spacing:0;font-size:14px;white-space:nowrap;text-align:left}td,th{border-bottom:1px solid #ecf1f4;padding:8px 12px}th{position:sticky;top:0;background:#eaf1f2;z-index:1;color:#325063}td:nth-child(2){color:#47647d}tr:hover{background:#f2f7fb}.bar{display:inline-block;vertical-align:middle;background:linear-gradient(to right,#eef3f4 49.5%,#8099a9 49.5%,#8099a9 50.5%,#eef3f4 50.5%);width:clamp(70px,11vw,136px);height:15px;position:relative;border-radius:4px;overflow:hidden}.bar i{position:absolute;height:100%;left:50%}.val{display:inline-block;text-align:right;min-width:73px;font-weight:600}
+#note{margin:14px 0 0;color:#183c4a;font-size:15px}.end{margin-top:13px;font-size:13px}.pill{border-radius:6px;padding:4px 8px;font-size:13px}#hint{font-weight:600;color:#4a5d6e}select:focus{outline:2px solid #138374}@media(max-width:600px){main{padding:14px}.metrics div{flex:1 1 138px;padding:10px}b{font-size:21px}section{padding:12px}td,th{padding:6px}.flex{gap:8px}.bar{display:none}}
+</style>
+<main>
+<header>VPR　/　S3　·　CONSTRAINED01 <select id="scope" aria-label="价格组"><option value="seen">主测试 · 已见价格</option><option value="unseen">插值检查 · 新价格</option></select></header>
+<h1>哪些题省了费用，哪些题损失了成功率？</h1>
+<p>约束策略 SAFE 减原自主策略 AUTO。每题先对价格与额度等权平均，包含未查和失败路径。</p>
+<div class="metrics" id="stats"></div>
+<section>
+<div class="flex">
+<label>比较单位　<select id="unit"><option value="item">20 道题</option><option value="cell">逐题 × 价格 × 额度</option><option value="rep">64 次训练</option></select></label>
+<label>显示　<select id="filter"><option value="all">全部</option><option value="joint">两项达标</option><option value="loss">成功率下降</option><option value="extra">成功率不降但未降费</option><option value="back">回退到原策略</option></select></label>
+<label>排序　<select id="order"><option value="id">原始顺序</option><option value="cost">最省费用优先</option><option value="success">成功率下降最多优先</option></select></label>
+<span id="hint" aria-live="polite"></span></div>
+<div id="note"></div>
+<div class="scroll"><table><thead><tr><th>编号</th><th>条件或系数</th><th>每千路径费用差</th><th>成功率差 · 百分点</th><th>判读</th></tr></thead><tbody id="rows"></tbody></table></div>
+<small>中线表示零，费用向左越省，成功率向右越高。各列按该组最大绝对值定标。训练编号从 01 起，对应数据表 rep 从 0 起。筛选只改变明细。</small>
+</section>
+<p class="end">这是付费获取线索的合成任务。探查费用是模拟单位。上方指标按全部 64 次训练算，回退也计入。题目特征 i 决定线索对路线选择的影响。新价格只做敏感性分析。结果待独立科研审核。</p>
+</main>
+<script>
+const data=__DATA__;
+const el=id=>document.getElementById(id),fmt=(x,n=4)=>(x>0?'+':'')+x.toFixed(n);
+const colors={joint:'#007766',loss:'#af4021',extra:'#365da5',back:'#556674'};
+const labels={joint:'两项达标',loss:'成功率下降',extra:'未降费',back:'回退'};
+const group=([name,tag,c,s])=>tag==='回退'?'back':s<0?'loss':c<0?'joint':'extra';
+function bar(x,scale,good){
+ const size=Math.abs(x)/scale*50, color=x===0?colors.back:good?colors.joint:colors.loss;
+ return '<span class="bar"><i style="background:'+color+';width:'+size+'%;left:'+(x<0?50-size:50)+'%"></i></span><span class="val" style="color:'+color+'">'+fmt(x)+'</span>';
+}
+function render(){
+ const d=data[el('scope').value], all=d[el('unit').value],filter=el('filter').value,sort=el('order').value;
+ const show=all.filter(r=>filter==='all'||group(r)===filter);
+ if(sort!=='id'){let k=sort==='cost'?2:3;show.sort((a,b)=>a[k]-b[k]);}
+ const stats=[['平均成功率差',fmt(d.success)+' 个百分点'],['平均费用变化',fmt(d.cost,2)+'%'],['平均探查次数变化',fmt(d.queries,2)+'%'],['成功率下降的题目',d.item.filter(r=>r[3]<0).length+' / 20']];
+ el('stats').innerHTML=stats.map(([name,n])=>'<div><small>'+name+'</small><b>'+n+'</b></div>').join('');
+ el('filter').lastElementChild.disabled=el('unit').value!=='rep';
+ el('hint').textContent='显示 '+show.length+' / '+all.length;
+ el('note').textContent=Object.keys(labels).map(k=>labels[k]+' '+all.filter(r=>group(r)===k).length).join('　·　');
+ const max=k=>Math.max(1e-12,...all.map(r=>Math.abs(r[k]))),mc=max(2),ms=max(3);
+ el('rows').innerHTML=show.map(r=>{const [name,tag,c,s]=r,k=group(r);return '<tr><td>'+name+'</td><td>'+tag+'</td><td>'+bar(c,mc,c<0)+'</td><td>'+bar(s,ms,s>=0)+'</td><td><span class="pill" style="color:'+colors[k]+';background:'+colors[k]+'12">'+labels[k]+'</span></td></tr>';}).join('')||'<tr><td colspan="5">该筛选下没有记录</td></tr>';
+ document.querySelector('.scroll').scrollTop=0;
+}
+for(const select of document.querySelectorAll('select'))select.onchange=()=>{if(select.id==='unit')el('filter').value='all';render()};
+render();
+</script></html>

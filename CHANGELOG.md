@@ -1,5 +1,10 @@
 # VPR 变更记录
 
+## 2026-12-17 · VPR-S3-E002-CONSTRAINED01
+
+- [冻结设计](research/S3_parameter_realizability/GEOMETRY_E002_CONSTRAINED01/PROTOCOL.md)分离训练、费用规则校准与新合成留出题。64 次配对训练、130 个候选和 7 个对照或部署方式。平均成功率不降与费用下降的联合判据满足。
+- [证据](validation/RQ03_S3_GEOMETRY_E002_CONSTRAINED01/README.md)保留 43 次回退、逐题退步、复核程序修订与新增反馈成本。独立重建选择及 128 个线性规划，14 份非计时文件同种子一致，347 项 CPU 测试通过。未执行真实模型更新。
+
 ## 2026-12-17 · VPR-S3-E002-EXPLORATION01
 
 - 依照[先行冻结的方案](research/S3_parameter_realizability/GEOMETRY_E002_EXPLORATION01/PROTOCOL.md)，在常规、早期集中与全程分散三种训练安排下进行配对实验。主比较成功率提高，费用上升，未达联合标准。

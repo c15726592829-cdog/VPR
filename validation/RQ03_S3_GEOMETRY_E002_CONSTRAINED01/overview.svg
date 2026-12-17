@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="550" viewBox="0 0 1100 550">
+<rect width="1100" height="550" fill="#f6f8fa" rx="18"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="32" y="33" font-size="14" font-weight="600" fill="#617485" text-anchor="start">VPR   /   S3   ·   CONSTRAINED01   /   合成主测试   ·   120 个条件</text>
+<text x="32" y="79" font-size="29" font-weight="700" fill="#172f49" text-anchor="start">平均费用下降 3.08%，平均成功率提高 0.0315 个百分点</text>
+<rect x="32" y="106" width="503" height="376" rx="12" fill="white"/>
+<text x="52" y="140" font-size="18" font-weight="600" fill="#172f49" text-anchor="start">训练重复   /   9 次两项达标，43 次回退</text>
+<text x="52" y="170" font-size="13" font-weight="400" fill="#617485" text-anchor="start">成功率差（百分点）</text>
+<rect x="94" y="192" width="295.0" height="136.8" fill="#e0f4ee"/>
+<path d="M 94.0 192 V 420" stroke="#dbe4e9"/>
+<text x="94.0" y="439" font-size="12" font-weight="400" fill="#617485" text-anchor="middle">-5</text>
+<path d="M 153.0 192 V 420" stroke="#dbe4e9"/>
+<text x="153.0" y="439" font-size="12" font-weight="400" fill="#617485" text-anchor="middle">-4</text>
+<path d="M 212.0 192 V 420" stroke="#dbe4e9"/>
+<text x="212.0" y="439" font-size="12" font-weight="400" fill="#617485" text-anchor="middle">-3</text>
+<path d="M 271.0 192 V 420" stroke="#dbe4e9"/>
+<text x="271.0" y="439" font-size="12" font-weight="400" fill="#617485" text-anchor="middle">-2</text>
+<path d="M 330.0 192 V 420" stroke="#dbe4e9"/>
+<text x="330.0" y="439" font-size="12" font-weight="400" fill="#617485" text-anchor="middle">-1</text>
+<path d="M 389.0 192 V 420" stroke="#8196a7"/>
+<text x="389.0" y="439" font-size="12" font-weight="400" fill="#617485" text-anchor="middle">0</text>
+<path d="M 448.0 192 V 420" stroke="#dbe4e9"/>
+<text x="448.0" y="439" font-size="12" font-weight="400" fill="#617485" text-anchor="middle">1</text>
+<path d="M 507.0 192 V 420" stroke="#dbe4e9"/>
+<text x="507.0" y="439" font-size="12" font-weight="400" fill="#617485" text-anchor="middle">2</text>
+<path d="M 94 420.0 H 507" stroke="#dbe4e9"/>
+<text x="85" y="424.0" font-size="12" font-weight="400" fill="#617485" text-anchor="end">-0.3</text>
+<path d="M 94 374.4 H 507" stroke="#dbe4e9"/>
+<text x="85" y="378.4" font-size="12" font-weight="400" fill="#617485" text-anchor="end">-0.15</text>
+<path d="M 94 328.8 H 507" stroke="#8196a7"/>
+<text x="85" y="332.8" font-size="12" font-weight="400" fill="#617485" text-anchor="end">0</text>
+<path d="M 94 283.20000000000005 H 507" stroke="#dbe4e9"/>
+<text x="85" y="287.20000000000005" font-size="12" font-weight="400" fill="#617485" text-anchor="end">0.15</text>
+<path d="M 94 237.60000000000002 H 507" stroke="#dbe4e9"/>
+<text x="85" y="241.60000000000002" font-size="12" font-weight="400" fill="#617485" text-anchor="end">0.3</text>
+<path d="M 94 192.0 H 507" stroke="#dbe4e9"/>
+<text x="85" y="196.0" font-size="12" font-weight="400" fill="#617485" text-anchor="end">0.45</text>
+<circle cx="392.961" cy="258.385" r="5.6" fill="#3d65b2" stroke="white" fill-opacity=".85"><title>训练 01 · β = 1.125</title></circle>
+<circle cx="277.676" cy="334.619" r="5.6" fill="#b8472b" stroke="white" fill-opacity=".85"><title>训练 02 · β = 1.625</title></circle>
+<circle cx="328.247" cy="266.648" r="5.6" fill="#007766" stroke="white" fill-opacity=".85"><title>训练 05 · β = 1.125</title></circle>
+<circle cx="331.266" cy="306.860" r="5.6" fill="#007766" stroke="white" fill-opacity=".85"><title>训练 06 · β = 1.25</title></circle>
+<circle cx="354.593" cy="271.679" r="5.6" fill="#007766" stroke="white" fill-opacity=".85"><title>训练 07 · β = 0.875</title></circle>
+<circle cx="411.034" cy="266.488" r="5.6" fill="#3d65b2" stroke="white" fill-opacity=".85"><title>训练 08 · β = 1.0</title></circle>
+<circle cx="441.255" cy="262.199" r="5.6" fill="#3d65b2" stroke="white" fill-opacity=".85"><title>训练 09 · β = 1.25</title></circle>
+<circle cx="462.573" cy="196.625" r="5.6" fill="#3d65b2" stroke="white" fill-opacity=".85"><title>训练 16 · β = 1.125</title></circle>
+<circle cx="277.807" cy="334.149" r="5.6" fill="#b8472b" stroke="white" fill-opacity=".85"><title>训练 18 · β = 1.125</title></circle>
+<circle cx="369.193" cy="313.627" r="5.6" fill="#007766" stroke="white" fill-opacity=".85"><title>训练 22 · β = 1.375</title></circle>
+<circle cx="242.421" cy="340.017" r="5.6" fill="#b8472b" stroke="white" fill-opacity=".85"><title>训练 27 · β = 0.75</title></circle>
+<circle cx="250.751" cy="296.845" r="5.6" fill="#007766" stroke="white" fill-opacity=".85"><title>训练 28 · β = 1.875</title></circle>
+<circle cx="360.308" cy="278.325" r="5.6" fill="#007766" stroke="white" fill-opacity=".85"><title>训练 32 · β = 1.75</title></circle>
+<circle cx="314.461" cy="275.083" r="5.6" fill="#007766" stroke="white" fill-opacity=".85"><title>训练 36 · β = 2.0</title></circle>
+<circle cx="398.808" cy="321.032" r="5.6" fill="#3d65b2" stroke="white" fill-opacity=".85"><title>训练 38 · β = 1.75</title></circle>
+<circle cx="323.392" cy="348.897" r="5.6" fill="#b8472b" stroke="white" fill-opacity=".85"><title>训练 41 · β = 1.75</title></circle>
+<circle cx="349.152" cy="320.955" r="5.6" fill="#007766" stroke="white" fill-opacity=".85"><title>训练 49 · β = 1.375</title></circle>
+<circle cx="367.902" cy="293.193" r="5.6" fill="#007766" stroke="white" fill-opacity=".85"><title>训练 51 · β = 1.0</title></circle>
+<circle cx="149.619" cy="393.914" r="5.6" fill="#b8472b" stroke="white" fill-opacity=".85"><title>训练 53 · β = 1.25</title></circle>
+<circle cx="411.840" cy="269.490" r="5.6" fill="#3d65b2" stroke="white" fill-opacity=".85"><title>训练 57 · β = 1.25</title></circle>
+<circle cx="315.417" cy="342.334" r="5.6" fill="#b8472b" stroke="white" fill-opacity=".85"><title>训练 63 · β = 1.25</title></circle>
+<circle cx="389.0" cy="328.8" r="6" fill="#617485" stroke="white"/>
+<text x="284" y="468" font-size="14" font-weight="400" fill="#617485" text-anchor="middle">每千条路径费用差    ·    越靠左越省</text>
+<rect x="565" y="106" width="503" height="376" rx="12" fill="white"/>
+<text x="585" y="140" font-size="18" font-weight="600" fill="#172f49" text-anchor="start">逐题结果   /   2 题两项达标，12 题成功率下降</text>
+<text x="585" y="170" font-size="13" font-weight="400" fill="#617485" text-anchor="start">成功率差（百分点）</text>
+<rect x="627" y="192" width="165.20000000000005" height="171.0" fill="#e0f4ee"/>
+<path d="M 627.0 192 V 420" stroke="#dbe4e9"/>
+<text x="627.0" y="439" font-size="12" font-weight="400" fill="#617485" text-anchor="middle">-1.2</text>
+<path d="M 709.6 192 V 420" stroke="#dbe4e9"/>
+<text x="709.6" y="439" font-size="12" font-weight="400" fill="#617485" text-anchor="middle">-0.6</text>
+<path d="M 792.2 192 V 420" stroke="#8196a7"/>
+<text x="792.2" y="439" font-size="12" font-weight="400" fill="#617485" text-anchor="middle">0</text>
+<path d="M 874.8 192 V 420" stroke="#dbe4e9"/>
+<text x="874.8" y="439" font-size="12" font-weight="400" fill="#617485" text-anchor="middle">0.6</text>
+<path d="M 957.4 192 V 420" stroke="#dbe4e9"/>
+<text x="957.4" y="439" font-size="12" font-weight="400" fill="#617485" text-anchor="middle">1.2</text>
+<path d="M 1040.0 192 V 420" stroke="#dbe4e9"/>
+<text x="1040.0" y="439" font-size="12" font-weight="400" fill="#617485" text-anchor="middle">1.8</text>
+<path d="M 627 420.0 H 1040" stroke="#dbe4e9"/>
+<text x="618" y="424.0" font-size="12" font-weight="400" fill="#617485" text-anchor="end">-0.1</text>
+<path d="M 627 363.0 H 1040" stroke="#8196a7"/>
+<text x="618" y="367.0" font-size="12" font-weight="400" fill="#617485" text-anchor="end">0</text>
+<path d="M 627 306.0 H 1040" stroke="#dbe4e9"/>
+<text x="618" y="310.0" font-size="12" font-weight="400" fill="#617485" text-anchor="end">0.1</text>
+<path d="M 627 249.0 H 1040" stroke="#dbe4e9"/>
+<text x="618" y="253.0" font-size="12" font-weight="400" fill="#617485" text-anchor="end">0.2</text>
+<path d="M 627 192.0 H 1040" stroke="#dbe4e9"/>
+<text x="618" y="196.0" font-size="12" font-weight="400" fill="#617485" text-anchor="end">0.3</text>
+<circle cx="960.906" cy="213.986" r="5.6" fill="#3d65b2" stroke="white" fill-opacity=".85"><title>i = -9.5 · 全部价格与额度</title></circle>
+<circle cx="921.541" cy="248.115" r="5.6" fill="#3d65b2" stroke="white" fill-opacity=".85"><title>i = -8.5 · 全部价格与额度</title></circle>
+<circle cx="740.507" cy="340.356" r="5.6" fill="#007766" stroke="white" fill-opacity=".85"><title>i = -7.5 · 全部价格与额度</title></circle>
+<circle cx="797.105" cy="323.420" r="5.6" fill="#3d65b2" stroke="white" fill-opacity=".85"><title>i = -6.5 · 全部价格与额度</title></circle>
+<circle cx="823.998" cy="305.974" r="5.6" fill="#3d65b2" stroke="white" fill-opacity=".85"><title>i = -5.5 · 全部价格与额度</title></circle>
+<circle cx="710.757" cy="365.773" r="5.6" fill="#b8472b" stroke="white" fill-opacity=".85"><title>i = -4.5 · 全部价格与额度</title></circle>
+<circle cx="704.782" cy="364.801" r="5.6" fill="#b8472b" stroke="white" fill-opacity=".85"><title>i = -3.5 · 全部价格与额度</title></circle>
+<circle cx="716.132" cy="361.729" r="5.6" fill="#007766" stroke="white" fill-opacity=".85"><title>i = -2.5 · 全部价格与额度</title></circle>
+<circle cx="695.541" cy="377.500" r="5.6" fill="#b8472b" stroke="white" fill-opacity=".85"><title>i = -1.5 · 全部价格与额度</title></circle>
+<circle cx="667.847" cy="368.077" r="5.6" fill="#b8472b" stroke="white" fill-opacity=".85"><title>i = -0.5 · 全部价格与额度</title></circle>
+<circle cx="667.400" cy="367.375" r="5.6" fill="#b8472b" stroke="white" fill-opacity=".85"><title>i = 0.5 · 全部价格与额度</title></circle>
+<circle cx="668.908" cy="396.119" r="5.6" fill="#b8472b" stroke="white" fill-opacity=".85"><title>i = 1.5 · 全部价格与额度</title></circle>
+<circle cx="713.762" cy="385.035" r="5.6" fill="#b8472b" stroke="white" fill-opacity=".85"><title>i = 2.5 · 全部价格与额度</title></circle>
+<circle cx="681.749" cy="391.812" r="5.6" fill="#b8472b" stroke="white" fill-opacity=".85"><title>i = 3.5 · 全部价格与额度</title></circle>
+<circle cx="688.468" cy="387.017" r="5.6" fill="#b8472b" stroke="white" fill-opacity=".85"><title>i = 4.5 · 全部价格与额度</title></circle>
+<circle cx="658.341" cy="407.881" r="5.6" fill="#b8472b" stroke="white" fill-opacity=".85"><title>i = 5.5 · 全部价格与额度</title></circle>
+<circle cx="656.431" cy="415.741" r="5.6" fill="#b8472b" stroke="white" fill-opacity=".85"><title>i = 6.5 · 全部价格与额度</title></circle>
+<circle cx="757.511" cy="372.360" r="5.6" fill="#b8472b" stroke="white" fill-opacity=".85"><title>i = 7.5 · 全部价格与额度</title></circle>
+<circle cx="848.434" cy="303.347" r="5.6" fill="#3d65b2" stroke="white" fill-opacity=".85"><title>i = 8.5 · 全部价格与额度</title></circle>
+<circle cx="1006.769" cy="204.148" r="5.6" fill="#3d65b2" stroke="white" fill-opacity=".85"><title>i = 9.5 · 全部价格与额度</title></circle>
+<text x="817" y="468" font-size="14" font-weight="400" fill="#617485" text-anchor="middle">每千条路径费用差    ·    越靠左越省</text>
+<text x="32" y="517" font-size="15" font-weight="600" fill="#172f49" text-anchor="start">SAFE 减 AUTO</text>
+<circle cx="200" cy="511" r="5.8" fill="#007766"/>
+<text x="215" y="517" font-size="15" font-weight="400" fill="#172f49" text-anchor="start">两项达标</text>
+<circle cx="370" cy="511" r="5.8" fill="#b8472b"/>
+<text x="385" y="517" font-size="15" font-weight="400" fill="#172f49" text-anchor="start">成功率下降</text>
+<circle cx="550" cy="511" r="5.8" fill="#3d65b2"/>
+<text x="565" y="517" font-size="15" font-weight="400" fill="#172f49" text-anchor="start">成功率不降，费用未降</text>
+<circle cx="840" cy="511" r="5.8" fill="#617485"/>
+<text x="855" y="517" font-size="15" font-weight="400" fill="#172f49" text-anchor="start">回退重叠在原点</text>
+</g></svg>
