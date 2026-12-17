@@ -1,0 +1,183 @@
+{
+  "seen": {
+    "all": {
+      "n": 64,
+      "delta_contribution": 0.00031529472328252803,
+      "fee_delta_contribution": -0.00027498019378154205,
+      "pooled_change_contribution": -1.3551372116619304e-06,
+      "item_change_contribution": -3.352522392493715e-05,
+      "response_change_contribution": 0.0003501750844191135,
+      "auto_item_contribution": 0.015752805462450704,
+      "auto_response_contribution": 0.0011003234408297896,
+      "safe_item_contribution": 0.01571928023852577,
+      "safe_response_contribution": 0.0014504985252489031
+    },
+    "fallback": {
+      "n": 43,
+      "delta_contribution": 0.0,
+      "fee_delta_contribution": 0.0,
+      "pooled_change_contribution": 0.0,
+      "item_change_contribution": 0.0,
+      "response_change_contribution": 0.0,
+      "auto_item_contribution": 0.009298474257359688,
+      "auto_response_contribution": 0.0008060684560240849,
+      "safe_item_contribution": 0.009298474257359688,
+      "safe_response_contribution": 0.0008060684560240849
+    },
+    "joint": {
+      "n": 9,
+      "delta_contribution": 0.00017269026814154318,
+      "fee_delta_contribution": -0.00012582841875097297,
+      "pooled_change_contribution": 2.841881463409683e-05,
+      "item_change_contribution": 3.0827949438747004e-05,
+      "response_change_contribution": 0.0001134435040686995,
+      "auto_item_contribution": 0.0028472792111538126,
+      "auto_response_contribution": 0.00011282783617817121,
+      "safe_item_contribution": 0.0028781071605925596,
+      "safe_response_contribution": 0.00022627134024687072
+    },
+    "success_only": {
+      "n": 6,
+      "delta_contribution": 0.00020486263751398742,
+      "fee_delta_contribution": 4.88534924863242e-05,
+      "pooled_change_contribution": 1.3473763517362139e-05,
+      "item_change_contribution": 7.673050441827332e-05,
+      "response_change_contribution": 0.00011465836957834721,
+      "auto_item_contribution": 0.001589102909456526,
+      "auto_response_contribution": 7.751894710596348e-05,
+      "safe_item_contribution": 0.0016658334138747993,
+      "safe_response_contribution": 0.0001921773166843107
+    },
+    "fee_only": {
+      "n": 6,
+      "delta_contribution": -6.225818237300254e-05,
+      "fee_delta_contribution": -0.00019800526751689323,
+      "pooled_change_contribution": -4.32477153631209e-05,
+      "item_change_contribution": -0.00014108367778195748,
+      "response_change_contribution": 0.0001220732107720668,
+      "auto_item_contribution": 0.002017949084480679,
+      "auto_response_contribution": 0.00010390820152157004,
+      "safe_item_contribution": 0.0018768654066987217,
+      "safe_response_contribution": 0.00022598141229363683
+    },
+    "neither": {
+      "n": 0,
+      "delta_contribution": 0.0,
+      "fee_delta_contribution": 0.0,
+      "pooled_change_contribution": 0.0,
+      "item_change_contribution": 0.0,
+      "response_change_contribution": 0.0,
+      "auto_item_contribution": 0.0,
+      "auto_response_contribution": 0.0,
+      "safe_item_contribution": 0.0,
+      "safe_response_contribution": 0.0
+    },
+    "active": {
+      "n": 21,
+      "delta_contribution": 0.00031529472328252803,
+      "fee_delta_contribution": -0.00027498019378154205,
+      "pooled_change_contribution": -1.3551372116619304e-06,
+      "item_change_contribution": -3.352522392493715e-05,
+      "response_change_contribution": 0.0003501750844191135,
+      "auto_item_contribution": 0.006454331205091018,
+      "auto_response_contribution": 0.00029425498480570474,
+      "safe_item_contribution": 0.006420805981166081,
+      "safe_response_contribution": 0.0006444300692248182
+    }
+  },
+  "unseen": {
+    "all": {
+      "n": 64,
+      "delta_contribution": 0.00016924955824889427,
+      "fee_delta_contribution": -0.0004279510973916772,
+      "pooled_change_contribution": 2.167747697555053e-05,
+      "item_change_contribution": -0.000466323039973144,
+      "response_change_contribution": 0.0006138951212465247,
+      "auto_item_contribution": 0.0161827326704427,
+      "auto_response_contribution": 0.0013028927525655376,
+      "safe_item_contribution": 0.015716409630469552,
+      "safe_response_contribution": 0.0019167878738120623
+    },
+    "fallback": {
+      "n": 43,
+      "delta_contribution": 0.0,
+      "fee_delta_contribution": 0.0,
+      "pooled_change_contribution": 0.0,
+      "item_change_contribution": 0.0,
+      "response_change_contribution": 0.0,
+      "auto_item_contribution": 0.009441983784253434,
+      "auto_response_contribution": 0.0009585043660347726,
+      "safe_item_contribution": 0.009441983784253434,
+      "safe_response_contribution": 0.0009585043660347726
+    },
+    "joint": {
+      "n": 6,
+      "delta_contribution": 7.380361263506427e-05,
+      "fee_delta_contribution": -0.00011759642775285655,
+      "pooled_change_contribution": -1.205268607741214e-05,
+      "item_change_contribution": -0.00014729748323869495,
+      "response_change_contribution": 0.00023315378195118246,
+      "auto_item_contribution": 0.0020184246362434273,
+      "auto_response_contribution": 0.00013512280453161114,
+      "safe_item_contribution": 0.0018711271530047324,
+      "safe_response_contribution": 0.0003682765864827936
+    },
+    "success_only": {
+      "n": 5,
+      "delta_contribution": 0.000405046651588945,
+      "fee_delta_contribution": 0.0001771049958046542,
+      "pooled_change_contribution": 4.6047684497570185e-05,
+      "item_change_contribution": 0.00014469817000336595,
+      "response_change_contribution": 0.00021430079708801772,
+      "auto_item_contribution": 0.0014275312683913934,
+      "auto_response_contribution": 7.869051695877545e-05,
+      "safe_item_contribution": 0.0015722294383947594,
+      "safe_response_contribution": 0.00029299131404679317
+    },
+    "fee_only": {
+      "n": 10,
+      "delta_contribution": -0.00030960070597511505,
+      "fee_delta_contribution": -0.0004874596654434749,
+      "pooled_change_contribution": -1.2317521444607515e-05,
+      "item_change_contribution": -0.000463723726737815,
+      "response_change_contribution": 0.00016644054220732452,
+      "auto_item_contribution": 0.003294792981554443,
+      "auto_response_contribution": 0.00013057506504037843,
+      "safe_item_contribution": 0.002831069254816628,
+      "safe_response_contribution": 0.00029701560724770294
+    },
+    "neither": {
+      "n": 0,
+      "delta_contribution": 0.0,
+      "fee_delta_contribution": 0.0,
+      "pooled_change_contribution": 0.0,
+      "item_change_contribution": 0.0,
+      "response_change_contribution": 0.0,
+      "auto_item_contribution": 0.0,
+      "auto_response_contribution": 0.0,
+      "safe_item_contribution": 0.0,
+      "safe_response_contribution": 0.0
+    },
+    "active": {
+      "n": 21,
+      "delta_contribution": 0.00016924955824889427,
+      "fee_delta_contribution": -0.0004279510973916772,
+      "pooled_change_contribution": 2.167747697555053e-05,
+      "item_change_contribution": -0.000466323039973144,
+      "response_change_contribution": 0.0006138951212465247,
+      "auto_item_contribution": 0.006740748886189264,
+      "auto_response_contribution": 0.000344388386530765,
+      "safe_item_contribution": 0.00627442584621612,
+      "safe_response_contribution": 0.0009582835077772897
+    }
+  },
+  "cost": {
+    "incremental_feedback_per_actor": 307200,
+    "incremental_queries_per_actor": 245760,
+    "incremental_fee_per_actor": 16384.0,
+    "saving_per_test_item": 0.00027498019378154205,
+    "fee_only_break_even": 59582473.10355838,
+    "scope": "Ratio of mean synthetic fees only. No latency or compute inference."
+  },
+  "status": "POST_HOC_DESCRIPTIVE"
+}

@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "verify.py", line 378, in <module>
+    result = verify(root)
+             ^^^^^^^^^^^^
+  File "verify.py", line 357, in verify
+    routes = load_routes(tables["routes"], r, "test", test)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "verify.py", line 68, in load_routes
+    d = take(it, rep=r, split=part, i=x[0], l=x[1], b=x[2], t=t, h=h, observed=z)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "verify.py", line 57, in take
+    require(all(row[k] == str(v) for k, v in keys.items()), keys)
+  File "verify.py", line 24, in require
+    raise ValueError(key)
+ValueError: {'rep': 0, 'split': 'test', 'i': np.float64(-9.5), 'l': 20, 'b': 1, 't': 0, 'h': 0, 'observed': 0}
