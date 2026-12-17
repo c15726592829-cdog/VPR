@@ -156,3 +156,38 @@ def test_joint_rule(dr, dc, lo, hi, verdict):
 def test_accounting_missing_panel_stops():
     with pytest.raises(ValueError):
         run.dimension_check({})
+
+
+def test_audit_rejects_wrong_value_or_wrong_fee():
+    from research.S3_parameter_realizability.GEOMETRY_E002_EXPLORATION01.verify import check_cell
+    c, pi, est = example()
+    deployed, decisions, delta = evaluate.evaluate_cell(c, pi, est)
+    strings = lambda r: {k: str(v) for k, v in r.items()}
+    prob = {k[3:]: v for k, v in pi.items()}
+    actions = {(r["t"], r["h"]): strings(r) for r in decisions}
+    modes = {r["mode"]: strings(r) for r in deployed}
+    check_cell(c, prob, est, actions, modes, strings(delta))
+    with pytest.raises(ValueError, match="predicted"):
+        check_cell(c, prob, {**est, c + (0, 0): .11}, actions, modes, strings(delta))
+    modes["VALUE"]["cost"] = "0.04"
+    with pytest.raises(ValueError, match="cost"):
+        check_cell(c, prob, est, actions, modes, strings(delta))
+
+
+def test_post_hoc_cost_split_sums_exactly():
+    from research.S3_parameter_realizability.GEOMETRY_E002_EXPLORATION01.account import split
+    c, pi, est = example()
+    _, hist, change = evaluate.evaluate_cell(c, pi, est)
+    tree = {(r["t"], r["h"]): r for r in hist}
+    parts = list(split(tree, .06))
+    for j, metric in enumerate(("cost", "net", "success"), 3):
+        assert sum(x[j] for x in parts) == pytest.approx(change[metric], abs=1e-13)
+
+
+def test_unobserved_route_probabilities_with_extreme_logits():
+    theta = initialize(7)
+    theta[-1][2] = 950.
+    with np.errstate(under="ignore"):
+        pi = learner.frozen_policy(theta, [(7, 120, 2)])
+    assert pi[7, 120, 2, 0, 0, 0][0] == 1
+    assert 0 < pi[7, 120, 2, 0, 0, 0][1] < 1
