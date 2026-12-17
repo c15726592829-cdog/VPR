@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "execution": "19ca29c3ac1e2b93b2dc6d2ab20ae4df879c73dd",
+  "original": {
+    "cpu": 14.15625,
+    "wall": 14.661466000019573,
+    "bytes": 5829820
+  },
+  "replay": {
+    "cpu": 14.3125,
+    "wall": 14.698982800007798,
+    "bytes": 5829820
+  },
+  "same_seeds": true,
+  "additional_scientific_samples": 0,
+  "sha256": {
+    "training.csv.gz": "f1fa634ca6483506ef65a9485e19a455126188b673e5781212191c43460475d2",
+    "routes.csv.gz": "b3dbfbab32677f6ceac4e6642dac1b0091ab8d84c8653805b265b58f7c0023f0",
+    "frequencies.csv.gz": "6356b243769e8f49bd483d0e08cb4efcce94b065d4086cb4180b44c8ed7f5c27",
+    "candidates.csv.gz": "1d7fe6ebca234019bd737b9d13671ddb232a6c216d549a9754ae3486b678856d",
+    "locks.csv": "e9e5ceb8f9ab792fc8b9b191e633aa42fc6f07ecc3e704de8f1d310191fafe94",
+    "predictions.csv.gz": "8531178490ea80a7d24207570bb3dbee564c27ecb2de3cd5d65849773ddc16bf",
+    "test.csv.gz": "9c8ed95e7c231f1a8c824a87aa5aa4afda886752240923ebbca3c7eb9a75973d",
+    "risk.csv": "11918b4b16ae7b9dcb10bfe2d023bc85e7e056a1beef3b6dc765b120af7bfdae",
+    "strata.csv": "d9e4837dd45194dba8e456bf8215bca8fd00dbe5db9eeeaa7b9675a761840808",
+    "account.csv": "d0b9490cf547b242cb7664b05954ab86e53cac0d9f70172e48b1fd090815f9df",
+    "replicates.csv": "7f99561cde250e39005e919d0917f79d3a07be263daf7a55ce111d724c7ddbf7",
+    "summary.csv": "4adeaff86de3ba20dcfc1691af3bf955928eb8c38cd1c440f11f4cdc61c21d2f",
+    "contrasts.csv": "ac6142a9e205c6cd148d6b9a8211f965134d3e333274b7447f9639e03a411e7f",
+    "provenance.json": "50beeb4278c87fc47f12aaff06abbe2f4ba2b1ad077a28f6779e94a2642b8fd7"
+  }
+}

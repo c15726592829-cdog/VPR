@@ -1,0 +1,115 @@
+{
+  "run": "e002-constrained01-001",
+  "execution": "19ca29c3ac1e2b93b2dc6d2ab20ae4df879c73dd",
+  "freeze": "098fcf30b98b1aafd0772746ed2cd1b874a7beee",
+  "status": "EXECUTED_PENDING_VERIFICATION",
+  "rows": {
+    "training.csv.gz": 32768,
+    "routes.csv.gz": 143360,
+    "frequencies.csv.gz": 7680,
+    "candidates.csv.gz": 8320,
+    "locks.csv": 64,
+    "predictions.csv.gz": 12800,
+    "test.csv.gz": 89600,
+    "risk.csv": 240,
+    "strata.csv": 91,
+    "account.csv": 128,
+    "replicates.csv": 896,
+    "summary.csv": 14,
+    "contrasts.csv": 20
+  },
+  "primary": {
+    "split": "seen",
+    "comparison": "SAFE-AUTO",
+    "primary": 1,
+    "verdict": "SUPPORTED",
+    "success": 0.0003152947232825281,
+    "success_lo": 0.00010670437136862331,
+    "success_hi": 0.0005478707319142326,
+    "cost": -0.000274980193781542,
+    "cost_lo": -0.00048679297699559944,
+    "cost_hi": -9.30659295259512e-05,
+    "queries": -0.008609821831781366,
+    "queries_lo": -0.015374845355039688,
+    "queries_hi": -0.0028452471244441798,
+    "first": -0.0026975035902538505,
+    "first_lo": -0.008078181816339063,
+    "first_hi": 0.002238490005366594,
+    "second": -0.005912318241527515,
+    "second_lo": -0.009189499479857118,
+    "second_hi": -0.00295148262508267,
+    "win_cost": -0.0001896641715421869,
+    "win_cost_lo": -0.0003582812678249937,
+    "win_cost_hi": -4.021986907217018e-05,
+    "net": 0.0005902749170640691,
+    "net_lo": 0.00036126187819747935,
+    "net_hi": 0.0008391964264743794
+  },
+  "actor_trials": 23592960,
+  "actor_queries": 6364901,
+  "actor_training_fee_units": 334367460,
+  "paired_worlds": 7864320,
+  "paired_terminal_feedback": 19660800,
+  "paired_queries": 15728640,
+  "paired_fee_units": 1048576000,
+  "hardware_gpu_jobs": 0,
+  "llm_requests": 0,
+  "human_calibration": "NOT_PLANNED",
+  "clocks": {
+    "trained-8": {
+      "cpu": 1.609375,
+      "wall": 2.0114905000082217,
+      "bytes": 2864
+    },
+    "trained-16": {
+      "cpu": 2.9375,
+      "wall": 3.354550299991388,
+      "bytes": 2864
+    },
+    "trained-24": {
+      "cpu": 4.265625,
+      "wall": 4.704510100011248,
+      "bytes": 2864
+    },
+    "trained-32": {
+      "cpu": 5.59375,
+      "wall": 6.028392000007443,
+      "bytes": 2864
+    },
+    "trained-40": {
+      "cpu": 6.921875,
+      "wall": 7.359559000004083,
+      "bytes": 2864
+    },
+    "trained-48": {
+      "cpu": 8.234375,
+      "wall": 8.702375900000334,
+      "bytes": 2864
+    },
+    "trained-56": {
+      "cpu": 9.578125,
+      "wall": 10.04938250000123,
+      "bytes": 2864
+    },
+    "trained-64": {
+      "cpu": 10.890625,
+      "wall": 11.382647100021131,
+      "bytes": 2864
+    },
+    "locked": {
+      "cpu": 11.203125,
+      "wall": 11.707205099985003,
+      "bytes": 942362
+    },
+    "enumerated": {
+      "cpu": 11.71875,
+      "wall": 12.22071630001301,
+      "bytes": 942362
+    },
+    "exported": {
+      "cpu": 14.15625,
+      "wall": 14.661466000019573,
+      "bytes": 5829820
+    }
+  }
+}

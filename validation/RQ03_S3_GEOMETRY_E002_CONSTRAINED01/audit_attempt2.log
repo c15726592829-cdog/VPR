@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "verify.py", line 381, in <module>
+    result = verify(root)
+             ^^^^^^^^^^^^
+  File "verify.py", line 361, in verify
+    y, t = test_tree(test, routes, predict(test), freq, choice, tables["predictions"], tables["test"], r, ck)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "verify.py", line 232, in test_tree
+    ck.exact([float(row[f]) for f in ("first", "q_neg", "q_empty", "q_pos")],
+  File "verify.py", line 45, in exact
+    require(np.array_equal(a, b), field)
+  File "verify.py", line 24, in require
+    raise ValueError(key)
+ValueError: deployed actions
