@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "scope": "Same code and streams. Excludes elapsed times. No extra samples.",
+  "original": {
+    "cpu": 38.9375,
+    "wall": 40.696108200005256,
+    "bytes": 5949621
+  },
+  "replay": {
+    "cpu": 33.875,
+    "wall": 35.93224029999692,
+    "bytes": 5949527
+  },
+  "sha256": {
+    "training.csv.gz": "72f6e13ab1365244802df50b0314e5fb1d6b04f857595262399b3804ded3b4a4",
+    "receipts.csv": "cb378f99acbee1a4f437cb4ef2c00160853435287b2a7701e4f418013531833e",
+    "interventions.csv.gz": "6f157b1af95d039ada8482bc166791457a4a1ddf29dcdf7f7bdae751f035aa23",
+    "policies.csv.gz": "5a81fc8abd2e2594f40c702cf6775f1cf47ef58266a3c899cdde57b3f93ed932",
+    "deployments.csv.gz": "b42fbcecb5c8ef6afe774db8b4bf5b619206dec1efe5f162f1e736fb0c924f30",
+    "decisions.csv.gz": "8da5130c17555628de5edf0240d76e8260bcc153d713d8016e4f0f7e84c726a8",
+    "effects.csv.gz": "0a570705fe8575959f418c6e628ec3191a3499ecfe261b947004bac2929c7e0e",
+    "replicates.csv": "af5e252756a520f3ba824a4d7ede008ff13765866f80741d217a7b6cbd127e10",
+    "summary.csv": "e169066d2f994818019c8f2753427985546e8d36899b2ecbdc394c12a86d2c37",
+    "contrasts.csv": "f35cf248e45aed8956a0240413acaf704e81d1f0a1871b911ae7ecc6685bf42b",
+    "calibration.csv": "4a15a78e2851152f11ba12726afe357a242186228c77dc5a19d8511430445c2f",
+    "risk.csv": "a45e64853cdf0d95b6f44c7e63bc53cc6c754240efe57e62fd8e8b563326c908",
+    "provenance.json": "c3dac11e01891aa4e4d2a10e5bde4b213f585012a22c73e11757c7cf6045662f"
+  }
+}

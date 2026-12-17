@@ -1,0 +1,29 @@
+{
+  "task": "VPR-S3-E002-EXPLORATION01",
+  "run": "e002-exploration01-001",
+  "status": "EXECUTED_PENDING_REVIEW",
+  "scientific_review": "PENDING",
+  "overall_efficiency": "NOT_MET",
+  "base": "31c9f53d1da727745428190b697b7baa6f416bce",
+  "freeze": "891e295e6fcdb88462839f81f968c2be63710e5d",
+  "execution": "dd955f633d15aeb8bd2de32d98afbc064a9850a8",
+  "verification": "4fc86857c493d1cba1e8d9b16d8c077fd14f6972",
+  "replay": "PASS",
+  "numerical_check": "PASS",
+  "synthetic_only": true,
+  "arms": 3,
+  "paired_repetitions": 32,
+  "deployments_per_fit": 2,
+  "actor_episodes": 35389440,
+  "value_episodes": 8847360,
+  "new_data_from_replay": 0,
+  "tests": {
+    "passed": 332,
+    "warnings": 4,
+    "included_modules": 29,
+    "excluded_modules": 6
+  },
+  "human_calibration": "NOT_PLANNED",
+  "llm_requests": 0,
+  "gpu_jobs": 0
+}

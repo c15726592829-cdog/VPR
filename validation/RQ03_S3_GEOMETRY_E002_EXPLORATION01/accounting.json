@@ -1,0 +1,50 @@
+{
+  "scope": "POST_HOC_ACCOUNTING",
+  "cells": 9600,
+  "max_error": 3.1365968850005643e-16,
+  "training": {
+    "BASE": {
+      "n": 11796480,
+      "forced": 0,
+      "voluntary": 1322063,
+      "second": 309368,
+      "second_after_forced": 0,
+      "wins": 8331710,
+      "cost_units": 82220480,
+      "forced_units": 0,
+      "value_trials": 2949120,
+      "value_cost_units": 169499620,
+      "value_queries": 2577815
+    },
+    "EARLY": {
+      "n": 11796480,
+      "forced": 983040,
+      "voluntary": 1420516,
+      "second": 409306,
+      "second_after_forced": 62722,
+      "wins": 8363992,
+      "cost_units": 153054040,
+      "forced_units": 65536000,
+      "value_trials": 2949120,
+      "value_cost_units": 170679460,
+      "value_queries": 2594448
+    },
+    "SPREAD": {
+      "n": 11796480,
+      "forced": 983040,
+      "voluntary": 1408237,
+      "second": 444868,
+      "second_after_forced": 75686,
+      "wins": 8371532,
+      "cost_units": 157408500,
+      "forced_units": 65536000,
+      "value_trials": 2949120,
+      "value_cost_units": 171163620,
+      "value_queries": 2601820
+    }
+  },
+  "table_time_median_ms": {
+    "policy_table_ns": 1.709,
+    "value_table_ns": 0.9501
+  }
+}

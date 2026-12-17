@@ -1,5 +1,10 @@
 # VPR 变更记录
 
+## 2026-12-17 · VPR-S3-E002-EXPLORATION01
+
+- 依照[先行冻结的方案](research/S3_parameter_realizability/GEOMETRY_E002_EXPLORATION01/PROTOCOL.md)，在常规、早期集中与全程分散三种训练安排下进行配对实验。主比较成功率提高，费用上升，未达联合标准。
+- [完整归档](validation/RQ03_S3_GEOMETRY_E002_EXPLORATION01/README.md)包含六种部署组合、估值训练计数、反事实核验、逐题风险与离线交互页。32 次配对训练的 13 份非计时文件复跑一致。CPU 回归 332 项通过，保留 4 条历史警告。没有真实语言模型更新，独立科研审核待完成。
+
 ## 2026-12-16 · VPR-S3-E002-POLICY01
 
 - [预登记](research/S3_parameter_realizability/GEOMETRY_E002_POLICY01/PROTOCOL.md)后用 3 个训练臂、16 个配对重复学习合成环境中的取证、停步和选路。终局信号和价格两项正向，线性对比未决，双次额度下的固定深度对比为负。
