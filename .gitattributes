@@ -110,3 +110,8 @@
 /validation/RQ03_S3_GEOMETRY_E002_POLICY01/*.gz -text
 /validation/RQ03_S3_GEOMETRY_E002_POLICY01/initial/*.gz -text
 /tests/test_e002_policy.py text eol=lf
+
+/research/S3_parameter_realizability/GEOMETRY_E002_EXPLORATION01/** text eol=lf
+/validation/RQ03_S3_GEOMETRY_E002_EXPLORATION01/** text eol=lf
+/validation/RQ03_S3_GEOMETRY_E002_EXPLORATION01/*.gz -text
+/tests/test_e002_exploration.py text eol=lf
