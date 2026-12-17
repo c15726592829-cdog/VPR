@@ -116,3 +116,49 @@ def test_no_counterfactual_signal_leaks_to_root():
     cond = e.answers(cells, pol)
     np.testing.assert_allclose(cond[0, :, 1], .754)
     assert e.score(cells, cond, np.zeros((1, 4)))[0, 0] == .7
+
+
+def test_diagnostic_fallback_must_match():
+    from research.S3_parameter_realizability.GEOMETRY_E002_CONSTRAINED01.diagnose import bucket
+    assert bucket(0, 0, -1) == "fallback"
+    assert bucket(0, -.1, 0) == "joint"
+    assert bucket(-.01, -.1, 3) == "fee_only"
+    with pytest.raises(ValueError, match="changed fallback"):
+        bucket(0, -1e-15, -1)
+
+
+def test_independent_lp_matches_pure_strategy_hull():
+    from research.S3_parameter_realizability.GEOMETRY_E002_CONSTRAINED01.verify import lower_bound
+    cells = [(-2, 60, 2), (3, 20, 1), (4, 120, 2)]
+    y = np.array([[[.79, .8], [.7, .91], [.81, .77]],
+                  [[.74, 0], [.7, 0], [.78, 0]],
+                  [[.81, .91], [.7, .9], [.77, .88]]])
+    for p in [.69, .71, .76, .81]:
+        check = lower_bound(cells, y.transpose(0, 2, 1)-.7, p)
+        assert check == pytest.approx(e.floor(cells, y, p), abs=1e-10)
+
+
+def test_verifier_rejects_wrong_gate_and_changed_float():
+    from research.S3_parameter_realizability.GEOMETRY_E002_CONSTRAINED01.verify import Audit, take
+    with pytest.raises(ValueError):
+        take(iter([{"safe_ok": "0"}]), safe_ok=1)
+    with pytest.raises(ValueError):
+        Audit().close(.003, .004, "cost")
+    with pytest.raises(ValueError):
+        Audit().exact(1, 1-1e-15, "choice")
+
+
+def test_replay_check_detects_change(tmp_path):
+    from research.S3_parameter_realizability.GEOMETRY_E002_CONSTRAINED01.replay_check import compare
+    import json
+    a, b = tmp_path/"a", tmp_path/"b"
+    for folder in (a, b):
+        folder.mkdir()
+        payload = dict(rows={str(i): 1 for i in range(13)}, clocks=dict(exported={}), execution="a")
+        (folder/"execution_receipt.json").write_text(json.dumps(payload), encoding="utf8")
+        for f in [*payload["rows"], "provenance.json"]:
+            (folder/f).write_bytes(b"ok")
+    assert compare(a, b)["status"] == "PASS"
+    (a/"2").write_bytes(b"bad")
+    with pytest.raises(ValueError):
+        compare(a, b)
