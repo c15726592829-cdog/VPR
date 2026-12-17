@@ -120,3 +120,8 @@
 /validation/RQ03_S3_GEOMETRY_E002_CONSTRAINED01/** text eol=lf
 /validation/RQ03_S3_GEOMETRY_E002_CONSTRAINED01/*.gz -text
 /tests/test_e002_constrained.py text eol=lf
+
+/research/S3_parameter_realizability/GEOMETRY_E002_ROBUST01/** text eol=lf
+/validation/RQ03_S3_GEOMETRY_E002_ROBUST01/** text eol=lf
+/validation/RQ03_S3_GEOMETRY_E002_ROBUST01/*.gz -text
+/tests/test_e002_robust.py text eol=lf
