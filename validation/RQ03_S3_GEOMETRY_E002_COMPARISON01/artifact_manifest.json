@@ -1,0 +1,323 @@
+{
+  "task": "VPR-S3-E002-COMPARISON01",
+  "run": "e002-comparison01-001",
+  "status": "EXECUTED_PENDING_REVIEW",
+  "execution": "0e6bfcc3f4176631b3af5a41fa60636ab46444d9",
+  "review": "PENDING",
+  "base": "c5534f8f53aa4a260f328d7614f5271625b523ac",
+  "direction": "2fc4d30b5878271046f59d7476778b3201ef24e3",
+  "protocol": "00ead37e92bc6b9d7dcba88bd5b584c5b0c0af15",
+  "verification": "5518293e3be85ad7e3c0fad3049af62f14aa32c8",
+  "numerical_archive": "f371465b337c6eb7339d9bbec5b798d7c2ad36b7",
+  "pr": "https://github.com/c15726592829-cdog/VPR/pull/41",
+  "primary": {
+    "contrasts": {
+      "CA": "NOT_MET",
+      "GF": "NOT_MET",
+      "CH": "NOT_MET",
+      "GI": "NOT_MET"
+    },
+    "incremental": "NOT_MET",
+    "exponential": "NOT_MET"
+  },
+  "encoding": "SHA-256 of Git blob bytes. All paths changed from base through the archive commit, excluding this manifest. The direct child of numerical_archive fixes the final archive identity.",
+  "count": 59,
+  "bytes": 24985842,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 6159,
+      "sha256": "71527f848eb1c24aa8bb2291a17c0ff79b9a589ac74638fe891fe8f4ebdcba3e"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 10885,
+      "sha256": "210d7ab93ed2ac3f440c927192ade062167ba304a2c499b64af337a698d0887d"
+    },
+    {
+      "path": "PROJECT_STATUS.md",
+      "bytes": 20848,
+      "sha256": "df3cff13c2c81263dfbab4d3b6fcf807943881ed9cd84374c5bcd5f3612c9205"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7640,
+      "sha256": "d10f3dd22e47db36e5e7a3c9e0cce380779aded2ebd8a85b4941e3317325d396"
+    },
+    {
+      "path": "research/README.md",
+      "bytes": 2325,
+      "sha256": "bd108b279dde244c2b97bb6cff64dc7b7c048b7c547b636e6aaddce321629ff5"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E002_COMPARISON01/PROTOCOL.md",
+      "bytes": 8919,
+      "sha256": "f3ec7dfb92ac94e5478fc5014b0feb8950c009951caa8c893f8a8404cb16c78f"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E002_COMPARISON01/RESEARCH_DIRECTION.md",
+      "bytes": 4078,
+      "sha256": "9a956a85e638487a2167079cd90661ffab295071afe593023ddffd68a24b4977"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E002_COMPARISON01/THEORY.md",
+      "bytes": 5207,
+      "sha256": "28ef6a16ef480a6b8c4b48c43bdad2ff762e7e197285b55f490cb52b5ace1c89"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E002_COMPARISON01/analysis.py",
+      "bytes": 4670,
+      "sha256": "4b20cd2c1767b30a2fac0b8495a943d43e374a6c72b8747347c2f996ae3d738a"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E002_COMPARISON01/check_archive.py",
+      "bytes": 3350,
+      "sha256": "aba397fd054e50bfd4f6a2ac52335619a81a93a6812e1a4026401c5afeca724a"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E002_COMPARISON01/design.json",
+      "bytes": 1894,
+      "sha256": "26711a4eea244fce4e457b0fd5473b6e41ebfddc839c32e5c70f904db317bd2d"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E002_COMPARISON01/diagnose.py",
+      "bytes": 4357,
+      "sha256": "1d7d08e4270729066ef0c04bfea9083ea71eba64c3f3d8eea750837da61b1002"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E002_COMPARISON01/learning.py",
+      "bytes": 5548,
+      "sha256": "3c8b23a6503bd43ab3a5a51183d6faf1b1246695b5ae83f4711fa8b1fa37713a"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E002_COMPARISON01/replay_check.py",
+      "bytes": 985,
+      "sha256": "0780e4f44d1eac668d714cd9212403f167d4cc17d4483f40c9a96247ad94defc"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E002_COMPARISON01/run.py",
+      "bytes": 6442,
+      "sha256": "bddd733844a6f11e0ba10038c93d94dbb0d6696611e31fa4aeb9a7bf2fdf2b68"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E002_COMPARISON01/summarize.py",
+      "bytes": 3870,
+      "sha256": "ed624422c1674c2eebefb89ea51f965991616a7f634be13d90a1cbe31c6e7810"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E002_COMPARISON01/system.py",
+      "bytes": 5531,
+      "sha256": "5bdb1eaeb9439ae5ca1190f95f62b9119043960419fa4273af21fe5b81a2d0fc"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E002_COMPARISON01/verify.py",
+      "bytes": 15829,
+      "sha256": "663c8f89740092025d51d6b019561d78f85a9b636b5db92e0e2dd8d8613ecff4"
+    },
+    {
+      "path": "research/S3_parameter_realizability/GEOMETRY_E002_COMPARISON01/views.py",
+      "bytes": 8143,
+      "sha256": "7eaa16c7e2e7fdc15151fe903b6c2ca9a8779fd6a13b713f7ce25f4cbb824da6"
+    },
+    {
+      "path": "research/S3_parameter_realizability/README.md",
+      "bytes": 10676,
+      "sha256": "09389a94e87ee75b7d9a427d4dc420aeb6e756d27ef70fbc3ee01395c279a084"
+    },
+    {
+      "path": "roadmap/README.md",
+      "bytes": 2630,
+      "sha256": "b2e3c7890c83d2c9aba5e1a2b23c0186b1766b0a0b3c5539c645107e7b5d93ab"
+    },
+    {
+      "path": "tests/test_e002_comparison.py",
+      "bytes": 7358,
+      "sha256": "97ef88a8e984a42d71ddf9f791d0092c29cec9b32fa8486fb025ad1c12a09b7b"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/README.md",
+      "bytes": 5649,
+      "sha256": "6b8558e6eb6195a3ae43991537ae7b3572f882b6194583a1c33ea83f536ff864"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/REPORT.md",
+      "bytes": 8999,
+      "sha256": "3effac42cc45e2dc7ca5168c3e0cc56a2b394a485af930030f6deed96f5d156b"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/REPRODUCE.md",
+      "bytes": 4586,
+      "sha256": "5a0a968566fdaf61d4c66717f6d757ea81659108be86aac7ff2bf650b5100d42"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/audit_1.log",
+      "bytes": 910,
+      "sha256": "0236c3176fcbad89c3446963e19c6948eea8d6c820e0e52707f52c85534ca879"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/contrasts.csv",
+      "bytes": 11999,
+      "sha256": "87c26aef39bdffd16938eef10d4ceffc694fa3fa9a4c05985647cca56f63b56e"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/execution.log",
+      "bytes": 476,
+      "sha256": "55355fb02442ac89e0a821a76c4f765c7e944780498a82832c7b5dc56d730df6"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/execution_status.json",
+      "bytes": 741,
+      "sha256": "18e235b2f09e57f511834d2f6b52a3f3e7201b6db37c196b15cca06fab9cf54b"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/explore.html",
+      "bytes": 43841,
+      "sha256": "bc6fab68b13bf35932cfe84cf77d94d06b9135200a8bd4d69a551e132ea7b189"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/feedback.npz",
+      "bytes": 197001,
+      "sha256": "b6bb32b67b7aa3850436cb82a240314701779d828c4d87a261a9006d03bf613c"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/gates.csv",
+      "bytes": 19203,
+      "sha256": "494e85a1c690719eae9cd20ba2f9f99d27b371d1f37e94ea8ed4065715e7294a"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/independent_verification.json",
+      "bytes": 1004,
+      "sha256": "247b333e6e0feee0b9d36d8bb7f4d455972fa469b591ae7d63e13f6b141fb063"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/integrity.log",
+      "bytes": 791,
+      "sha256": "12b0fb7325d89ccb0ba90c48a3b3418e5b5b1d5f923806fbce48ec1b5ded59e7"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/item_risk.csv.gz",
+      "bytes": 1094467,
+      "sha256": "26060a9c602091a81267e4096397206044f850ddfce0f898ce14b94006aaa023"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/locks.csv",
+      "bytes": 29352,
+      "sha256": "5fee268d19e5c90c1fc26d836607c394a3f170eae0625bd648f85ab7286beb39"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/main.npz",
+      "bytes": 5146222,
+      "sha256": "addb9402f00ba425a90c45fac8da22b71e0743b3480083d09127e1cf7eb58bda"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/math_check.log",
+      "bytes": 400,
+      "sha256": "cf74d37b4b487aed0f99dd634f717d2b7a9706e539cb007423810600db60b03a"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/numerical_results.json",
+      "bytes": 7704,
+      "sha256": "4bed6544378c25cf4c2a9289c3d39a3f78c21fb7d54a86c7f93d9cd15bfb08d7"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/overview.svg",
+      "bytes": 23865,
+      "sha256": "b14c1d41e8327d416d5bd1c34d389445e92891e1f6bdec58b59dff9c1d65451a"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/paired.csv",
+      "bytes": 390034,
+      "sha256": "f8d79162558fda01516c7f1fa111d9b742da1ad1b9587c2c7ff6a54b4c1e1ac2"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/postcheck.log",
+      "bytes": 179,
+      "sha256": "c5e12793c87f2f9ed636470901f8d1f4cdac490f91ce04138086706228fde618"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/posthoc.json",
+      "bytes": 1021,
+      "sha256": "1c1825a2fcfa1de0b0ae12c0fba861b709bf8a207b8d4a53caaa37dc0fce317e"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/posthoc.log",
+      "bytes": 907,
+      "sha256": "93e467b6300dda10379af993a74c991e9dc8affc6a0175ecd9458e5144e6c922"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/preflight.log",
+      "bytes": 179,
+      "sha256": "003fc40091b99c8697ed30952d1220fdc7a194788f029eb1d754ceb166a88104"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/price.npz",
+      "bytes": 3442246,
+      "sha256": "e897ded7fa1c6a0eed881dbc1ff662c992d3acd1d03f90c7d3f4ef6c7337d9a4"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/projection.csv",
+      "bytes": 1653985,
+      "sha256": "e3dc7e24e0d6606e04d112b9527a21404cb411a8ff36584dccccd251ac72b45a"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/provenance.json",
+      "bytes": 700,
+      "sha256": "b0ce944c0b5d149baca92b09a717d5305e4df119c64fc1a75ef69b4dcab12c09"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/pytest.log",
+      "bytes": 1621,
+      "sha256": "eee4c7dd434f621ed12c5ed98f77c157f622c4f3381ec30ca6b971c569b0ccbf"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/receipt.json",
+      "bytes": 3418,
+      "sha256": "f8c54596ed06cd9fca451236aeec45e8de9f840251907ef2ae66c2a66e7a0cea"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/replay.log",
+      "bytes": 474,
+      "sha256": "a473dc9d33061c0d7bee5f3c65aeac5c42c6b83fed87a46bc5c2b66e25f5a3f3"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/replay_check.json",
+      "bytes": 1633,
+      "sha256": "0139799a4a79890a37f94f2437e0b12ed7fa579d826149e37286fcc7eb2ad34b"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/replay_check.log",
+      "bytes": 8,
+      "sha256": "73b93d5135aaac68b3fd13b5907df39f7731ba928948820081cbb4fb3a2679c3"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/strata.csv",
+      "bytes": 10086,
+      "sha256": "8ae3b4241cf98fb5f127bc0759ef956b6e8d98061cc35cff98c0138e4eac7721"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/summary.csv",
+      "bytes": 3499,
+      "sha256": "ef53e690c928727b222aed1b4db3c163d577b33ccdccb9a71af02e137e7f5eb4"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/synthetic_actors.npz",
+      "bytes": 2768267,
+      "sha256": "d21c8dc5f19cc0f508b8903f073652b964c986520649f40ea53a1a062387b1f8"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/training.csv.gz",
+      "bytes": 4711298,
+      "sha256": "72aa78d36be4fb8e082821398cf782b176c882ea755870ddeab227795b3b4ade"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/warm.csv.gz",
+      "bytes": 127302,
+      "sha256": "78e47abb7d456f8ef1d87ba28ee548218e4cbb836df0bd4eba0f1cf2b35069ba"
+    },
+    {
+      "path": "validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/weak.npz",
+      "bytes": 5124431,
+      "sha256": "daab6e30311d8480ecb701874dff22cbdcbe3ad550bd2e4cbe520c3993b1f385"
+    }
+  ]
+}

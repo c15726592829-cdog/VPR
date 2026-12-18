@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "execution": "0e6bfcc3f4176631b3af5a41fa60636ab46444d9",
+  "original": {
+    "cpu": 62.359375,
+    "wall": 63.11675699998159,
+    "bytes": 23076107
+  },
+  "replay": {
+    "cpu": 65.734375,
+    "wall": 66.58485069999006,
+    "bytes": 23076107
+  },
+  "additional_repeats": 0,
+  "sha256": {
+    "contrasts.csv": "87c26aef39bdffd16938eef10d4ceffc694fa3fa9a4c05985647cca56f63b56e",
+    "feedback.npz": "b6bb32b67b7aa3850436cb82a240314701779d828c4d87a261a9006d03bf613c",
+    "gates.csv": "494e85a1c690719eae9cd20ba2f9f99d27b371d1f37e94ea8ed4065715e7294a",
+    "item_risk.csv.gz": "26060a9c602091a81267e4096397206044f850ddfce0f898ce14b94006aaa023",
+    "locks.csv": "5fee268d19e5c90c1fc26d836607c394a3f170eae0625bd648f85ab7286beb39",
+    "main.npz": "addb9402f00ba425a90c45fac8da22b71e0743b3480083d09127e1cf7eb58bda",
+    "paired.csv": "f8d79162558fda01516c7f1fa111d9b742da1ad1b9587c2c7ff6a54b4c1e1ac2",
+    "price.npz": "e897ded7fa1c6a0eed881dbc1ff662c992d3acd1d03f90c7d3f4ef6c7337d9a4",
+    "provenance.json": "b0ce944c0b5d149baca92b09a717d5305e4df119c64fc1a75ef69b4dcab12c09",
+    "strata.csv": "8ae3b4241cf98fb5f127bc0759ef956b6e8d98061cc35cff98c0138e4eac7721",
+    "summary.csv": "ef53e690c928727b222aed1b4db3c163d577b33ccdccb9a71af02e137e7f5eb4",
+    "synthetic_actors.npz": "d21c8dc5f19cc0f508b8903f073652b964c986520649f40ea53a1a062387b1f8",
+    "training.csv.gz": "72aa78d36be4fb8e082821398cf782b176c882ea755870ddeab227795b3b4ade",
+    "warm.csv.gz": "78e47abb7d456f8ef1d87ba28ee548218e4cbb836df0bd4eba0f1cf2b35069ba",
+    "weak.npz": "daab6e30311d8480ecb701874dff22cbdcbe3ad550bd2e4cbe520c3993b1f385"
+  }
+}

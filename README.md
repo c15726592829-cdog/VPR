@@ -8,9 +8,13 @@
 
 VPR 是研究大语言模型推理效率的长期科研项目。项目结合变分法、概率论、信息几何、量子变分理论、离散数学和强化学习，研究推理路径的选择及其计算成本，逐步构建有数学依据和可复现实验证据的优化算法。学术目标是形成具有独立科学贡献的 ICML 主会级研究成果。
 
-CFVO（Correctness-First Variational Optimization）是 VPR 当前的候选算法。现有工作已建立基础数学模型并完成理想路径空间中的主要推导。已有结论依赖各自的假设，实际模型的可实现性、有限采样与离散更新仍需要分别验证。
+**当前核心问题**　[模型能否学会管理自己的推理过程？](research/S3_parameter_realizability/GEOMETRY_E002_COMPARISON01/RESEARCH_DIRECTION.md) 在新问题上选择路线、判断继续计算的价值并适时作答。以平均求解能力保持和全部路径成本降低为共同目标，同时追踪逐题损失与跨训练稳定性。
+
+CFVO（Correctness-First Variational Optimization）是候选方法之一。项目将其与直接成本惩罚、动态规划、反事实估值及元推理同条件比较。单独检验成功路径重加权能否产生可迁移的额外收益，分别记录理想测度、共享网络与真实模型层面的证据。
 
 ## 当前研究进度
+
+2026-12-18 · [COMPARISON01 结果](validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/REPORT.md)。用同样的训练起点和配对反馈，单独加入成功条件指数倾斜。两种学习器都减少查询，同时损失约 1 个百分点的成功率。四项主比较均未达标。仅限小型合成环境，待独立科研审核。
 
 **当前研究问题**　[学习受约束的推理决策规则](research/S3_parameter_realizability/GEOMETRY_E002_CONDITIONAL01/RESEARCH_DIRECTION.md)。借鉴最速降线，在完整推理路径上定义成本和求解要求。检验同一个决策机制能否随问题、可用资源与中间状态改变路线。[C1–C4 实验设计](research/S3_parameter_realizability/GEOMETRY_E002_CONDITIONAL01/PROTOCOL.md)从可精确求解的小系统开始。
 

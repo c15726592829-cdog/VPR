@@ -2,6 +2,10 @@
 
 ## 2026-12-18 · S3 当前结论
 
+[COMPARISON01 已执行](validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/REPORT.md) · `e002-comparison01-001` · EXECUTED_PENDING_REVIEW。按[更新的研究思路](research/S3_parameter_realizability/GEOMETRY_E002_COMPARISON01/RESEARCH_DIRECTION.md)，比较 9 组、64 次配对合成训练。成功条件指数倾斜相对原自主与元推理组分别节费 63.18% 和 59.05%，成功率分别下降 0.992 和 0.961 个百分点。四个预登记比较均为 NOT_MET。保留理想测度与可执行动作策略的差距及事后解释。未开展真实模型训练或真人校准。
+
+## 2026-12-18 · S3 前轮结果
+
 [ROBUST01 已执行](validation/RQ03_S3_GEOMETRY_E002_ROBUST01/REPORT.md) · `e002-robust01-001` · EXECUTED_PENDING_REVIEW。[训练前登记](research/S3_parameter_realizability/GEOMETRY_E002_ROBUST01/PROTOCOL.md)的 H1 平均效率获得支持。相对原网络，平均查询费下降 2.2371%，成功率提高 0.014315 个百分点。同批配对的 SAFE 与 ROBUST 分别有 47 和 23 次回退，受损题次为 219 和 9（各 2,560）。ROBUST 达标 41/64，单侧 99% 下界等于 50%，未满足严格多数。H2 及总体判定为 INSUFFICIENT_EVIDENCE。仅限合成实验，待独立科研审核。
 
 ## 2026-12-17 · S3 历史结论

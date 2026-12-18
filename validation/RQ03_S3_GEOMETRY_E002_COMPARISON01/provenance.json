@@ -1,0 +1,18 @@
+{
+  "lineage": [
+    "c5534f8f53aa4a260f328d7614f5271625b523ac",
+    "2fc4d30b5878271046f59d7476778b3201ef24e3",
+    "00ead37e92bc6b9d7dcba88bd5b584c5b0c0af15",
+    "0e6bfcc3f4176631b3af5a41fa60636ab46444d9"
+  ],
+  "protocol_sha256": {
+    "research/S3_parameter_realizability/GEOMETRY_E002_COMPARISON01/PROTOCOL.md": "f3ec7dfb92ac94e5478fc5014b0feb8950c009951caa8c893f8a8404cb16c78f",
+    "research/S3_parameter_realizability/GEOMETRY_E002_COMPARISON01/design.json": "26711a4eea244fce4e457b0fd5473b6e41ebfddc839c32e5c70f904db317bd2d"
+  },
+  "python": "3.12.16",
+  "numpy": "2.2.6",
+  "os": "Windows",
+  "arch": "AMD64",
+  "cpu": "AMD64 Family 26 Model 96 Stepping 0, AuthenticAMD",
+  "threads": 1
+}
