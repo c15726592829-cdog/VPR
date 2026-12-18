@@ -1,5 +1,7 @@
 # 阶段研究与科学猜想管理
 
+[工作稿与复算](../papers/VPR_trajectory_transfer/README.md) · [S3 可发表性初审](S3_parameter_realizability/PUBLICATION_REVIEW.md)。下一步用新问题和独立随机流检验成功路径的效率偏好能否迁移到下一次生成。
+
 [当前研究问题与方法判据](S3_parameter_realizability/GEOMETRY_E002_COMPARISON01/RESEARCH_DIRECTION.md) · 在保持求解能力的条件下减少完整推理成本，检验计算价值学习、变分目标和共享参数实现各自的贡献。
 
 ## 2026-12-15 起的测量口径

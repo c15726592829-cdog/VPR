@@ -1,5 +1,7 @@
 # VPR 研究路线
 
+2026-12-18 · [论文工作稿与研究思路](../papers/VPR_trajectory_transfer/REVIEW.md)。先区分同次轨迹节费与换次可重复的信号，再判断固定生成核的可执行性与跨题学习价值。不同试验的基线和成本分母单列。保留历史路线与全部负结果。
+
 2026-12-18 · [S3 研究思路更新](../research/S3_parameter_realizability/GEOMETRY_E002_COMPARISON01/RESEARCH_DIRECTION.md)。围绕让模型自主学会高效求解，区分计算价值、路线选择、完整轨迹评价与共享参数实现。以配对消融验证变分组件的独立贡献，允许其他方法在相同条件下胜出。
 
 2026-12-16 · S3 新增[条件化决策的机制研究](../research/S3_parameter_realizability/GEOMETRY_E002_CONDITIONAL01/RESEARCH_DIRECTION.md)。在完整路径上追踪成功率、计算成本与资源限制。先用可精确求解的系统检验固定路线、相反需求、约束切换与状态反馈。保留原 S0–S6 依赖和历史研究问题编号。
