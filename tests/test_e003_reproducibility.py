@@ -9,6 +9,8 @@ sys.path.insert(0,str(S))
 from e003 import (DATA,MODELS,P,apply,load_table,predictions,require_lock,save,schedule,
                   seal,stream,validate_plan,weights,file_sha)
 from guard import select
+from statistics_e003 import verdict, paired, conditional, harms, resampling, stats
+from verify_e003 import centered_weights, effect, ci
 sys.path.pop(0)
 
 
@@ -108,3 +110,60 @@ def test_bad_panel(case):
         rows.append(rows[1])
     with pytest.raises(ValueError):
         load_table(rows,items,"AB","main")
+
+
+@pytest.mark.parametrize("tau",[32,64,128])
+def test_independent_algebra(tau):
+    rng=np.random.default_rng(42)
+    z=rng.integers(0,2,size=(32,4,4,3))
+    z[:,:,:,2]=-rng.integers(5,1537,size=(32,4,4))
+    z[0,:,:,0]=0
+    z[1,:,:,0]=1
+    q,same,cross,cover=paired(z,tau)
+    assert cover["total"]==128 and cover["unchanged"]>=4
+    for i,arr in enumerate(z):
+        for a,b in ((0,1),(1,0),(2,3),(3,2)):
+            delta=centered_weights(arr[a],tau)
+            np.testing.assert_allclose(q[i,a],np.add(.25,delta),atol=1e-12)
+            np.testing.assert_allclose(cross[i,a],effect(delta,arr[b]),atol=1e-11)
+            gap=effect(q[i,a]-q[i,b],arr[a]-arr[b])/2
+            np.testing.assert_allclose((same[i,[a,b]]-cross[i,[a,b]]).mean(0),gap,atol=1e-10)
+
+
+def test_signed_and_empty_support():
+    z=np.zeros((10,4,4,3))
+    assert conditional(z,weights(z),0)["status"]=="UNESTIMABLE"
+    h=harms(np.asarray([1.,-.02,1e-14,0]))
+    assert (h["worse"],h["ties"],h["better"])==(1,2,1)
+    z[:,:,:,0]=1
+    z[:,:,:,2]=[-1,-2,-3,-4]
+    ratio=conditional(z,weights(z),0)
+    assert ratio["within"]<0 and abs(ratio["other"])<1e-12
+
+
+@pytest.mark.parametrize("pt,lower,savings,want",[
+    (.01,0,.1,"SUPPORTED"),(.01,-.01,.1,"INSUFFICIENT_EVIDENCE"),
+    (-.001,-.001,.1,"NOT_MET"),(.01,.01,0,"NOT_MET")])
+def test_no_rescue(pt,lower,savings,want):
+    def fixture():
+        return {"panels":{p:{"cross":{"mean":[.01,.1,1],"ci95":[[0,.1],[0,.2],[.01,2]]}}
+                          for p in ("AB","CD","both")}}
+    a,b=fixture(),fixture()
+    b["panels"]["CD"]["cross"]["mean"]=[pt,.1,savings]
+    b["panels"]["both"]["cross"]["ci95"][0][0]=lower
+    assert verdict([a,b])["joint"]==want
+    if savings>0:
+        assert verdict([a,b],1)["joint"]=="SUPPORTED"
+
+
+def test_bootstrap_pairing():
+    f=resampling()
+    assert f.shape==(10000,512) and np.all(f[:,:256].sum(1)==.5) and np.all(f[:,256:].sum(1)==.5)
+    x=np.arange(512.)[:,None]
+    x=np.column_stack((x,-x,x**2))
+    x[:,2]*=1e-3
+    g=np.random.Generator(np.random.PCG64(2026121833))
+    draws=np.column_stack([g.integers(0,256,(10000,256))+start for start in (0,256)])
+    np.testing.assert_allclose(ci(x,draws),stats(f,x)["ci95"],rtol=0,atol=1e-9)
+    with pytest.raises(ValueError):
+        stats(f,x[:-1])
