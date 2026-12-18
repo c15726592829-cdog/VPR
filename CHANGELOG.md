@@ -1,5 +1,10 @@
 # VPR 变更记录
 
+## 2026-12-18 · VPR-S3-E002-LLMVAR01
+
+- 从 #41 接续到 [#42](https://github.com/c15726592829-cdog/VPR/pull/42)，先提交双卡协议并在留出前锁定选路。补充真实模型执行、独立复算、制品清单和 [科研结论](validation/RQ03_S3_GEOMETRY_E002_LLMVAR01/REPORT.md)。
+- 主比较有 token 节省，未证实成功率不下降。保留简单策略对照、辅助标签下降、失败测试与完整 Linux 回归结果。
+
 ## 2026-12-18 · VPR-S3-E002-COMPARISON01
 
 - [研究思路更新](research/S3_parameter_realizability/GEOMETRY_E002_COMPARISON01/RESEARCH_DIRECTION.md)将可迁移的推理决策作为目标，分别检验成功条件重加权、简单线性项、价值学习与共享参数更新。

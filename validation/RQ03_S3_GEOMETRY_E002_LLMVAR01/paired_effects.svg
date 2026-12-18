@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 635" width="1100" height="635">
+<title>Paired Qwen effects on 384 questions, relative to the standard arm</title>
+<rect width="1100" height="635" fill="#f8fafc"/>
+<g font-family="Arial, sans-serif" font-size="16" fill="#132d43">
+<text x="24" y="40" text-anchor="start" font-size="26" font-weight="700" fill="#132d43">Can a routing policy save tokens without losing accuracy?</text>
+<text x="24" y="72" text-anchor="start" font-size="16" font-weight="400" fill="#43566a">Qwen2.5-1.5B-Instruct   /   384 held-out questions   /   Pairwise vs standard</text>
+<text x="772" y="72" text-anchor="start" font-size="16" font-weight="700" fill="#00676d">● V0 primary</text>
+<text x="912" y="72" text-anchor="start" font-size="16" font-weight="700" fill="#b4461e">◆ V1 sensitivity</text>
+<rect x="12" y="148" width="1076" height="48" rx="6" fill="#deeff1"/>
+<text x="24" y="177" text-anchor="start" font-size="16" font-weight="700" fill="#132d43">Constrained KL</text>
+<path d="M17 196H1082" stroke="#cbd6e1"/>
+<text x="24" y="226" text-anchor="start" font-size="16" font-weight="400" fill="#132d43">Fixed compact + cool</text>
+<path d="M17 245H1082" stroke="#cbd6e1"/>
+<text x="24" y="275" text-anchor="start" font-size="16" font-weight="400" fill="#132d43">Cool only</text>
+<path d="M17 294H1082" stroke="#cbd6e1"/>
+<text x="24" y="324" text-anchor="start" font-size="16" font-weight="400" fill="#132d43">Compact only</text>
+<path d="M17 343H1082" stroke="#cbd6e1"/>
+<text x="24" y="373" text-anchor="start" font-size="16" font-weight="400" fill="#132d43">Uniform mix</text>
+<path d="M17 392H1082" stroke="#cbd6e1"/>
+<text x="24" y="422" text-anchor="start" font-size="16" font-weight="400" fill="#132d43">No success floor</text>
+<path d="M17 441H1082" stroke="#cbd6e1"/>
+<text x="24" y="471" text-anchor="start" font-size="16" font-weight="400" fill="#132d43">No regularizer</text>
+<path d="M17 490H1082" stroke="#cbd6e1"/>
+<text x="24" y="520" text-anchor="start" font-size="16" font-weight="400" fill="#132d43">Quadratic</text>
+<path d="M17 539H1082" stroke="#cbd6e1"/>
+<text x="24" y="569" text-anchor="start" font-size="16" font-weight="400" fill="#132d43">CFVO marginal</text>
+<path d="M17 588H1082" stroke="#cbd6e1"/>
+<text x="410" y="113" text-anchor="middle" font-size="18" font-weight="700" fill="#132d43">Success change (pp)</text>
+<text x="300.0" y="138" text-anchor="middle" font-size="14" font-weight="400" fill="#132d43">-18</text>
+<path d="M300.0 147V588" stroke="#d3dce6" stroke-width="1"/>
+<text x="355.0" y="138" text-anchor="middle" font-size="14" font-weight="400" fill="#132d43">-9</text>
+<path d="M355.0 147V588" stroke="#d3dce6" stroke-width="1"/>
+<text x="410.0" y="138" text-anchor="middle" font-size="14" font-weight="400" fill="#132d43">0</text>
+<path d="M410.0 147V588" stroke="#526e83" stroke-width="1.5"/>
+<text x="465.0" y="138" text-anchor="middle" font-size="14" font-weight="400" fill="#132d43">9</text>
+<path d="M465.0 147V588" stroke="#d3dce6" stroke-width="1"/>
+<text x="520.0" y="138" text-anchor="middle" font-size="14" font-weight="400" fill="#132d43">18</text>
+<path d="M520.0 147V588" stroke="#d3dce6" stroke-width="1"/>
+<path d="M397.44 163H430.72M397.44 159v8M430.72 159v8" stroke-width="2" stroke="#00676d"/>
+<circle cx="414.04" cy="163" r="4.5" fill="#00676d"/>
+<text x="544.0" y="168" text-anchor="start" font-size="15" font-weight="700" fill="#00676d">+0.66</text>
+<path d="M388.76 181H422.65M388.76 177v8M422.65 177v8" stroke-width="2" stroke="#b4461e"/>
+<path d="M405.91 176l5 5-5 5-5-5z" fill="#b4461e"/>
+<text x="544.0" y="186" text-anchor="start" font-size="15" font-weight="700" fill="#b4461e">-0.67</text>
+<path d="M401.25 212H450.58M401.25 208v8M450.58 208v8" stroke-width="2" stroke="#00676d"/>
+<circle cx="425.91" cy="212" r="4.5" fill="#00676d"/>
+<text x="544.0" y="217" text-anchor="start" font-size="15" font-weight="400" fill="#00676d">+2.60</text>
+<path d="M380.56 230H428.3M380.56 226v8M428.3 226v8" stroke-width="2" stroke="#b4461e"/>
+<path d="M404.43 225l5 5-5 5-5-5z" fill="#b4461e"/>
+<text x="544.0" y="235" text-anchor="start" font-size="15" font-weight="400" fill="#b4461e">-0.91</text>
+<path d="M454.56 261H498.32M454.56 257v8M498.32 257v8" stroke-width="2" stroke="#00676d"/>
+<circle cx="476.84" cy="261" r="4.5" fill="#00676d"/>
+<text x="544.0" y="266" text-anchor="start" font-size="15" font-weight="400" fill="#00676d">+10.94</text>
+<path d="M444.22 279H491.16M444.22 275v8M491.16 275v8" stroke-width="2" stroke="#b4461e"/>
+<path d="M468.09 274l5 5-5 5-5-5z" fill="#b4461e"/>
+<text x="544.0" y="284" text-anchor="start" font-size="15" font-weight="400" fill="#b4461e">+9.51</text>
+<path d="M313.72 310H362.26M313.72 306v8M362.26 306v8" stroke-width="2" stroke="#00676d"/>
+<circle cx="337.59" cy="310" r="4.5" fill="#00676d"/>
+<text x="544.0" y="315" text-anchor="start" font-size="15" font-weight="400" fill="#00676d">-11.85</text>
+<path d="M316.9 328H365.44M316.9 324v8M365.44 324v8" stroke-width="2" stroke="#b4461e"/>
+<path d="M341.57 323l5 5-5 5-5-5z" fill="#b4461e"/>
+<text x="544.0" y="333" text-anchor="start" font-size="15" font-weight="400" fill="#b4461e">-11.20</text>
+<path d="M397.47 359H427.7M397.47 355v8M427.7 355v8" stroke-width="2" stroke="#00676d"/>
+<circle cx="412.59" cy="359" r="4.5" fill="#00676d"/>
+<text x="544.0" y="364" text-anchor="start" font-size="15" font-weight="400" fill="#00676d">+0.42</text>
+<path d="M390.5 377H421.14M390.5 373v8M421.14 373v8" stroke-width="2" stroke="#b4461e"/>
+<path d="M406.02 372l5 5-5 5-5-5z" fill="#b4461e"/>
+<text x="544.0" y="382" text-anchor="start" font-size="15" font-weight="400" fill="#b4461e">-0.65</text>
+<path d="M382.51 408H416.76M382.51 404v8M416.76 404v8" stroke-width="2" stroke="#00676d"/>
+<circle cx="399.65" cy="408" r="4.5" fill="#00676d"/>
+<text x="544.0" y="413" text-anchor="start" font-size="15" font-weight="400" fill="#00676d">-1.69</text>
+<path d="M376.48 426H410.82M376.48 422v8M410.82 422v8" stroke-width="2" stroke="#b4461e"/>
+<path d="M393.97 421l5 5-5 5-5-5z" fill="#b4461e"/>
+<text x="544.0" y="431" text-anchor="start" font-size="15" font-weight="400" fill="#b4461e">-2.62</text>
+<path d="M368.22 457H416.05M368.22 453v8M416.05 453v8" stroke-width="2" stroke="#00676d"/>
+<circle cx="392.07" cy="457" r="4.5" fill="#00676d"/>
+<text x="544.0" y="462" text-anchor="start" font-size="15" font-weight="400" fill="#00676d">-2.93</text>
+<path d="M350.04 475H398.21M350.04 471v8M398.21 471v8" stroke-width="2" stroke="#b4461e"/>
+<path d="M373.77 470l5 5-5 5-5-5z" fill="#b4461e"/>
+<text x="544.0" y="480" text-anchor="start" font-size="15" font-weight="400" fill="#b4461e">-5.93</text>
+<path d="M397.56 506H431.1M397.56 502v8M431.1 502v8" stroke-width="2" stroke="#00676d"/>
+<circle cx="414.33" cy="506" r="4.5" fill="#00676d"/>
+<text x="544.0" y="511" text-anchor="start" font-size="15" font-weight="400" fill="#00676d">+0.71</text>
+<path d="M388.83 524H423.09M388.83 520v8M423.09 520v8" stroke-width="2" stroke="#b4461e"/>
+<path d="M406.15 519l5 5-5 5-5-5z" fill="#b4461e"/>
+<text x="544.0" y="529" text-anchor="start" font-size="15" font-weight="400" fill="#b4461e">-0.63</text>
+<path d="M389.87 555H422.23M389.87 551v8M422.23 551v8" stroke-width="2" stroke="#00676d"/>
+<circle cx="406.09" cy="555" r="4.5" fill="#00676d"/>
+<text x="544.0" y="560" text-anchor="start" font-size="15" font-weight="400" fill="#00676d">-0.64</text>
+<path d="M383.43 573H416.04M383.43 569v8M416.04 569v8" stroke-width="2" stroke="#b4461e"/>
+<path d="M399.98 568l5 5-5 5-5-5z" fill="#b4461e"/>
+<text x="544.0" y="578" text-anchor="start" font-size="15" font-weight="400" fill="#b4461e">-1.64</text>
+<text x="805" y="113" text-anchor="middle" font-size="18" font-weight="700" fill="#132d43">Token savings (%)</text>
+<text x="712.5" y="138" text-anchor="middle" font-size="14" font-weight="400" fill="#132d43">-3</text>
+<path d="M712.5 147V588" stroke="#d3dce6" stroke-width="1"/>
+<text x="747.19" y="138" text-anchor="middle" font-size="14" font-weight="400" fill="#132d43">0</text>
+<path d="M747.19 147V588" stroke="#526e83" stroke-width="1.5"/>
+<text x="805.0" y="138" text-anchor="middle" font-size="14" font-weight="400" fill="#132d43">5</text>
+<path d="M805.0 147V588" stroke="#d3dce6" stroke-width="1"/>
+<text x="862.81" y="138" text-anchor="middle" font-size="14" font-weight="400" fill="#132d43">10</text>
+<path d="M862.81 147V588" stroke="#d3dce6" stroke-width="1"/>
+<text x="897.5" y="138" text-anchor="middle" font-size="14" font-weight="400" fill="#132d43">13</text>
+<path d="M897.5 147V588" stroke="#d3dce6" stroke-width="1"/>
+<path d="M783.33 172H815.72M783.33 168v8M815.72 168v8" stroke-width="2" stroke="#35567c"/>
+<circle cx="799.88" cy="172" r="4.5" fill="#35567c"/>
+<text x="921.5" y="177" text-anchor="start" font-size="15" font-weight="700" fill="#35567c">+4.56</text>
+<path d="M796.14 221H844.05M796.14 217v8M844.05 217v8" stroke-width="2" stroke="#35567c"/>
+<circle cx="820.51" cy="221" r="4.5" fill="#35567c"/>
+<text x="921.5" y="226" text-anchor="start" font-size="15" font-weight="400" fill="#35567c">+6.34</text>
+<path d="M729.74 270H778.79M729.74 266v8M778.79 266v8" stroke-width="2" stroke="#35567c"/>
+<circle cx="754.58" cy="270" r="4.5" fill="#35567c"/>
+<text x="921.5" y="275" text-anchor="start" font-size="15" font-weight="400" fill="#35567c">+0.64</text>
+<path d="M827.37 319H878.18M827.37 315v8M878.18 315v8" stroke-width="2" stroke="#35567c"/>
+<circle cx="853.29" cy="319" r="4.5" fill="#35567c"/>
+<text x="921.5" y="324" text-anchor="start" font-size="15" font-weight="400" fill="#35567c">+9.18</text>
+<path d="M778.59 368H808.63M778.59 364v8M808.63 364v8" stroke-width="2" stroke="#35567c"/>
+<circle cx="793.89" cy="368" r="4.5" fill="#35567c"/>
+<text x="921.5" y="373" text-anchor="start" font-size="15" font-weight="400" fill="#35567c">+4.04</text>
+<path d="M789.75 417H822.91M789.75 413v8M822.91 413v8" stroke-width="2" stroke="#35567c"/>
+<circle cx="806.74" cy="417" r="4.5" fill="#35567c"/>
+<text x="921.5" y="422" text-anchor="start" font-size="15" font-weight="400" fill="#35567c">+5.15</text>
+<path d="M819.96 466H864.04M819.96 462v8M864.04 462v8" stroke-width="2" stroke="#35567c"/>
+<circle cx="842.59" cy="466" r="4.5" fill="#35567c"/>
+<text x="921.5" y="471" text-anchor="start" font-size="15" font-weight="400" fill="#35567c">+8.25</text>
+<path d="M783.38 515H815.95M783.38 511v8M815.95 511v8" stroke-width="2" stroke="#35567c"/>
+<circle cx="800.02" cy="515" r="4.5" fill="#35567c"/>
+<text x="921.5" y="520" text-anchor="start" font-size="15" font-weight="400" fill="#35567c">+4.57</text>
+<path d="M784.06 564H816.05M784.06 560v8M816.05 560v8" stroke-width="2" stroke="#35567c"/>
+<circle cx="800.39" cy="564" r="4.5" fill="#35567c"/>
+<text x="921.5" y="569" text-anchor="start" font-size="15" font-weight="400" fill="#35567c">+4.60</text>
+<text x="24" y="617" text-anchor="start" font-size="15" font-weight="400" fill="#43566a">Positive favors candidate. Intervals are 95% question bootstrap ranges. Both verifiers use the same token counts.</text>
+</g></svg>
