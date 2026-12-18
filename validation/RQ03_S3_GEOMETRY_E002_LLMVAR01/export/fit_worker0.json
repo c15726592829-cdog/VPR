@@ -1,0 +1,1 @@
+{"allocated":6373665280,"backend":"sdpa","cuda":"13.0","dtype":"torch.bfloat16","gpu":"5184909a279b6be97f0c","reserved":18593349632,"software":"2.13.0+cu130","tf32":false,"utc":"2026-12-18T02:11:18Z","wall_worker_s":240.5670433603227}

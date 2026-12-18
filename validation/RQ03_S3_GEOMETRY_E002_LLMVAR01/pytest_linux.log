@@ -1,0 +1,370 @@
+.....................F.................................................. [ 16%]
+........................................................................ [ 33%]
+........................................................................ [ 50%]
+.......................F.F.F...................F..............F........F [ 67%]
+.............................F............FF............................ [ 84%]
+..................FF..EEEEEEEEEEEEE....E.................FF......        [100%]
+==================================== ERRORS ====================================
+____ ERROR at setup of test_intervals_match_original_independently_of_sign _____
+tests/test_s3_review.py:19: in snapshot
+    return {
+tests/test_s3_review.py:20: in <dictcomp>
+    name: blob(rev, path)
+scripts/verify_s3.py:48: in blob
+    require(len(header) == 3 and header[1] == b"blob",
+scripts/verify_s3.py:32: in require
+    raise ValueError(reason)
+E   ValueError: Cannot read 930c2aba2fa638ab4b2daf4b25e5fb5892a029c0:validation/RQ03_S3_GEOMETRY_E001_EXEC01/geometry-e001-g32-001/final/labeled_score_dataset.json. Check repository and full Git history.
+---------------------------- Captured stderr setup -----------------------------
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+__________ ERROR at setup of test_path_failures[duplicate-coordinate] __________
+tests/test_s3_review.py:19: in snapshot
+    return {
+tests/test_s3_review.py:20: in <dictcomp>
+    name: blob(rev, path)
+scripts/verify_s3.py:48: in blob
+    require(len(header) == 3 and header[1] == b"blob",
+scripts/verify_s3.py:32: in require
+    raise ValueError(reason)
+E   ValueError: Cannot read 930c2aba2fa638ab4b2daf4b25e5fb5892a029c0:validation/RQ03_S3_GEOMETRY_E001_EXEC01/geometry-e001-g32-001/final/labeled_score_dataset.json. Check repository and full Git history.
+____________ ERROR at setup of test_path_failures[nonfinite-score] _____________
+tests/test_s3_review.py:19: in snapshot
+    return {
+tests/test_s3_review.py:20: in <dictcomp>
+    name: blob(rev, path)
+scripts/verify_s3.py:48: in blob
+    require(len(header) == 3 and header[1] == b"blob",
+scripts/verify_s3.py:32: in require
+    raise ValueError(reason)
+E   ValueError: Cannot read 930c2aba2fa638ab4b2daf4b25e5fb5892a029c0:validation/RQ03_S3_GEOMETRY_E001_EXEC01/geometry-e001-g32-001/final/labeled_score_dataset.json. Check repository and full Git history.
+_________ ERROR at setup of test_path_failures[wrong_dimension-score] __________
+tests/test_s3_review.py:19: in snapshot
+    return {
+tests/test_s3_review.py:20: in <dictcomp>
+    name: blob(rev, path)
+scripts/verify_s3.py:48: in blob
+    require(len(header) == 3 and header[1] == b"blob",
+scripts/verify_s3.py:32: in require
+    raise ValueError(reason)
+E   ValueError: Cannot read 930c2aba2fa638ab4b2daf4b25e5fb5892a029c0:validation/RQ03_S3_GEOMETRY_E001_EXEC01/geometry-e001-g32-001/final/labeled_score_dataset.json. Check repository and full Git history.
+__________ ERROR at setup of test_path_failures[boolean_score-score] ___________
+tests/test_s3_review.py:19: in snapshot
+    return {
+tests/test_s3_review.py:20: in <dictcomp>
+    name: blob(rev, path)
+scripts/verify_s3.py:48: in blob
+    require(len(header) == 3 and header[1] == b"blob",
+scripts/verify_s3.py:32: in require
+    raise ValueError(reason)
+E   ValueError: Cannot read 930c2aba2fa638ab4b2daf4b25e5fb5892a029c0:validation/RQ03_S3_GEOMETRY_E001_EXEC01/geometry-e001-g32-001/final/labeled_score_dataset.json. Check repository and full Git history.
+___________ ERROR at setup of test_path_failures[non_boolean-Label] ____________
+tests/test_s3_review.py:19: in snapshot
+    return {
+tests/test_s3_review.py:20: in <dictcomp>
+    name: blob(rev, path)
+scripts/verify_s3.py:48: in blob
+    require(len(header) == 3 and header[1] == b"blob",
+scripts/verify_s3.py:32: in require
+    raise ValueError(reason)
+E   ValueError: Cannot read 930c2aba2fa638ab4b2daf4b25e5fb5892a029c0:validation/RQ03_S3_GEOMETRY_E001_EXEC01/geometry-e001-g32-001/final/labeled_score_dataset.json. Check repository and full Git history.
+_____________ ERROR at setup of test_path_failures[label-CSV/JSON] _____________
+tests/test_s3_review.py:19: in snapshot
+    return {
+tests/test_s3_review.py:20: in <dictcomp>
+    name: blob(rev, path)
+scripts/verify_s3.py:48: in blob
+    require(len(header) == 3 and header[1] == b"blob",
+scripts/verify_s3.py:32: in require
+    raise ValueError(reason)
+E   ValueError: Cannot read 930c2aba2fa638ab4b2daf4b25e5fb5892a029c0:validation/RQ03_S3_GEOMETRY_E001_EXEC01/geometry-e001-g32-001/final/labeled_score_dataset.json. Check repository and full Git history.
+_________ ERROR at setup of test_path_failures[missing_replay-Ledger] __________
+tests/test_s3_review.py:19: in snapshot
+    return {
+tests/test_s3_review.py:20: in <dictcomp>
+    name: blob(rev, path)
+scripts/verify_s3.py:48: in blob
+    require(len(header) == 3 and header[1] == b"blob",
+scripts/verify_s3.py:32: in require
+    raise ValueError(reason)
+E   ValueError: Cannot read 930c2aba2fa638ab4b2daf4b25e5fb5892a029c0:validation/RQ03_S3_GEOMETRY_E001_EXEC01/geometry-e001-g32-001/final/labeled_score_dataset.json. Check repository and full Git history.
+_____________ ERROR at setup of test_path_failures[stream-stream] ______________
+tests/test_s3_review.py:19: in snapshot
+    return {
+tests/test_s3_review.py:20: in <dictcomp>
+    name: blob(rev, path)
+scripts/verify_s3.py:48: in blob
+    require(len(header) == 3 and header[1] == b"blob",
+scripts/verify_s3.py:32: in require
+    raise ValueError(reason)
+E   ValueError: Cannot read 930c2aba2fa638ab4b2daf4b25e5fb5892a029c0:validation/RQ03_S3_GEOMETRY_E001_EXEC01/geometry-e001-g32-001/final/labeled_score_dataset.json. Check repository and full Git history.
+______________ ERROR at setup of test_path_failures[device-Shard] ______________
+tests/test_s3_review.py:19: in snapshot
+    return {
+tests/test_s3_review.py:20: in <dictcomp>
+    name: blob(rev, path)
+scripts/verify_s3.py:48: in blob
+    require(len(header) == 3 and header[1] == b"blob",
+scripts/verify_s3.py:32: in require
+    raise ValueError(reason)
+E   ValueError: Cannot read 930c2aba2fa638ab4b2daf4b25e5fb5892a029c0:validation/RQ03_S3_GEOMETRY_E001_EXEC01/geometry-e001-g32-001/final/labeled_score_dataset.json. Check repository and full Git history.
+_____________ ERROR at setup of test_path_failures[short_cap-Stop] _____________
+tests/test_s3_review.py:19: in snapshot
+    return {
+tests/test_s3_review.py:20: in <dictcomp>
+    name: blob(rev, path)
+scripts/verify_s3.py:48: in blob
+    require(len(header) == 3 and header[1] == b"blob",
+scripts/verify_s3.py:32: in require
+    raise ValueError(reason)
+E   ValueError: Cannot read 930c2aba2fa638ab4b2daf4b25e5fb5892a029c0:validation/RQ03_S3_GEOMETRY_E001_EXEC01/geometry-e001-g32-001/final/labeled_score_dataset.json. Check repository and full Git history.
+______ ERROR at setup of test_path_failures[fractional_index-coordinate] _______
+tests/test_s3_review.py:19: in snapshot
+    return {
+tests/test_s3_review.py:20: in <dictcomp>
+    name: blob(rev, path)
+scripts/verify_s3.py:48: in blob
+    require(len(header) == 3 and header[1] == b"blob",
+scripts/verify_s3.py:32: in require
+    raise ValueError(reason)
+E   ValueError: Cannot read 930c2aba2fa638ab4b2daf4b25e5fb5892a029c0:validation/RQ03_S3_GEOMETRY_E001_EXEC01/geometry-e001-g32-001/final/labeled_score_dataset.json. Check repository and full Git history.
+_______ ERROR at setup of test_unreceived_human_review_is_not_a_verdict ________
+tests/test_s3_review.py:19: in snapshot
+    return {
+tests/test_s3_review.py:20: in <dictcomp>
+    name: blob(rev, path)
+scripts/verify_s3.py:48: in blob
+    require(len(header) == 3 and header[1] == b"blob",
+scripts/verify_s3.py:32: in require
+    raise ValueError(reason)
+E   ValueError: Cannot read 930c2aba2fa638ab4b2daf4b25e5fb5892a029c0:validation/RQ03_S3_GEOMETRY_E001_EXEC01/geometry-e001-g32-001/final/labeled_score_dataset.json. Check repository and full Git history.
+_ ERROR at setup of test_reproduces_all_six_cases_and_detects_missing_support __
+tests/test_s3_review.py:19: in snapshot
+    return {
+tests/test_s3_review.py:20: in <dictcomp>
+    name: blob(rev, path)
+scripts/verify_s3.py:48: in blob
+    require(len(header) == 3 and header[1] == b"blob",
+scripts/verify_s3.py:32: in require
+    raise ValueError(reason)
+E   ValueError: Cannot read 930c2aba2fa638ab4b2daf4b25e5fb5892a029c0:validation/RQ03_S3_GEOMETRY_E001_EXEC01/geometry-e001-g32-001/final/labeled_score_dataset.json. Check repository and full Git history.
+=================================== FAILURES ===================================
+______________ test_gpu_record_binds_exact_freeze_length_and_run _______________
+tests/test_e001_formal.py:32: in test_gpu_record_binds_exact_freeze_length_and_run
+    config_sha256=sha256(FORMAL), protocol_sha256=sha256(PROTOCOL),
+src/vpr/io.py:25: in sha256
+    with Path(path).open("rb") as file:
+../../../../el-grpo/.venv/lib/python3.10/pathlib.py:1119: in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+E   FileNotFoundError: [Errno 2] No such file or directory: '<run>/cpu/validation/RQ01_E001/APPROVED_PROTOCOL.md'
+________ test_dual_labels_restore_complete_boundary_without_overwriting ________
+tests/test_len01.py:102: in test_dual_labels_restore_complete_boundary_without_overwriting
+    Draft202012Validator(read_json(ROOT / "results/E001/dual_verification.schema.json")).validate(row)
+experiments/CAL01/provenance.py:13: in read_json
+    return json.loads(path.read_text(encoding="utf-8"))
+../../../../el-grpo/.venv/lib/python3.10/pathlib.py:1134: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+../../../../el-grpo/.venv/lib/python3.10/pathlib.py:1119: in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+E   FileNotFoundError: [Errno 2] No such file or directory: '<run>/cpu/results/E001/dual_verification.schema.json'
+______________ test_cpu_paired_pipeline_resumes_without_requests _______________
+tests/test_len01.py:131: in test_cpu_paired_pipeline_resumes_without_requests
+    first = execute_pairs(cfg, read_config(BASELINE), tmp_path, p, plan, ref, make_ledgers(cfg, tmp_path, lambda: None))
+experiments/LEN01/run.py:82: in execute_pairs
+    schema = read_json(ROOT / "results/E001/dual_verification.schema.json")
+experiments/CAL01/provenance.py:13: in read_json
+    return json.loads(path.read_text(encoding="utf-8"))
+../../../../el-grpo/.venv/lib/python3.10/pathlib.py:1134: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+../../../../el-grpo/.venv/lib/python3.10/pathlib.py:1119: in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+E   FileNotFoundError: [Errno 2] No such file or directory: '<run>/cpu/results/E001/dual_verification.schema.json'
+_____________ test_mismatch_checkpoint_preserved_and_replay_stops ______________
+tests/test_len01.py:174: in test_mismatch_checkpoint_preserved_and_replay_stops
+    execute_pairs(cfg, read_config(BASELINE), tmp_path, p, plan, ref, make_ledgers(cfg, tmp_path, lambda: None))
+experiments/LEN01/run.py:82: in execute_pairs
+    schema = read_json(ROOT / "results/E001/dual_verification.schema.json")
+experiments/CAL01/provenance.py:13: in read_json
+    return json.loads(path.read_text(encoding="utf-8"))
+../../../../el-grpo/.venv/lib/python3.10/pathlib.py:1134: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+../../../../el-grpo/.venv/lib/python3.10/pathlib.py:1119: in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+E   FileNotFoundError: [Errno 2] No such file or directory: '<run>/cpu/results/E001/dual_verification.schema.json'
+_______ test_synthetic_run_checks_single_request_before_remaining_stages _______
+tests/test_pre01.py:214: in test_synthetic_run_checks_single_request_before_remaining_stages
+    out, calls, performance = synthetic_pipeline_fixture(tmp_path)
+tests/test_pre01.py:206: in synthetic_pipeline_fixture
+    execute_pipeline(profile, cfg, questions, output, reference, ledger)
+experiments/PRE01/run.py:76: in execute_pipeline
+    validator = schema("schema.json")
+experiments/PRE01/run.py:36: in schema
+    document = json.loads(source.read_text(encoding="utf-8"))
+../../../../el-grpo/.venv/lib/python3.10/pathlib.py:1134: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+../../../../el-grpo/.venv/lib/python3.10/pathlib.py:1119: in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+E   FileNotFoundError: [Errno 2] No such file or directory: '<run>/cpu/results/E001/schema.json'
+___________________ test_synthetic_end_to_end_two_estimands ____________________
+tests/test_rev01_analysis.py:168: in test_synthetic_end_to_end_two_estimands
+    result = exercise(tmp_path)
+experiments/E001/run_smoke_test.py:59: in exercise
+    schema = json.loads((ROOT / "results/E001/schema.json").read_text(encoding="utf-8"))
+../../../../el-grpo/.venv/lib/python3.10/pathlib.py:1134: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+../../../../el-grpo/.venv/lib/python3.10/pathlib.py:1119: in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+E   FileNotFoundError: [Errno 2] No such file or directory: '<run>/cpu/results/E001/schema.json'
+__________________ test_checked_in_e001_inventory_and_subsets __________________
+tests/test_rq02_t001.py:89: in test_checked_in_e001_inventory_and_subsets
+    plan, batches, rows, formal = e001.frozen_inputs(design)
+research/S2_finite_sampling/e001.py:30: in frozen_inputs
+    observed = hashlib.sha256((ARCHIVE / filename).read_bytes()).hexdigest()
+../../../../el-grpo/.venv/lib/python3.10/pathlib.py:1126: in read_bytes
+    with self.open(mode='rb') as f:
+../../../../el-grpo/.venv/lib/python3.10/pathlib.py:1119: in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+E   FileNotFoundError: [Errno 2] No such file or directory: '<run>/cpu/validation/RQ01_E001/rollout_audit.csv'
+_________ test_existing_replay_token_inventory_is_integer_and_balanced _________
+tests/test_rq03_t001.py:113: in test_existing_replay_token_inventory_is_integer_and_balanced
+    candidate = plan_replay(CONFIG)
+research/S3_parameter_realizability/T001/candidate_replay.py:16: in plan_replay
+    plan, groups, _, frozen = frozen_inputs(e001)
+research/S2_finite_sampling/e001.py:30: in frozen_inputs
+    observed = hashlib.sha256((ARCHIVE / filename).read_bytes()).hexdigest()
+../../../../el-grpo/.venv/lib/python3.10/pathlib.py:1126: in read_bytes
+    with self.open(mode='rb') as f:
+../../../../el-grpo/.venv/lib/python3.10/pathlib.py:1119: in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+E   FileNotFoundError: [Errno 2] No such file or directory: '<run>/cpu/validation/RQ01_E001/rollout_audit.csv'
+_ IdentityTests.test_all_actual_direction_hashes_are_required_before_using_preparer _
+tests/test_s3_geometry_e001_exec01.py:54: in test_all_actual_direction_hashes_are_required_before_using_preparer
+    _,expected=approved_pilot_reference()
+research/S3_parameter_realizability/GEOMETRY_E001/reference_binding.py:25: in approved_pilot_reference
+    pilot = read(PILOT_ARCHIVE / "numerical_results.json")
+research/S3_parameter_realizability/REF_SAMPLER_PILOT01/pilot.py:44: in read
+    return json.loads(path.read_bytes())
+../../../../el-grpo/.venv/lib/python3.10/pathlib.py:1126: in read_bytes
+    with self.open(mode='rb') as f:
+../../../../el-grpo/.venv/lib/python3.10/pathlib.py:1119: in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+E   FileNotFoundError: [Errno 2] No such file or directory: '<run>/cpu/validation/RQ03_S3_REF_SAMPLER_PILOT01_EXEC01/numerical_results.json'
+_ IdentityTests.test_new_qualification_digest_cannot_hide_wrong_execution_commit _
+tests/test_s3_geometry_e001_exec01.py:31: in test_new_qualification_digest_cannot_hide_wrong_execution_commit
+    ref,dirs=approved_pilot_reference()
+research/S3_parameter_realizability/GEOMETRY_E001/reference_binding.py:25: in approved_pilot_reference
+    pilot = read(PILOT_ARCHIVE / "numerical_results.json")
+research/S3_parameter_realizability/REF_SAMPLER_PILOT01/pilot.py:44: in read
+    return json.loads(path.read_bytes())
+../../../../el-grpo/.venv/lib/python3.10/pathlib.py:1126: in read_bytes
+    with self.open(mode='rb') as f:
+../../../../el-grpo/.venv/lib/python3.10/pathlib.py:1119: in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+E   FileNotFoundError: [Errno 2] No such file or directory: '<run>/cpu/validation/RQ03_S3_REF_SAMPLER_PILOT01_EXEC01/numerical_results.json'
+_________________ test_pinned_archive_from_different_directory _________________
+<run>/cpu/tests/test_s3_review.py:36: in test_pinned_archive_from_different_directory
+    report = evidence.verify(blob)
+<run>/cpu/scripts/verify_s3.py:171: in verify
+    gmeta, gfiles = manifest(blob, G32, FINAL, G32_HASH, 20, True)
+<run>/cpu/scripts/verify_s3.py:62: in manifest
+    raw = blob(rev, directory + "/artifact_manifest.json")
+<run>/cpu/scripts/verify_s3.py:48: in blob
+    require(len(header) == 3 and header[1] == b"blob",
+<run>/cpu/scripts/verify_s3.py:32: in require
+    raise ValueError(reason)
+E   ValueError: Cannot read 930c2aba2fa638ab4b2daf4b25e5fb5892a029c0:validation/RQ03_S3_GEOMETRY_E001_EXEC01/geometry-e001-g32-001/final/artifact_manifest.json. Check repository and full Git history.
+----------------------------- Captured stderr call -----------------------------
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+____________________ test_changed_manifest_or_blob_detected ____________________
+tests/test_s3_review.py:54: in test_changed_manifest_or_blob_detected
+    evidence.verify(corrupted)
+scripts/verify_s3.py:171: in verify
+    gmeta, gfiles = manifest(blob, G32, FINAL, G32_HASH, 20, True)
+scripts/verify_s3.py:62: in manifest
+    raw = blob(rev, directory + "/artifact_manifest.json")
+tests/test_s3_review.py:48: in corrupted
+    original = blob(rev, path)
+scripts/verify_s3.py:48: in blob
+    require(len(header) == 3 and header[1] == b"blob",
+scripts/verify_s3.py:32: in require
+    raise ValueError(reason)
+E   ValueError: Cannot read 930c2aba2fa638ab4b2daf4b25e5fb5892a029c0:validation/RQ03_S3_GEOMETRY_E001_EXEC01/geometry-e001-g32-001/final/artifact_manifest.json. Check repository and full Git history.
+
+During handling of the above exception, another exception occurred:
+tests/test_s3_review.py:53: in test_changed_manifest_or_blob_detected
+    with pytest.raises(ValueError, match="audit-geometry-bootstrap"):
+E   AssertionError: Regex pattern did not match.
+E    Regex: 'audit-geometry-bootstrap'
+E    Input: 'Cannot read 930c2aba2fa638ab4b2daf4b25e5fb5892a029c0:validation/RQ03_S3_GEOMETRY_E001_EXEC01/geometry-e001-g32-001/final/artifact_manifest.json. Check repository and full Git history.'
+----------------------------- Captured stderr call -----------------------------
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+_______________ test_calibration_strata_weights_and_blind_fields _______________
+tests/test_verifier_calibration.py:43: in test_calibration_strata_weights_and_blind_fields
+    validator = Draft202012Validator(json.loads(Path("results/E001/calibration_review_item.schema.json").read_text()))
+../../../../el-grpo/.venv/lib/python3.10/pathlib.py:1134: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+../../../../el-grpo/.venv/lib/python3.10/pathlib.py:1119: in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+E   FileNotFoundError: [Errno 2] No such file or directory: 'results/E001/calibration_review_item.schema.json'
+____ test_human_annotation_schema_requires_labels_and_blocks_primary_fields ____
+tests/test_verifier_calibration.py:52: in test_human_annotation_schema_requires_labels_and_blocks_primary_fields
+    validator = Draft202012Validator(json.loads(Path("results/E001/calibration_annotation.schema.json").read_text()))
+../../../../el-grpo/.venv/lib/python3.10/pathlib.py:1134: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+../../../../el-grpo/.venv/lib/python3.10/pathlib.py:1119: in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+E   FileNotFoundError: [Errno 2] No such file or directory: 'results/E001/calibration_annotation.schema.json'
+=============================== warnings summary ===============================
+tests/test_frontier.py::test_primal_dual_bisection_match
+  <env>/lib/python3.10/site-packages/scipy/optimize/_slsqp_py.py:435: RuntimeWarning: Values in x were outside bounds during a minimize step, clipping to bounds
+    fx = wrapped_fun(x)
+
+tests/test_frontier.py::test_primal_dual_bisection_match
+  <env>/lib/python3.10/site-packages/scipy/optimize/_slsqp_py.py:439: RuntimeWarning: Values in x were outside bounds during a minimize step, clipping to bounds
+    g = append(wrapped_grad(x), 0.0)
+
+tests/test_frontier.py::test_primal_dual_bisection_match
+  <env>/lib/python3.10/site-packages/scipy/optimize/_slsqp_py.py:493: RuntimeWarning: Values in x were outside bounds during a minimize step, clipping to bounds
+    a_eq = vstack([con['jac'](x, *con['args'])
+
+tests/test_frontier.py::test_primal_dual_bisection_match
+  <env>/lib/python3.10/site-packages/scipy/optimize/_slsqp_py.py:499: RuntimeWarning: Values in x were outside bounds during a minimize step, clipping to bounds
+    a_ieq = vstack([con['jac'](x, *con['args'])
+
+tests/test_s3_pre02_exec02.py: 18 warnings
+  <env>/lib/python3.10/site-packages/torch/jit/_script.py:1488: DeprecationWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_e001_formal.py::test_gpu_record_binds_exact_freeze_length_and_run
+FAILED tests/test_len01.py::test_dual_labels_restore_complete_boundary_without_overwriting
+FAILED tests/test_len01.py::test_cpu_paired_pipeline_resumes_without_requests
+FAILED tests/test_len01.py::test_mismatch_checkpoint_preserved_and_replay_stops
+FAILED tests/test_pre01.py::test_synthetic_run_checks_single_request_before_remaining_stages
+FAILED tests/test_rev01_analysis.py::test_synthetic_end_to_end_two_estimands
+FAILED tests/test_rq02_t001.py::test_checked_in_e001_inventory_and_subsets - ...
+FAILED tests/test_rq03_t001.py::test_existing_replay_token_inventory_is_integer_and_balanced
+FAILED tests/test_s3_geometry_e001_exec01.py::IdentityTests::test_all_actual_direction_hashes_are_required_before_using_preparer
+FAILED tests/test_s3_geometry_e001_exec01.py::IdentityTests::test_new_qualification_digest_cannot_hide_wrong_execution_commit
+FAILED tests/test_s3_review.py::test_pinned_archive_from_different_directory
+FAILED tests/test_s3_review.py::test_changed_manifest_or_blob_detected - Asse...
+FAILED tests/test_verifier_calibration.py::test_calibration_strata_weights_and_blind_fields
+FAILED tests/test_verifier_calibration.py::test_human_annotation_schema_requires_labels_and_blocks_primary_fields
+ERROR tests/test_s3_review.py::test_intervals_match_original_independently_of_sign
+ERROR tests/test_s3_review.py::test_path_failures[duplicate-coordinate] - Val...
+ERROR tests/test_s3_review.py::test_path_failures[nonfinite-score] - ValueErr...
+ERROR tests/test_s3_review.py::test_path_failures[wrong_dimension-score] - Va...
+ERROR tests/test_s3_review.py::test_path_failures[boolean_score-score] - Valu...
+ERROR tests/test_s3_review.py::test_path_failures[non_boolean-Label] - ValueE...
+ERROR tests/test_s3_review.py::test_path_failures[label-CSV/JSON] - ValueErro...
+ERROR tests/test_s3_review.py::test_path_failures[missing_replay-Ledger] - Va...
+ERROR tests/test_s3_review.py::test_path_failures[stream-stream] - ValueError...
+ERROR tests/test_s3_review.py::test_path_failures[device-Shard] - ValueError:...
+ERROR tests/test_s3_review.py::test_path_failures[short_cap-Stop] - ValueErro...
+ERROR tests/test_s3_review.py::test_path_failures[fractional_index-coordinate]
+ERROR tests/test_s3_review.py::test_unreceived_human_review_is_not_a_verdict
+ERROR tests/test_s3_review.py::test_reproduces_all_six_cases_and_detects_missing_support
+14 failed, 397 passed, 22 warnings, 14 errors in 12.50s

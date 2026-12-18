@@ -1,0 +1,64 @@
+{
+  "study": "VPR-S3-E002-LLMVAR01",
+  "run_id": "llmvar01-001",
+  "version": 1,
+  "parent": "353bfd7225dc0c96df2e0af2181f6b4b3adb4e3a",
+  "seed": 2026121801,
+  "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "datasets": [
+    "gsm8k",
+    "math"
+  ],
+  "splits": {
+    "fit": 64,
+    "test": 192
+  },
+  "replicas": 2,
+  "batch_size": 64,
+  "prompt_limit": 512,
+  "max_new_tokens": 1024,
+  "eos": [
+    151645,
+    151643
+  ],
+  "pad": 151643,
+  "prompts": [
+    "Solve the problem. Show your reasoning and put the final answer in one \\boxed{...} expression.\n\n",
+    "Solve the problem. Give only the essential equations and steps. Avoid repetition. Put the final answer in one \\boxed{...} expression.\n\n"
+  ],
+  "arms": [
+    [
+      "standard",
+      0,
+      1
+    ],
+    [
+      "cool",
+      0,
+      0.55
+    ],
+    [
+      "compact",
+      1,
+      1
+    ],
+    [
+      "compact_cool",
+      1,
+      0.55
+    ]
+  ],
+  "prior": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+  ],
+  "eta_tokens": 64,
+  "bootstrap": 10000,
+  "per_device_s": 3600,
+  "start_free_gib": 32,
+  "stop_free_gib": 4,
+  "allocator_gib": 24,
+  "work_disk_gib": 2
+}
