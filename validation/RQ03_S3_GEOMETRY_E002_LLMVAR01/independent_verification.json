@@ -1,0 +1,24 @@
+{
+  "batches": 64,
+  "bootstrap_comparisons": 4,
+  "committed_decisions": 768,
+  "coverage": {
+    "fit": {
+      "n": 1024,
+      "tokens": 376929
+    },
+    "test": {
+      "n": 3072,
+      "tokens": 1166162
+    }
+  },
+  "devices": 2,
+  "dual": {
+    "gsm8k": 190.86359660884045,
+    "math": 0.0
+  },
+  "paired_mean_comparisons": 80,
+  "quadratic_tolerance": 1e-07,
+  "result": "PASS",
+  "tolerance": 1e-10
+}
