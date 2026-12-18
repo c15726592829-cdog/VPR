@@ -137,3 +137,51 @@ def test_risk_before_pooling():
     assert d["harm"][0] == .025 and np.allclose(m.mean(0),0)
     with pytest.raises(ValueError):
         a.analyse(CFG,{"main":z},{"main":np.zeros((40,3))},[])
+
+
+def test_posthoc_projection_cannot_change_random_success_channel():
+    from research.S3_parameter_realizability.GEOMETRY_E002_COMPARISON01.diagnose import project
+    from research.S3_parameter_realizability.GEOMETRY_E002_COMPARISON01.verify import true_worlds
+    p = np.zeros((1,1,10,3))
+    p[:,:,:,:2] = .5
+    p[:,:,0] = [.25,.25,.5]
+    p[:,:,1] = [0,1,0]
+    p[:,:,3] = [1,0,0]
+    grid = np.array([[8.,60.,1.]])
+    result = project(p,grid,list(true_worlds(grid,False)))
+    assert result["kl_residual"][0]>0 and result["kl_check"][0]<1e-12
+    assert result["ideal_dc"][0]<0 and result["projection_ds"][0]<0
+
+
+def test_single_cost_has_no_variational_change():
+    from research.S3_parameter_realizability.GEOMETRY_E002_COMPARISON01.diagnose import project
+    from research.S3_parameter_realizability.GEOMETRY_E002_COMPARISON01.verify import true_worlds
+    p = np.zeros((1,1,10,3))
+    p[:,:,:,:2] = .5
+    g = np.array([[5.,120.,2.]])
+    result = project(p,g,list(true_worlds(g,False)))
+    for name in ("ideal_dc","projection_ds","projection_dc","kl_residual"):
+        assert abs(result[name][0])<1e-12
+
+
+def test_resource_accounting_preserves_distinct_denominators():
+    from research.S3_parameter_realizability.GEOMETRY_E002_COMPARISON01.summarize import accounting
+    d = accounting(6,[20,60,120],[1,2])
+    assert d["terminal_labels"]==30
+    assert [d[n]["queries"] for n in ("shared_prefix","per_stop_depth","separate_terminal_paths")]==[9,12,24]
+
+
+def test_replay_fails_closed_on_incomplete_receipts(tmp_path):
+    from research.S3_parameter_realizability.GEOMETRY_E002_COMPARISON01.replay_check import verify
+    (tmp_path/"receipt.json").write_text('{"clocks":{"exported":{}},"sha256":{}}', encoding="utf8")
+    with pytest.raises(ValueError):
+        verify([tmp_path,tmp_path])
+
+
+def test_audit_rejects_count_tampering():
+    from research.S3_parameter_realizability.GEOMETRY_E002_COMPARISON01.verify import worlds
+    x = s.cells(CFG,"source")
+    c,h = s.draw(x,CFG,701,4)
+    c[0,0,0,0] += 1
+    with pytest.raises(ValueError):
+        worlds(x,701,4,c,h)
