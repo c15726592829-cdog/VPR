@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "research/S3_parameter_realizability/GEOMETRY_E002_ROBUST01/verify.py", line 429, in <module>
+    findings = run(root)
+               ^^^^^^^^^
+  File "research/S3_parameter_realizability/GEOMETRY_E002_ROBUST01/verify.py", line 397, in run
+    halves, _, _ = reconstruct(fit, tab, streams["frequencies"], lock, r, "fit", ck)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "research/S3_parameter_realizability/GEOMETRY_E002_ROBUST01/verify.py", line 65, in reconstruct
+    row = take(it, rep=r, split=part, half=half, i=i, l=l, b=b)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "research/S3_parameter_realizability/GEOMETRY_E002_CONSTRAINED01/verify.py", line 57, in take
+    require(all(row[k] == str(v) for k, v in keys.items()), keys)
+  File "research/S3_parameter_realizability/GEOMETRY_E002_CONSTRAINED01/verify.py", line 24, in require
+    raise ValueError(key)
+ValueError: {'rep': 0, 'split': 'fit', 'half': 1, 'i': -10, 'l': 20, 'b': 1}

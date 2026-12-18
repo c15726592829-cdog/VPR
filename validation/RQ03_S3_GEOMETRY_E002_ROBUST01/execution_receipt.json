@@ -1,0 +1,179 @@
+{
+  "run": "e002-robust01-001",
+  "execution": "e41de23cd0e80e5cdd4196db250901e735c335cc",
+  "freeze": "715fda3848ea8626abb383d72e86bdb66297e216",
+  "status": "EXECUTED_PENDING_VERIFICATION",
+  "rows": {
+    "training.csv.gz": 32768,
+    "routes.csv.gz": 232960,
+    "frequencies.csv.gz": 15360,
+    "local.csv.gz": 58880,
+    "candidates.csv.gz": 16832,
+    "locks.csv": 64,
+    "test.csv.gz": 153600,
+    "replicates.csv": 768,
+    "risk.csv": 2880,
+    "summary.csv": 12,
+    "strata.csv": 78,
+    "intervals.csv": 520
+  },
+  "primary": {
+    "H1": "SUPPORTED",
+    "H2": "INSUFFICIENT_EVIDENCE",
+    "overall": "INSUFFICIENT_EVIDENCE",
+    "checks": [
+      {
+        "hypothesis": "H1",
+        "metric": "success_delta",
+        "reference": "AUTO",
+        "threshold": 0.0,
+        "estimate": 0.00014314930836109398,
+        "bound": "lo025",
+        "limit": 0.00010679077020954387,
+        "point_pass": true,
+        "bound_pass": true
+      },
+      {
+        "hypothesis": "H1",
+        "metric": "fee_delta",
+        "reference": "AUTO",
+        "threshold": 0.0,
+        "estimate": -0.00019223318263872856,
+        "bound": "hi975",
+        "limit": -0.00014224004920504961,
+        "point_pass": true,
+        "bound_pass": true
+      },
+      {
+        "hypothesis": "H2",
+        "metric": "joint",
+        "reference": "absolute",
+        "threshold": 0.5,
+        "estimate": 0.640625,
+        "bound": "lo01",
+        "limit": 0.5,
+        "point_pass": true,
+        "bound_pass": false
+      },
+      {
+        "hypothesis": "H2",
+        "metric": "joint",
+        "reference": "SAFE",
+        "threshold": 0.0,
+        "estimate": 0.453125,
+        "bound": "lo01",
+        "limit": 0.3125,
+        "point_pass": true,
+        "bound_pass": true
+      },
+      {
+        "hypothesis": "H2",
+        "metric": "fallback",
+        "reference": "SAFE",
+        "threshold": 0.0,
+        "estimate": -0.375,
+        "bound": "hi99",
+        "limit": -0.234375,
+        "point_pass": true,
+        "bound_pass": true
+      },
+      {
+        "hypothesis": "H2",
+        "metric": "harm",
+        "reference": "SAFE",
+        "threshold": 0.0,
+        "estimate": -0.08203125,
+        "bound": "hi99",
+        "limit": -0.04101562499999999,
+        "point_pass": true,
+        "bound_pass": true
+      },
+      {
+        "hypothesis": "H2",
+        "metric": "loss",
+        "reference": "SAFE",
+        "threshold": 0.0,
+        "estimate": -0.00041557425409311524,
+        "bound": "hi99",
+        "limit": -0.00016576674767115247,
+        "point_pass": true,
+        "bound_pass": true
+      }
+    ],
+    "harmed_items": {
+      "AUTO": 0,
+      "SAFE": 18,
+      "GLOBAL": 15,
+      "LOCAL": 0,
+      "SINGLE": 0,
+      "ROBUST": 0
+    }
+  },
+  "actor_trials": 23592960,
+  "actor_queries": 6230195,
+  "actor_training_fee_units": 329364540,
+  "paired_worlds": 7864320,
+  "paired_terminal_feedback": 19660800,
+  "paired_queries": 15728640,
+  "paired_fee_units": 1048576000,
+  "hardware_gpu_jobs": 0,
+  "llm_requests": 0,
+  "human_calibration": "NOT_PLANNED",
+  "clocks": {
+    "trained-8": {
+      "cpu": 2.84375,
+      "wall": 3.4460761999944225,
+      "bytes": 3640
+    },
+    "trained-16": {
+      "cpu": 5.6875,
+      "wall": 6.422463700000662,
+      "bytes": 3640
+    },
+    "trained-24": {
+      "cpu": 8.203125,
+      "wall": 8.955458899959922,
+      "bytes": 3640
+    },
+    "trained-32": {
+      "cpu": 10.546875,
+      "wall": 11.509953000000678,
+      "bytes": 3640
+    },
+    "trained-40": {
+      "cpu": 12.90625,
+      "wall": 13.901783399982378,
+      "bytes": 3640
+    },
+    "trained-48": {
+      "cpu": 15.15625,
+      "wall": 16.14648729999317,
+      "bytes": 3640
+    },
+    "trained-56": {
+      "cpu": 17.453125,
+      "wall": 18.48520409996854,
+      "bytes": 3640
+    },
+    "trained-64": {
+      "cpu": 19.765625,
+      "wall": 20.853808899992146,
+      "bytes": 3640
+    },
+    "locked": {
+      "cpu": 20.5,
+      "wall": 21.592760199971963,
+      "bytes": 1126381
+    },
+    "enumerated": {
+      "cpu": 22.578125,
+      "wall": 23.66408329998376,
+      "bytes": 1126381
+    },
+    "exported": {
+      "cpu": 30.765625,
+      "wall": 31.960566299967468,
+      "bytes": 12114431
+    }
+  }
+}

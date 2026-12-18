@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "research/S3_parameter_realizability/GEOMETRY_E002_ROBUST01/diagnose.py", line 153, in <module>
+    describe(*map(Path, sys.argv[1:]))
+  File "research/S3_parameter_realizability/GEOMETRY_E002_ROBUST01/diagnose.py", line 75, in describe
+    full, accepted = np.array([[int(float(d[k])) for d in log] for k in ("full", "both")]).T
+    ^^^^^^^^^^^^^^
+ValueError: too many values to unpack (expected 2)
