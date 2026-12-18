@@ -1,0 +1,12 @@
+trained-8 8.5625 9.0969 700
+trained-16 17.125 17.6936 700
+trained-24 24.7656 25.3659 700
+trained-32 33.0 33.6434 700
+trained-40 40.3594 41.0164 700
+trained-48 47.625 48.3105 700
+trained-56 54.8594 55.5624 700
+trained-64 61.9062 62.6173 700
+locked 63.125 63.851 7853123
+enumerated 65.1094 65.832 21566022
+exported 65.7344 66.5849 23076107
+{"contrasts": {"CA": "NOT_MET", "GF": "NOT_MET", "CH": "NOT_MET", "GI": "NOT_MET"}, "incremental": "NOT_MET", "exponential": "NOT_MET"}

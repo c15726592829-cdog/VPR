@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "execution": "0e6bfcc3f4176631b3af5a41fa60636ab46444d9",
+  "first_step_mean": {
+    "start_success": 0.7064198811266756,
+    "start_fee": 0.002807562494235607,
+    "ideal_dc": -0.0005835277023495402,
+    "CA_ds": -0.0007384721687885645,
+    "CA_dc": -0.0005392744425419479,
+    "GF_ds": -0.00035312398587939104,
+    "GF_dc": -0.0002582094547991273,
+    "CH_ds": 0.0001459929022911512,
+    "CH_dc": 8.483556551372634e-05,
+    "GI_ds": 4.914456034280024e-05,
+    "GI_dc": 3.662473935225273e-05
+  },
+  "paired_worlds": 7864320,
+  "first_steps": 576,
+  "final_rows": 368640,
+  "gates": 256,
+  "checked_values": 2495378,
+  "largest_scaled_error": 4.354692273268185e-12,
+  "tests": {
+    "CA": "NOT_MET",
+    "GF": "NOT_MET",
+    "CH": "NOT_MET",
+    "GI": "NOT_MET"
+  },
+  "cpu": 4.140625,
+  "scope": "Rebuild feedback, first derivatives and first Adam updates, all final test laws, calibration, paired risks and four main intervals. No separate training optimizer for later steps."
+}

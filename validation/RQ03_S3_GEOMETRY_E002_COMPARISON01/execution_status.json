@@ -1,0 +1,25 @@
+{
+  "task": "VPR-S3-E002-COMPARISON01",
+  "run": "e002-comparison01-001",
+  "status": "EXECUTED_PENDING_REVIEW",
+  "execution": "0e6bfcc3f4176631b3af5a41fa60636ab46444d9",
+  "review": "PENDING",
+  "verdict": {
+    "contrasts": {
+      "CA": "NOT_MET",
+      "GF": "NOT_MET",
+      "CH": "NOT_MET",
+      "GI": "NOT_MET"
+    },
+    "incremental": "NOT_MET",
+    "exponential": "NOT_MET"
+  },
+  "independent_numeric": "PASS",
+  "same_seed_replay": "PASS",
+  "scope": "small synthetic CPU only",
+  "protocol_changes": [],
+  "bookkeeping": "Original simulator_queries counts query steps per forced stop depth, shared across terminal options. See alternative conventions in numerical_results.",
+  "human": "NOT_PLANNED",
+  "gpu": 0,
+  "llm": 0
+}
