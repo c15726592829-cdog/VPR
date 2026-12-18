@@ -1,5 +1,10 @@
 # VPR 变更记录
 
+## 2026-12-18 · VPR-S3-E002-ROBUST01
+
+- [预登记](research/S3_parameter_realizability/GEOMETRY_E002_ROBUST01/PROTOCOL.md)在 40 个新合成题特征上比较六种查询控制，分开检验平均效率与稳定性。[报告](validation/RQ03_S3_GEOMETRY_E002_ROBUST01/REPORT.md)保留 23 次整套回退、9 个受损题次、名义下界未超过 50% 的结果及事后机制诊断。
+- [证据](validation/RQ03_S3_GEOMETRY_E002_ROBUST01/README.md)包括 64 次配对训练、58,880 个局部优化问题的对偶核验、两次复算失败记录、同种子重建、365 项 CPU 回归和离线交互表。未执行真实模型更新。
+
 ## 2026-12-17 · VPR-S3-E002-CONSTRAINED01
 
 - [冻结设计](research/S3_parameter_realizability/GEOMETRY_E002_CONSTRAINED01/PROTOCOL.md)分离训练、费用规则校准与新合成留出题。64 次配对训练、130 个候选和 7 个对照或部署方式。平均成功率不降与费用下降的联合判据满足。

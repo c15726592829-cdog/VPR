@@ -1,6 +1,10 @@
 # VPR 项目状态
 
-## 2026-12-17 · S3 当前结论
+## 2026-12-18 · S3 当前结论
+
+[ROBUST01 已执行](validation/RQ03_S3_GEOMETRY_E002_ROBUST01/REPORT.md) · `e002-robust01-001` · EXECUTED_PENDING_REVIEW。[训练前登记](research/S3_parameter_realizability/GEOMETRY_E002_ROBUST01/PROTOCOL.md)的 H1 平均效率获得支持。相对原网络，平均查询费下降 2.2371%，成功率提高 0.014315 个百分点。同批配对的 SAFE 与 ROBUST 分别有 47 和 23 次回退，受损题次为 219 和 9（各 2,560）。ROBUST 达标 41/64，单侧 99% 下界等于 50%，未满足严格多数。H2 及总体判定为 INSUFFICIENT_EVIDENCE。仅限合成实验，待独立科研审核。
+
+## 2026-12-17 · S3 历史结论
 
 [CONSTRAINED01 已执行](validation/RQ03_S3_GEOMETRY_E002_CONSTRAINED01/REPORT.md) · `e002-constrained01-001` · EXECUTED_PENDING_REVIEW。[预登记的合成主比较](research/S3_parameter_realizability/GEOMETRY_E002_CONSTRAINED01/PROTOCOL.md)达到联合均值判据（SUPPORTED）。费用下降 3.0751%，平均成功率提高 0.0315 个百分点。64 次训练中 43 次回退，9 次实际同时达标。20 道留出题中 12 道成功率下降。新价格下成功率未决。结论仅限固定合成环境，未证明逐题保护或真实模型收益，待独立科研审核。
 
