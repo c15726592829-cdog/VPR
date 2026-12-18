@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "execution": "e41de23cd0e80e5cdd4196db250901e735c335cc",
+  "original": {
+    "cpu": 30.765625,
+    "wall": 31.960566299967468,
+    "bytes": 12114431
+  },
+  "replay": {
+    "cpu": 30.90625,
+    "wall": 32.02524819999235,
+    "bytes": 12114431
+  },
+  "same_seeds": true,
+  "additional_scientific_samples": 0,
+  "sha256": {
+    "training.csv.gz": "9d432845f8ed58ee92260e09404fd54a4c35404eb3caa4dbebf1b0efe802cf8b",
+    "routes.csv.gz": "f4ed545b26186fbb461f8312f96205a2d766c0a8389d177d7689601507ac1362",
+    "frequencies.csv.gz": "2ed346bff8e3027857c4b5857b24835cb3141deb64e26a5b6d2d8fbe850b66f8",
+    "local.csv.gz": "e1da00ee7214cbb70373061a5201b124b16e15df1900da7e3128f380d94f4968",
+    "candidates.csv.gz": "72e9fca75f5b6ad6e217974d28a0f1246036005a518625e1871a2162b230a415",
+    "locks.csv": "0ab6e2b744202f1b64c48ae6a10a71071fc982600166002dcb78fb0452f05570",
+    "test.csv.gz": "b85c205a8433f9d8168c3b8d0825f6bd33619e1d81b7d7f3e473c8130c4aea89",
+    "replicates.csv": "c5dc59336a31f7398c2c3044333f7fc3dd4c5e1cebee77747370acb3bfb59098",
+    "risk.csv": "157276d36e25e3886b883253d4d3a0791b96538f54d26c905f1b735b9a99c732",
+    "summary.csv": "c8ad8202e81ce0602f23f415ec8a1c67a16a843ba165669df0b2c4c92b8b9f4b",
+    "strata.csv": "3c4f38284dfe14d673e9a63aba39803755081e0a4a2e6391876b2ca3acaf82b5",
+    "intervals.csv": "c5a3e1f787f9a6218e5b862ae8eebbebc3dbdc1a6cf0f6b994c2ffdfd446ef54",
+    "provenance.json": "b7b872a1eea866ff0390b1ffbc122c63ef6c4e0444b1a84e6bcdba1780e057cf"
+  }
+}

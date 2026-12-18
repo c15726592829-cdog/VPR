@@ -1,0 +1,121 @@
+{
+  "task": "VPR-S3-E002-ROBUST01",
+  "run": "e002-robust01-001",
+  "scope": "CPU synthetic paid-hints-v1",
+  "status": "EXECUTED_PENDING_REVIEW",
+  "base": "3a4f324f342cc21b38b45b376be64c28e032c94e",
+  "protocol": "715fda3848ea8626abb383d72e86bdb66297e216",
+  "execution": "e41de23cd0e80e5cdd4196db250901e735c335cc",
+  "verification": "ac8de5a51a9813308df985d0b21fc1c4b3835210",
+  "scientific_review": "PENDING",
+  "protocol_changes": [],
+  "primary": {
+    "H1": "SUPPORTED",
+    "H2": "INSUFFICIENT_EVIDENCE",
+    "overall": "INSUFFICIENT_EVIDENCE",
+    "checks": [
+      {
+        "hypothesis": "H1",
+        "metric": "success_delta",
+        "reference": "AUTO",
+        "threshold": 0.0,
+        "estimate": 0.00014314930836109398,
+        "bound": "lo025",
+        "limit": 0.00010679077020954387,
+        "point_pass": true,
+        "bound_pass": true
+      },
+      {
+        "hypothesis": "H1",
+        "metric": "fee_delta",
+        "reference": "AUTO",
+        "threshold": 0.0,
+        "estimate": -0.00019223318263872856,
+        "bound": "hi975",
+        "limit": -0.00014224004920504961,
+        "point_pass": true,
+        "bound_pass": true
+      },
+      {
+        "hypothesis": "H2",
+        "metric": "joint",
+        "reference": "absolute",
+        "threshold": 0.5,
+        "estimate": 0.640625,
+        "bound": "lo01",
+        "limit": 0.5,
+        "point_pass": true,
+        "bound_pass": false
+      },
+      {
+        "hypothesis": "H2",
+        "metric": "joint",
+        "reference": "SAFE",
+        "threshold": 0.0,
+        "estimate": 0.453125,
+        "bound": "lo01",
+        "limit": 0.3125,
+        "point_pass": true,
+        "bound_pass": true
+      },
+      {
+        "hypothesis": "H2",
+        "metric": "fallback",
+        "reference": "SAFE",
+        "threshold": 0.0,
+        "estimate": -0.375,
+        "bound": "hi99",
+        "limit": -0.234375,
+        "point_pass": true,
+        "bound_pass": true
+      },
+      {
+        "hypothesis": "H2",
+        "metric": "harm",
+        "reference": "SAFE",
+        "threshold": 0.0,
+        "estimate": -0.08203125,
+        "bound": "hi99",
+        "limit": -0.04101562499999999,
+        "point_pass": true,
+        "bound_pass": true
+      },
+      {
+        "hypothesis": "H2",
+        "metric": "loss",
+        "reference": "SAFE",
+        "threshold": 0.0,
+        "estimate": -0.00041557425409311524,
+        "bound": "hi99",
+        "limit": -0.00016576674767115247,
+        "point_pass": true,
+        "bound_pass": true
+      }
+    ],
+    "harmed_items": {
+      "AUTO": 0,
+      "SAFE": 18,
+      "GLOBAL": 15,
+      "LOCAL": 0,
+      "SINGLE": 0,
+      "ROBUST": 0
+    }
+  },
+  "same_seed_replay": "PASS",
+  "independent_recomputation": "PASS",
+  "regression": {
+    "cpu_modules": 31,
+    "passed": 365,
+    "warnings": 4,
+    "cfvo": "PASS",
+    "s3_integrity": "PASS"
+  },
+  "hardware_gpu_jobs": 0,
+  "llm_requests": 0,
+  "human_calibration": "NOT_PLANNED",
+  "limitations": [
+    "Fixed simulator law and problem set",
+    "Frozen actor routes in recomputation",
+    "Exploratory oracle-room diagnostics excluded from selection"
+  ]
+}

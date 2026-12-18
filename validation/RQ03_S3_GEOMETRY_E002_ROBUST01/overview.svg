@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1090" height="540" viewBox="0 0 1090 540" font-family="Segoe UI, Microsoft YaHei, sans-serif" role="img" aria-label="64 次训练的配对结果"><rect width="1090" height="540" fill="#ffffff"/>
+<text x="38" y="38" font-size="15" font-weight="700" fill="#007e74">VPR    /    S3    +    E002    /    ROBUST01      •      合成留出题</text>
+<text x="38" y="85" font-size="31" font-weight="700" fill="#102c43">同一批训练，哪些策略能保住成功率并降费？</text>
+<rect x="38" y="114" width="15" height="15" rx="4" fill="#007e74"/>
+<text x="62" y="128" font-size="15" font-weight="400" fill="#334967">同时达标</text>
+<rect x="176" y="114" width="15" height="15" rx="4" fill="#cb7128"/>
+<text x="200" y="128" font-size="15" font-weight="400" fill="#334967">已采用但未同时达标</text>
+<rect x="410" y="114" width="15" height="15" rx="4" fill="#d8e1e8"/>
+<text x="434" y="128" font-size="15" font-weight="400" fill="#334967">整套回退</text>
+<text x="613" y="128" font-size="15" font-weight="400" fill="#334967">同一位置代表同一次训练，按行从 0 到 63</text>
+<rect x="28" y="158" width="505" height="277" rx="4" fill="#f2f6f9"/>
+<text x="50" y="194" font-size="22" font-weight="700" fill="#102c43">SAFE</text>
+<rect x="50" y="212" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="76" y="212" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="102" y="212" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="128" y="212" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="154" y="212" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="180" y="212" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="206" y="212" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="232" y="212" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="50" y="238" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="76" y="238" width="22" height="22" rx="4" fill="#cb7128"/>
+<rect x="102" y="238" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="128" y="238" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="154" y="238" width="22" height="22" rx="4" fill="#cb7128"/>
+<rect x="180" y="238" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="206" y="238" width="22" height="22" rx="4" fill="#cb7128"/>
+<rect x="232" y="238" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="50" y="264" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="76" y="264" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="102" y="264" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="128" y="264" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="154" y="264" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="180" y="264" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="206" y="264" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="232" y="264" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="50" y="290" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="76" y="290" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="102" y="290" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="128" y="290" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="154" y="290" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="180" y="290" width="22" height="22" rx="4" fill="#cb7128"/>
+<rect x="206" y="290" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="232" y="290" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="50" y="316" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="76" y="316" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="102" y="316" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="128" y="316" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="154" y="316" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="180" y="316" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="206" y="316" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="232" y="316" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="50" y="342" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="76" y="342" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="102" y="342" width="22" height="22" rx="4" fill="#cb7128"/>
+<rect x="128" y="342" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="154" y="342" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="180" y="342" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="206" y="342" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="232" y="342" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="50" y="368" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="76" y="368" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="102" y="368" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="128" y="368" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="154" y="368" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="180" y="368" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="206" y="368" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="232" y="368" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="50" y="394" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="76" y="394" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="102" y="394" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="128" y="394" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="154" y="394" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="180" y="394" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="206" y="394" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="232" y="394" width="22" height="22" rx="4" fill="#007e74"/>
+<text x="293" y="233" font-size="16" font-weight="400" fill="#334967">同时达标</text>
+<text x="293" y="266" font-size="29" font-weight="700" fill="#007e74">12 / 64</text>
+<text x="293" y="306" font-size="16" font-weight="400" fill="#334967">整套回退</text>
+<text x="293" y="339" font-size="29" font-weight="700" fill="#102c43">47 / 64</text>
+<text x="293" y="379" font-size="16" font-weight="400" fill="#334967">受损题次</text>
+<text x="293" y="412" font-size="29" font-weight="700" fill="#102c43">219 / 2,560</text>
+<rect x="555" y="158" width="505" height="277" rx="4" fill="#f2f6f9"/>
+<text x="577" y="194" font-size="22" font-weight="700" fill="#102c43">ROBUST</text>
+<rect x="577" y="212" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="603" y="212" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="629" y="212" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="655" y="212" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="681" y="212" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="707" y="212" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="733" y="212" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="759" y="212" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="577" y="238" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="603" y="238" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="629" y="238" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="655" y="238" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="681" y="238" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="707" y="238" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="733" y="238" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="759" y="238" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="577" y="264" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="603" y="264" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="629" y="264" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="655" y="264" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="681" y="264" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="707" y="264" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="733" y="264" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="759" y="264" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="577" y="290" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="603" y="290" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="629" y="290" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="655" y="290" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="681" y="290" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="707" y="290" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="733" y="290" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="759" y="290" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="577" y="316" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="603" y="316" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="629" y="316" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="655" y="316" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="681" y="316" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="707" y="316" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="733" y="316" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="759" y="316" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="577" y="342" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="603" y="342" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="629" y="342" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="655" y="342" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="681" y="342" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="707" y="342" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="733" y="342" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="759" y="342" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="577" y="368" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="603" y="368" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="629" y="368" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="655" y="368" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="681" y="368" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="707" y="368" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="733" y="368" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="759" y="368" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="577" y="394" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="603" y="394" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="629" y="394" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="655" y="394" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="681" y="394" width="22" height="22" rx="4" fill="#d8e1e8"/>
+<rect x="707" y="394" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="733" y="394" width="22" height="22" rx="4" fill="#007e74"/>
+<rect x="759" y="394" width="22" height="22" rx="4" fill="#007e74"/>
+<text x="820" y="233" font-size="16" font-weight="400" fill="#334967">同时达标</text>
+<text x="820" y="266" font-size="29" font-weight="700" fill="#007e74">41 / 64</text>
+<text x="820" y="306" font-size="16" font-weight="400" fill="#334967">整套回退</text>
+<text x="820" y="339" font-size="29" font-weight="700" fill="#102c43">23 / 64</text>
+<text x="820" y="379" font-size="16" font-weight="400" fill="#334967">受损题次</text>
+<text x="820" y="412" font-size="29" font-weight="700" fill="#102c43">9 / 2,560</text>
+<text x="38" y="476" font-size="20" font-weight="700" fill="#102c43">稳定性仍待验证</text>
+<text x="215" y="476" font-size="17" font-weight="400" fill="#334967">ROBUST 达标率的单侧 99% 下界恰为 50%，预登记要求严格超过 50%。</text>
+<text x="38" y="512" font-size="15" font-weight="400" fill="#334967">每次训练评估 40 道合成题。各题先对 3 档单价与 2 档额度取平均，再与同次原网络 AUTO 比较。</text>
+</svg>

@@ -1,0 +1,192 @@
+{
+  "execution": "e41de23cd0e80e5cdd4196db250901e735c335cc",
+  "protocol": "715fda3848ea8626abb383d72e86bdb66297e216",
+  "config": {
+    "task": "VPR-S3-E002-ROBUST01",
+    "run": "e002-robust01-001",
+    "base": "3a4f324f342cc21b38b45b376be64c28e032c94e",
+    "date": "2026-12-17",
+    "environment": "paid-hints-v1, fresh odd quarters",
+    "source": [
+      -10,
+      -8,
+      -6,
+      -4,
+      -2,
+      2,
+      4,
+      6,
+      8,
+      10
+    ],
+    "calibration": [
+      -9,
+      -7,
+      -5,
+      -3,
+      -1,
+      1,
+      3,
+      5,
+      7,
+      9
+    ],
+    "target": [
+      -9.75,
+      -9.25,
+      -8.75,
+      -8.25,
+      -7.75,
+      -7.25,
+      -6.75,
+      -6.25,
+      -5.75,
+      -5.25,
+      -4.75,
+      -4.25,
+      -3.75,
+      -3.25,
+      -2.75,
+      -2.25,
+      -1.75,
+      -1.25,
+      -0.75,
+      -0.25,
+      0.25,
+      0.75,
+      1.25,
+      1.75,
+      2.25,
+      2.75,
+      3.25,
+      3.75,
+      4.25,
+      4.75,
+      5.25,
+      5.75,
+      6.25,
+      6.75,
+      7.25,
+      7.75,
+      8.25,
+      8.75,
+      9.25,
+      9.75
+    ],
+    "prices": [
+      20,
+      60,
+      120
+    ],
+    "unseen_prices": [
+      40,
+      90
+    ],
+    "budgets": [
+      1,
+      2
+    ],
+    "repeats": 64,
+    "actor": {
+      "arm": "EARLY",
+      "previous_fit_offset": 2000,
+      "init_seed": 20261216,
+      "draw_seed": 20261217,
+      "actor_id_start": 3000,
+      "steps": 512,
+      "batch": 720
+    },
+    "paired_depths": {
+      "size": 1024,
+      "seed": 20261217,
+      "fit_stream": 4,
+      "calibration_stream": 5,
+      "shape": [
+        60,
+        1024,
+        4
+      ],
+      "bandwidth": [
+        2.5,
+        60
+      ],
+      "ridge": 0.08
+    },
+    "choice": {
+      "grid": {
+        "start": 0,
+        "end": 128,
+        "denominator": 8
+      },
+      "also_stop": true,
+      "margin": 1.645,
+      "tie": "first eligible index at minimum fee",
+      "fallback": "AUTO"
+    },
+    "modes": [
+      "AUTO",
+      "SAFE",
+      "GLOBAL",
+      "LOCAL",
+      "SINGLE",
+      "ROBUST"
+    ],
+    "primary": {
+      "split": "seen",
+      "efficiency": "ROBUST-AUTO",
+      "success_noninferiority_margin": 0,
+      "strict_cost_decrease": true,
+      "stability": "ROBUST-SAFE",
+      "joint_min_exclusive": 0.5,
+      "lower_positive": [
+        "joint"
+      ],
+      "upper_negative": [
+        "fallback",
+        "harm",
+        "loss"
+      ],
+      "require_fewer_aggregate_items": true
+    },
+    "bootstrap": {
+      "seed": 2026121702,
+      "draws": 20000,
+      "unit": "training replicate",
+      "limits": [
+        0.025,
+        0.975
+      ],
+      "method": "linear"
+    },
+    "limits": {
+      "threads": 1,
+      "workspace_bytes": 1073741824,
+      "cpu_seconds": 3600,
+      "gpu": 0,
+      "llm": 0,
+      "human_calibration": "NOT_PLANNED"
+    },
+    "structural": {
+      "features": "signed route contrasts times i/10",
+      "ridge": 1
+    },
+    "local": {
+      "first": 512,
+      "second": 512,
+      "margin": 1e-05,
+      "minimum_relative_fee_sensitivity": 0.01,
+      "occupancy_epsilon": 1e-12
+    },
+    "tolerance": 1e-08
+  },
+  "sha256": {
+    "research/S3_parameter_realizability/GEOMETRY_E002_ROBUST01/PROTOCOL.md": "c537156b0f494847a8c8b3f1ca24a9a6dd20b6a37ae6a3be7dc8d67d5b0038ea",
+    "research/S3_parameter_realizability/GEOMETRY_E002_ROBUST01/design.json": "8c4bf891d22481a6f6f35ef472c19a6713ddadf6308985ecdd438b606e19a7bb"
+  },
+  "python": "3.12.16",
+  "numpy": "2.2.6",
+  "system": "Windows",
+  "arch": "AMD64",
+  "cpu": "AMD64 Family 26 Model 96 Stepping 0, AuthenticAMD",
+  "numeric_threads": 1
+}

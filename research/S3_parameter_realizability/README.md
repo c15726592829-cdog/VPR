@@ -2,6 +2,8 @@
 
 ## 当前研究入口
 
+2026-12-18 · [ROBUST01 逐题分配与回退](GEOMETRY_E002_ROBUST01/PROTOCOL.md) · [数学推导](GEOMETRY_E002_ROBUST01/THEORY.md) · [结果](../../validation/RQ03_S3_GEOMETRY_E002_ROBUST01/REPORT.md) · [证据](../../validation/RQ03_S3_GEOMETRY_E002_ROBUST01/README.md)。64 次配对训练中，逐题控制与分半检查使同时达标从 SAFE 的 12 次提高到 ROBUST 的 41 次。整套回退 23 次，仍有 9 个题次退步。合成平均效率获得支持，稳定性证据不足。
+
 2026-12-17 · [CONSTRAINED01 成功率约束与资源分配](GEOMETRY_E002_CONSTRAINED01/PROTOCOL.md) · [数学推导](GEOMETRY_E002_CONSTRAINED01/THEORY.md) · [留出结果](../../validation/RQ03_S3_GEOMETRY_E002_CONSTRAINED01/REPORT.md) · [复算](../../validation/RQ03_S3_GEOMETRY_E002_CONSTRAINED01/README.md)。原选路网络固定后，配对反馈学习继续收益，独立开发题选择费用系数。主测试平均成功率提高 0.0315 个百分点，平均费用下降 3.08%。43/64 次回退，12/20 题成功率下降。独立科研审核待完成。
 
 2026-12-17 · [EXPLORATION01 探索与显式价值](GEOMETRY_E002_EXPLORATION01/PROTOCOL.md) · [推导](GEOMETRY_E002_EXPLORATION01/THEORY.md) · [六种组合及未达标证据](../../validation/RQ03_S3_GEOMETRY_E002_EXPLORATION01/REPORT.md)。三种训练安排下，按估值决定停步均提高了合成题的平均成功率和探查费用。主比较未满足降本要求，待独立审核。

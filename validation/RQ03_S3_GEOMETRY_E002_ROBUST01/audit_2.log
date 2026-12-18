@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "research/S3_parameter_realizability/GEOMETRY_E002_ROBUST01/verify.py", line 431, in <module>
+    findings = run(root)
+               ^^^^^^^^^
+  File "research/S3_parameter_realizability/GEOMETRY_E002_ROBUST01/verify.py", line 405, in run
+    selection = calibration(cal, plan, hints, diffs, streams["candidates"], r, ck)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "research/S3_parameter_realizability/GEOMETRY_E002_ROBUST01/verify.py", line 215, in calibration
+    ck.close([archived[key] for key in ("delta", "se", "fee_delta")], [d, se, fee], name)
+  File "research/S3_parameter_realizability/GEOMETRY_E002_CONSTRAINED01/verify.py", line 40, in close
+    require(gap <= 1e-8, (field, gap))
+  File "research/S3_parameter_realizability/GEOMETRY_E002_CONSTRAINED01/verify.py", line 24, in require
+    raise ValueError(key)
+ValueError: ('GLOBAL', np.float64(0.0011306057897084748))
