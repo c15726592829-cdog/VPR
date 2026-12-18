@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="634" viewBox="0 0 1120 634" font-family="Segoe UI, Microsoft YaHei, sans-serif" role="img" aria-label="变分重加权对照"><rect width="1120" height="634" fill="white"/>
+<text x="35" y="34" fill="#087b6a" font-weight="700" font-size="14" text-anchor="start">VPR    /    COMPARISON01     ·     合成留出题    /    64 次配对训练</text>
+<text x="35" y="78" fill="#0d2d45" font-weight="700" font-size="30" text-anchor="start">加入变分重加权后，节省的查询费伴随成功率下降</text>
+<text x="35" y="111" fill="#4f6273" font-weight="400" font-size="15" text-anchor="start">每个圆点代表一次训练，菱形为均值。右上方浅绿区代表成功率不降且费用严格降低。</text>
+<text x="33" y="163" fill="#0d2d45" font-weight="700" font-size="21" text-anchor="start">自主策略　C − A</text>
+<text x="538" y="163" fill="#087b6a" font-weight="700" font-size="17" text-anchor="end">4 / 64 同时达标</text>
+<rect x="110" y="208.0" width="408" height="36" fill="#dff3ea"/>
+<path d="M93 244L518 244" stroke="#9daebb" fill="none"/>
+<text x="84" y="249" fill="#4f6273" font-weight="400" font-size="14" text-anchor="end">0</text>
+<path d="M93 316L518 316" stroke="#dce3e9" fill="none"/>
+<text x="84" y="321" fill="#4f6273" font-weight="400" font-size="14" text-anchor="end">-1</text>
+<path d="M93 388L518 388" stroke="#dce3e9" fill="none"/>
+<text x="84" y="393" fill="#4f6273" font-weight="400" font-size="14" text-anchor="end">-2</text>
+<path d="M93 460L518 460" stroke="#dce3e9" fill="none"/>
+<text x="84" y="465" fill="#4f6273" font-weight="400" font-size="14" text-anchor="end">-3</text>
+<path d="M110 478.0L110 208.0" stroke="#9daebb" fill="none"/>
+<text x="110" y="501" fill="#4f6273" font-weight="400" font-size="14" text-anchor="middle">0</text>
+<path d="M212 478.0L212 208.0" stroke="#e1e9ef" fill="none"/>
+<text x="212" y="501" fill="#4f6273" font-weight="400" font-size="14" text-anchor="middle">6</text>
+<path d="M314 478.0L314 208.0" stroke="#e1e9ef" fill="none"/>
+<text x="314" y="501" fill="#4f6273" font-weight="400" font-size="14" text-anchor="middle">12</text>
+<path d="M416 478.0L416 208.0" stroke="#e1e9ef" fill="none"/>
+<text x="416" y="501" fill="#4f6273" font-weight="400" font-size="14" text-anchor="middle">18</text>
+<path d="M518 478.0L518 208.0" stroke="#e1e9ef" fill="none"/>
+<text x="518" y="501" fill="#4f6273" font-weight="400" font-size="14" text-anchor="middle">24</text>
+<text x="33" y="194" fill="#4f6273" font-weight="400" font-size="14" text-anchor="start">成功率变化（百分点）</text>
+<text x="313" y="528" fill="#4f6273" font-weight="400" font-size="14" text-anchor="middle">每千次求解节省的模拟费用</text>
+<circle cx="177.5947" cy="285.5667" r="4.6" fill="#c55c30" opacity="0.74"><title>r=0  ΔS=-0.577314627 pp  saving=3.97615748</title></circle>
+<circle cx="307.2673" cy="368.0979" r="4.6" fill="#c55c30" opacity="0.74"><title>r=1  ΔS=-1.72358213 pp  saving=11.6039593</title></circle>
+<circle cx="200.9975" cy="294.0569" r="4.6" fill="#c55c30" opacity="0.74"><title>r=2  ΔS=-0.695235334 pp  saving=5.35279224</title></circle>
+<circle cx="283.6098" cy="336.0358" r="4.6" fill="#c55c30" opacity="0.74"><title>r=4  ΔS=-1.27827549 pp  saving=10.212344</title></circle>
+<circle cx="186.2511" cy="286.3362" r="4.6" fill="#c55c30" opacity="0.74"><title>r=5  ΔS=-0.588002667 pp  saving=4.48535773</title></circle>
+<circle cx="200.9442" cy="294.5691" r="4.6" fill="#c55c30" opacity="0.74"><title>r=6  ΔS=-0.702349241 pp  saving=5.34965596</title></circle>
+<circle cx="110.0055" cy="244.0009" r="4.6" fill="#c55c30" opacity="0.74"><title>r=7  ΔS=-1.24440695e-05 pp  saving=0.000323287255</title></circle>
+<circle cx="110.0003" cy="244.0001" r="4.6" fill="#c55c30" opacity="0.74"><title>r=9  ΔS=-1.65349371e-06 pp  saving=1.89684288e-05</title></circle>
+<circle cx="271.7646" cy="330.4935" r="4.6" fill="#c55c30" opacity="0.74"><title>r=10  ΔS=-1.2012985 pp  saving=9.51556618</title></circle>
+<circle cx="266.5644" cy="330.1958" r="4.6" fill="#c55c30" opacity="0.74"><title>r=11  ΔS=-1.19716372 pp  saving=9.20966937</title></circle>
+<circle cx="239.3064" cy="314.7701" r="4.6" fill="#c55c30" opacity="0.74"><title>r=12  ΔS=-0.98291779 pp  saving=7.60626059</title></circle>
+<circle cx="276.1747" cy="330.4363" r="4.6" fill="#c55c30" opacity="0.74"><title>r=13  ΔS=-1.20050399 pp  saving=9.77498225</title></circle>
+<circle cx="204.3918" cy="298.8848" r="4.6" fill="#c55c30" opacity="0.74"><title>r=14  ΔS=-0.762288899 pp  saving=5.55246063</title></circle>
+<circle cx="110.0021" cy="244.0005" r="4.6" fill="#c55c30" opacity="0.74"><title>r=15  ΔS=-7.59732874e-06 pp  saving=0.000124621518</title></circle>
+<circle cx="272.3574" cy="329.5661" r="4.6" fill="#c55c30" opacity="0.74"><title>r=16  ΔS=-1.18841867 pp  saving=9.55043537</title></circle>
+<circle cx="215.1829" cy="302.9622" r="4.6" fill="#c55c30" opacity="0.74"><title>r=17  ΔS=-0.818919651 pp  saving=6.18723218</title></circle>
+<circle cx="271.2198" cy="329.2206" r="4.6" fill="#c55c30" opacity="0.74"><title>r=18  ΔS=-1.18361901 pp  saving=9.48351921</title></circle>
+<circle cx="241.2635" cy="318.4298" r="4.6" fill="#c55c30" opacity="0.74"><title>r=19  ΔS=-1.03374704 pp  saving=7.72138506</title></circle>
+<circle cx="281.9280" cy="335.7523" r="4.6" fill="#c55c30" opacity="0.74"><title>r=20  ΔS=-1.27433747 pp  saving=10.1134103</title></circle>
+<circle cx="186.4172" cy="288.9418" r="4.6" fill="#c55c30" opacity="0.74"><title>r=21  ΔS=-0.624191252 pp  saving=4.49512922</title></circle>
+<circle cx="227.4068" cy="308.4649" r="4.6" fill="#c55c30" opacity="0.74"><title>r=23  ΔS=-0.895345254 pp  saving=6.90628187</title></circle>
+<circle cx="180.3796" cy="299.4475" r="4.6" fill="#c55c30" opacity="0.74"><title>r=24  ΔS=-0.770103626 pp  saving=4.13997678</title></circle>
+<circle cx="284.7279" cy="339.5763" r="4.6" fill="#c55c30" opacity="0.74"><title>r=25  ΔS=-1.32744907 pp  saving=10.2781116</title></circle>
+<circle cx="218.2545" cy="300.1634" r="4.6" fill="#c55c30" opacity="0.74"><title>r=26  ΔS=-0.780047428 pp  saving=6.36790969</title></circle>
+<circle cx="280.6710" cy="332.3787" r="4.6" fill="#c55c30" opacity="0.74"><title>r=27  ΔS=-1.22748231 pp  saving=10.0394715</title></circle>
+<circle cx="208.9331" cy="294.9701" r="4.6" fill="#c55c30" opacity="0.74"><title>r=28  ΔS=-0.707917564 pp  saving=5.81959455</title></circle>
+<circle cx="260.3411" cy="326.9101" r="4.6" fill="#c55c30" opacity="0.74"><title>r=29  ΔS=-1.15152866 pp  saving=8.84359504</title></circle>
+<circle cx="218.4099" cy="299.1606" r="4.6" fill="#c55c30" opacity="0.74"><title>r=30  ΔS=-0.766119884 pp  saving=6.37705486</title></circle>
+<circle cx="210.9139" cy="295.4400" r="4.6" fill="#c55c30" opacity="0.74"><title>r=31  ΔS=-0.714444538 pp  saving=5.9361089</title></circle>
+<circle cx="179.3573" cy="284.5448" r="4.6" fill="#c55c30" opacity="0.74"><title>r=32  ΔS=-0.563122505 pp  saving=4.07984318</title></circle>
+<circle cx="190.1803" cy="287.6406" r="4.6" fill="#c55c30" opacity="0.74"><title>r=33  ΔS=-0.606118978 pp  saving=4.71648675</title></circle>
+<circle cx="353.3076" cy="453.8670" r="4.6" fill="#c55c30" opacity="0.74"><title>r=34  ΔS=-2.9148189 pp  saving=14.3122113</title></circle>
+<circle cx="305.8305" cy="434.7959" r="4.6" fill="#c55c30" opacity="0.74"><title>r=35  ΔS=-2.64994276 pp  saving=11.5194412</title></circle>
+<circle cx="213.8425" cy="300.4251" r="4.6" fill="#c55c30" opacity="0.74"><title>r=36  ΔS=-0.783682067 pp  saving=6.10838518</title></circle>
+<circle cx="110.0082" cy="244.0010" r="4.6" fill="#c55c30" opacity="0.74"><title>r=37  ΔS=-1.39165544e-05 pp  saving=0.000479798343</title></circle>
+<circle cx="355.3437" cy="458.6257" r="4.6" fill="#c55c30" opacity="0.74"><title>r=38  ΔS=-2.98091213 pp  saving=14.4319797</title></circle>
+<circle cx="348.3495" cy="454.2097" r="4.6" fill="#c55c30" opacity="0.74"><title>r=39  ΔS=-2.91957949 pp  saving=14.0205566</title></circle>
+<circle cx="197.2356" cy="293.1604" r="4.6" fill="#c55c30" opacity="0.74"><title>r=40  ΔS=-0.682783245 pp  saving=5.13150345</title></circle>
+<circle cx="240.6625" cy="311.1401" r="4.6" fill="#c55c30" opacity="0.74"><title>r=41  ΔS=-0.932501995 pp  saving=7.68602747</title></circle>
+<circle cx="178.7700" cy="281.1797" r="4.6" fill="#c55c30" opacity="0.74"><title>r=42  ΔS=-0.516384516 pp  saving=4.04529704</title></circle>
+<circle cx="275.9555" cy="331.2661" r="4.6" fill="#c55c30" opacity="0.74"><title>r=44  ΔS=-1.21202955 pp  saving=9.76208726</title></circle>
+<circle cx="256.4426" cy="319.9786" r="4.6" fill="#c55c30" opacity="0.74"><title>r=45  ΔS=-1.05525877 pp  saving=8.61427145</title></circle>
+<circle cx="262.5910" cy="321.5535" r="4.6" fill="#c55c30" opacity="0.74"><title>r=46  ΔS=-1.07713166 pp  saving=8.97594139</title></circle>
+<circle cx="206.0040" cy="299.2181" r="4.6" fill="#c55c30" opacity="0.74"><title>r=47  ΔS=-0.766917772 pp  saving=5.64729641</title></circle>
+<circle cx="267.2014" cy="328.6125" r="4.6" fill="#c55c30" opacity="0.74"><title>r=48  ΔS=-1.17517355 pp  saving=9.24713853</title></circle>
+<circle cx="285.4747" cy="332.9350" r="4.6" fill="#c55c30" opacity="0.74"><title>r=49  ΔS=-1.23520833 pp  saving=10.322043</title></circle>
+<circle cx="227.9541" cy="304.1482" r="4.6" fill="#c55c30" opacity="0.74"><title>r=50  ΔS=-0.835391305 pp  saving=6.93847556</title></circle>
+<circle cx="306.0998" cy="405.2173" r="4.6" fill="#c55c30" opacity="0.74"><title>r=51  ΔS=-2.23912952 pp  saving=11.5352831</title></circle>
+<circle cx="250.4510" cy="321.1047" r="4.6" fill="#c55c30" opacity="0.74"><title>r=52  ΔS=-1.07089914 pp  saving=8.26182097</title></circle>
+<circle cx="131.2869" cy="249.0516" r="4.6" fill="#c55c30" opacity="0.74"><title>r=53  ΔS=-0.0701611741 pp  saving=1.25216895</title></circle>
+<circle cx="203.6041" cy="298.6775" r="4.6" fill="#c55c30" opacity="0.74"><title>r=54  ΔS=-0.759409214 pp  saving=5.50612111</title></circle>
+<circle cx="110.0005" cy="244.0001" r="4.6" fill="#c55c30" opacity="0.74"><title>r=55  ΔS=-1.11892481e-06 pp  saving=3.02033021e-05</title></circle>
+<circle cx="192.9663" cy="288.0807" r="4.6" fill="#c55c30" opacity="0.74"><title>r=56  ΔS=-0.612231799 pp  saving=4.88036947</title></circle>
+<circle cx="372.5676" cy="467.3245" r="4.6" fill="#c55c30" opacity="0.74"><title>r=57  ΔS=-3.10172897 pp  saving=15.4451548</title></circle>
+<circle cx="259.2644" cy="324.9490" r="4.6" fill="#c55c30" opacity="0.74"><title>r=58  ΔS=-1.12429192 pp  saving=8.78025687</title></circle>
+<circle cx="267.9672" cy="327.0181" r="4.6" fill="#c55c30" opacity="0.74"><title>r=59  ΔS=-1.15302958 pp  saving=9.29218566</title></circle>
+<circle cx="279.5058" cy="337.7905" r="4.6" fill="#c55c30" opacity="0.74"><title>r=60  ΔS=-1.30264537 pp  saving=9.97092907</title></circle>
+<circle cx="239.0902" cy="311.4577" r="4.6" fill="#c55c30" opacity="0.74"><title>r=61  ΔS=-0.936913012 pp  saving=7.59353864</title></circle>
+<circle cx="192.8427" cy="289.5757" r="4.6" fill="#c55c30" opacity="0.74"><title>r=62  ΔS=-0.632995503 pp  saving=4.8731026</title></circle>
+<circle cx="295.9001" cy="402.8375" r="4.6" fill="#c55c30" opacity="0.74"><title>r=63  ΔS=-2.20607706 pp  saving=10.9353016</title></circle>
+<circle cx="110.0000" cy="244.0000" r="4.6" fill="#087b6a" opacity="0.74"><title>r=3  ΔS=1.13438745e-09 pp  saving=2.39025585e-06</title></circle>
+<circle cx="110.0006" cy="243.9998" r="4.6" fill="#087b6a" opacity="0.74"><title>r=8  ΔS=2.84945583e-06 pp  saving=3.48873613e-05</title></circle>
+<circle cx="110.0004" cy="243.9994" r="4.6" fill="#087b6a" opacity="0.74"><title>r=22  ΔS=8.99925142e-06 pp  saving=2.46065342e-05</title></circle>
+<circle cx="110.0024" cy="243.9998" r="4.6" fill="#087b6a" opacity="0.74"><title>r=43  ΔS=2.42395171e-06 pp  saving=0.000138243916</title></circle>
+<path d="M0 -10 L10 0 L0 10 L-10 0 Z" fill="#0d2d45" stroke="white" stroke-width="2" transform="translate(226.5522 315.4252)"/>
+<text x="60" y="568" fill="#0d2d45" font-weight="700" font-size="18" text-anchor="start">均值　-0.992 个百分点　 /　 节省 6.856</text>
+<text x="583" y="163" fill="#0d2d45" font-weight="700" font-size="21" text-anchor="start">元推理　G − F</text>
+<text x="1088" y="163" fill="#087b6a" font-weight="700" font-size="17" text-anchor="end">0 / 64 同时达标</text>
+<rect x="660" y="208.0" width="408" height="36" fill="#dff3ea"/>
+<path d="M643 244L1068 244" stroke="#9daebb" fill="none"/>
+<text x="634" y="249" fill="#4f6273" font-weight="400" font-size="14" text-anchor="end">0</text>
+<path d="M643 316L1068 316" stroke="#dce3e9" fill="none"/>
+<text x="634" y="321" fill="#4f6273" font-weight="400" font-size="14" text-anchor="end">-1</text>
+<path d="M643 388L1068 388" stroke="#dce3e9" fill="none"/>
+<text x="634" y="393" fill="#4f6273" font-weight="400" font-size="14" text-anchor="end">-2</text>
+<path d="M643 460L1068 460" stroke="#dce3e9" fill="none"/>
+<text x="634" y="465" fill="#4f6273" font-weight="400" font-size="14" text-anchor="end">-3</text>
+<path d="M660 478.0L660 208.0" stroke="#9daebb" fill="none"/>
+<text x="660" y="501" fill="#4f6273" font-weight="400" font-size="14" text-anchor="middle">0</text>
+<path d="M762 478.0L762 208.0" stroke="#e1e9ef" fill="none"/>
+<text x="762" y="501" fill="#4f6273" font-weight="400" font-size="14" text-anchor="middle">6</text>
+<path d="M864 478.0L864 208.0" stroke="#e1e9ef" fill="none"/>
+<text x="864" y="501" fill="#4f6273" font-weight="400" font-size="14" text-anchor="middle">12</text>
+<path d="M966 478.0L966 208.0" stroke="#e1e9ef" fill="none"/>
+<text x="966" y="501" fill="#4f6273" font-weight="400" font-size="14" text-anchor="middle">18</text>
+<path d="M1068 478.0L1068 208.0" stroke="#e1e9ef" fill="none"/>
+<text x="1068" y="501" fill="#4f6273" font-weight="400" font-size="14" text-anchor="middle">24</text>
+<text x="583" y="194" fill="#4f6273" font-weight="400" font-size="14" text-anchor="start">成功率变化（百分点）</text>
+<text x="863" y="528" fill="#4f6273" font-weight="400" font-size="14" text-anchor="middle">每千次求解节省的模拟费用</text>
+<circle cx="660.0000" cy="244.0000" r="4.6" fill="#c55c30" opacity="0.74"><title>r=0  ΔS=2.39593114e-10 pp  saving=-1.22354744e-09</title></circle>
+<circle cx="749.2355" cy="293.5721" r="4.6" fill="#c55c30" opacity="0.74"><title>r=1  ΔS=-0.688501653 pp  saving=5.24914779</title></circle>
+<circle cx="808.8490" cy="324.4329" r="4.6" fill="#c55c30" opacity="0.74"><title>r=2  ΔS=-1.1171232 pp  saving=8.75582374</title></circle>
+<circle cx="660.0000" cy="244.0000" r="4.6" fill="#c55c30" opacity="0.74"><title>r=3  ΔS=-7.9766152e-10 pp  saving=8.33749647e-09</title></circle>
+<circle cx="844.4884" cy="342.1329" r="4.6" fill="#c55c30" opacity="0.74"><title>r=4  ΔS=-1.3629563 pp  saving=10.8522603</title></circle>
+<circle cx="809.3358" cy="320.1488" r="4.6" fill="#c55c30" opacity="0.74"><title>r=5  ΔS=-1.05762167 pp  saving=8.78446108</title></circle>
+<circle cx="794.1313" cy="313.7845" r="4.6" fill="#c55c30" opacity="0.74"><title>r=6  ΔS=-0.969229709 pp  saving=7.89007702</title></circle>
+<circle cx="1042.5187" cy="410.3947" r="4.6" fill="#c55c30" opacity="0.74"><title>r=7  ΔS=-2.31103709 pp  saving=22.5011015</title></circle>
+<circle cx="809.4137" cy="328.1903" r="4.6" fill="#c55c30" opacity="0.74"><title>r=8  ΔS=-1.16931035 pp  saving=8.78903855</title></circle>
+<circle cx="781.3874" cy="307.8290" r="4.6" fill="#c55c30" opacity="0.74"><title>r=9  ΔS=-0.88651347 pp  saving=7.14043384</title></circle>
+<circle cx="828.4699" cy="336.4047" r="4.6" fill="#c55c30" opacity="0.74"><title>r=10  ΔS=-1.28339919 pp  saving=9.90999508</title></circle>
+<circle cx="848.2280" cy="339.0430" r="4.6" fill="#c55c30" opacity="0.74"><title>r=11  ΔS=-1.32004127 pp  saving=11.072235</title></circle>
+<circle cx="764.2851" cy="299.9648" r="4.6" fill="#c55c30" opacity="0.74"><title>r=12  ΔS=-0.777288871 pp  saving=6.13441958</title></circle>
+<circle cx="829.7682" cy="329.5067" r="4.6" fill="#c55c30" opacity="0.74"><title>r=13  ΔS=-1.18759355 pp  saving=9.98636401</title></circle>
+<circle cx="783.7250" cy="310.5636" r="4.6" fill="#c55c30" opacity="0.74"><title>r=14  ΔS=-0.924494966 pp  saving=7.27793915</title></circle>
+<circle cx="768.9911" cy="305.0621" r="4.6" fill="#c55c30" opacity="0.74"><title>r=15  ΔS=-0.848085377 pp  saving=6.41123968</title></circle>
+<circle cx="815.1913" cy="322.6812" r="4.6" fill="#c55c30" opacity="0.74"><title>r=16  ΔS=-1.09279396 pp  saving=9.12890293</title></circle>
+<circle cx="822.2222" cy="327.9470" r="4.6" fill="#c55c30" opacity="0.74"><title>r=17  ΔS=-1.16593098 pp  saving=9.54248454</title></circle>
+<circle cx="816.7115" cy="326.9698" r="4.6" fill="#c55c30" opacity="0.74"><title>r=18  ΔS=-1.15235817 pp  saving=9.21832552</title></circle>
+<circle cx="781.6112" cy="310.4757" r="4.6" fill="#c55c30" opacity="0.74"><title>r=19  ΔS=-0.923273306 pp  saving=7.15359836</title></circle>
+<circle cx="828.0682" cy="328.1337" r="4.6" fill="#c55c30" opacity="0.74"><title>r=20  ΔS=-1.16852358 pp  saving=9.88636336</title></circle>
+<circle cx="777.3868" cy="309.0058" r="4.6" fill="#c55c30" opacity="0.74"><title>r=21  ΔS=-0.902858625 pp  saving=6.90510543</title></circle>
+<circle cx="1026.2098" cy="398.7166" r="4.6" fill="#c55c30" opacity="0.74"><title>r=22  ΔS=-2.1488413 pp  saving=21.5417511</title></circle>
+<circle cx="757.1912" cy="294.7874" r="4.6" fill="#c55c30" opacity="0.74"><title>r=23  ΔS=-0.705380876 pp  saving=5.71713055</title></circle>
+<circle cx="768.1991" cy="302.9352" r="4.6" fill="#c55c30" opacity="0.74"><title>r=24  ΔS=-0.818544034 pp  saving=6.36465229</title></circle>
+<circle cx="823.4449" cy="330.6340" r="4.6" fill="#c55c30" opacity="0.74"><title>r=25  ΔS=-1.20324975 pp  saving=9.61440518</title></circle>
+<circle cx="790.8713" cy="308.1364" r="4.6" fill="#c55c30" opacity="0.74"><title>r=26  ΔS=-0.890783119 pp  saving=7.69831043</title></circle>
+<circle cx="842.8225" cy="336.9532" r="4.6" fill="#c55c30" opacity="0.74"><title>r=27  ΔS=-1.29101708 pp  saving=10.7542653</title></circle>
+<circle cx="825.7307" cy="328.2500" r="4.6" fill="#c55c30" opacity="0.74"><title>r=28  ΔS=-1.17013899 pp  saving=9.74886294</title></circle>
+<circle cx="805.5864" cy="322.6987" r="4.6" fill="#c55c30" opacity="0.74"><title>r=29  ΔS=-1.09303724 pp  saving=8.56390762</title></circle>
+<circle cx="823.0770" cy="326.1823" r="4.6" fill="#c55c30" opacity="0.74"><title>r=30  ΔS=-1.14142126 pp  saving=9.59276231</title></circle>
+<circle cx="836.5840" cy="332.9084" r="4.6" fill="#c55c30" opacity="0.74"><title>r=31  ΔS=-1.2348388 pp  saving=10.3872928</title></circle>
+<circle cx="660.0000" cy="244.0000" r="4.6" fill="#c55c30" opacity="0.74"><title>r=32  ΔS=-5.5310756e-11 pp  saving=2.66337121e-10</title></circle>
+<circle cx="737.8606" cy="285.2064" r="4.6" fill="#c55c30" opacity="0.74"><title>r=33  ΔS=-0.572311033 pp  saving=4.58003816</title></circle>
+<circle cx="770.2057" cy="302.9853" r="4.6" fill="#c55c30" opacity="0.74"><title>r=34  ΔS=-0.819240243 pp  saving=6.48268954</title></circle>
+<circle cx="812.2589" cy="323.6328" r="4.6" fill="#c55c30" opacity="0.74"><title>r=35  ΔS=-1.10601045 pp  saving=8.95640433</title></circle>
+<circle cx="770.3404" cy="302.0953" r="4.6" fill="#c55c30" opacity="0.74"><title>r=36  ΔS=-0.806879815 pp  saving=6.49061051</title></circle>
+<circle cx="751.6260" cy="295.5932" r="4.6" fill="#c55c30" opacity="0.74"><title>r=37  ΔS=-0.716572105 pp  saving=5.3897629</title></circle>
+<circle cx="814.9770" cy="324.0193" r="4.6" fill="#c55c30" opacity="0.74"><title>r=38  ΔS=-1.11137933 pp  saving=9.11629568</title></circle>
+<circle cx="806.3740" cy="322.2139" r="4.6" fill="#c55c30" opacity="0.74"><title>r=39  ΔS=-1.08630406 pp  saving=8.61023447</title></circle>
+<circle cx="821.9896" cy="331.8776" r="4.6" fill="#c55c30" opacity="0.74"><title>r=40  ΔS=-1.22052249 pp  saving=9.52880263</title></circle>
+<circle cx="805.1132" cy="318.4838" r="4.6" fill="#c55c30" opacity="0.74"><title>r=41  ΔS=-1.03449666 pp  saving=8.53607044</title></circle>
+<circle cx="660.0000" cy="244.0000" r="4.6" fill="#c55c30" opacity="0.74"><title>r=42  ΔS=2.3535475e-09 pp  saving=-8.78032208e-09</title></circle>
+<circle cx="750.8819" cy="291.1426" r="4.6" fill="#c55c30" opacity="0.74"><title>r=43  ΔS=-0.654757905 pp  saving=5.34599353</title></circle>
+<circle cx="838.5738" cy="336.4554" r="4.6" fill="#c55c30" opacity="0.74"><title>r=44  ΔS=-1.2841028 pp  saving=10.5043409</title></circle>
+<circle cx="821.3833" cy="323.8049" r="4.6" fill="#c55c30" opacity="0.74"><title>r=45  ΔS=-1.10840123 pp  saving=9.49313673</title></circle>
+<circle cx="844.1063" cy="341.8304" r="4.6" fill="#c55c30" opacity="0.74"><title>r=46  ΔS=-1.35875566 pp  saving=10.8297822</title></circle>
+<circle cx="764.0026" cy="297.3613" r="4.6" fill="#c55c30" opacity="0.74"><title>r=47  ΔS=-0.741129552 pp  saving=6.11780033</title></circle>
+<circle cx="780.9511" cy="303.7511" r="4.6" fill="#c55c30" opacity="0.74"><title>r=48  ΔS=-0.829876165 pp  saving=7.11477292</title></circle>
+<circle cx="832.0071" cy="332.5033" r="4.6" fill="#c55c30" opacity="0.74"><title>r=49  ΔS=-1.2292123 pp  saving=10.1180649</title></circle>
+<circle cx="815.9085" cy="326.0590" r="4.6" fill="#c55c30" opacity="0.74"><title>r=50  ΔS=-1.13970856 pp  saving=9.17108847</title></circle>
+<circle cx="784.6474" cy="305.2430" r="4.6" fill="#c55c30" opacity="0.74"><title>r=51  ΔS=-0.850597492 pp  saving=7.33219718</title></circle>
+<circle cx="833.7227" cy="331.3189" r="4.6" fill="#c55c30" opacity="0.74"><title>r=52  ΔS=-1.2127619 pp  saving=10.2189829</title></circle>
+<circle cx="758.1208" cy="293.4073" r="4.6" fill="#c55c30" opacity="0.74"><title>r=53  ΔS=-0.686212357 pp  saving=5.77181178</title></circle>
+<circle cx="660.0000" cy="244.0000" r="4.6" fill="#c55c30" opacity="0.74"><title>r=54  ΔS=1.36384991e-09 pp  saving=-9.22939165e-09</title></circle>
+<circle cx="660.0000" cy="244.0000" r="4.6" fill="#c55c30" opacity="0.74"><title>r=55  ΔS=-6.221493e-09 pp  saving=5.13739998e-08</title></circle>
+<circle cx="777.1435" cy="302.2216" r="4.6" fill="#c55c30" opacity="0.74"><title>r=56  ΔS=-0.808634002 pp  saving=6.89079411</title></circle>
+<circle cx="819.5816" cy="328.2089" r="4.6" fill="#c55c30" opacity="0.74"><title>r=57  ΔS=-1.16956808 pp  saving=9.38715244</title></circle>
+<circle cx="789.1547" cy="313.0718" r="4.6" fill="#c55c30" opacity="0.74"><title>r=58  ΔS=-0.959330684 pp  saving=7.59733791</title></circle>
+<circle cx="824.3228" cy="329.8797" r="4.6" fill="#c55c30" opacity="0.74"><title>r=59  ΔS=-1.19277355 pp  saving=9.6660485</title></circle>
+<circle cx="837.4855" cy="336.6840" r="4.6" fill="#c55c30" opacity="0.74"><title>r=60  ΔS=-1.28727796 pp  saving=10.4403229</title></circle>
+<circle cx="660.0000" cy="244.0000" r="4.6" fill="#c55c30" opacity="0.74"><title>r=61  ΔS=-4.81792939e-10 pp  saving=2.73504614e-09</title></circle>
+<circle cx="822.5441" cy="327.8721" r="4.6" fill="#c55c30" opacity="0.74"><title>r=62  ΔS=-1.16489051 pp  saving=9.56141759</title></circle>
+<circle cx="845.7387" cy="342.8746" r="4.6" fill="#c55c30" opacity="0.74"><title>r=63  ΔS=-1.37325865 pp  saving=10.9258087</title></circle>
+<path d="M0 -10 L10 0 L0 10 L-10 0 Z" fill="#0d2d45" stroke="white" stroke-width="2" transform="translate(794.6056 313.2225)"/>
+<text x="610" y="568" fill="#0d2d45" font-weight="700" font-size="18" text-anchor="start">均值　-0.961 个百分点　 /　 节省 7.918</text>
+<text x="35" y="609" fill="#4f6273" font-weight="400" font-size="14" text-anchor="start">靠近原点的重复会重叠。按未舍入数值判定。计费包括失败路径，不含构造配对反馈的训练开销。</text>
+</svg>

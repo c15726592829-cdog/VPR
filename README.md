@@ -14,6 +14,8 @@ CFVO（Correctness-First Variational Optimization）是候选方法之一。项�
 
 ## 当前研究进度
 
+2026-12-18 · [COMPARISON01 结果](validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/REPORT.md)。用同样的训练起点和配对反馈，单独加入成功条件指数倾斜。两种学习器都减少查询，同时损失约 1 个百分点的成功率。四项主比较均未达标。仅限小型合成环境，待独立科研审核。
+
 **当前研究问题**　[学习受约束的推理决策规则](research/S3_parameter_realizability/GEOMETRY_E002_CONDITIONAL01/RESEARCH_DIRECTION.md)。借鉴最速降线，在完整推理路径上定义成本和求解要求。检验同一个决策机制能否随问题、可用资源与中间状态改变路线。[C1–C4 实验设计](research/S3_parameter_realizability/GEOMETRY_E002_CONDITIONAL01/PROTOCOL.md)从可精确求解的小系统开始。
 
 截至 2026-12-17，研究推进到 **S3 参数空间变分可实现性（Variational Parameter Realizability）**。核心问题是，如何从完整推理轨迹中提取能跨样本重现、跨题共享的变分信号，以及共享参数能否据此降低求解成本并维持指定自动验证器的通过率。后续不再安排真人正确性校准，保留独立科研审核。

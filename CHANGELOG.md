@@ -1,5 +1,10 @@
 # VPR 变更记录
 
+## 2026-12-18 · VPR-S3-E002-COMPARISON01
+
+- [研究思路更新](research/S3_parameter_realizability/GEOMETRY_E002_COMPARISON01/RESEARCH_DIRECTION.md)将可迁移的推理决策作为目标，分别检验成功条件重加权、简单线性项、价值学习与共享参数更新。
+- [预登记](research/S3_parameter_realizability/GEOMETRY_E002_COMPARISON01/PROTOCOL.md)后完成九组 64 次配对训练。四项主比较未达标。[完整报告](validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/REPORT.md)保留所有负结果、按题风险、事后投影分析与 385 项 CPU 测试。真实大模型训练未执行。
+
 ## 2026-12-18 · VPR-S3-E002-ROBUST01
 
 - [预登记](research/S3_parameter_realizability/GEOMETRY_E002_ROBUST01/PROTOCOL.md)在 40 个新合成题特征上比较六种查询控制，分开检验平均效率与稳定性。[报告](validation/RQ03_S3_GEOMETRY_E002_ROBUST01/REPORT.md)保留 23 次整套回退、9 个受损题次、名义下界未超过 50% 的结果及事后机制诊断。

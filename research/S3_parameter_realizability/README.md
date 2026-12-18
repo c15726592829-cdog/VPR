@@ -2,6 +2,8 @@
 
 ## 当前研究入口
 
+2026-12-18 · [COMPARISON01 预登记](GEOMETRY_E002_COMPARISON01/PROTOCOL.md) · [理论与事后诊断](GEOMETRY_E002_COMPARISON01/THEORY.md) · [结果](../../validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/REPORT.md) · [证据](../../validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/README.md)。当前强度的指数附加项未达到效率要求。把理想目标投影到固定环境下的动作表后，成功质量保持未能延续。证据限于合成系统。
+
 2026-12-18 · [研究主线与对照原则](GEOMETRY_E002_COMPARISON01/RESEARCH_DIRECTION.md)。以模型的可迁移求解策略为研究对象，保留最速降线的完整过程视角，单独验证成功轨迹变分重加权的贡献。
 
 2026-12-18 · [ROBUST01 逐题分配与回退](GEOMETRY_E002_ROBUST01/PROTOCOL.md) · [数学推导](GEOMETRY_E002_ROBUST01/THEORY.md) · [结果](../../validation/RQ03_S3_GEOMETRY_E002_ROBUST01/REPORT.md) · [证据](../../validation/RQ03_S3_GEOMETRY_E002_ROBUST01/README.md)。64 次配对训练中，逐题控制与分半检查使同时达标从 SAFE 的 12 次提高到 ROBUST 的 41 次。整套回退 23 次，仍有 9 个题次退步。合成平均效率获得支持，稳定性证据不足。
