@@ -147,3 +147,64 @@ def test_both_gates_and_all_table_denominators():
     for table, data in tables.items():
         assert len(data) == run.COUNTS[table]
     assert analysis.verdict([True], [False]) == "INSUFFICIENT_EVIDENCE"
+
+
+def test_majority_is_strict_at_boundary():
+    def limits(value):
+        return dict(mean=value, lo025=value, hi975=value, lo01=value, hi99=value)
+    stats = {("ROBUST", "success_delta"): limits(0.), ("ROBUST", "fee_delta"): limits(-.001),
+             ("ROBUST", "joint"): limits(.65), ("ROBUST-SAFE", "joint"): limits(.2)}
+    for field in ("loss", "harm", "fallback"):
+        stats["ROBUST-SAFE", field] = limits(-.05)
+    damage = {"SAFE": 8, "ROBUST": 2}
+    assert analysis.judge(stats, damage)["overall"] == "SUPPORTED"
+    stats["ROBUST", "joint"]["lo01"] = .5
+    assert analysis.judge(stats, damage)["overall"] == "INSUFFICIENT_EVIDENCE"
+    assert analysis.judge(stats, {"SAFE": 2, "ROBUST": 2})["overall"] == "NOT_MET"
+
+
+def test_dual_envelope_and_true_room():
+    from research.S3_parameter_realizability.GEOMETRY_E002_ROBUST01.verify import dual
+    from research.S3_parameter_realizability.GEOMETRY_E002_ROBUST01.diagnose import ideal_margin
+    # The balance optimum mixes the two extreme outcomes.
+    assert dual(np.array([[.08, 0.]]), np.array([[0., .24]]))[0] == pytest.approx(.06)
+    cells = [(1, 40, 1), (2, 40, 2)]
+    a = np.array([[1, 0., 0., 0.], [1., 1., 0., 1.]])
+    fee = np.array([[.04, .01, .02, .01]]*2)
+    g = np.array([[.08, 0., 0., 0.], [0., 0., .08, 0.]])
+    m = ideal_margin(cells, a, g, fee)
+    assert m[0] == pytest.approx(0.) and m[1] > .001
+
+
+def test_no_artificial_second_outcomes_in_auditor():
+    from research.S3_parameter_realizability.GEOMETRY_E002_ROBUST01.verify import estimators
+    g, pol = toy()
+    tab = {(x, t, h, z): pol[x+(t, h, z)] for x in g for t, h, z in histories(x[2])}
+    f = np.zeros((2, 60, 3, 8), dtype=int)
+    f[:, :, :, 0] = [128, 256, 128]
+    f[:, ::2, :, 2] = 77
+    f[:, ::2, :, 0] -= 77
+    _, y, _ = estimators(g, tab, f)(g, tab)
+    assert not y[:, :, 1:].any()
+
+
+def test_dual_catches_changed_proposal():
+    from research.S3_parameter_realizability.GEOMETRY_E002_ROBUST01.verify import inspect_local, Audit
+    cells = [(1, 10, 1), (1, 10, 2)]
+    predictions = np.ones((3, 2, 4))
+    mass = np.full((3, 3), 1/3)
+    plain = np.zeros((2, 4))
+    _, _, info = control.propose(cells, plain, predictions, mass)
+    rec = [dict(zip(run.LOCAL, values, strict=True)) for values in info]
+    inspect_local(cells, plain, predictions, mass, rec, Audit())
+    rec[0]["optimum"] = .1
+    with pytest.raises(ValueError, match="dual bound"):
+        inspect_local(cells, plain, predictions, mass, rec, Audit())
+
+
+def test_calibration_gate_labels():
+    from research.S3_parameter_realizability.GEOMETRY_E002_ROBUST01.diagnose import gate_reason
+    rejected = dict(passes="0", fee_delta="-.01", delta="0.")
+    assert gate_reason(rejected, 0) == "no_local_proposal"
+    assert gate_reason(rejected, 1) == "margin"
+    assert gate_reason(dict(rejected, delta="-.1"), 1) == "negative_gain"
