@@ -1,0 +1,72 @@
+{
+  "study": "VPR-S3-E003-REPRODUCIBILITY",
+  "run_id": "e003-reproducibility-001",
+  "discovery": "936ceb785fe4f50500037e64d0b748d989629181",
+  "manuscript": "c532c415a03cf5eeebb82246b91220be52febd64",
+  "protocol_version": 1,
+  "models": {
+    "main": {
+      "id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "source": "Hugging Face",
+      "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "weights": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee"
+    },
+    "small": {
+      "id": "Qwen/Qwen2.5-0.5B-Instruct",
+      "source": "ModelScope config and safetensors, pinned common tokenizer files from PRE01",
+      "revision": "13448952dbdab7a1627d0680ecd207535d889a23",
+      "config": "18e18afcaccafade98daf13a54092927904649e1dd4eba8299ab717d5d94ff45",
+      "weights": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe"
+    }
+  },
+  "datasets": [
+    "gsm8k",
+    "math"
+  ],
+  "per_dataset": 256,
+  "phases": [
+    "AB",
+    "CD"
+  ],
+  "replicas": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "seed": 2026121803,
+  "batch": 64,
+  "protocol_kernel": "LLMVAR01.decode",
+  "tau": [
+    64,
+    32,
+    128
+  ],
+  "temperature": [
+    1,
+    0.55,
+    1,
+    0.55
+  ],
+  "prompt_index": [
+    0,
+    0,
+    1,
+    1
+  ],
+  "max_prompt": 512,
+  "max_new_tokens": 1024,
+  "max_requests": 16384,
+  "max_tokens": 16777216,
+  "weight_label": "V0",
+  "sensitivity": "CAL01-V1.0",
+  "bootstrap": 10000,
+  "bootstrap_seed": 2026121833,
+  "devices": 4,
+  "start_free_mib": 49152,
+  "stop_free_mib": 8192,
+  "allocator_gib": 24,
+  "per_device_seconds": 5400,
+  "workspace_gib": 6,
+  "verification_processes": 4
+}

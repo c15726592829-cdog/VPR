@@ -2,6 +2,8 @@
 
 ## 当前研究入口
 
+2026-12-19 UTC · [E003 跨生成复验](GEOMETRY_E003_REPRODUCIBILITY/PROTOCOL.md) · [首轮封存](../../validation/RQ03_S3_GEOMETRY_E003_REPRODUCIBILITY/AB_SEAL.md) · [证据与状态](../../validation/RQ03_S3_GEOMETRY_E003_REPRODUCIBILITY/README.md)。先固定同题的动作偏好和逐题预报，再用新回答检验节省与自动成功率。
+
 2026-12-18 · [LLMVAR01 双 H20 协议](GEOMETRY_E002_LLMVAR01/PROTOCOL.md) · [真实 Qwen 成本与成功率](../../validation/RQ03_S3_GEOMETRY_E002_LLMVAR01/REPORT.md) · [复核入口](../../validation/RQ03_S3_GEOMETRY_E002_LLMVAR01/README.md)。在可执行选路集合中直接约束拟合成功率。384 道留出题上成本下降，能力保持及变分增量均未建立。
 
 2026-12-18 · [COMPARISON01 预登记](GEOMETRY_E002_COMPARISON01/PROTOCOL.md) · [理论与事后诊断](GEOMETRY_E002_COMPARISON01/THEORY.md) · [结果](../../validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/REPORT.md) · [证据](../../validation/RQ03_S3_GEOMETRY_E002_COMPARISON01/README.md)。当前强度的指数附加项未达到效率要求。把理想目标投影到固定环境下的动作表后，成功质量保持未能延续。证据限于合成系统。

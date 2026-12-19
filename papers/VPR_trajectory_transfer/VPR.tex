@@ -1,0 +1,347 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{fontspec,xeCJK,amsmath,amssymb,booktabs,xcolor,geometry,fancyhdr,hyperref,tikz}
+\geometry{left=23mm,right=23mm,top=25mm,bottom=23mm,headheight=16pt,headsep=7mm,footskip=11mm}
+\setmainfont{Times New Roman}
+\setsansfont{Arial}
+\setmonofont{Consolas}
+\setCJKmainfont[BoldFont=Microsoft YaHei Bold]{SimSun}
+\setCJKsansfont[BoldFont=Microsoft YaHei Bold]{Microsoft YaHei}
+\setCJKmonofont{SimSun}
+\definecolor{ink}{HTML}{152E48}
+\definecolor{teal}{HTML}{006D6D}
+\definecolor{rust}{HTML}{AB491F}
+\definecolor{muted}{HTML}{415B70}
+\definecolor{pale}{HTML}{EFF6F6}
+\definecolor{linec}{HTML}{D5E1E7}
+\hypersetup{colorlinks=true,linkcolor=teal,urlcolor=teal,citecolor=teal,
+pdftitle={成功轨迹的压缩收益能迁移到下一次推理吗？},pdfauthor={VPR Research Project}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{teal}\bfseries VPR\quad / \quad RESEARCH DRAFT}
+\fancyhead[R]{\sffamily\small\color{muted}推理效率与可实现性\quad · \quad 研究工作稿}
+\fancyfoot[L]{\sffamily\small\color{muted}VPR \quad 2026.12.18\qquad 固定数据版本\enspace\texttt{936ceb78}}
+\fancyfoot[R]{\sffamily\small\color{teal}\bfseries\thepage}
+\renewcommand{\headrulewidth}{0.45pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\renewcommand{\arraystretch}{1.24}
+\newcommand{\hsec}[2]{\par{\sffamily\bfseries\color{ink}\fontsize{19}{25}\selectfont\textcolor{teal}{#1}\quad #2\par}\vspace{3pt}}
+\newcommand{\sub}[1]{\par\vspace{3pt}{\sffamily\bfseries\fontsize{12.5}{17}\selectfont\color{teal}#1\par}\nobreak}
+\newcommand{\tagg}[1]{{\sffamily\bfseries\color{teal}#1}}
+\newcommand{\captext}[1]{\par{\sffamily\fontsize{9.2}{13.5}\selectfont\color{muted}#1\par}}
+\newcommand{\noteBox}[1]{\par\vspace{3pt}\begingroup\setlength{\fboxsep}{9pt}\colorbox{pale}{\parbox{\dimexpr\linewidth-18pt}{\sffamily\fontsize{10.5}{16}\selectfont\color{ink}#1}}\par\endgroup}
+\newcommand{\E}{\mathbb E}
+\newcommand{\KL}{D_{\mathrm{KL}}}
+\newcommand{\Cov}{\operatorname{Cov}}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\REF}{\texttt{936ceb785fe4f50500037e64d0b748d989629181}}
+\newcommand{\srcurl}{https://github.com/c15726592829-cdog/VPR}
+\newcommand{\evid}{https://github.com/c15726592829-cdog/VPR/blob/936ceb785fe4f50500037e64d0b748d989629181/validation}
+\newcommand{\linkref}[2]{\href{#1}{#2}}
+\emergencystretch 1.5em
+\raggedbottom
+\begin{document}\color{ink}\fontsize{11.25}{18.2}\selectfont
+{\sffamily\bfseries\fontsize{23}{30}\selectfont 成功轨迹的压缩收益能迁移到下一次推理吗？\par}
+{\sffamily\fontsize{14}{21}\selectfont\color{teal}固定语言模型上从路径重加权到可执行选路的研究\par}
+{\sffamily\fontsize{10}{15}\selectfont\color{muted}Can Savings on Successful Trajectories Transfer to a Fresh Generation?\par}
+\smallskip
+\tagg{VPR 研究项目}\quad 内部讨论稿 \enspace / \enspace 探索性分析 \enspace / \enspace 尚未独立审稿
+\par\noindent\textcolor{linec}{\rule{\linewidth}{1pt}}
+\sub{摘要}
+同一模型可能用长短不同的推理解出同一道题。看到结果后，提高短成功轨迹的权重可以严格保持已观测的成功概率质量。实际部署时，决策者只能选择生成方式，具体输出仍由模型随机产生。两者之间存在怎样的差距？我们推导了一个固定生成核下的协方差判据，给出压缩成功轨迹却同时提高实际成本、降低成功率的双动作反例，并用独立重复回答检验节省能否迁移。
+
+研究复用 Qwen2.5-1.5B-Instruct 在 GSM8K 和 MATH 上的 4,096 条回答。原预登记试验在 384 道留出题上平均节省 4.56\% 的输入与输出 token，但主验证器的成功率差为 $+0.66$ 个百分点，95\% 区间为 $[-2.06,3.39]$。本稿新增的事后分析以均匀选路为基线。在同次回答上赋权和评价可节省 21.22 个 token。交换同题两次独立回答后，节省降至 2.16 个，区间含零。两者相差 19.06 个 token，95\% 区间为 $[15.85,22.49]$。结果提示，应直接检验收益跨生成的可重复性。单次成功轨迹的可压缩空间不能充当部署收益保证。
+
+\sub{1\quad 引言}
+许多高效推理方法先识别短且正确的答案，再引导模型提高这些答案的生成概率。考虑一种偶尔能直接得出正确答案、其余时候会反复尝试的解法。它的成功回答可能非常短，部署后却可能频繁失败，并在失败时耗尽长度上限。只比较正确答案的平均长度会遗漏这个风险。
+
+我们把问题限定为作答前选路。决策者可以选择提示方式与温度，但不能挑选下一次随机抽样的结果。这个限制使我们能在一个真实模型上同时观察三个不同对象。我们先计算成功条件下的理想压缩，再考察保持生成机制不变时的可执行收益，最后在独立新回答上评价。进一步的问题是，这些信号能否经由共享参数迁移到新题。本文只检验其中能由现有数据识别的部分。
+
+\sub{本文的具体贡献}
+我们用同一套符号给出可执行选路后两个观测量的精确变化式，构造总体已知时仍然失败的反例，再用两次独立抽样分离同表赋权和换次收益。这个设计允许逐题核对每一个差值，同时保留原预登记结论。
+
+\noteBox{\textbf{证据边界}\quad 主实验评价冻结模型上的选路。新增推导与诊断使用已知结果的档案。没有新训练、模型参数更新或真人标注。本文的“成功”均指指定自动验证器通过。}
+
+\clearpage
+\hsec{2}{研究对象与已有工作}
+\sub{2.1\quad 一次选路、一次生成}
+给定问题 $x$，先从选路分布 $p(a\mid x)$ 选择方式 $a$，再从冻结的条件生成核 $K_a(y\mid x)$ 抽取一条完整回答 $y$。令 $Y$ 包括终止状态，$R(x,a,y)\in\{0,1\}$ 是固定自动判定，$C(x,a,y)$ 是有效输入与输出的 token 数。联合参考分布为
+\[
+ P_x(a,y)=p(a\mid x)K_a(y\mid x).
+\]
+改变提示词会改变输入费用。所有失败、不可解析回答和长度截断均计入成本。给定方式后，控制器不能再改变本次试验的回答分布。可执行策略族是所有 $\pi(a\mid x)K_a(y\mid x)$。本文同时讨论更受限的按题库选路，令 $\pi$ 只依赖题库 $d(x)$。
+
+记 $s_a=\E_{K_a}R$，$c_a=\E_{K_a}C$。对 $X$ 取目标题目混合，定义
+\[
+ S(\pi)=\E_X\sum_a \pi(a\mid X)s_a(X),\qquad
+ L(\pi)=\E_X\sum_a \pi(a\mid X)c_a(X).
+\]
+主要研究目标是相对预设基线 $b$ 同时满足 $S(\pi)\ge S(b)$ 和 $L(\pi)<L(b)$。当只报告成功条件成本时，容易忽略如下混合关系。令 $\mu^+$、$\mu^-$ 分别为全体成功和失败回答的平均费用，有
+\[
+ L(\pi)=S(\pi)\mu^+(\pi)+[1-S(\pi)]\mu^-(\pi).
+\]
+某一类为空时，其加权项按零计。即使总体平均成功率固定，哪些题得以成功也可以改变。
+
+\sub{2.2\quad 最接近的研究}
+\textbf{轨迹优化。} 已有工作使用强化学习调节推理长度 [1]，研究受限策略类中正确性与推理时间的权衡 [2]。DRPO 在正样本组内优化 KL 正则的目标分布，给出指数形式的解 [3]。VPG-EA 讨论利用训练时可见的参考答案引导推理，再将其蒸馏给先验策略 [4]。本文沿用已有的指数重加权原理。
+
+\textbf{预算与路由。} 已有工作研究按问题难度配置推理计算 [5]、推理效率前沿 [6] 和从受约束分配结果学习新题决策 [7]。近期预印本研究了随机解码时事后最优选择的额外机会 [8]、简单随机混合的竞争力 [9]，以及重复测量对识别真实专长的重要性 [10]。
+
+\textbf{本文检验的具体差异。} 我们固定同一个模型，同时考察软重加权对成功率与全部费用的作用。成功事件在理想分布中被精确保留，因而可以单独检验这一性质在固定核投影及换次评价中何时丢失。本文不主张首次提出路由、KL 投影或交叉评价。与现有文献的完整原创性比较仍待独立审查。
+
+\sub{2.3\quad 两种 KL 对应不同问题}
+路径层面先在成功回答中改变分布，再问哪种选路最接近它。决策层面直接对动作概率加正则，并用拟合成功率作约束。二者优化的变量、先验和可行域均不同。即使都采用指数形式，也不能用其中一种方法的得失为另一种方法背书。
+
+\clearpage
+\hsec{3}{为什么成功概率质量会在选路时丢失}
+\sub{3.1\quad 从理想分布到动作边际}
+以下固定题目，省略 $x$。假定动作有限，费用有界，$s=P(R=1)>0$，并设 $P^+=P(\cdot\mid R=1)$。给定 $\beta>0$，记
+\[
+ W=\frac{e^{-\beta C}}{\E_{P^+}e^{-\beta C}},\qquad
+ \frac{dQ^*}{dP}=1+R(W-1).
+\]
+$Q^*$ 保持每条失败路径的质量，成功总质量仍为 $s$。其全路径费用变化为 $s\Cov_{P^+}(W,C)\le0$，因为 $W$ 随 $C$ 单调递减。用两个独立副本写成差值乘积的半期望即可证明该符号。若 $s=0$，约定保持原分布。
+
+令 $\pi^*(a)=Q^*(A=a)$，约束执行后的回答分布为 $\widetilde Q=\pi^*K$。由相对熵链式法则，
+\[
+ \KL(Q^*\Vert\pi K)=\KL(\pi^*\Vert\pi)+
+ \sum_a\pi^*(a)\KL\big(Q^*(Y\mid a)\Vert K_a\big).
+\]
+因此 $\pi^*$ 是按此方向最小化联合 KL 的动作边际。第二项不随 $\pi$ 改变。该最小化没有约束投影后的成功率，也不同于第 5 节的受约束 KL 选路。
+
+\sub{3.2\quad 固定生成核的双指标判据}
+\textbf{命题 1。} 对有界统计量 $F$，定义 $m_F(a)=\E_{K_a}F$ 和 $H(a)=\E_{P^+}[W\mid A=a]$。在成功条件下无质量的动作上可任意定义 $H$。那么
+\[
+ \E_{\widetilde Q}F-\E_PF
+ =s\Cov_{P^+}\!\left(H(A),m_F(A)\right). \tag{1}
+\]
+\textbf{证明。} $\pi^*(a)-p(a)=\E_P[\mathbf{1}_{A=a}R(W-1)]$。逐项乘以 $m_F(a)$ 后求和，得到 $s\E_{P^+}[(W-1)m_F(A)]$。先对动作取条件期望，利用 $\E_{P^+}H=1$ 即得式 (1)。证毕。
+
+因此，对本题同时保住成功率并降低成本，当且仅当
+\[
+ \Cov_{P^+}(H,s_A)\ge0,\qquad \Cov_{P^+}(H,c_A)<0.
+\]
+对平均指标应先乘各题的 $s$ 再按题混合。不要求每题都满足上述两式。此处的 $c_A$ 包含失败费用，与成功路径短不短是两个不同的量。
+
+\noteBox{\textbf{双动作反例}\quad 两路等概率。路线甲总成功，费用 10。路线乙以一半概率成功，成功费用 2，失败费用 30。对任何正倾斜，乙获得额外概率 $t>0$。理想分布节省 $8t$，成功率不变。执行时乙的平均费用为 16，故实际成本增加 $6t$，成功率下降 $t/2$。即使完全知道总体分布，两项目标仍可能同时失守。}
+
+小倾斜下还有一个可检验预测。令 $\mu^+_a=\E[C\mid R=1,A=a]$。在有界费用下对式 (1) 于 $\beta=0$ 求导得
+\[
+ \left.\frac{d\,\E_{\widetilde Q}F}{d\beta}\right|_{0}
+ =-s\Cov_{P^+}(\mu_A^+,m_F(A)).
+\]
+这是因为 $H'(a)|_0=\E_{P^+}C-\mu_a^+$。若各方式的成功费用均值相同，一阶选路信号为零。只要方式内部仍有成功费用波动，理想费用导数 $-s\Var_{P^+}(C)$ 仍可严格为负。
+
+\clearpage
+\hsec{4}{同一道题，换一次生成}
+\sub{4.1\quad 让策略在看不到本次答案时接受评价}
+每道题有四种方式，每种都在两张设备上各生成一次。记 $U_r=(U_{ra})_{a=1}^4$ 为第 $r$ 次的四个结果，取 $U=R$ 或 $C$。仅用该次的四条回答，构造权重向量 $w_r$。设 $m_r$ 是四条中通过 V0 的条数，$\tau=1/\beta$，则
+\[
+ w_{ra}=\frac{1-R_{ra}}4+
+ \frac{m_r}4\,\frac{R_{ra}\exp(-C_{ra}/\tau)}
+ {\sum_b R_{rb}\exp(-C_{rb}/\tau)}.
+\]
+$m_r=0$ 时取均匀向量 $p$。只有一条成功回答时权重同样保持均匀。每次都满足 $w_r^\top R_r=p^\top R_r$。这条等式直接来自定义，不能用来证明新回答具有相同的成功率。
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\sffamily\small]
+\fill[pale,rounded corners=3pt] (0,0) rectangle (15.1,2.34);
+\node[anchor=west,text=ink] at (.26,1.7) {第一次四条回答};
+\node[anchor=west,text=ink] at (.26,.63) {第二次四条回答};
+\foreach \h/\i in {1.7/1,.63/2}{
+\draw[->,muted,thick] (3.15,\h)--(4.12,\h);
+\node[draw=teal,fill=white,rounded corners=3pt,minimum width=2.1cm,minimum height=.62cm] at (5.24,\h) {权重 $w_{\i}$};
+\node[draw=muted,fill=white,rounded corners=3pt,minimum width=2.3cm,minimum height=.62cm] at (10.05,\h) {结果 $U_{\i}$};
+\draw[->,muted,dashed,thick] (6.32,\h)--(8.82,\h);}
+\draw[->,teal,very thick] (6.32,1.61)--(8.82,.72);
+\draw[->,teal,very thick] (6.32,.72)--(8.82,1.61);
+\draw[muted,dashed,thick] (11.75,1.55)--(12.55,1.55);
+\node[anchor=west,text=muted] at (12.62,1.55) {同次评价};
+\draw[teal,very thick] (11.75,.81)--(12.55,.81);
+\node[anchor=west,text=teal] at (12.62,.81) {换次评价};
+\end{tikzpicture}
+\end{center}
+\captext{图 1\quad 固定问题和方式，交换两个生成重复的评价结果。权重不读取对侧回答。换次仍使用同题的另一组标签，因此它是信息诊断，不能直接用于从未回答过的新题。}
+
+\sub{4.2\quad 从代数差值到统计解释}
+令 $D_{\rm same}=\tfrac12\sum_{r=1}^2(w_r-p)^\top U_r$，以及 $D_{\rm cross}=\tfrac12\sum_{r=1}^2(w_r-p)^\top U_{3-r}$。展开有
+\[
+ D_{\rm same}-D_{\rm cross}=\tfrac12(w_1-w_2)^\top(U_1-U_2). \tag{2}
+\]
+\textbf{命题 2。} 若两次向量给定题目后独立且同分布，则式 (2) 的条件期望是 $\sum_a\Cov(w_a,U_a\mid x)$。证明只需将两个交叉项的期望分解为边际均值的乘积。无须假设同次四条结果彼此独立。
+
+若两次独立但设备分布不同，则还包括 $\tfrac12(\E w_1-\E w_2)^\top(\E U_1-\E U_2)$，协方差部分取两次平均。这里所有期望均给定题目。记录表可精确验证式 (2)，不能据此验证设备同分布。第 6 节给出两个方向的结果，避免把差额全部解释为抽样噪声。
+
+\sub{4.3\quad 另一项限制来自题目共享}
+若所有同库问题必须共享 $\pi_d$，令 $\bar\pi_d=\E[\pi_x^*\mid d]$。按库平均第 3 节的动作项可得
+\[
+ \E[\KL(\pi_x^*\Vert\pi_d)\mid d]=
+ \E[\KL(\pi_x^*\Vert\bar\pi_d)\mid d]+\KL(\bar\pi_d\Vert\pi_d).
+\]
+代入对数比并加减 $\log\bar\pi_d$ 即可证明。第一项度量不同题目在经验权重上的差异。只有重复生成才能进一步区分真实题目差异与有限抽样波动。
+
+\clearpage
+\hsec{5}{数据、预登记比较与证据层次}
+\sub{5.1\quad 真实模型与题目}
+原实验冻结 Qwen2.5-1.5B-Instruct [13]，使用 BF16、SDPA、KV 缓存和 FP32 全词表采样。单条续写上限 1,024 token，计入实际生成的 EOS，截断不追加 EOS。四种方式由标准或精简提示与温度 1 或 0.55 正交组合而成。完整提示含在费用中。每卡一次独立随机流，静态批大小 64。两张共享 H20 的阶段计时合计约 0.467 H20 小时。
+
+GSM8K [11] 和 MATH [12] 各取 64 道拟合题及 192 道留出题。排除历史 36 题的规范化文本并跨划分去重。全部来自固定训练分片，留出只针对本实验，无法排除底模预训练见题。总计 1,024 条拟合回答和 3,072 条留出回答。所有生成结果保留，包括 129 条长度截断。
+
+主验证器 V0 查找带框答案并按题库核算，CAL01-V1.0（V1）结合明确终答位置和一致性规则判定。默认缺失、超时或无法解析计未通过。两者均为冻结的自动测量。用 V0 拟合，V1 只作敏感性分析。
+
+\sub{5.2\quad 唯一预登记主比较}
+每个题库在拟合集上估计四种方式的 V0 成功率向量 $\hat s$ 和全成本向量 $\hat c$，以均匀分布 $p$ 为先验，求解
+\[
+ \min_{\pi\in\Delta^3}\hat c^\top\pi+64\KL(\pi\Vert p)
+ \qquad\text{使得}\quad \hat s^\top\pi\ge\hat s_{\rm standard}.
+\]
+其内点解与 $p_a\exp[(\lambda\hat s_a-\hat c_a)/64]$ 成正比。64 是每 nat 的 token 等价值。两个题库各共享一个概率向量。部署只按题库选择一次。测试前已提交权重及 768 项选路承诺。实际生成四种方式供审计，主估计对锁定概率求和，另报预抽签单路结果。
+
+\sub{5.3\quad 比较对象必须一致}
+\begin{center}
+\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+证据层次 & 基线与信息 & 可以回答的问题\\
+\midrule
+预登记主比较 & 标准解题，拟合题锁定 & 新题平均达标与否\\
+预登记辅助对照 & 先验、线性规划、二次正则等 & 约束和正则分别贡献什么\\
+本稿事后诊断 & 均匀混合，同题两次生成 & 轨迹重加权能否跨回答保持\\
+事后低温对照 & 按拟合成本配平，方法事后选取 & 有无值得独立挑战的简单方案\\
+\bottomrule
+\end{tabular}
+\end{center}
+\captext{表 1\quad 成功差按百分点报告，成本差按 token 报告。两库等权，在库内以题为单位共同重抽 10,000 次，使用双侧 95\% 百分位区间。原主比较要求成功差下界非负且成本差上界严格负。其他区间仅作描述，未作事后选择或多重校正。}
+
+\sub{5.4\quad 资源口径}
+四种方式的平行记录用于回答不同策略会产生什么结果。拟合成本 497,217 个 token，连同全部对照共消耗 2,024,291 个有效输入与输出 token。模拟单路部署时总计一次请求，分析没有把事后选择最优答案当作一次请求的能力。若实际利用同题其他回答给权重，还需另计探索成本。
+
+\clearpage
+\hsec{6}{当权重必须跨生成使用}
+\sub{6.1\quad 事后配对检验}
+在留出表内，每题的每次重复均有四条回答。选用与原路径倾斜相同的尺度 $\tau=64$，将原来合在一起的八条回答拆成两组。768 个题次中，544 个至少有两项 V0 成功且改变了权重，其余按均匀权重保留。两次结果对调后取均值。以下两种估计都以同题均匀选路为基线，正的节省量表示成本降低。
+
+\begin{center}
+\begin{tikzpicture}[x=.40cm,y=1cm,font=\sffamily\small]
+\foreach \x in {0,5,10,15,20,25}{
+  \draw[linec] (\x,.38)--(\x,2.39);
+  \node[anchor=north,text=muted] at (\x,.34){\x};}
+\draw[muted] (0,.38)--(0,2.39);
+\foreach \y/\name/\left/\point/\right/\labelnum/\clr in
+{1.98/同次评价/18.631/21.219/23.876/21.22/teal,
+ 1.23/换次评价/-.167/2.163/4.538/2.16/rust,
+ .55/同次减换次/15.853/19.056/22.495/19.06/ink}{
+ \node[anchor=east,text=ink] at (-1.25,\y){\name};
+ \draw[\clr,line width=1.15pt] (\left,\y)--(\right,\y);
+ \draw[\clr,line width=1pt] (\left,\y-.078)--(\left,\y+.078) (\right,\y-.078)--(\right,\y+.078);
+ \fill[\clr] (\point,\y) circle(2.25pt);
+ \node[anchor=west,text=\clr] at (26,\y){\bfseries\labelnum};}
+\end{tikzpicture}
+\end{center}
+\captext{图 2\quad 平均节省 token 数及按题配对的 95\% 区间。最下行直接重抽两种评价的配对差。换次结果的区间跨零。额外探索费用未计入图中节省量。}
+
+同次节省为 21.22，换次为 2.16，差额为 19.06 个 token。V0 成功差从定义保证的零变为 $-0.23$ 个百分点，区间 $[-0.98,0.49]$。对同一权重以 V1 评价，换次成功差为 $-0.50$ 个百分点，区间 $[-1.26,0.27]$。从设备 4 的回答构造权重并在设备 3 上评价节省 1.78，交换后节省 2.54。两方向均没有排除成本上升。
+
+\begin{center}
+\small
+\begin{tabular}{@{}rrrrl@{}}
+\toprule
+尺度 $\tau$ & 同次节省 & 换次节省 & 配对差额 & 换次节省的 95\% 区间\\
+\midrule
+32 &27.47&3.07&24.40&$[-0.07,6.24]$\\
+64 &21.22&2.16&19.06&$[-0.17,4.54]$\\
+128&13.72&1.18&12.54&$[-0.33,2.66]$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\captext{表 2\quad 32 和 128 为事后敏感性，不用于改变原策略。每行使用相同的 384 题。问题和重复划分保持不变。不能把三行当作独立新实验。}
+
+\sub{6.2\quad 同表上的两种信息限制}
+再把每题八条合并，视作每种方式下两个等概率的经验结果。按 V0 成功路径倾斜，理想费用相对均匀选路下降 29.29 个 token，V0 保持不变。将质量投影到每题的四种方式并恢复方式内等权后，只节省 14.44，V0 下降 0.40 个百分点。其中 111 题下降，99 题上升。若在题库内进一步平均动作权重并仍在本表评价，节省为 2.57，V0 下降 0.91 个百分点。三者都是使用留出标签的描述性量，不能部署。它们与图 2 所用的四条赋权设计有不同的分母。经验联合 KL 的方式内项为 0.0947 nat，按库共享时的题间项为 0.0925 nat。两项相加为 0.1872 nat，不可据此等比例分摊 token 收益。
+
+\clearpage
+\hsec{7}{新题上的部署结果与机制对照}
+\sub{7.1\quad 锁定策略与标准解题}
+原预登记主检验中，KL 选路相对标准解题平均节省 23.61 个 token，节省率 4.56\%，95\% 区间 $[3.13\%,5.93\%]$。V0 成功率差为 $+0.66$ 个百分点，区间 $[-2.06,3.39]$。主判定为\textbf{证据不足}。V1 差为 $-0.67$ 个百分点，区间 $[-3.48,2.07]$。按测试前抽签取出每题次的一条路径，V0 差为 $+1.30$ 个百分点，区间仍含零。这个对照没有增加独立样本。
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrl@{}}
+\toprule
+决策方式 & V0（\%） & V1（\%） & 总 token & 用途\\
+\midrule
+标准解题，温度 1 &56.90&47.14&518.02&主基线\\
+\textbf{受约束 KL 选路}&\textbf{57.56}&\textbf{46.47}&\textbf{494.41}&主策略\\
+均匀混合 &57.32&46.48&497.09&先验\\
+KL 去掉成功约束 &55.21&44.51&491.34&约束消融\\
+保留约束，去掉正则项 &53.97&41.21&475.28&线性规划\\
+等曲率二次正则 &57.61&46.51&494.35&函数形式\\
+成功条件倾斜后按库投影 &56.26&45.50&494.18&路径目标\\
+仅降温 &67.84&56.64&514.71&固定解码\\
+仅精简 &45.05&35.94&470.48&固定提示\\
+精简并降温 &59.51&46.22&485.17&拟合选定单路\\
+\bottomrule
+\end{tabular}
+\end{center}
+\captext{表 3\quad 原留出结果。四种方式的组合概率全在留出生成前锁定。第 6 节的事后投影在留出题本身赋权，本表的投影只用拟合题。主策略的输出成本从 404.04 降至 376.48，但有效输入多用 3.95 个 token。}
+
+\sub{7.2\quad 约束、正则和路径目标的贡献不同}
+相对无成功约束的策略，加入约束后 V0 提高 2.35 个百分点，成本增加 3.07 个 token。把等曲率二次项换成 KL，V0 低 0.047 个百分点，成本多 0.063 个 token。对照未支持指数形式的独立优势。原主策略相对均匀混合仅再节省 2.68 个 token。不能将它相对标准的全部节省归因于 KL。
+
+从拟合题构造第 3 节的理想目标，取动作边际后在库内平均，得到表中的路径投影组。以该倾斜使用的\textbf{均匀先验}重新作配对比较，留出节省 2.91 个 token，V0 低 1.06 个百分点，区间 $[-1.30,-0.82]$。这是事后改变对比基线的估计，条件于单次拟合。它提示同表精确保持的成功概率质量，未必在仅依赖题库的实际选路中保留。
+
+\sub{7.3\quad 收益由谁承担}
+受约束 KL 组相对标准组的 V0 成功率在 GSM8K 降低约 0.06 个百分点，在 MATH 提高 1.38 个百分点。成功条件下的成本差为 $-6.34$。在双方都有成功的 275 题上，按标准组成功概率归一加权，同题条件差为 $-16.84$，支持和构成变化余项为 $+10.49$。两次重复的经验分解不足以识别逐题真实效果，数值取整后可相差 0.01。
+
+\clearpage
+\hsec{8}{从经验压缩到可迁移策略}
+\sub{8.1\quad 一个更严格的简单对照}
+看到原比较结果后，我们构造了只在两种低温方式间抽签的策略。设 $\hat c_{\rm KL}$ 是受约束 KL 选路的拟合费用，$\hat c_1$ 和 $\hat c_3$ 分别是仅降温、精简并降温的拟合费用。在每个库内，用 $w=(\hat c_{\rm KL}-\hat c_3)/(\hat c_1-\hat c_3)$ 作为仅降温概率。两库分别为 35.23\% 与 16.23\%。权重只用拟合数据求解，方案选择受留出结果启发。
+
+留出平均费用为 493.91 个 token，比 KL 少 0.50，差值区间为 $[-5.62,4.71]$。V0 高 5.00 个百分点，V1 高 3.43 个百分点。这个结果构成新题复验的理由。由于对照为事后选择，且没有预设成本等价带，不能宣称等成本优势已确证。
+
+两种策略在拟合数据上费用相同，简单方案在两库的成功率都更高。为何优化器仍选择原方案？成功率约束达到下限后不再额外奖励成功。以均匀先验计，在 GSM8K 上两者的 $64\KL$ 惩罚分别为 1.88 和 47.20 个 token 等价值，在 MATH 上为 1.46 和 60.34。保持先验的偏好足以改变排序。该惩罚不是实际生成费用。
+
+\sub{8.2\quad 局限与外推}
+\textbf{测量。} 原留出回答中，336 条仅 V0 通过，3 条仅 V1 通过。V1 未找到终答的比例在标准和受约束 KL 组分别为 21.61\% 和 27.74\%。这可能反映输出格式影响。两种判据都未给出真实数学正确性的基准。模型训练分片暴露、单个模型及题库标签可用性也限制外推。
+
+\textbf{统计。} 每种方式只有两个重复，且与设备绑定。估计区间条件于留出题的经验分层、固定拟合与当前测量。共同随机流、同批效应和跨次训练不确定性没有被完整建模。重加权可能过度依赖偶然短答案。GSM8K 与 MATH 的换次节省点估计分别为 2.20 和 2.12，不能由此推断跨领域稳定。
+
+\textbf{实现。} 选路只影响作答前动作。式 (1) 依赖生成核固定，不能直接用于梯度更新后的模型。原实验 137 道题经验成功率下降，平均成功率最多只能衡量总体约束。所有 token 一律等价计价，不代表真实延迟或能耗。
+
+\sub{9\quad 结论与可证伪预测}
+本研究展示了满足理想成功约束的路径压缩如何在动作投影后失去保证。实际留出数据上，同次重加权的节省在换次后明显减小。受约束 KL 选路提供了节费证据，未证明成功率不降。下一次确认应在全新题目上首先检验独立估计的协方差符号能否预测另一次生成的成功与成本变化，并与固定低温策略竞争。若这些预测不能跨生成复现，就缺少将其作为共享模型训练信号的实证依据。
+
+\clearpage
+\hsec{A}{复算说明与参考文献}
+\sub{A.1\quad 可追溯证据}
+\textbf{运行标识}\quad \texttt{llmvar01-001}\qquad
+\href{https://github.com/c15726592829-cdog/VPR/pull/42}{PR \#42}\quad
+\href{https://github.com/c15726592829-cdog/VPR/blob/fcb1f8716accfb4dd91e25aa8e925568841f9c81/research/S3_parameter_realizability/GEOMETRY_E002_LLMVAR01/PROTOCOL.md}{事前协议}\quad
+\href{https://github.com/c15726592829-cdog/VPR/tree/a4ca4939f5a4650f9d5aaf87f680b178579a071b/validation/RQ03_S3_GEOMETRY_E002_LLMVAR01/export}{决策承诺}\quad
+\href{https://github.com/c15726592829-cdog/VPR/tree/936ceb785fe4f50500037e64d0b748d989629181/validation/RQ03_S3_GEOMETRY_E002_LLMVAR01}{数据及日志}
+
+\textbf{固定归档}\quad {\small\REF}
+
+原试验检查了 4,096 条记录的身份、终止、解码及 token 哈希，抽取 512 条重跑原验证器。原始模型与文本留在受限服务器。本文的数值分析仅依赖公开脱敏档案。新增程序按题库、题号、生成重复和方式重建数据表，核对文件指纹、全部原策略的留出均值和两库投影权重。式 (1) 的经验计算最大绝对差为 $1.43\times10^{-13}$ 以内。
+
+以 NumPy 2.2.6 的 PCG64、种子 \texttt{295331153913261361} 生成两库配对索引。另一实现逐题计算并以直接索引重抽核查三档强度下共 27 组区间，端点最大绝对差小于 $2.2\times10^{-14}$。这属于数值复核，独立科研评审尚未完成。配套文件列出完整复算命令。
+
+\sub{A.2\quad 参考文献}
+\captext{点击条目可访问原文。预印本编号只标识所核对的公开文本。以下是与研究问题最相关的先行工作，不能据此断言不存在其他相近结果。}
+\begingroup\fontsize{9.8}{12.6}\selectfont\setlength{\parskip}{4pt}
+\newcommand{\bibline}[3]{\par\hangindent=22pt\hangafter=1\makebox[22pt][l]{\textcolor{muted}{[#1]}}\href{#2}{#3}\par}
+\bibline{1}{https://arxiv.org/abs/2502.04463}{Arora, D. and Zanette, A. Training Language Models to Reason Efficiently. arXiv 2502.04463, 2025.}
+\bibline{2}{https://arxiv.org/abs/2510.23486}{Ayoub, A. et al. Learning to Reason Efficiently with Discounted Reinforcement Learning. arXiv 2510.23486, 2025.}
+\bibline{3}{https://arxiv.org/abs/2510.04474}{Li, G. et al. DRPO: Efficient Reasoning via Decoupled Reward Policy Optimization. arXiv 2510.04474, 2025.}
+\bibline{4}{https://arxiv.org/abs/2605.11019}{Chen, Z. et al. Efficient LLM Reasoning via Variational Posterior Guidance with Efficiency Awareness. arXiv 2605.11019, 2026.}
+\bibline{5}{https://arxiv.org/abs/2408.03314}{Snell, C. et al. Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters. arXiv 2408.03314, 2024.}
+\bibline{6}{https://proceedings.neurips.cc/paper_files/paper/2025/hash/1022661f3f43406065641f16ce25eafa-Abstract-Conference.html}{Gao, J. et al. How Far Are We from Optimal Reasoning Efficiency? NeurIPS 38, 2025. DOI 10.52202/085713-0365.}
+\bibline{7}{https://arxiv.org/abs/2604.14853}{Zhai, Z. et al. Adaptive Test-Time Compute Allocation for Reasoning LLMs via Constrained Policy Optimization. arXiv 2604.14853, 2026.}
+\bibline{8}{https://arxiv.org/abs/2607.03436v4}{Chen, T.-R. What Does a Routing Oracle Measure Under Stochastic Decoding? Coupling, Scorer Choice, and Single-Commit Ceilings. arXiv 2607.03436v4, 2026.}
+\bibline{9}{https://arxiv.org/abs/2610.02762}{Wang, S. et al. Dynamic LLM Routers are Often Misguided. arXiv 2610.02762, 2026.}
+\bibline{10}{https://arxiv.org/abs/2612.26120}{Fievet, L. Why LLM Routing Is Hard. arXiv 2612.26120, 2026.}
+\bibline{11}{https://arxiv.org/abs/2110.14168}{Cobbe, K. et al. Training Verifiers to Solve Math Word Problems. arXiv 2110.14168, 2021.}
+\bibline{12}{https://arxiv.org/abs/2103.03874}{Hendrycks, D. et al. Measuring Mathematical Problem Solving With the MATH Dataset. arXiv 2103.03874, 2021.}
+\bibline{13}{https://arxiv.org/abs/2412.15115}{Qwen et al. Qwen2.5 Technical Report. arXiv 2412.15115, 2024.}
+\endgroup
+\end{document}

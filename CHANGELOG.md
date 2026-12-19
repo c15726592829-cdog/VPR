@@ -1,5 +1,10 @@
 # VPR 变更记录
 
+## 2026-12-19 UTC · VPR-S3-E003-REPRODUCIBILITY
+
+- 在 [#43](https://github.com/c15726592829-cdog/VPR/pull/43) 先归档工作稿、研究思路和发现数据复算，再登记两模型、双面板的[独立生成复验](research/S3_parameter_realizability/GEOMETRY_E003_REPRODUCIBILITY/PROTOCOL.md)。
+- 保存 [AB 的承诺和逐题预测](validation/RQ03_S3_GEOMETRY_E003_REPRODUCIBILITY/AB_SEAL.md)、验证工具、源码换行差异的处理依据及完整 Linux 回归。
+
 ## 2026-12-18 · VPR-S3-E002-LLMVAR01
 
 - 从 #41 接续到 [#42](https://github.com/c15726592829-cdog/VPR/pull/42)，先提交双卡协议并在留出前锁定选路。补充真实模型执行、独立复算、制品清单和 [科研结论](validation/RQ03_S3_GEOMETRY_E002_LLMVAR01/REPORT.md)。

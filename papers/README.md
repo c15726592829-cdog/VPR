@@ -9,4 +9,6 @@ VPR 的论文数量由研究中形成的独立科学贡献决定。可能的方�
 3. 实验验证。使用已冻结协议下的可复现证据，覆盖关键对照、统计不确定性和失败案例。
 4. 独立科学贡献。说明研究问题、可检验发现以及独立成立的证据，并由研究负责人确认正式计划。
 
-目前待开展阶段研究和审查。
+## 工作稿与审查
+
+[成功轨迹的压缩收益能迁移到下一次推理吗？](VPR_trajectory_transfer/README.md) · [PDF](VPR_trajectory_transfer/VPR.pdf) · [S3 初审](../research/S3_parameter_realizability/PUBLICATION_REVIEW.md)。目前为内部研究版本，待独立复验与投稿决策。

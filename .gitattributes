@@ -135,3 +135,13 @@
 /research/S3_parameter_realizability/GEOMETRY_E002_LLMVAR01/** text eol=lf
 /validation/RQ03_S3_GEOMETRY_E002_LLMVAR01/** text eol=lf
 /tests/test_e002_llmvar.py text eol=lf
+
+/papers/VPR_trajectory_transfer/** text eol=lf
+/papers/VPR_trajectory_transfer/*.pdf -text -diff
+
+/research/S3_parameter_realizability/GEOMETRY_E003_REPRODUCIBILITY/** text eol=lf
+/validation/RQ03_S3_GEOMETRY_E003_REPRODUCIBILITY/** text eol=lf
+/tests/test_e003_reproducibility.py text eol=lf
+
+/papers/VPR_E003_replication/** text eol=lf
+/papers/VPR_E003_replication/*.pdf -text -diff
