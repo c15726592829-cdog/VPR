@@ -142,3 +142,6 @@
 /research/S3_parameter_realizability/GEOMETRY_E003_REPRODUCIBILITY/** text eol=lf
 /validation/RQ03_S3_GEOMETRY_E003_REPRODUCIBILITY/** text eol=lf
 /tests/test_e003_reproducibility.py text eol=lf
+
+/papers/VPR_E003_replication/** text eol=lf
+/papers/VPR_E003_replication/*.pdf -text -diff
