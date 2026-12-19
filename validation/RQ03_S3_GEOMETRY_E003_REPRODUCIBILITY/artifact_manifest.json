@@ -1,0 +1,430 @@
+{
+  "commits": {
+    "ab_logs": "ded08c2ad5a826ae976b0484b029c3bbfea7b65f",
+    "ab_seal": "0e752751ce500fb5b2b865d33227c81fc940083e",
+    "analysis": "8185e9aa58aaebf81c885c16891966a89e229ae7",
+    "discovery": "936ceb785fe4f50500037e64d0b748d989629181",
+    "execution": "d149a5fc48f75475001652561767cc0916a77be2",
+    "manuscript": "c532c415a03cf5eeebb82246b91220be52febd64",
+    "protocol": "7e83ab12c952b36d5ee77d8e51124b0c48fe407c"
+  },
+  "files": {
+    ".gitattributes": {
+      "bytes": 6718,
+      "git_blob": "1ae228598d3e3ec90c4654426fac37c781fd9f1a",
+      "sha256": "bfd4c00ea531c749fd65aa110129406568272f7023ae24e120886f2035a69cd3"
+    },
+    "CHANGELOG.md": {
+      "bytes": 11817,
+      "git_blob": "b41816a154f63f03bd79eb16b04f50a2acb2daa1",
+      "sha256": "10da3a2f2849497c1806c3576ccd0ffca7682666ee1283833fa25a90808c57ef"
+    },
+    "PROJECT_STATUS.md": {
+      "bytes": 21888,
+      "git_blob": "6287f8b425897bf25e42e5cfa1d9a8fede19ae2c",
+      "sha256": "e9df8a51077dd0710509ebdc102fd044033e4f25474e7e3e90a0da8052be242e"
+    },
+    "experiments/CAL01/verifier.py": {
+      "bytes": 4059,
+      "git_blob": "9be22019e117fe862b00ddfc8ab7d913d4d865aa",
+      "sha256": "bd23d369739edfc747936cc6e26f3d1cff2d1aa9fc265d35d634f988401c4c21"
+    },
+    "experiments/E001/formal.yaml": {
+      "bytes": 2796,
+      "git_blob": "28745378ba54bf6e829a5b90feaa62a7ddd6673e",
+      "sha256": "5cf457d4b19e07c31826a0f02d009ef0793182f0eae6899f102c86bfb838ea3c"
+    },
+    "experiments/E001/prepare_data.py": {
+      "bytes": 3906,
+      "git_blob": "84e5ab69a659a753cb19ce60f1bd9f57dc0fd81c",
+      "sha256": "4f185bdda51d07002edab0264e945e2fe8c1adfe841117bf833dc8be104579a5"
+    },
+    "papers/README.md": {
+      "bytes": 1258,
+      "git_blob": "f0f0184aef29dcbc0768edf4de4c62d2c6205317",
+      "sha256": "5a2bcceaffe8cadd9d56b213cf5e247c9466a838c3746900d03c73364f84dec3"
+    },
+    "papers/VPR_trajectory_transfer/README.md": {
+      "bytes": 2112,
+      "git_blob": "a3eb2e0dd18af7d81c74e16f020621091321f604",
+      "sha256": "4c18382eaf8b8b1e45e62a734f715cd44a12bc1a920f63583ddd599e5a208315"
+    },
+    "papers/VPR_trajectory_transfer/REVIEW.md": {
+      "bytes": 6163,
+      "git_blob": "d3acaa3d67e77f55d51ff23d2806a6dc9120ef70",
+      "sha256": "b8f2878d6156e913ad8f1db586c842a70d42b78bdd4fc629b27f7d274214a94d"
+    },
+    "papers/VPR_trajectory_transfer/SHA256SUMS": {
+      "bytes": 790,
+      "git_blob": "a23c5c2561de7a2a8803e12d3d40e14ecb41178a",
+      "sha256": "5e692989e0c81b9fcdaa4b65361ddf9cf55db5a1595be9bff3ffd71028d65627"
+    },
+    "papers/VPR_trajectory_transfer/VPR.pdf": {
+      "bytes": 461466,
+      "git_blob": "06601843ec823ba7bb6703fed51f8f52a3c69d64",
+      "sha256": "463a6e607369bea1a5e11b760019d540208b650129fb67ea76f6b9dc30fd5cb8"
+    },
+    "papers/VPR_trajectory_transfer/VPR.tex": {
+      "bytes": 30270,
+      "git_blob": "391673ef6bda4a6a5fd01343a5aaca02b1db9e00",
+      "sha256": "f0b8abaf0c77755ce5b9237b4e38bf11fc04343cf89a7288df9fc55813ddd67f"
+    },
+    "papers/VPR_trajectory_transfer/check.py": {
+      "bytes": 2719,
+      "git_blob": "0d2af42a4f99d2bb2eb6547ea236f4a996ee043c",
+      "sha256": "cc96186dc1db7d01ce67d1b30f6af234a27425c74784e646124f6a8208152714"
+    },
+    "papers/VPR_trajectory_transfer/diagnostic.json": {
+      "bytes": 16288,
+      "git_blob": "8be1e302c31210e741d005b915705fc03a3d7c6f",
+      "sha256": "27fc5e88c902f999e68de414c1f368adf9eaf575dbe2f828777101828649be11"
+    },
+    "papers/VPR_trajectory_transfer/diagnostic.py": {
+      "bytes": 6294,
+      "git_blob": "7fe91c3316ff4eb863e4fad33eb27cec15576168",
+      "sha256": "580eb6cf8e6ec37da2fe5b96b6714e4c06c6f8630167ce888dd116825bca3f29"
+    },
+    "papers/VPR_trajectory_transfer/fit_cost_check.json": {
+      "bytes": 1413,
+      "git_blob": "139eeb31a1ccbdd89c4dc656e84cf157f26d0f21",
+      "sha256": "d14073e94cdfff7cece562231e054f7bc95ba715053fd5c644f7d9e240988974"
+    },
+    "papers/VPR_trajectory_transfer/fit_cost_check.py": {
+      "bytes": 2940,
+      "git_blob": "f3c21c759c597735674fc7568d264e877419f670",
+      "sha256": "4358579b6be772b8e7fd69c34ac196c6ea4ffea31569a25fbd14a79ac220c91b"
+    },
+    "papers/VPR_trajectory_transfer/verification.log": {
+      "bytes": 197,
+      "git_blob": "7791820669e5ab74bd4ecd1469b54c8d2c2425e1",
+      "sha256": "e6a9d09f0e0e0f36fc14d69e8a56313b18e1492178871817bcb1ebc8452314f4"
+    },
+    "research/README.md": {
+      "bytes": 2577,
+      "git_blob": "c184ffcfb007a4714400ae9775861e1314d6d1d6",
+      "sha256": "851c1eac7a3880a815f54e97cba178c3cd7784513512661cb270fcd94afe9781"
+    },
+    "research/S3_parameter_realizability/GEOMETRY_E002_LLMVAR01/PROTOCOL.md": {
+      "bytes": 6355,
+      "git_blob": "f0bf7ccba83e16a744258d0cfd14c259a0ea265e",
+      "sha256": "fc7ee5618b84fc08e7ec651b1510a3ce9d58ac57518a29e980555a64ee5bc00a"
+    },
+    "research/S3_parameter_realizability/GEOMETRY_E002_LLMVAR01/accounting.py": {
+      "bytes": 3662,
+      "git_blob": "b35d4f45162eba04caea11b33be9840117f0d441",
+      "sha256": "ce303e515a1c6b5f2e2407ae05e846a3ce7a8f7b1fc95fcc8208b97c16727e61"
+    },
+    "research/S3_parameter_realizability/GEOMETRY_E002_LLMVAR01/analysis.py": {
+      "bytes": 5513,
+      "git_blob": "4ad4d45c330bcd1018d7ee754136b35cd6b736b1",
+      "sha256": "4b702a5c54d6ea068a1ade688e26a2f7bde6a46ebd30602d0cfece1a64f8b248"
+    },
+    "research/S3_parameter_realizability/GEOMETRY_E002_LLMVAR01/audit_server.py": {
+      "bytes": 3133,
+      "git_blob": "3afc149fede0f9c8d6004b860312de23cd5b1e67",
+      "sha256": "c5c2d9efb57da48dab1ca27faa3833ca9a314dea10f2ab0bce22c8255a651fd6"
+    },
+    "research/S3_parameter_realizability/GEOMETRY_E002_LLMVAR01/common.py": {
+      "bytes": 3582,
+      "git_blob": "1a4fac21acf6a6b95f9c4a5f7b7f830591a7964d",
+      "sha256": "ec199133d2eeca50a73c3136bbda53cfe5f946ed5e623ac70a5f3c0e4a9c1763"
+    },
+    "research/S3_parameter_realizability/GEOMETRY_E002_LLMVAR01/design.json": {
+      "bytes": 1160,
+      "git_blob": "ca40f93ee0cc87b39ada8377163867d45d060a95",
+      "sha256": "93965bdab91fc141f0b1e954717dd4bfdaa1aab509197444e86fb0f0768d3b02"
+    },
+    "research/S3_parameter_realizability/GEOMETRY_E002_LLMVAR01/figure.py": {
+      "bytes": 3360,
+      "git_blob": "07d7dc26f38eef32c6b83eb6900accc4f41ddd27",
+      "sha256": "cd3bbba48a02875b6843ebec7996c42d979f11d892de208fb5933a031a48fea4"
+    },
+    "research/S3_parameter_realizability/GEOMETRY_E002_LLMVAR01/label.py": {
+      "bytes": 2946,
+      "git_blob": "965108b091b99532dcbfff5ad433b0223b9318c1",
+      "sha256": "121ddbb9eb17334577ed0653197f88e527035ab838aee59eb342f8c4c5aa03be"
+    },
+    "research/S3_parameter_realizability/GEOMETRY_E002_LLMVAR01/launch.py": {
+      "bytes": 5123,
+      "git_blob": "41ab83fa891f374f142b95df3590f492006cfe71",
+      "sha256": "d58a71462751ed61bb9985b0adcc67df2ab66c7d537329fecc998e5193b9e6e5"
+    },
+    "research/S3_parameter_realizability/GEOMETRY_E002_LLMVAR01/manifest.py": {
+      "bytes": 2310,
+      "git_blob": "b5e6ba06361666437f0bbc4523709baa06bca17f",
+      "sha256": "f9d2e73c7b62478ab551453dcc52afb77994a342642d765ee4650d48165a08bf"
+    },
+    "research/S3_parameter_realizability/GEOMETRY_E002_LLMVAR01/policy.py": {
+      "bytes": 4562,
+      "git_blob": "bd7552fd4809097f44f447663f135101392ef8c0",
+      "sha256": "5aaade0a951c119098a54d6155bddc378413fea8d6738d70a4386d3b4c9db5a9"
+    },
+    "research/S3_parameter_realizability/GEOMETRY_E002_LLMVAR01/prepare.py": {
+      "bytes": 4350,
+      "git_blob": "cfe375e92412a2168cdd83fc223c2c19ff14b178",
+      "sha256": "19f97cbca064c6a17aab04acd6281eb053c62976554e943891e454b892cae2f1"
+    },
+    "research/S3_parameter_realizability/GEOMETRY_E002_LLMVAR01/verify.py": {
+      "bytes": 8775,
+      "git_blob": "e84cf818dcad6e97eee25b5bb9904bcde7da1cc1",
+      "sha256": "61c8c87d109fa5e144dc81571416f0b37a155b6294d01faf8d48383841cb95f8"
+    },
+    "research/S3_parameter_realizability/GEOMETRY_E002_LLMVAR01/worker.py": {
+      "bytes": 4851,
+      "git_blob": "5583e0ea56d1366f0f482c26234ed964322f5b54",
+      "sha256": "a8445b4babe4e21bc98cd9e990783917ec068d8a06c5070fcb70140cf46e8a39"
+    },
+    "research/S3_parameter_realizability/GEOMETRY_E003_REPRODUCIBILITY/PROTOCOL.md": {
+      "bytes": 7870,
+      "git_blob": "59f52afaf9482d7772fcc666181e5be18796bf57",
+      "sha256": "60a4e3c7df02d781d27282b5cbda486dc21938cad1b7d63da346c1c34be8d4a2"
+    },
+    "research/S3_parameter_realizability/GEOMETRY_E003_REPRODUCIBILITY/audit_restricted.py": {
+      "bytes": 4709,
+      "git_blob": "b202ee8c2f5a5945ea7db5a7feb3479859937a16",
+      "sha256": "89f9d5c024524f9b3d857b11fd385a84c6303019f15ecab1642c35ffea2aba99"
+    },
+    "research/S3_parameter_realizability/GEOMETRY_E003_REPRODUCIBILITY/build_roster.py": {
+      "bytes": 3808,
+      "git_blob": "9e432f3eb463d89111a19c72a3ca9ea11ebdcc2b",
+      "sha256": "f645f880b52b6d776c9beeafc0affc567a83e409dcdd4471ecb3946edf069f6f"
+    },
+    "research/S3_parameter_realizability/GEOMETRY_E003_REPRODUCIBILITY/design.json": {
+      "bytes": 1645,
+      "git_blob": "71b56e6111826564691c20f335047dacd3023466",
+      "sha256": "2f6e3800c098e87fffce43e22753464a09d446d8d63d3b847b4f1ec190a495b8"
+    },
+    "research/S3_parameter_realizability/GEOMETRY_E003_REPRODUCIBILITY/e003.py": {
+      "bytes": 5092,
+      "git_blob": "5688a2a8975a1f9f79798e41b7ce9002ff22cacc",
+      "sha256": "c795ec5f2fac08a970be18b4d5eb17fe6200e0bf953a662fcf25f2e15c60a8b9"
+    },
+    "research/S3_parameter_realizability/GEOMETRY_E003_REPRODUCIBILITY/execution_eol.json": {
+      "bytes": 1898,
+      "git_blob": "009eabe45748682332f820e8726971e886c34a06",
+      "sha256": "db03b4ba355ea92c6e692a88e70f365cffe8e314f5c84a5642e55e3a273743d8"
+    },
+    "research/S3_parameter_realizability/GEOMETRY_E003_REPRODUCIBILITY/figure_e003.py": {
+      "bytes": 4632,
+      "git_blob": "6b553034189ddb8568421a27c22bdcdc50873e3f",
+      "sha256": "5bc77a11fa03118ad8d93adc1f36bb97c7f1b820f221e7cfe461a7014911fab4"
+    },
+    "research/S3_parameter_realizability/GEOMETRY_E003_REPRODUCIBILITY/generate.py": {
+      "bytes": 3575,
+      "git_blob": "facbdf2810787a5aa0c4000690e862d001a17397",
+      "sha256": "77e90ab14737ed6d8828708a5f081f2a3a5ec7ae5253fdacfdd8f20187ad7fdd"
+    },
+    "research/S3_parameter_realizability/GEOMETRY_E003_REPRODUCIBILITY/grade_panel.py": {
+      "bytes": 2958,
+      "git_blob": "8ef7c00895f411ac3a44b4838c294dcbf0eb4c8e",
+      "sha256": "6cd5377079dd4ef2dc6b2f4d092f4253e65e303d0054e348cd80448dedb9758b"
+    },
+    "research/S3_parameter_realizability/GEOMETRY_E003_REPRODUCIBILITY/guard.py": {
+      "bytes": 4579,
+      "git_blob": "fb1661083aacae2a86d1a55d82a871dddf6d20c0",
+      "sha256": "2c600e8ddc96c66df10b93ad4b5f295ff8cd9f318fcd2a6073709a388cf54929"
+    },
+    "research/S3_parameter_realizability/GEOMETRY_E003_REPRODUCIBILITY/manifest.py": {
+      "bytes": 3446,
+      "git_blob": "3b1e8730a005d94162a82009fa14bd45dc738c5a",
+      "sha256": "7818d7e1ffa5228dd8912eef1b24a73751d9a3d1be9daabb53c1abda64b6f4d7"
+    },
+    "research/S3_parameter_realizability/GEOMETRY_E003_REPRODUCIBILITY/resources.py": {
+      "bytes": 4131,
+      "git_blob": "3fd3ad9a5eb4bd54723f8a5ee405357d07bb6858",
+      "sha256": "4a3af07322f11f183b123d9795e56ea5db3251efeed16b1ee1663a5c84351f7e"
+    },
+    "research/S3_parameter_realizability/GEOMETRY_E003_REPRODUCIBILITY/statistics_e003.py": {
+      "bytes": 8515,
+      "git_blob": "65f8e577e7a1ec28461c6c837ddba377075e79aa",
+      "sha256": "59a43c001d59cc91c1f91b50b5c99d288c5d74d5d9a52c13603a6ce27ca67a2f"
+    },
+    "research/S3_parameter_realizability/GEOMETRY_E003_REPRODUCIBILITY/verify_e003.py": {
+      "bytes": 12063,
+      "git_blob": "0c25ea28167a82c877df05aa047eb1e7fb0d7779",
+      "sha256": "191f0281bac5e4351ff0e744f3514eaad72eb79432dbfbb2df26c5ef018a26b0"
+    },
+    "research/S3_parameter_realizability/PUBLICATION_REVIEW.md": {
+      "bytes": 1801,
+      "git_blob": "2663016723332360bffcc8905810ad5f7b08582e",
+      "sha256": "667f095fc09aea0be0d128819abd11b1e685a5e6ee4afcf3e91e076850932669"
+    },
+    "research/S3_parameter_realizability/README.md": {
+      "bytes": 11417,
+      "git_blob": "44c089274671382040687a60de5ec78c3754a348",
+      "sha256": "2871e33bf28f566f21692caed7ab522b143fb2fa0802d65ee84c2df554b1d6fc"
+    },
+    "roadmap/README.md": {
+      "bytes": 2930,
+      "git_blob": "59e3ba5fda880ac93dc61684d9aab577ce13bcfe",
+      "sha256": "72f9445fe8a86cf2805ab7de9ea7616afa04a11b813a1fc4b2f78b8b7caf1a97"
+    },
+    "src/vpr/__init__.py": {
+      "bytes": 1,
+      "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    "src/vpr/assistant_context.py": {
+      "bytes": 1983,
+      "git_blob": "1956c95c7d42cdd22a67ee7e15945e03e65c1f82",
+      "sha256": "ab7ed64a456df4216126c7dda5e8bb16b277cbae5049f51511bebaa376c3ed47"
+    },
+    "src/vpr/frontier.py": {
+      "bytes": 4331,
+      "git_blob": "61d7a893612e4bfdc288215e5b6ae5a8d3ab342f",
+      "sha256": "2fcb9230e56927e23a44a198c5c84b9876ac3b31647f671149b5a1c574cf27e7"
+    },
+    "src/vpr/io.py": {
+      "bytes": 1697,
+      "git_blob": "a7032ac722cf4853e3853c5e02a92d70d1e9f511",
+      "sha256": "e6e02016625af34a26529d3045ca8ec15fc10af2633c4cb54610ea10834ceefd"
+    },
+    "src/vpr/sampling.py": {
+      "bytes": 3504,
+      "git_blob": "ebb4b903d59e7d72b87a835fed8451a5bcf48263",
+      "sha256": "2c278b36c81ba4aa7a780f1f52c6222b7be67949ac0aeb635a1aff9a903d7842"
+    },
+    "src/vpr/statistics.py": {
+      "bytes": 6098,
+      "git_blob": "e09167dd845f711f5ae729bf59a4df8f171a6fdb",
+      "sha256": "b8fa25688124b3824329c72236c11f12e59511d3a321687fdcb5400730cb4f62"
+    },
+    "src/vpr/verification.py": {
+      "bytes": 3410,
+      "git_blob": "8363a99b5f1a1703b58e30f2f486345d78556e52",
+      "sha256": "8c635164ebbaa3b13fb74710cad016ca910aa8bde5ecc24fc478bd1042a7ee42"
+    },
+    "tests/test_e003_reproducibility.py": {
+      "bytes": 6034,
+      "git_blob": "5c229229c9b8c37ae6a133d7826a266f3971eb7f",
+      "sha256": "5caec3ffc0ee605acbf303a2b1b5f9a3f846a25ed3657d6cc0b9aaf90db3c471"
+    },
+    "validation/RQ01_E001/rollout_audit.csv": {
+      "bytes": 4029433,
+      "git_blob": "e899a8cd214bc6ecb9d5443eaf8c461ea4191f8b",
+      "sha256": "b8c0d03868f8144857e1a4a87d24beaed4a0c330fd23608cc03404ce8f73e15b"
+    },
+    "validation/RQ01_PRE01/asset_preparation.json": {
+      "bytes": 18578,
+      "git_blob": "ddf70c6e0321588a4f3e70ce73ea1098a3a64b86",
+      "sha256": "a18bbc4da70e0b87c3e38bd10841995de5796990665302207af849fbe182c469"
+    },
+    "validation/RQ03_S3_GEOMETRY_E002_LLMVAR01/export/policies.json": {
+      "bytes": 1547,
+      "git_blob": "77cd6a96de3e017fac204d83959827c4aae5c2a6",
+      "sha256": "70e92bd10834b5c3ff33f328e836714fe1df56cdc2280f2a765622473971d3c3"
+    },
+    "validation/RQ03_S3_GEOMETRY_E002_LLMVAR01/export/roster.json": {
+      "bytes": 126479,
+      "git_blob": "8c82e8cb5df8008f7db0457a048c72c38b9a180b",
+      "sha256": "c1c8309399bc4d1154422250c8c27b1382d2922aae90724e561543dfb19634ae"
+    },
+    "validation/RQ03_S3_GEOMETRY_E003_REPRODUCIBILITY/AB_SEAL.md": {
+      "bytes": 3270,
+      "git_blob": "1451899966c1969f863a4eaa3ba61ef516b928bd",
+      "sha256": "000e456a682c0698b6b77975a323628bd782c73e539ff1ce3848562b19d0487a"
+    },
+    "validation/RQ03_S3_GEOMETRY_E003_REPRODUCIBILITY/README.md": {
+      "bytes": 2243,
+      "git_blob": "7796302591288f9ed25ddf4f0ea4aa59c3899883",
+      "sha256": "17dbe961bed15cc6ac39453be4d4c44a69380688e75acc9238fc24e17bf4ed91"
+    },
+    "validation/RQ03_S3_GEOMETRY_E003_REPRODUCIBILITY/REPRODUCE.md": {
+      "bytes": 5649,
+      "git_blob": "4a63d14ea3ac4fe08b60d74e12e1563c0ca3480b",
+      "sha256": "8103988a5d77e0a9f29d6cb0beae32426385c88b3ff6ddf3941b412c63a8bcb1"
+    },
+    "validation/RQ03_S3_GEOMETRY_E003_REPRODUCIBILITY/export/AB.json": {
+      "bytes": 2465883,
+      "git_blob": "c5302bc76625b73b74ad8e508eb3a54acd01a499",
+      "sha256": "a588fbcb6e27b8b36eee41877036fbf88234ef4e6c42f2790b290ea9b21154f0"
+    },
+    "validation/RQ03_S3_GEOMETRY_E003_REPRODUCIBILITY/export/AB_devices.json": {
+      "bytes": 4542,
+      "git_blob": "2b5c3e60e117373047eaaa40310577932d1d81c0",
+      "sha256": "a69894bae68de1bf1b2c1fe8d7057dbf6d62c4339455f3447f131ffc03d4ab73"
+    },
+    "validation/RQ03_S3_GEOMETRY_E003_REPRODUCIBILITY/export/AB_resources.json": {
+      "bytes": 38686,
+      "git_blob": "d156c61d81fd81963b332bd08aad663baae50dd4",
+      "sha256": "a80f1e0565ae2ed5021782616168dc9fa6ba771319277782ac2d73bdd8fb7368"
+    },
+    "validation/RQ03_S3_GEOMETRY_E003_REPRODUCIBILITY/export/AB_worker0.json": {
+      "bytes": 14430,
+      "git_blob": "091aa7dde9981edf80e10c1af0051219b9d447fa",
+      "sha256": "b83d13848ad683896845ba1b78c355da19d7144352a501fbbe140573ae26b6b5"
+    },
+    "validation/RQ03_S3_GEOMETRY_E003_REPRODUCIBILITY/export/AB_worker1.json": {
+      "bytes": 14432,
+      "git_blob": "948f9c8365304e7c57b61c9f9307d8ae480454c5",
+      "sha256": "a836f5f5af0b67f55ab0ca331f0381eb37fb05dcb24218bda1fb7d81d9a0a9a0"
+    },
+    "validation/RQ03_S3_GEOMETRY_E003_REPRODUCIBILITY/export/AB_worker2.json": {
+      "bytes": 14419,
+      "git_blob": "54934f5d4f904d1f3a555e844a5b24a01b8eb8ac",
+      "sha256": "3e589b765d726c23048d632a58a2af6cd397ef8ac7cc9554fca7d2c1a6b2bfe9"
+    },
+    "validation/RQ03_S3_GEOMETRY_E003_REPRODUCIBILITY/export/AB_worker3.json": {
+      "bytes": 14435,
+      "git_blob": "4bd1869f30935adc1fb728d03d635e2937ee9688",
+      "sha256": "f5ab8d9c5b9cf3ebd4e451126cce27e6913ac89af182850f04117eb8d4ba4d77"
+    },
+    "validation/RQ03_S3_GEOMETRY_E003_REPRODUCIBILITY/export/commitment.json": {
+      "bytes": 842,
+      "git_blob": "d24f8cc8c5e3da1f69b8dfbe7303e88760dfb6f5",
+      "sha256": "e171e76fa33ecf2f6cff7895d662cd6a172e19efaf170e506418df475090f6a9"
+    },
+    "validation/RQ03_S3_GEOMETRY_E003_REPRODUCIBILITY/export/predictions.json": {
+      "bytes": 179916,
+      "git_blob": "1d85449cbcb271a63d0a8ef55ca46094ede1d0ba",
+      "sha256": "06232bf1063cc14737d28f9e684da90d335012a623bdaf6328e86e95e453df1a"
+    },
+    "validation/RQ03_S3_GEOMETRY_E003_REPRODUCIBILITY/export/preflight.json": {
+      "bytes": 6863,
+      "git_blob": "db235afa6e30dcfcb1ba8467765cb83c2f7297e4",
+      "sha256": "f0fb21e0cbc1f794ce02ce399de060d68b054a82da5aeb9510212ab7f3a9bdaf"
+    },
+    "validation/RQ03_S3_GEOMETRY_E003_REPRODUCIBILITY/export/roster.json": {
+      "bytes": 113096,
+      "git_blob": "8d4172f735918817937c354602d0536f30f1e39e",
+      "sha256": "39d23ab4e113c20e274fea809bacbfa319aa1af0c051f9f959c6b3fbeb8c3865"
+    },
+    "validation/RQ03_S3_GEOMETRY_E003_REPRODUCIBILITY/logs/AB.log": {
+      "bytes": 7017,
+      "git_blob": "b081cd1ea588f6eca9ad7d9eacfad8709e724e72",
+      "sha256": "129e8262f0482075c6ec03267ee31bca0ecfd208cf6ca22c88f153db9d9d38e3"
+    },
+    "validation/RQ03_S3_GEOMETRY_E003_REPRODUCIBILITY/logs/ab_check.log": {
+      "bytes": 351,
+      "git_blob": "938cde2e9360742b88771971f60c428c773669f4",
+      "sha256": "9f75b752837aafb3627b3cd57c135831706aa9f0a7d6e384023e5f3d9312da8e"
+    },
+    "validation/RQ03_S3_GEOMETRY_E003_REPRODUCIBILITY/logs/audit_eol_before.log": {
+      "bytes": 740,
+      "git_blob": "040d33ea99485cf70f5d5983fc39513ec79c1fac",
+      "sha256": "74d8d67876e01eba1b74c614df2ec183a3305cb134653d02615e892117bb9155"
+    },
+    "validation/RQ03_S3_GEOMETRY_E003_REPRODUCIBILITY/logs/historical.log": {
+      "bytes": 791,
+      "git_blob": "bee1ad6c0b5e4a8fed8393a60654c6d33c99fa35",
+      "sha256": "12b0fb7325d89ccb0ba90c48a3b3418e5b5b1d5f923806fbce48ec1b5ded59e7"
+    },
+    "validation/RQ03_S3_GEOMETRY_E003_REPRODUCIBILITY/logs/math_check.log": {
+      "bytes": 400,
+      "git_blob": "81562a555e561b856aaaa5ab88dcc3ac7539421e",
+      "sha256": "4ad9c143839d471d7ec6653ba6e1fd68d84c47f390cb1b1e6da38823c8d283f2"
+    },
+    "validation/RQ03_S3_GEOMETRY_E003_REPRODUCIBILITY/logs/preflight.log": {
+      "bytes": 99,
+      "git_blob": "7500e35dad41de824c3c3f7087bc78d1c0d93008",
+      "sha256": "3817260cc1420f191e30ab7b7a0b24bd97633c13927e57fbb803bb0f77ce27f3"
+    },
+    "validation/RQ03_S3_GEOMETRY_E003_REPRODUCIBILITY/logs/pytest_full.log": {
+      "bytes": 2012,
+      "git_blob": "52ea3220a41e7c9a07ed11b9d18c24163c877422",
+      "sha256": "fbe66ee54be1e75236ccd77cd9f9ee01fc1096074cedfc6be6d7bb336a2e6fc9"
+    }
+  },
+  "run_id": "e003-reproducibility-001",
+  "scope": "Committed Git blobs, excluding this manifest. Includes frozen upstream inputs."
+}

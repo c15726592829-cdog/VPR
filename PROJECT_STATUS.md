@@ -1,5 +1,9 @@
 # VPR 项目状态
 
+## 2026-12-19 UTC · S3 复验进度
+
+[E003-REPRODUCIBILITY](validation/RQ03_S3_GEOMETRY_E003_REPRODUCIBILITY/README.md) · `e003-reproducibility-001` · AB_SEALED。已先发布[论文工作稿](papers/VPR_trajectory_transfer/VPR.pdf)和[研究思路](research/S3_parameter_realizability/PUBLICATION_REVIEW.md)。在两模型、512 题上完成首轮 8,192 条，封存 1,024 份预测并在 GitHub 回读核验。CD 等待同一组设备的共享显存。主结果 PENDING，单面板不作结论。
+
 ## 2026-12-18 · S3 当前结论
 
 [LLMVAR01 真实模型双卡实验](validation/RQ03_S3_GEOMETRY_E002_LLMVAR01/REPORT.md) · `llmvar01-001` · EXECUTED_PENDING_REVIEW。冻结 Qwen2.5-1.5B-Instruct 完成 4,096 条回答，128 题拟合，384 题留出。KL 选路的全路径 token 减少 4.56%，V0 成功率差 +0.66 个百分点（95% 区间 −2.06 到 +3.39），V1 差 −0.67。主判定 INSUFFICIENT_EVIDENCE。尚未证明成功率不降或指数形式有额外收益。未训练模型。[可复核证据](validation/RQ03_S3_GEOMETRY_E002_LLMVAR01/README.md)
