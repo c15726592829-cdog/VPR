@@ -125,11 +125,18 @@ def audit(folder,output,expected,ab_only=False):
     nsealed=seal(raw,expected)
     p=read(raw/"preflight.json")
     require(p["execution_commit"]==EXEC and p["excluded_ids"]==548,"source version")
+    eol=read(Path(__file__).with_name("execution_eol.json"))
+    require(len(eol)==9 and len(p["files"])==30 and set(eol)<=set(p["files"]),"source list")
     for fn,digest in p["files"].items():
         canonical=subprocess.check_output(["git","--no-replace-objects","show",EXEC+":"+fn],cwd=ROOT)
         working=(ROOT/fn).read_bytes()
-        require(sha(canonical)==digest and working.replace(b"\r\n",b"\n")==canonical.replace(b"\r\n",b"\n"),
-                "execution source "+fn)
+        # Windows git archive used CRLF on nine paths without a fixed EOL attribute.
+        exported=canonical
+        if fn in eol:
+            require(sha(canonical)==eol[fn]["git_sha256"] and b"\r" not in canonical
+                    and digest==eol[fn]["archive_sha256"],"archive EOL map")
+            exported=canonical.replace(b"\n",b"\r\n")
+        require(sha(exported)==digest and working in (canonical,exported),"execution source "+fn)
     design=read(Path(__file__).with_name("design.json"))
     for m in ("main","small"):
         require(p["model_sha256"][m]["model.safetensors"]==design["models"][m]["weights"],"weight")

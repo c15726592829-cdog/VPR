@@ -1,0 +1,9 @@
+Reproduced with Git 8185e9aa58aaebf81c885c16891966a89e229ae7 on Windows
+Traceback (most recent call last):
+  File "<repo>\research\S3_parameter_realizability\GEOMETRY_E003_REPRODUCIBILITY\verify_e003.py", line 236, in <module>
+    audit(Path(sys.argv[1]),Path(sys.argv[2]),sys.argv[3],"--ab-only" in sys.argv[4:])
+  File "<repo>\research\S3_parameter_realizability\GEOMETRY_E003_REPRODUCIBILITY\verify_e003.py", line 131, in audit
+    require(sha(canonical)==digest and working.replace(b"\r\n",b"\n")==canonical.replace(b"\r\n",b"\n"),
+  File "<repo>\research\S3_parameter_realizability\GEOMETRY_E003_REPRODUCIBILITY\verify_e003.py", line 21, in require
+    raise ValueError(what)
+ValueError: execution source experiments/CAL01/verifier.py
